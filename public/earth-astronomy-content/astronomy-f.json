@@ -764,7 +764,7 @@
    "datedFacts": [
     {
      "fact": "Cold/warm/hot phase values and pressure balance as established ISM phenomenology",
-     "asOf": "2026-12-31",
+     "asOf": "2011",
      "sourceId": "draine-ism"
     }
    ],
@@ -3084,7 +3084,7 @@
    ],
    "datedFacts": [
     {
-     "fact": "Star-formation efficiency per free-fall time ~1% in normal molecular gas, as assessed in Mo et al. (2010); refresh against later surveys",
+     "fact": "Star-formation efficiency per free-fall time ~1% in normal molecular gas, as assessed in Mo et al. (2010)",
      "asOf": "2010",
      "sourceId": "mo-galaxy-formation"
     }

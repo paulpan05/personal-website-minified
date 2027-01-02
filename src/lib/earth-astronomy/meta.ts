@@ -8,7 +8,7 @@ import type { EarthAstronomyUnitMeta } from './types'
 
 export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  "surface": "earth-astronomy",
- "version": "ed83220ff0b73183",
+ "version": "6619e80ed0d3f828",
  "counts": {
   "sections": 19,
   "units": 185,
@@ -17,8 +17,8 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "astronomy-a": {
-   "sha256": "cd9252dfec216803da68980aba17f5ce8f1f6d5300503fa627a1fa9f41d8978a",
-   "bytes": 342901,
+   "sha256": "eb2212e42f0a4c21ccabdfb06d550f4e8a12da63e202e259cb72d1beeff1e0c6",
+   "bytes": 346034,
    "units": 12
   },
   "astronomy-b": {
@@ -27,83 +27,83 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 14
   },
   "astronomy-c": {
-   "sha256": "6629bdb6950f82eb9699869d6831fc5a238f70e4530c16f3871f7dd7d29a019f",
-   "bytes": 241029,
+   "sha256": "462477cb4130889fc226185a65b0e3603ba3eb8e60a27c011519e2fbbe74f69b",
+   "bytes": 242438,
    "units": 8
   },
   "astronomy-d": {
-   "sha256": "3ccd13ba872c0a3af02e920c9cd6d85ae42714d5744dd7ccf96a09e5175607be",
-   "bytes": 473936,
+   "sha256": "6478daedec01c83a2e4d95dd1d06395b78f672211d319d83749f878f0a794694",
+   "bytes": 474768,
    "units": 16
   },
   "astronomy-e": {
-   "sha256": "32d025a72c7eb79d4372c17aa93349f56170de203290c38523efebb191f62d1a",
-   "bytes": 224411,
+   "sha256": "da31e241d79f6be2180e9f5d0ec4a4baff8bb136e622450ed72eb2a5a442ce1f",
+   "bytes": 225154,
    "units": 8
   },
   "astronomy-f": {
-   "sha256": "5e50af151e93448e2fb775db53ea888f21a597b7f6b3d0cbe4bd3470cb548f11",
-   "bytes": 285317,
+   "sha256": "5070c4568d40bedde5057685d159c8b4777de2756ce9ea1148857f87a7690262",
+   "bytes": 285280,
    "units": 10
   },
   "astronomy-g": {
-   "sha256": "c1691b3edce8024abd00d1b33396139a44e3996e6cc4b6a303638fd53dcc863a",
-   "bytes": 293931,
+   "sha256": "6e3a5f07725cf46610b31ed4cc8e42476cef9bdce71a59aaf42a66150a260fee",
+   "bytes": 294569,
    "units": 10
   },
   "astronomy-h": {
-   "sha256": "616f22318fa509957c6b9feae9929c441c04307ab098ff0a881d8fbf0c444560",
-   "bytes": 288407,
+   "sha256": "66d969a63ecf75e0c6f76f80a3234be92fd18a6c6a09f328c66717b4dc895e59",
+   "bytes": 292160,
    "units": 10
   },
   "astronomy-i": {
-   "sha256": "a3b7c28a544b7e7a76cca3c5b941777f1cd4cfd2b8123890b74315944bde8883",
-   "bytes": 178264,
+   "sha256": "3c17e18b355339f04960a6ceb55b741bdeac7b52aa26ba64768e099169aa7017",
+   "bytes": 178984,
    "units": 6
   },
   "earth-a": {
-   "sha256": "00f28025412b39cf6022ba884dd9950745970b642261cea25c22ee2753dcdd37",
-   "bytes": 229893,
+   "sha256": "5a227d2361d2efb5b7ab7b6abf4e1e5f19b32e10134794faf7a2ee57f86b4b7d",
+   "bytes": 234511,
    "units": 8
   },
   "earth-b": {
-   "sha256": "19b1fb9990a86f491466ed538c29b7b6941ca8f9616ad89e5c144e8c08852ba0",
-   "bytes": 275236,
+   "sha256": "8d3d6517aa6ee84db64e30f3f8b48512cfa5ee5f7cad1cffd82ab095e63cc583",
+   "bytes": 275261,
    "units": 10
   },
   "earth-c": {
-   "sha256": "7276743c24c03b41a3feaa747dde4561e2db1b8d689fc7c730f248b4125bcf4f",
-   "bytes": 394670,
+   "sha256": "ac638c869e4f1377d84b242f6fdd60829bef74fb2bd3cb961ee35e85c88c2756",
+   "bytes": 394903,
    "units": 14
   },
   "earth-d": {
-   "sha256": "e059f85179aba8c94832c269648113ac87ec1fe7c6d918626cb4b0b4b0d1148b",
-   "bytes": 173446,
+   "sha256": "9f9c788662ea31cdeccb29748917d4358a854f9878078ed4383aae44692ea135",
+   "bytes": 173651,
    "units": 6
   },
   "earth-e": {
-   "sha256": "5cb937a34a5640e98f8a31da09daa0723ab70ea2aaf972521fe9229753e6a260",
-   "bytes": 269569,
+   "sha256": "8d73145f089b3720a41b3ca579b463cea16cd40dce40e85a05633c3da6f5e38c",
+   "bytes": 270487,
    "units": 10
   },
   "earth-f": {
-   "sha256": "98e8b026d8179aa079c36a3683138b75b2a74940144b12eec0264db596cc5d70",
-   "bytes": 298512,
+   "sha256": "757ec29679fca35b4cbea92c19ec9614adf224008bd7b09eaac9964ba4a4c7df",
+   "bytes": 299394,
    "units": 10
   },
   "earth-g": {
-   "sha256": "29e1dc312a085f1fb403f44d523371facbc2467ddce33b626b15592c4b8281d2",
-   "bytes": 288899,
+   "sha256": "e2205b2bed7a214cf42fff69274f0cf81661589ab56cd6ed4a89588b1dd8d338",
+   "bytes": 289665,
    "units": 10
   },
   "earth-h": {
-   "sha256": "756e95e110702f020d61a016d8a6c1d69db2dd83c03d9b52491b47fb7811fdf8",
-   "bytes": 292252,
+   "sha256": "416cdf11bde47e71c32fdd14fe5bb4ebda7abdd86af01710f3de3abacae6a5f9",
+   "bytes": 292278,
    "units": 10
   },
   "earth-i": {
-   "sha256": "1338614f06fd9a89afee1e6a6020d52f289aabf67402256f2272401ec41dc40c",
-   "bytes": 239332,
+   "sha256": "e80be7c7e7d4bd4bb2985b2f157f7072e60940d0b146b861b7fd11fe03e0aa76",
+   "bytes": 241127,
    "units": 8
   },
   "earth-j": {
@@ -112,9 +112,9 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 5
   },
   "sources": {
-   "sha256": "2a459da0ff126d30f7a4a0dd7d5fe631c92d3b54435d40e0c1ff8a915673ea5e",
-   "bytes": 14896,
-   "units": 90
+   "sha256": "0c9bec886a322ca48381f4a3730ecfeb844e4b7f3895aae3f68c1a30f3bc63f1",
+   "bytes": 15729,
+   "units": 94
   }
  }
 }
@@ -491,7 +491,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
   "prereqs": [
    "E01",
-   "E28"
+   "E07"
   ],
   "accelerated": true,
   "hours": 3.5,
@@ -933,7 +933,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "sectionTitle": "Surface processes and geomorphology",
   "prereqs": [
    "E42",
-   "E67"
+   "E46"
   ],
   "accelerated": true,
   "hours": 3,
@@ -1196,8 +1196,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "sectionId": "earth-g",
   "sectionTitle": "Oceanography",
   "prereqs": [
-   "E60",
-   "E76"
+   "E60"
   ],
   "accelerated": true,
   "hours": 3.5,
@@ -2256,7 +2255,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   ],
   "accelerated": true,
   "hours": 4,
-  "question": "How does starlight filtering through, or disappearing behind, a planet reveal atmospheric composition and temperature?",
+  "question": "How does starlight filtering through a planet atmosphere in transit, and the planet disappearing behind its star in secondary eclipse, reveal atmospheric composition and temperature?",
   "summary": "Transmission spectroscopy measures wavelength-dependent transit radius through the terminator atmosphere; emission spectroscopy measures dayside thermal light in secondary eclipse. Scale height, clouds, stellar contamination, and retrieval degeneracy set what can be claimed.",
   "cardCount": 10,
   "quizCount": 8
@@ -3233,7 +3232,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "accelerated": false,
   "hours": 3.5,
   "question": "Why do early-universe and local measurements of the expansion rate disagree, and what would resolve the disagreement?",
-  "summary": "The microwave background, interpreted inside LambdaCDM, infers H0 near 67 km/s/Mpc, while the local distance ladder measures near 73. Both chains are laid out with their error budgets, and neither is declared the winner.",
+  "summary": "The microwave background, interpreted inside LambdaCDM, infers H0 near 67 km/s/Mpc, while the local distance ladder measures near 73. Both chains are laid out with their leading error terms, and neither is declared the winner.",
   "cardCount": 10,
   "quizCount": 8
  },
@@ -3288,7 +3287,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "accelerated": true,
   "hours": 4,
   "question": "How does a merging binary's gravitational-wave chirp encode its masses and distance, and how do interferometers detect strains near 10⁻²¹?",
-  "summary": "Inspiralling binaries radiate gravitational waves whose frequency and amplitude rise together. The chirp rate measures a mass combination, the amplitude measures distance, and kilometre-scale interferometers read the strain against a carefully budgeted noise floor.",
+  "summary": "Inspiralling binaries radiate gravitational waves whose frequency and amplitude rise together through inspiral to merger, then ring down with decaying amplitude. The chirp rate measures a mass combination, the amplitude measures distance, and kilometre-scale interferometers read the strain against a carefully budgeted noise floor.",
   "cardCount": 10,
   "quizCount": 8
  },

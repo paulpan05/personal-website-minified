@@ -28,7 +28,7 @@
     "sixtySeconds": "Genre is a contract of expectations between writers, readers, and the institutions that shelve books. Works resemble each other in clusters of traits rather than obeying one law. Studying genre means asking who drew the boundary and what that boundary makes visible or invisible."
    },
    "primary": {
-    "work": "Edgar Allan Poe, \"The Murders in the Rue Morgue\" (1841), with H. G. Wells, The Time Machine (1895), and Jane Austen, Pride and Prejudice (1813), as public-domain exemplars",
+    "work": "Edgar Allan Poe, \"The Murders in the Rue Morgue\" (1841), with H. G. Wells, The Time Machine (1895), chapters 1-2 ('Introduction' and 'The Machine'), and Jane Austen, Pride and Prejudice (1813), chapter 1, as public-domain exemplars",
     "edition": "Project Gutenberg public-domain texts",
     "translator": null,
     "rights": "public-domain",
@@ -36,7 +36,7 @@
      "text": "The mental features discoursed of as the analytical, are, in themselves, but little susceptible of analysis. We appreciate them only in their effects.",
      "attribution": "Edgar Allan Poe, “The Murders in the Rue Morgue” (1841), Project Gutenberg text"
     },
-    "readingNote": "Read the Poe tale in full first (it is short), then the Wells and Austen public-domain passages named above. Full texts are openly available at Project Gutenberg."
+    "readingNote": "Read the Poe tale in full first (it is short), then the named Wells passage, The Time Machine chapters 1-2 ('Introduction' and 'The Machine': the Time Traveller's exposition and demonstration), and the named Austen passage, Pride and Prejudice chapter 1 (the Bennets, Netherfield let, and the marriage-market opening). Full texts are openly available at Project Gutenberg."
    },
    "sections": [
     {
@@ -243,7 +243,7 @@
     },
     {
      "id": "poe",
-     "title": "\"The Murders in the Rue Morgue\" (1841); The Time Machine (1895); Pride and Prejudice (1813)",
+     "title": "\"The Murders in the Rue Morgue\" (1841); The Time Machine (1895), chs. 1-2; Pride and Prejudice (1813), ch. 1",
      "author": "Edgar Allan Poe; H. G. Wells; Jane Austen",
      "publisher": "Project Gutenberg",
      "kind": "primary-text"
@@ -430,7 +430,7 @@
    "practice": {
     "id": "GE1-P1",
     "title": "Test a genre label",
-    "prompt": "Choose one assigned exemplar (Poe, Wells, or Austen). Argue whether its genre label describes the text, the reader contract, or the shelf it is sold from, using two specific features.",
+    "prompt": "Choose one assigned exemplar (the Poe tale in full, Wells, The Time Machine chapters 1-2, or Austen, Pride and Prejudice chapter 1). Argue whether its genre label describes the text, the reader contract, or the shelf it is sold from, using two specific features.",
     "answerSections": [
      {
       "id": "claim",
@@ -477,6 +477,10 @@
      {
       "sourceId": "frow",
       "locator": "Introduction; ch. 6, 'System and history'"
+     },
+     {
+      "sourceId": "poe",
+      "locator": "'The Murders in the Rue Morgue', opening discussion of analysis and the locked-room investigation"
      }
     ]
    }

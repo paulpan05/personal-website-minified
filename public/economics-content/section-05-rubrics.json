@@ -1,0 +1,971 @@
+{
+ "section": 5,
+ "RUBRICS": [
+  {
+   "promptId": "what-behavioral-economics-is-and-is-not-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "what-behavioral-economics-is-and-is-not-p1-c1",
+     "section": "answer",
+     "criterion": "Benchmark and failed prediction stated explicitly",
+     "points": 20,
+     "guidance": "Benchmark and failed prediction stated explicitly"
+    },
+    {
+     "id": "what-behavioral-economics-is-and-is-not-p1-c2",
+     "section": "answer",
+     "criterion": "Design, sample, and stakes reported with the effect",
+     "points": 20,
+     "guidance": "Design, sample, and stakes reported with the effect"
+    },
+    {
+     "id": "what-behavioral-economics-is-and-is-not-p1-c3",
+     "section": "answer",
+     "criterion": "Replication status stated honestly, including if unknown",
+     "points": 20,
+     "guidance": "Replication status stated honestly, including if unknown"
+    },
+    {
+     "id": "what-behavioral-economics-is-and-is-not-p1-c4",
+     "section": "answer",
+     "criterion": "Alternative friction explanation considered fairly",
+     "points": 20,
+     "guidance": "Alternative friction explanation considered fairly"
+    },
+    {
+     "id": "what-behavioral-economics-is-and-is-not-p1-c5",
+     "section": "answer",
+     "criterion": "Welfare conclusion separated from descriptive finding",
+     "points": 20,
+     "guidance": "Welfare conclusion separated from descriptive finding"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Outline: name the benchmark and its failed prediction first; report design, sample, stakes and incentives beside any effect size; state replication status honestly, including unknown; give the strongest friction-based alternative; separate the descriptive finding from any welfare conclusion."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "what-behavioral-economics-is-and-is-not-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "what-behavioral-economics-is-and-is-not-p2-c1",
+     "section": "answer",
+     "criterion": "Departure computed as 18 percentage points",
+     "points": 34,
+     "guidance": "Departure computed as 18 percentage points"
+    },
+    {
+     "id": "what-behavioral-economics-is-and-is-not-p2-c2",
+     "section": "answer",
+     "criterion": "Two moderators named, such as stakes, sample, expertise, or feedback",
+     "points": 33,
+     "guidance": "Two moderators named, such as stakes, sample, expertise, or feedback"
+    },
+    {
+     "id": "what-behavioral-economics-is-and-is-not-p2-c3",
+     "section": "answer",
+     "criterion": "No population claim made from the single number",
+     "points": 33,
+     "guidance": "No population claim made from the single number"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "68 percent minus 50 percent equals 18 percentage points; generalisation depends on sample and setting."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "heuristics-and-biases-in-judgment-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "heuristics-and-biases-in-judgment-p1-c1",
+     "section": "answer",
+     "criterion": "200 cases and 9,800 non-cases identified",
+     "points": 34,
+     "guidance": "200 cases and 9,800 non-cases identified"
+    },
+    {
+     "id": "heuristics-and-biases-in-judgment-p1-c2",
+     "section": "answer",
+     "criterion": "190 true positives and 392 false positives",
+     "points": 33,
+     "guidance": "190 true positives and 392 false positives"
+    },
+    {
+     "id": "heuristics-and-biases-in-judgment-p1-c3",
+     "section": "answer",
+     "criterion": "Posterior about 33 percent with arithmetic shown",
+     "points": 33,
+     "guidance": "Posterior about 33 percent with arithmetic shown"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "190/(190+392) is about 0.33."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "heuristics-and-biases-in-judgment-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "heuristics-and-biases-in-judgment-p2-c1",
+     "section": "answer",
+     "criterion": "Uses random with a fixed seed",
+     "points": 34,
+     "guidance": "Uses random with a fixed seed"
+    },
+    {
+     "id": "heuristics-and-biases-in-judgment-p2-c2",
+     "section": "answer",
+     "criterion": "Counts true and false positives separately",
+     "points": 33,
+     "guidance": "Counts true and false positives separately"
+    },
+    {
+     "id": "heuristics-and-biases-in-judgment-p2-c3",
+     "section": "answer",
+     "criterion": "Prints a share near 0.15 and notes simulation variation",
+     "points": 33,
+     "guidance": "Prints a share near 0.15 and notes simulation variation"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Loop over people, draw disease status then test result conditional on status; report true/(true+false)."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "prospect-theory-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "prospect-theory-p1-c1",
+     "section": "answer",
+     "criterion": "50^0.88 computed about 31.2",
+     "points": 34,
+     "guidance": "50^0.88 computed about 31.2"
+    },
+    {
+     "id": "prospect-theory-p1-c2",
+     "section": "answer",
+     "criterion": "v(-50) about -70.3",
+     "points": 33,
+     "guidance": "v(-50) about -70.3"
+    },
+    {
+     "id": "prospect-theory-p1-c3",
+     "section": "answer",
+     "criterion": "Ratio about 2.25, tied to lambda",
+     "points": 33,
+     "guidance": "Ratio about 2.25, tied to lambda"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "v(50) about 31.2; v(-50) about -70.3; ratio 2.25."
+   },
+   "sources": [
+    {
+     "title": "Prospect Theory: An Analysis of Decision under Risk",
+     "url": "https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk",
+     "kind": "paper"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    },
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "prospect-theory-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "prospect-theory-p2-c1",
+     "section": "answer",
+     "criterion": "Implements both branches with lambda",
+     "points": 34,
+     "guidance": "Implements both branches with lambda"
+    },
+    {
+     "id": "prospect-theory-p2-c2",
+     "section": "answer",
+     "criterion": "Handles x=0",
+     "points": 33,
+     "guidance": "Handles x=0"
+    },
+    {
+     "id": "prospect-theory-p2-c3",
+     "section": "answer",
+     "criterion": "Output matches hand calculation within rounding",
+     "points": 33,
+     "guidance": "Output matches hand calculation within rounding"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Return x**alpha for gains and -lam*(-x)**beta for losses."
+   },
+   "sources": [
+    {
+     "title": "Prospect Theory: An Analysis of Decision under Risk",
+     "url": "https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk",
+     "kind": "paper"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    },
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "framing-mental-accounting-and-endowment-effect-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "framing-mental-accounting-and-endowment-effect-p1-c1",
+     "section": "answer",
+     "criterion": "Random assignment of ownership",
+     "points": 25,
+     "guidance": "Random assignment of ownership"
+    },
+    {
+     "id": "framing-mental-accounting-and-endowment-effect-p1-c2",
+     "section": "answer",
+     "criterion": "Incentive-compatible elicitation described",
+     "points": 25,
+     "guidance": "Incentive-compatible elicitation described"
+    },
+    {
+     "id": "framing-mental-accounting-and-endowment-effect-p1-c3",
+     "section": "answer",
+     "criterion": "Transaction-cost and uncertainty controls stated",
+     "points": 25,
+     "guidance": "Transaction-cost and uncertainty controls stated"
+    },
+    {
+     "id": "framing-mental-accounting-and-endowment-effect-p1-c4",
+     "section": "answer",
+     "criterion": "Population, good, and stakes reported with any magnitude",
+     "points": 25,
+     "guidance": "Population, good, and stakes reported with any magnitude"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Outline: randomly assign ownership of the campus good; elicit willingness to accept and pay with an incentive-compatible mechanism; control transaction costs, uncertainty and selection into ownership; report population, good and stakes with any WTA/WTP gap."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "framing-mental-accounting-and-endowment-effect-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "framing-mental-accounting-and-endowment-effect-p2-c1",
+     "section": "answer",
+     "criterion": "Benchmark: stop, since 20 is below 30",
+     "points": 34,
+     "guidance": "Benchmark: stop, since 20 is below 30"
+    },
+    {
+     "id": "framing-mental-accounting-and-endowment-effect-p2-c2",
+     "section": "answer",
+     "criterion": "Sunk amount 100 excluded from benchmark",
+     "points": 33,
+     "guidance": "Sunk amount 100 excluded from benchmark"
+    },
+    {
+     "id": "framing-mental-accounting-and-endowment-effect-p2-c3",
+     "section": "answer",
+     "criterion": "Continuation only to justify past spending labelled sunk-cost pattern",
+     "points": 33,
+     "guidance": "Continuation only to justify past spending labelled sunk-cost pattern"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Stop under benchmark logic; the 100 is unrecoverable either way."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "time-inconsistency-and-present-bias-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "time-inconsistency-and-present-bias-p1-c1",
+     "section": "answer",
+     "criterion": "D(1)=0.665 and D(2) about 0.632",
+     "points": 34,
+     "guidance": "D(1)=0.665 and D(2) about 0.632"
+    },
+    {
+     "id": "time-inconsistency-and-present-bias-p1-c2",
+     "section": "answer",
+     "criterion": "Value about 126.4",
+     "points": 33,
+     "guidance": "Value about 126.4"
+    },
+    {
+     "id": "time-inconsistency-and-present-bias-p1-c3",
+     "section": "answer",
+     "criterion": "Beta applied once, delta per period",
+     "points": 33,
+     "guidance": "Beta applied once, delta per period"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "0.7 x 0.95^2 x 200 is about 126.4."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "time-inconsistency-and-present-bias-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "time-inconsistency-and-present-bias-p2-c1",
+     "section": "answer",
+     "criterion": "Beta-delta valuation implemented",
+     "points": 34,
+     "guidance": "Beta-delta valuation implemented"
+    },
+    {
+     "id": "time-inconsistency-and-present-bias-p2-c2",
+     "section": "answer",
+     "criterion": "Commitment changes the deviation cost",
+     "points": 33,
+     "guidance": "Commitment changes the deviation cost"
+    },
+    {
+     "id": "time-inconsistency-and-present-bias-p2-c3",
+     "section": "answer",
+     "criterion": "Both totals printed and compared",
+     "points": 33,
+     "guidance": "Both totals printed and compared"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Compare immediate spending utility with discounted saving benefit; add penalty to deviation under commitment."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "social-preferences-fairness-reciprocity-altruism-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "social-preferences-fairness-reciprocity-altruism-p1-c1",
+     "section": "answer",
+     "criterion": "First: 30 - 0.5 x 40 = 10",
+     "points": 34,
+     "guidance": "First: 30 - 0.5 x 40 = 10"
+    },
+    {
+     "id": "social-preferences-fairness-reciprocity-altruism-p1-c2",
+     "section": "answer",
+     "criterion": "Second: 70 - 0.25 x 40 = 60",
+     "points": 33,
+     "guidance": "Second: 70 - 0.25 x 40 = 60"
+    },
+    {
+     "id": "social-preferences-fairness-reciprocity-altruism-p1-c3",
+     "section": "answer",
+     "criterion": "Asymmetry between directions noted",
+     "points": 33,
+     "guidance": "Asymmetry between directions noted"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Disadvantageous inequality is weighted more heavily here."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    },
+    {
+     "title": "Games of Strategy",
+     "url": "https://library.cornerstone.edu/ld.php?content_id=20350569",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "social-preferences-fairness-reciprocity-altruism-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "social-preferences-fairness-reciprocity-altruism-p2-c1",
+     "section": "answer",
+     "criterion": "Both models defined",
+     "points": 25,
+     "guidance": "Both models defined"
+    },
+    {
+     "id": "social-preferences-fairness-reciprocity-altruism-p2-c2",
+     "section": "answer",
+     "criterion": "Same outcome from different choice sets used",
+     "points": 25,
+     "guidance": "Same outcome from different choice sets used"
+    },
+    {
+     "id": "social-preferences-fairness-reciprocity-altruism-p2-c3",
+     "section": "answer",
+     "criterion": "Testable differing prediction stated",
+     "points": 25,
+     "guidance": "Testable differing prediction stated"
+    },
+    {
+     "id": "social-preferences-fairness-reciprocity-altruism-p2-c4",
+     "section": "answer",
+     "criterion": "Welfare norm choice made explicit",
+     "points": 25,
+     "guidance": "Welfare norm choice made explicit"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Outline: define inequity aversion over outcomes and reciprocity over intentions; hold the wage outcome fixed while varying the choice set that produced it; state the differing prediction each model makes; make the welfare norm explicit."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    },
+    {
+     "title": "Games of Strategy",
+     "url": "https://library.cornerstone.edu/ld.php?content_id=20350569",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "behavioral-game-theory-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "behavioral-game-theory-p1-c1",
+     "section": "answer",
+     "criterion": "About 33, 22, and 15",
+     "points": 34,
+     "guidance": "About 33, 22, and 15"
+    },
+    {
+     "id": "behavioral-game-theory-p1-c2",
+     "section": "answer",
+     "criterion": "Iteration shown",
+     "points": 33,
+     "guidance": "Iteration shown"
+    },
+    {
+     "id": "behavioral-game-theory-p1-c3",
+     "section": "answer",
+     "criterion": "Nash limit 0 identified",
+     "points": 33,
+     "guidance": "Nash limit 0 identified"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Multiply by two-thirds at each level."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    },
+    {
+     "title": "Games of Strategy",
+     "url": "https://library.cornerstone.edu/ld.php?content_id=20350569",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "behavioral-game-theory-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "behavioral-game-theory-p2-c1",
+     "section": "answer",
+     "criterion": "Softmax implemented stably",
+     "points": 34,
+     "guidance": "Softmax implemented stably"
+    },
+    {
+     "id": "behavioral-game-theory-p2-c2",
+     "section": "answer",
+     "criterion": "Probabilities sum to one",
+     "points": 33,
+     "guidance": "Probabilities sum to one"
+    },
+    {
+     "id": "behavioral-game-theory-p2-c3",
+     "section": "answer",
+     "criterion": "Lambda effect described",
+     "points": 33,
+     "guidance": "Lambda effect described"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Exponentiate lambda times payoff and normalise."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    },
+    {
+     "title": "Games of Strategy",
+     "url": "https://library.cornerstone.edu/ld.php?content_id=20350569",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "beliefs-overconfidence-and-information-avoidance-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "beliefs-overconfidence-and-information-avoidance-p1-c1",
+     "section": "answer",
+     "criterion": "Coverage 70 percent",
+     "points": 34,
+     "guidance": "Coverage 70 percent"
+    },
+    {
+     "id": "beliefs-overconfidence-and-information-avoidance-p1-c2",
+     "section": "answer",
+     "criterion": "Gap 20 percentage points",
+     "points": 33,
+     "guidance": "Gap 20 percentage points"
+    },
+    {
+     "id": "beliefs-overconfidence-and-information-avoidance-p1-c3",
+     "section": "answer",
+     "criterion": "Form identified as overprecision",
+     "points": 33,
+     "guidance": "Form identified as overprecision"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "35/50=70 percent; 90-70=20 points."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "beliefs-overconfidence-and-information-avoidance-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "beliefs-overconfidence-and-information-avoidance-p2-c1",
+     "section": "answer",
+     "criterion": "Interval task with coverage scoring",
+     "points": 25,
+     "guidance": "Interval task with coverage scoring"
+    },
+    {
+     "id": "beliefs-overconfidence-and-information-avoidance-p2-c2",
+     "section": "answer",
+     "criterion": "Peer-ranking task defined",
+     "points": 25,
+     "guidance": "Peer-ranking task defined"
+    },
+    {
+     "id": "beliefs-overconfidence-and-information-avoidance-p2-c3",
+     "section": "answer",
+     "criterion": "Accuracy payment described",
+     "points": 25,
+     "guidance": "Accuracy payment described"
+    },
+    {
+     "id": "beliefs-overconfidence-and-information-avoidance-p2-c4",
+     "section": "answer",
+     "criterion": "Artefacts such as regression to mean addressed",
+     "points": 25,
+     "guidance": "Artefacts such as regression to mean addressed"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Outline: use an interval task scored by coverage for overprecision and a peer-ranking task for overplacement, in the same domain; pay for accuracy; address regression to the mean and task-difficulty artefacts before interpreting either measure."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "nudges-defaults-and-choice-architecture-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "nudges-defaults-and-choice-architecture-p1-c1",
+     "section": "answer",
+     "criterion": "Target behaviour and welfare criterion stated",
+     "points": 25,
+     "guidance": "Target behaviour and welfare criterion stated"
+    },
+    {
+     "id": "nudges-defaults-and-choice-architecture-p1-c2",
+     "section": "answer",
+     "criterion": "Who might be harmed identified",
+     "points": 25,
+     "guidance": "Who might be harmed identified"
+    },
+    {
+     "id": "nudges-defaults-and-choice-architecture-p1-c3",
+     "section": "answer",
+     "criterion": "Opt-out ease and transparency specified",
+     "points": 25,
+     "guidance": "Opt-out ease and transparency specified"
+    },
+    {
+     "id": "nudges-defaults-and-choice-architecture-p1-c4",
+     "section": "answer",
+     "criterion": "Pilot measurement includes subgroups and long-run outcome",
+     "points": 25,
+     "guidance": "Pilot measurement includes subgroups and long-run outcome"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Outline: state target behaviour and welfare criterion; identify who might be harmed, including subgroups; specify opt-out ease and transparency; pilot with subgroup and long-run outcomes, not participation alone."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "nudges-defaults-and-choice-architecture-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "nudges-defaults-and-choice-architecture-p2-c1",
+     "section": "answer",
+     "criterion": "Additional participants 800",
+     "points": 34,
+     "guidance": "Additional participants 800"
+    },
+    {
+     "id": "nudges-defaults-and-choice-architecture-p2-c2",
+     "section": "answer",
+     "criterion": "Gap 40 percentage points identified",
+     "points": 33,
+     "guidance": "Gap 40 percentage points identified"
+    },
+    {
+     "id": "nudges-defaults-and-choice-architecture-p2-c3",
+     "section": "answer",
+     "criterion": "Reflective endorsement and suitability discussed",
+     "points": 33,
+     "guidance": "Reflective endorsement and suitability discussed"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "0.40 x 2,000 = 800 additional participants."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "replication-external-validity-and-the-neoclassical-reply-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "replication-external-validity-and-the-neoclassical-reply-p1-c1",
+     "section": "answer",
+     "criterion": "Original design and sample stated",
+     "points": 20,
+     "guidance": "Original design and sample stated"
+    },
+    {
+     "id": "replication-external-validity-and-the-neoclassical-reply-p1-c2",
+     "section": "answer",
+     "criterion": "Replication status honest, including unknown where sources end",
+     "points": 20,
+     "guidance": "Replication status honest, including unknown where sources end"
+    },
+    {
+     "id": "replication-external-validity-and-the-neoclassical-reply-p1-c3",
+     "section": "answer",
+     "criterion": "Moderators for target setting named",
+     "points": 20,
+     "guidance": "Moderators for target setting named"
+    },
+    {
+     "id": "replication-external-validity-and-the-neoclassical-reply-p1-c4",
+     "section": "answer",
+     "criterion": "Neoclassical alternative considered",
+     "points": 20,
+     "guidance": "Neoclassical alternative considered"
+    },
+    {
+     "id": "replication-external-validity-and-the-neoclassical-reply-p1-c5",
+     "section": "answer",
+     "criterion": "No transferred magnitude without justification",
+     "points": 20,
+     "guidance": "No transferred magnitude without justification"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Outline: state original design and sample; give replication status as far as the cited sources allow, marking unknown where they end; name moderators for the target setting; consider the neoclassical alternative; transfer no magnitude without justification."
+   },
+   "sources": [
+    {
+     "title": "Estimating the reproducibility of psychological science",
+     "url": "https://psycnet.apa.org/record/2015-40514-005",
+     "kind": "paper"
+    },
+    {
+     "title": "Evaluating replicability of laboratory experiments in economics",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26940865/",
+     "kind": "paper"
+    },
+    {
+     "title": "A multilab preregistered replication of the ego-depletion effect",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27474142/",
+     "kind": "paper"
+    },
+    {
+     "title": "Behavioral priming: It's all in the mind, but whose mind?",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22279526/",
+     "kind": "paper"
+    },
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "replication-external-validity-and-the-neoclassical-reply-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "replication-external-validity-and-the-neoclassical-reply-p2-c1",
+     "section": "answer",
+     "criterion": "Shrinkage about 56 percent",
+     "points": 34,
+     "guidance": "Shrinkage about 56 percent"
+    },
+    {
+     "id": "replication-external-validity-and-the-neoclassical-reply-p2-c2",
+     "section": "answer",
+     "criterion": "Selection or publication bias named",
+     "points": 33,
+     "guidance": "Selection or publication bias named"
+    },
+    {
+     "id": "replication-external-validity-and-the-neoclassical-reply-p2-c3",
+     "section": "answer",
+     "criterion": "Design or population difference named",
+     "points": 33,
+     "guidance": "Design or population difference named"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(0.80-0.35)/0.80 is about 56 percent."
+   },
+   "sources": [
+    {
+     "title": "Estimating the reproducibility of psychological science",
+     "url": "https://psycnet.apa.org/record/2015-40514-005",
+     "kind": "paper"
+    },
+    {
+     "title": "Evaluating replicability of laboratory experiments in economics",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26940865/",
+     "kind": "paper"
+    },
+    {
+     "title": "A multilab preregistered replication of the ego-depletion effect",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27474142/",
+     "kind": "paper"
+    },
+    {
+     "title": "Behavioral priming: It's all in the mind, but whose mind?",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22279526/",
+     "kind": "paper"
+    },
+    {
+     "title": "An Introduction to Behavioral Economics",
+     "url": "https://www.bloomsbury.com/9781137524126",
+     "kind": "textbook"
+    },
+    {
+     "title": "Advances in Behavioral Economics",
+     "url": "https://iucat.iu.edu/catalog/5485846",
+     "kind": "academic-book"
+    }
+   ]
+  }
+ ]
+}

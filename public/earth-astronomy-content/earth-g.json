@@ -786,8 +786,8 @@
    ],
    "datedFacts": [
     {
-     "fact": "Deep-sea mining of manganese nodules remains at exploration stage with ecosystem-scale disturbance unquantified, so governance questions are open",
-     "asOf": "state of knowledge to 2026; physical setting in Talley et al. (2011)",
+     "fact": "Manganese nodules accumulate on abyssal plains over millions of years, so any future deep-sea mining would disturb ecosystems whose recovery timescales are set by that slow accumulation; the physical setting is as described in Talley et al. (2011)",
+     "asOf": "2011",
      "sourceId": "talley-oceanography-6e"
     }
    ],
@@ -2385,8 +2385,7 @@
    "sectionId": "earth-g",
    "sectionTitle": "Oceanography",
    "prereqs": [
-    "E60",
-    "E76"
+    "E60"
    ],
    "accelerated": true,
    "hours": 3.5,
@@ -2443,7 +2442,7 @@
     },
     {
      "id": "C09",
-     "claim": "Ekman pumping velocity is set by the curl of wind stress divided by density and Coriolis parameter."
+     "claim": "Ekman pumping velocity is set by the curl of wind stress over f, divided by density: w_E = (1/ρ)[∇×(τ/f)]_z, with f inside the curl because f varies with latitude."
     },
     {
      "id": "C10",
@@ -2485,7 +2484,7 @@
        ]
       },
       {
-       "text": "A wind stress of 0.1 newtons per square metre at mid-latitudes, where f is about 10 to the minus 4 per second, drives Ekman transport near one square metre per second per metre of width. Across a 5,000-kilometre basin that is about five sverdrups of sideways surface transport, a major term in ocean budgets.",
+       "text": "A wind stress of 0.1 newtons per square metre at mid-latitudes, where f is about 10 to the minus 4 per second, drives Ekman transport near one square metre per second — equivalently about one cubic metre per second per metre of width, since the transport is already depth-integrated per unit width. Across a 5,000-kilometre basin that is about five sverdrups of sideways surface transport, a major term in ocean budgets.",
        "claimIds": [
         "C02",
         "C11"
@@ -2516,7 +2515,7 @@
      "title": "Gyres, mounds, and upwelling zones",
      "bullets": [
       {
-       "text": "Satellite altimetry maps sea-surface height mounds of order one metre across subtropical gyres, with currents circulating around them. The North Pacific and North Atlantic gyres rotate clockwise, South Pacific, South Atlantic, and Indian Ocean gyres anticlockwise, exactly as Ekman convergence under trades and westerlies predicts for each hemisphere.",
+       "text": "Satellite altimetry maps sea-surface height mounds of order one metre across subtropical gyres, with currents circulating around them. The North Pacific and North Atlantic gyres rotate clockwise, South Pacific, South Atlantic, and southern Indian Ocean subtropical gyres anticlockwise (the northern Indian Ocean reverses seasonally with the monsoon), exactly as Ekman convergence under trades and westerlies predicts for each hemisphere.",
        "claimIds": [
         "C04",
         "C06"
@@ -2542,7 +2541,7 @@
        ]
       },
       {
-       "text": "Ekman pumping, the vertical velocity at the base of the Ekman layer, equals the curl of wind stress divided by density and f. Negative wind-stress curl over northern subtropical gyres pumps water downward at roughly 20 to 40 metres per year, ventilating the thermocline through subduction as the gyre interior sinks.",
+       "text": "Ekman pumping, the vertical velocity at the base of the Ekman layer, equals the curl of wind stress divided by f, all over density: w_E = (1/ρ) [∇×(τ/f)]_z for constant density. Because f varies with latitude, it belongs inside the curl; pulling it outside as curl of wind stress divided by density and f is only a locally constant-f approximation. Negative curl of τ/f over northern subtropical gyres pumps water downward at roughly 20 to 40 metres per year, ventilating the thermocline through subduction as the gyre interior sinks.",
        "claimIds": [
         "C09",
         "C04"
@@ -2693,12 +2692,12 @@
      "title": "Ekman spiral and net transport",
      "kind": "profile",
      "spec": "Computed classical Ekman spiral for eastward wind stress in the Northern Hemisphere: depth 0-80 m downward; current speed 0.3*exp(-z/25) m/s with z in metres, direction rotating clockwise (rightward) from 45 degrees right of the wind at the surface by a further z/25 radians. Plot hodograph (eastward vs northward velocity components, m/s) plus arrow for depth-integrated transport 90 degrees right of the wind (southward for eastward stress).",
-     "caption": "Current rotates and weakens with depth, while net transport points ninety degrees to the wind.",
-     "alt": "Schematic profile figure — Ekman spiral and net transport: Current rotates and weakens with depth, while net transport points ninety degrees to the wind.",
+     "caption": "Current rotates and weakens with depth, while net transport points ninety degrees to the wind — rightward in the Northern Hemisphere, leftward in the Southern.",
+     "alt": "Schematic profile figure — Ekman spiral and net transport: Current rotates and weakens with depth, while net transport points ninety degrees to the wind — rightward in the Northern Hemisphere, leftward in the Southern.",
      "labels": {
       "x": "Eastward velocity (m/s)",
       "y": "Northward velocity (m/s)",
-      "series": "Ekman spiral rotating with depth; net transport 90° right of the wind"
+      "series": "Ekman spiral rotating with depth; net transport 90° right of the wind in the Northern Hemisphere"
      }
     },
     {
@@ -2857,7 +2856,7 @@
     {
      "id": "k9",
      "front": "What sets Ekman pumping velocity?",
-     "back": "Curl of wind stress divided by density and Coriolis parameter.",
+     "back": "Curl of wind stress over f, divided by density — f stays inside the curl because it varies with latitude.",
      "claimIds": [
       "C09"
      ],
@@ -3012,7 +3011,7 @@
     },
     {
      "id": "q7",
-     "question": "Ekman pumping downward in northern gyres is roughly what? ",
+     "question": "Ekman pumping downward in northern subtropical gyres is roughly what? ",
      "options": [
       "2 to 4 kilometres per day",
       "20 to 40 metres per year",
@@ -3020,7 +3019,7 @@
       "Upward at 100 metres per year"
      ],
      "answerIndex": 1,
-     "explanation": "Negative wind-stress curl pumps water down at tens of metres per year.",
+     "explanation": "Negative curl of τ/f over northern subtropical gyres pumps water down at tens of metres per year.",
      "claimIds": [
       "C09"
      ],

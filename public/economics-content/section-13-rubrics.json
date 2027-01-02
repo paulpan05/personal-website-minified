@@ -1,0 +1,1181 @@
+{
+ "section": 13,
+ "RUBRICS": [
+  {
+   "promptId": "asset-classes-instruments-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "asset-classes-instruments-p1-c1",
+     "section": "answer",
+     "criterion": "States assumptions and inputs explicitly",
+     "points": 34,
+     "guidance": "States assumptions and inputs explicitly"
+    },
+    {
+     "id": "asset-classes-instruments-p1-c2",
+     "section": "answer",
+     "criterion": "Shows each computational or evidentiary step",
+     "points": 33,
+     "guidance": "Shows each computational or evidentiary step"
+    },
+    {
+     "id": "asset-classes-instruments-p1-c3",
+     "section": "answer",
+     "criterion": "Interprets the result with its limits, not as a forecast or recommendation",
+     "points": 33,
+     "guidance": "Interprets the result with its limits, not as a forecast or recommendation"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Using this unit's additive fee convention (net factor 1 + r - f, as in the formula and worked example): net nominal factor = 1 + 0.08 - 0.005 = 1.075. Exact real net return = 1.075/1.03 - 1 = 4.37%. The subtraction approximation 8 - 3 - 0.5 = 4.5% overstates it; division, not subtraction, is exact. If the fee were instead charged multiplicatively on assets, the factor would be 1.08 x 0.995 = 1.0746 and the real return 4.33% — state the convention, since the two differ."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Asset Allocation and Diversification (Investor.gov)",
+     "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "asset-classes-instruments-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "asset-classes-instruments-p2-c1",
+     "section": "answer",
+     "criterion": "Deterministic compounding reproduced exactly; no seed or simulation needed",
+     "points": 34,
+     "guidance": "Deterministic compounding reproduced exactly; no seed or simulation needed"
+    },
+    {
+     "id": "asset-classes-instruments-p2-c2",
+     "section": "answer",
+     "criterion": "Prints labelled terminal-wealth table checkable against (1.06-fee)^40",
+     "points": 33,
+     "guidance": "Prints labelled terminal-wealth table checkable against (1.06-fee)^40"
+    },
+    {
+     "id": "asset-classes-instruments-p2-c3",
+     "section": "answer",
+     "criterion": "States the 6% gross return is an assumption, not a forecast",
+     "points": 33,
+     "guidance": "States the 6% gross return is an assumption, not a forecast"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Deterministic compounding under the additive convention, no simulation needed: terminal wealth per 100 = 100(1.06 - fee)^40 for fee in {0, 0.5, 1, 2}%; values are about 1,028.6 / 851.3 / 704.0 / 480.1, so a 1% annual fee removes roughly a third of terminal wealth. The gross return is an assumption, not a forecast."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Asset Allocation and Diversification (Investor.gov)",
+     "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "risk-return-measurement-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "risk-return-measurement-p1-c1",
+     "section": "answer",
+     "criterion": "Arithmetic mean, geometric mean, and volatility each computed from the four stated returns",
+     "points": 34,
+     "guidance": "Arithmetic mean, geometric mean, and volatility each computed from the four stated returns"
+    },
+    {
+     "id": "risk-return-measurement-p1-c2",
+     "section": "answer",
+     "criterion": "Shows why geometric mean is below arithmetic mean here",
+     "points": 33,
+     "guidance": "Shows why geometric mean is below arithmetic mean here"
+    },
+    {
+     "id": "risk-return-measurement-p1-c3",
+     "section": "answer",
+     "criterion": "States sample-versus-population volatility convention",
+     "points": 33,
+     "guidance": "States sample-versus-population volatility convention"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Arithmetic mean = (12-8+20-4)/4 = 5.0%. Geometric mean = (1.12x0.92x1.20x0.96)^(1/4)-1 = 4.38%. Volatility: population SD of the four returns is 11.4% (sample SD 13.2%); state which denominator you use. Geometric < arithmetic because variance drags compounding."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "risk-return-measurement-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "risk-return-measurement-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded normal simulation; standard error of mean shown shrinking with sample length",
+     "points": 34,
+     "guidance": "Seeded normal simulation; standard error of mean shown shrinking with sample length"
+    },
+    {
+     "id": "risk-return-measurement-p2-c2",
+     "section": "answer",
+     "criterion": "Volatility estimate stabilisation compared with mean precision",
+     "points": 33,
+     "guidance": "Volatility estimate stabilisation compared with mean precision"
+    },
+    {
+     "id": "risk-return-measurement-p2-c3",
+     "section": "answer",
+     "criterion": "Labels simulated returns as model draws, not market data",
+     "points": 33,
+     "guidance": "Labels simulated returns as model draws, not market data"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "With sigma=20% and n years, SE(mean)=sigma/sqrt(n): 20% at n=1, 6.3% at n=10, 2% at n=100 — mean returns are estimated very imprecisely. SE of the SD estimate is about sigma/sqrt(2n), shrinking faster in relative terms; compare simulated values with these formulas."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "diversification-portfolio-theory-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "diversification-portfolio-theory-p1-c1",
+     "section": "answer",
+     "criterion": "Portfolio variance from 15%/25% volatilities, 0.3 correlation, 60/40 weights",
+     "points": 34,
+     "guidance": "Portfolio variance from 15%/25% volatilities, 0.3 correlation, 60/40 weights"
+    },
+    {
+     "id": "diversification-portfolio-theory-p1-c2",
+     "section": "answer",
+     "criterion": "Covariance term shown explicitly, not just volatilities",
+     "points": 33,
+     "guidance": "Covariance term shown explicitly, not just volatilities"
+    },
+    {
+     "id": "diversification-portfolio-theory-p1-c3",
+     "section": "answer",
+     "criterion": "Volatility compared with weighted-average volatility",
+     "points": 33,
+     "guidance": "Volatility compared with weighted-average volatility"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Variance = 0.6^2(0.15^2)+0.4^2(0.25^2)+2(0.6)(0.4)(0.3)(0.15)(0.25) = 0.0081+0.0100+0.0054 = 0.0235. Volatility = sqrt(0.0235) = 15.3%, below the 19% weighted-average volatility (0.6x15+0.4x25) because correlation is below one."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "diversification-portfolio-theory-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "diversification-portfolio-theory-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded correlated simulation across a correlation grid",
+     "points": 34,
+     "guidance": "Seeded correlated simulation across a correlation grid"
+    },
+    {
+     "id": "diversification-portfolio-theory-p2-c2",
+     "section": "answer",
+     "criterion": "Simulated volatility checked against the variance formula",
+     "points": 33,
+     "guidance": "Simulated volatility checked against the variance formula"
+    },
+    {
+     "id": "diversification-portfolio-theory-p2-c3",
+     "section": "answer",
+     "criterion": "States where simulated normality differs from real returns",
+     "points": 33,
+     "guidance": "States where simulated normality differs from real returns"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Generate correlated normals via z2 = rho*z1 + sqrt(1-rho^2)*z_independent for rho in {-0.5,0,0.5,1}; simulated portfolio SD should match sqrt(w1^2 s1^2 + w2^2 s2^2 + 2 w1 w2 rho s1 s2) within simulation error, falling as rho falls."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "capm-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "capm-p1-c1",
+     "section": "answer",
+     "criterion": "Beta and alpha estimated by hand formulas from the five stated return pairs",
+     "points": 34,
+     "guidance": "Beta and alpha estimated by hand formulas from the five stated return pairs"
+    },
+    {
+     "id": "capm-p1-c2",
+     "section": "answer",
+     "criterion": "Alpha interpreted with its estimation uncertainty, not size alone",
+     "points": 33,
+     "guidance": "Alpha interpreted with its estimation uncertainty, not size alone"
+    },
+    {
+     "id": "capm-p1-c3",
+     "section": "answer",
+     "criterion": "Beta interpreted as systematic exposure, not total risk",
+     "points": 33,
+     "guidance": "Beta interpreted as systematic exposure, not total risk"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Means: market 0%, asset 1%. Beta = sum(x(y-1))/sum(x^2) = 320/250 = 1.28; alpha = 1% - 1.28x0% = 1.0% per period. Beta above 1 means amplified market exposure; alpha of 1% from five points has a large standard error and does not establish skill."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Asset Pricing",
+     "url": "https://press.princeton.edu/books/hardcover/9780691121376/asset-pricing",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investment Valuation",
+     "url": "https://mitpressbookstore.mit.edu/book/9781118011522",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "capm-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "capm-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded simulation with known beta and idiosyncratic volatility",
+     "points": 34,
+     "guidance": "Seeded simulation with known beta and idiosyncratic volatility"
+    },
+    {
+     "id": "capm-p2-c2",
+     "section": "answer",
+     "criterion": "Beta estimate precision shown improving with sample length",
+     "points": 33,
+     "guidance": "Beta estimate precision shown improving with sample length"
+    },
+    {
+     "id": "capm-p2-c3",
+     "section": "answer",
+     "criterion": "States simulation assumptions versus real return data",
+     "points": 33,
+     "guidance": "States simulation assumptions versus real return data"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "True beta is known in the simulation; SE(beta_hat) falls roughly as idiosyncratic volatility / (market volatility x sqrt(n)). Show the spread of beta_hat across seeds at n=12, 60, 240 shrinking toward the true value at that rate."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Asset Pricing",
+     "url": "https://press.princeton.edu/books/hardcover/9780691121376/asset-pricing",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investment Valuation",
+     "url": "https://mitpressbookstore.mit.edu/book/9781118011522",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "multifactor-models-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "multifactor-models-p1-c1",
+     "section": "answer",
+     "criterion": "Fitted excess return from loadings 1.0/0.5/-0.2 and premiums 5%/2%/3%",
+     "points": 34,
+     "guidance": "Fitted excess return from loadings 1.0/0.5/-0.2 and premiums 5%/2%/3%"
+    },
+    {
+     "id": "multifactor-models-p1-c2",
+     "section": "answer",
+     "criterion": "Alpha computed against the stated 7.0% actual excess return",
+     "points": 33,
+     "guidance": "Alpha computed against the stated 7.0% actual excess return"
+    },
+    {
+     "id": "multifactor-models-p1-c3",
+     "section": "answer",
+     "criterion": "Alpha significance and model choice discussed, not size alone",
+     "points": 33,
+     "guidance": "Alpha significance and model choice discussed, not size alone"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Fitted excess return = 1.0x5 + 0.5x2 - 0.2x3 = 5.4%; alpha = 7.0 - 5.4 = 1.6%. Judging it also needs alpha's standard error/t-statistic, sample length, trading costs, and whether factors were chosen after seeing the data."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "A five-factor asset pricing model",
+     "url": "https://ideas.repec.org/a/eee/jfinec/v116y2015i1p1-22.html",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "multifactor-models-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "multifactor-models-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded two-factor simulation with known loadings",
+     "points": 34,
+     "guidance": "Seeded two-factor simulation with known loadings"
+    },
+    {
+     "id": "multifactor-models-p2-c2",
+     "section": "answer",
+     "criterion": "Least-squares loadings recovered; alpha centred on zero across seeds",
+     "points": 33,
+     "guidance": "Least-squares loadings recovered; alpha centred on zero across seeds"
+    },
+    {
+     "id": "multifactor-models-p2-c3",
+     "section": "answer",
+     "criterion": "States where the simulated factor structure is simpler than markets",
+     "points": 33,
+     "guidance": "States where the simulated factor structure is simpler than markets"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "With true alpha zero by construction, estimated alphas across seeds should centre on zero with spread set by idiosyncratic volatility/sqrt(n); about 5% will look 'significant' at the 5% level by chance — the multiple-testing point."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "A five-factor asset pricing model",
+     "url": "https://ideas.repec.org/a/eee/jfinec/v116y2015i1p1-22.html",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "efficient-markets-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "efficient-markets-p1-c1",
+     "section": "answer",
+     "criterion": "Benchmark model, event window, and estimation window specified",
+     "points": 34,
+     "guidance": "Benchmark model, event window, and estimation window specified"
+    },
+    {
+     "id": "efficient-markets-p1-c2",
+     "section": "answer",
+     "criterion": "Confounding announcements handled explicitly",
+     "points": 33,
+     "guidance": "Confounding announcements handled explicitly"
+    },
+    {
+     "id": "efficient-markets-p1-c3",
+     "section": "answer",
+     "criterion": "Pattern that would challenge semi-strong efficiency stated in advance",
+     "points": 33,
+     "guidance": "Pattern that would challenge semi-strong efficiency stated in advance"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong design: market-model or factor benchmark estimated pre-event; narrow window (e.g. -1 to +1 days) for announcement effect plus a longer post-window for drift; exclude or flag confounded announcements (earnings, guidance same day); semi-strong efficiency is challenged by predictable post-announcement drift net of costs, not by the announcement-day jump itself."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Asset Pricing",
+     "url": "https://press.princeton.edu/books/hardcover/9780691121376/asset-pricing",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "efficient-markets-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "efficient-markets-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded announcement-jump simulation with and without drift",
+     "points": 34,
+     "guidance": "Seeded announcement-jump simulation with and without drift"
+    },
+    {
+     "id": "efficient-markets-p2-c2",
+     "section": "answer",
+     "criterion": "Cumulative abnormal returns computed for both patterns",
+     "points": 33,
+     "guidance": "Cumulative abnormal returns computed for both patterns"
+    },
+    {
+     "id": "efficient-markets-p2-c3",
+     "section": "answer",
+     "criterion": "States simulation assumptions versus real announcement data",
+     "points": 33,
+     "guidance": "States simulation assumptions versus real announcement data"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Jump-only DGP: cumulative abnormal return steps up on day 0 then stays flat. Jump-plus-drift DGP: CAR keeps rising after day 0. The post-event slope, not the day-0 jump, is the pattern that would challenge semi-strong efficiency."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Asset Pricing",
+     "url": "https://press.princeton.edu/books/hardcover/9780691121376/asset-pricing",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "behavioural-finance-i-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "behavioural-finance-i-p1-c1",
+     "section": "answer",
+     "criterion": "Bias evidence, aggregation evidence, and limits-to-arbitrage evidence separated",
+     "points": 34,
+     "guidance": "Bias evidence, aggregation evidence, and limits-to-arbitrage evidence separated"
+    },
+    {
+     "id": "behavioural-finance-i-p1-c2",
+     "section": "answer",
+     "criterion": "Each level has a stated falsifier",
+     "points": 33,
+     "guidance": "Each level has a stated falsifier"
+    },
+    {
+     "id": "behavioural-finance-i-p1-c3",
+     "section": "answer",
+     "criterion": "Conclusion follows the weakest level, not the strongest story",
+     "points": 33,
+     "guidance": "Conclusion follows the weakest level, not the strongest story"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Evidence needed at three levels: (1) bias documented in the relevant investor population, not just a lab; (2) aggregation — biased traders are marginal price-setters and their trades correlate; (3) limits to arbitrage — short-sale, funding, horizon, or noise-trader risk prevents correction. A claim missing any level is incomplete."
+   },
+   "sources": [
+    {
+     "title": "Trading Is Hazardous to Your Wealth",
+     "url": "https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html",
+     "kind": "paper"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "behavioural-finance-i-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "behavioural-finance-i-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded widening-mispricing simulation with a stop-loss rule",
+     "points": 34,
+     "guidance": "Seeded widening-mispricing simulation with a stop-loss rule"
+    },
+    {
+     "id": "behavioural-finance-i-p2-c2",
+     "section": "answer",
+     "criterion": "Forced-exit frequency before correction reported",
+     "points": 33,
+     "guidance": "Forced-exit frequency before correction reported"
+    },
+    {
+     "id": "behavioural-finance-i-p2-c3",
+     "section": "answer",
+     "criterion": "States simulation assumptions versus real arbitrage capital",
+     "points": 33,
+     "guidance": "States simulation assumptions versus real arbitrage capital"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Track arbitrageur capital: widening mispricing marks the position down; with a stop-loss or margin call, exit is forced before correction in a material share of paths. Report that share and how it rises with mispricing volatility and leverage."
+   },
+   "sources": [
+    {
+     "title": "Trading Is Hazardous to Your Wealth",
+     "url": "https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html",
+     "kind": "paper"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "behavioural-finance-ii-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "behavioural-finance-ii-p1-c1",
+     "section": "answer",
+     "criterion": "Sample selection, costs, capacity, out-of-sample record, and factor alpha each audited",
+     "points": 34,
+     "guidance": "Sample selection, costs, capacity, out-of-sample record, and factor alpha each audited"
+    },
+    {
+     "id": "behavioural-finance-ii-p1-c2",
+     "section": "answer",
+     "criterion": "Belief level assigned with reasons tied to the checks",
+     "points": 33,
+     "guidance": "Belief level assigned with reasons tied to the checks"
+    },
+    {
+     "id": "behavioural-finance-ii-p1-c3",
+     "section": "answer",
+     "criterion": "Microcap and turnover concentration addressed",
+     "points": 33,
+     "guidance": "Microcap and turnover concentration addressed"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Score each check separately: sample selection (survivorship, chosen start date), costs and capacity at realistic size, out-of-sample record after publication, and alpha after factor adjustment. Belief should fall with each failed check; a claim passing all four with a large t-statistic earns provisional belief, not certainty."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Asset Pricing",
+     "url": "https://press.princeton.edu/books/hardcover/9780691121376/asset-pricing",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "behavioural-finance-ii-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "behavioural-finance-ii-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded data-mining simulation over many random signals",
+     "points": 34,
+     "guidance": "Seeded data-mining simulation over many random signals"
+    },
+    {
+     "id": "behavioural-finance-ii-p2-c2",
+     "section": "answer",
+     "criterion": "Best in-sample performer shown significant by chance",
+     "points": 33,
+     "guidance": "Best in-sample performer shown significant by chance"
+    },
+    {
+     "id": "behavioural-finance-ii-p2-c3",
+     "section": "answer",
+     "criterion": "Multiple-testing lesson stated explicitly",
+     "points": 33,
+     "guidance": "Multiple-testing lesson stated explicitly"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "With many random signals, the best in-sample t-statistic grows with the number tried (roughly sqrt(2 ln N)); show the winner's in-sample significance alongside its out-of-sample collapse to zero, since the DGP has no true signal."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Asset Pricing",
+     "url": "https://press.princeton.edu/books/hardcover/9780691121376/asset-pricing",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "active-vs-passive-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "active-vs-passive-p1-c1",
+     "section": "answer",
+     "criterion": "Gross alpha needed to offset 0.80% fee, 0.20% trading, 0.30% tax drag versus 0.05% passive computed",
+     "points": 34,
+     "guidance": "Gross alpha needed to offset 0.80% fee, 0.20% trading, 0.30% tax drag versus 0.05% passive computed"
+    },
+    {
+     "id": "active-vs-passive-p1-c2",
+     "section": "answer",
+     "criterion": "Taxable versus tax-advantaged account distinguished",
+     "points": 33,
+     "guidance": "Taxable versus tax-advantaged account distinguished"
+    },
+    {
+     "id": "active-vs-passive-p1-c3",
+     "section": "answer",
+     "criterion": "Hurdle stated as arithmetic, not a manager forecast",
+     "points": 33,
+     "guidance": "Hurdle stated as arithmetic, not a manager forecast"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Tax-exempt break-even gross alpha = (0.80+0.20) - 0.05 = 0.95% a year. Taxable: add 0.30% tax drag = 1.25% a year. The manager must earn that gross alpha persistently just to match the passive alternative net."
+   },
+   "sources": [
+    {
+     "title": "The Arithmetic of Active Management",
+     "url": "https://web.stanford.edu/~wfsharpe/art/active/active.htm",
+     "kind": "paper"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Trading Is Hazardous to Your Wealth",
+     "url": "https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html",
+     "kind": "paper"
+    },
+    {
+     "title": "Asset Allocation and Diversification (Investor.gov)",
+     "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "active-vs-passive-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "active-vs-passive-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded zero-skill manager simulation with varying fees",
+     "points": 34,
+     "guidance": "Seeded zero-skill manager simulation with varying fees"
+    },
+    {
+     "id": "active-vs-passive-p2-c2",
+     "section": "answer",
+     "criterion": "Aggregate active-equals-passive-before-costs identity verified in simulation",
+     "points": 33,
+     "guidance": "Aggregate active-equals-passive-before-costs identity verified in simulation"
+    },
+    {
+     "id": "active-vs-passive-p2-c3",
+     "section": "answer",
+     "criterion": "Net outcome distribution reported, not only the mean",
+     "points": 33,
+     "guidance": "Net outcome distribution reported, not only the mean"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Zero-skill DGP: net outcome = -fee (plus noise). The distribution of net alpha centres below zero by the average fee, dispersion reflects luck, and the asset-weighted aggregate identity holds: active investors in aggregate earn the market return before costs."
+   },
+   "sources": [
+    {
+     "title": "The Arithmetic of Active Management",
+     "url": "https://web.stanford.edu/~wfsharpe/art/active/active.htm",
+     "kind": "paper"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Trading Is Hazardous to Your Wealth",
+     "url": "https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html",
+     "kind": "paper"
+    },
+    {
+     "title": "Asset Allocation and Diversification (Investor.gov)",
+     "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "performance-evaluation-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "performance-evaluation-p1-c1",
+     "section": "answer",
+     "criterion": "Information ratio from alpha 1.5% and tracking error 6% computed",
+     "points": 34,
+     "guidance": "Information ratio from alpha 1.5% and tracking error 6% computed"
+    },
+    {
+     "id": "performance-evaluation-p1-c2",
+     "section": "answer",
+     "criterion": "t-statistic over 9 years and years needed for t=2 computed",
+     "points": 33,
+     "guidance": "t-statistic over 9 years and years needed for t=2 computed"
+    },
+    {
+     "id": "performance-evaluation-p1-c3",
+     "section": "answer",
+     "criterion": "Skill inference limits stated: significance is not proof",
+     "points": 33,
+     "guidance": "Skill inference limits stated: significance is not proof"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "IR = 1.5/6 = 0.25. t = IR x sqrt(9) = 0.75 — far from significance. Years for t=2: (2/0.25)^2 = 64 years at the same IR. Skill at this level is nearly indistinguishable from luck over a career."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "performance-evaluation-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "performance-evaluation-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded simulation of 5,000 zero-skill managers over 10 years",
+     "points": 34,
+     "guidance": "Seeded simulation of 5,000 zero-skill managers over 10 years"
+    },
+    {
+     "id": "performance-evaluation-p2-c2",
+     "section": "answer",
+     "criterion": "Distribution of best t-statistics reported",
+     "points": 33,
+     "guidance": "Distribution of best t-statistics reported"
+    },
+    {
+     "id": "performance-evaluation-p2-c3",
+     "section": "answer",
+     "criterion": "Selection effect named: best of many is not skill evidence",
+     "points": 33,
+     "guidance": "Selection effect named: best of many is not skill evidence"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Best of 5,000 zero-skill managers over 10 years: the maximum t-statistic will typically exceed 3 by chance alone. Compare the simulated distribution of the maximum with the t=2 threshold a single pre-chosen manager would need."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "stochastic-discount-factor-view-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "stochastic-discount-factor-view-p1-c1",
+     "section": "answer",
+     "criterion": "Assets A, B, C priced with m=0.8/1.4 in good/bad states",
+     "points": 34,
+     "guidance": "Assets A, B, C priced with m=0.8/1.4 in good/bad states"
+    },
+    {
+     "id": "stochastic-discount-factor-view-p1-c2",
+     "section": "answer",
+     "criterion": "Expected returns ranked and tied to covariance with m",
+     "points": 33,
+     "guidance": "Expected returns ranked and tied to covariance with m"
+    },
+    {
+     "id": "stochastic-discount-factor-view-p1-c3",
+     "section": "answer",
+     "criterion": "Insurance-like payoff identified by state pattern, not label",
+     "points": 33,
+     "guidance": "Insurance-like payoff identified by state pattern, not label"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Prices p=E[m x payoff]: A = 0.5(0.8x120)+0.5(1.4x80) = 104; B = 110; C = 116. All have expected payoff 100, so expected returns rank A (-3.8%) > B (-9.1%) > C (-13.8%): C pays most in the high-m bad state, so it is valuable insurance and earns least."
+   },
+   "sources": [
+    {
+     "title": "Asset Pricing",
+     "url": "https://press.princeton.edu/books/hardcover/9780691121376/asset-pricing",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "stochastic-discount-factor-view-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "stochastic-discount-factor-view-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded consumption-growth simulation with CRRA discount factors",
+     "points": 34,
+     "guidance": "Seeded consumption-growth simulation with CRRA discount factors"
+    },
+    {
+     "id": "stochastic-discount-factor-view-p2-c2",
+     "section": "answer",
+     "criterion": "Implied Sharpe bound shown against risk-aversion parameter",
+     "points": 33,
+     "guidance": "Implied Sharpe bound shown against risk-aversion parameter"
+    },
+    {
+     "id": "stochastic-discount-factor-view-p2-c3",
+     "section": "answer",
+     "criterion": "States simulation assumptions versus measured consumption",
+     "points": 33,
+     "guidance": "States simulation assumptions versus measured consumption"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "CRRA m = beta (C'/C)^-gamma: as gamma rises, m becomes more volatile and the implied maximum Sharpe ratio sigma(m)/E[m] rises; compare with the Sharpe ratio the simulated consumption process can support at plausible gamma — the equity-premium tension."
+   },
+   "sources": [
+    {
+     "title": "Asset Pricing",
+     "url": "https://press.princeton.edu/books/hardcover/9780691121376/asset-pricing",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "term-structure-risk-premia-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "term-structure-risk-premia-p1-c1",
+     "section": "answer",
+     "criterion": "Term premiums by year from forwards 3%/4%/5% versus expected path 3%/3.5%/4%",
+     "points": 34,
+     "guidance": "Term premiums by year from forwards 3%/4%/5% versus expected path 3%/3.5%/4%"
+    },
+    {
+     "id": "term-structure-risk-premia-p1-c2",
+     "section": "answer",
+     "criterion": "Forward-minus-expected-short-rate decomposition shown",
+     "points": 33,
+     "guidance": "Forward-minus-expected-short-rate decomposition shown"
+    },
+    {
+     "id": "term-structure-risk-premia-p1-c3",
+     "section": "answer",
+     "criterion": "Model-dependence caveat stated: premiums are not directly observed",
+     "points": 33,
+     "guidance": "Model-dependence caveat stated: premiums are not directly observed"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Implied term premiums = forward minus expected short rate: year 1: 0%, year 2: 0.5%, year 3: 1.0%. Caveat: the expected path is unobserved in practice, so any premium estimate is model-dependent; another expectations model splits the same curve differently."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Asset Pricing",
+     "url": "https://press.princeton.edu/books/hardcover/9780691121376/asset-pricing",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "term-structure-risk-premia-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "term-structure-risk-premia-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded persistent-predictor simulation unrelated to returns",
+     "points": 34,
+     "guidance": "Seeded persistent-predictor simulation unrelated to returns"
+    },
+    {
+     "id": "term-structure-risk-premia-p2-c2",
+     "section": "answer",
+     "criterion": "False-significance frequency in predictive regressions reported",
+     "points": 33,
+     "guidance": "False-significance frequency in predictive regressions reported"
+    },
+    {
+     "id": "term-structure-risk-premia-p2-c3",
+     "section": "answer",
+     "criterion": "Stambaugh/persistence bias named in interpretation",
+     "points": 33,
+     "guidance": "Stambaugh/persistence bias named in interpretation"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Persistent-but-irrelevant predictor: predictive-regression t-statistics over-reject because predictor innovations correlate with return shocks (Stambaugh bias). Report the false-significance rate versus the nominal 5% and how it grows with persistence."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Asset Pricing",
+     "url": "https://press.princeton.edu/books/hardcover/9780691121376/asset-pricing",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "alternative-investments-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "alternative-investments-p1-c1",
+     "section": "answer",
+     "criterion": "Unsmoothing recursion applied with a=0.5 from the stated prior reported return",
+     "points": 34,
+     "guidance": "Unsmoothing recursion applied with a=0.5 from the stated prior reported return"
+    },
+    {
+     "id": "alternative-investments-p1-c2",
+     "section": "answer",
+     "criterion": "True-return volatility compared with reported volatility",
+     "points": 33,
+     "guidance": "True-return volatility compared with reported volatility"
+    },
+    {
+     "id": "alternative-investments-p1-c3",
+     "section": "answer",
+     "criterion": "Appraisal-smoothing effect on measured risk stated",
+     "points": 33,
+     "guidance": "Appraisal-smoothing effect on measured risk stated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Unsmooth with r_true = (r_reported - 0.5 x previous reported)/0.5: 2.0%, 2.0%, -4.0%, 7.0%. Volatility (population SD) rises from 1.5% reported to about 3.9% unsmoothed — appraisal smoothing hid most of the true variability."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "alternative-investments-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "alternative-investments-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded true-return simulation with appraisal smoothing applied",
+     "points": 34,
+     "guidance": "Seeded true-return simulation with appraisal smoothing applied"
+    },
+    {
+     "id": "alternative-investments-p2-c2",
+     "section": "answer",
+     "criterion": "Measured volatility and correlation shrinkage quantified",
+     "points": 33,
+     "guidance": "Measured volatility and correlation shrinkage quantified"
+    },
+    {
+     "id": "alternative-investments-p2-c3",
+     "section": "answer",
+     "criterion": "States simulation assumptions versus real appraisal practice",
+     "points": 33,
+     "guidance": "States simulation assumptions versus real appraisal practice"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Apply r_reported = (1-a) r_true + a r_reported,lagged to simulated true returns: measured volatility shrinks by about sqrt((1-a)/(1+a)) and measured correlation with a traded factor shrinks toward zero as a rises, though true risk is unchanged."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "esg-sustainable-investing-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "esg-sustainable-investing-p1-c1",
+     "section": "answer",
+     "criterion": "Values, return, and impact purposes separated before evidence is judged",
+     "points": 34,
+     "guidance": "Values, return, and impact purposes separated before evidence is judged"
+    },
+    {
+     "id": "esg-sustainable-investing-p1-c2",
+     "section": "answer",
+     "criterion": "Holdings and attribution evidence specified for the return claim",
+     "points": 33,
+     "guidance": "Holdings and attribution evidence specified for the return claim"
+    },
+    {
+     "id": "esg-sustainable-investing-p1-c3",
+     "section": "answer",
+     "criterion": "Impact claim requires additionality evidence, not holdings labels",
+     "points": 33,
+     "guidance": "Impact claim requires additionality evidence, not holdings labels"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Separate the three purposes first: values (holdings match stated exclusions), return (factor-adjusted performance net of fees versus a stated benchmark), impact (outcome metrics with additionality versus a counterfactual). Evidence for one purpose does not substitute for another; a label alone evidences none."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Aggregate Confusion: The Divergence of ESG Ratings",
+     "url": "https://ideas.repec.org/a/oup/revfin/v26y2022i6p1315-1344..html",
+     "kind": "paper"
+    },
+    {
+     "title": "SEC Enhances Rule to Prevent Misleading or Deceptive Fund Names",
+     "url": "https://www.sec.gov/sec-enhances-rule-prevent-misleading-or-deceptive-fund-names",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "esg-sustainable-investing-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "esg-sustainable-investing-p2-c1",
+     "section": "answer",
+     "criterion": "Seeded two-rater simulation from overlapping noisy attributes",
+     "points": 34,
+     "guidance": "Seeded two-rater simulation from overlapping noisy attributes"
+    },
+    {
+     "id": "esg-sustainable-investing-p2-c2",
+     "section": "answer",
+     "criterion": "Rating correlation shown well below one",
+     "points": 33,
+     "guidance": "Rating correlation shown well below one"
+    },
+    {
+     "id": "esg-sustainable-investing-p2-c3",
+     "section": "answer",
+     "criterion": "Scope/measurement/weights sources of divergence identified",
+     "points": 33,
+     "guidance": "Scope/measurement/weights sources of divergence identified"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Two raters sharing only part of their attribute set, each with noise: rating correlation lands well below one and falls as the shared-attribute share falls — disagreement from measurement design, not from either rater being careless."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Aggregate Confusion: The Divergence of ESG Ratings",
+     "url": "https://ideas.repec.org/a/oup/revfin/v26y2022i6p1315-1344..html",
+     "kind": "paper"
+    },
+    {
+     "title": "SEC Enhances Rule to Prevent Misleading or Deceptive Fund Names",
+     "url": "https://www.sec.gov/sec-enhances-rule-prevent-misleading-or-deceptive-fund-names",
+     "kind": "official-doc"
+    }
+   ]
+  }
+ ]
+}

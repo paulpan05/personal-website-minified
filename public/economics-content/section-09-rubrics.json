@@ -1,0 +1,1091 @@
+{
+ "section": 9,
+ "RUBRICS": [
+  {
+   "promptId": "comparative-advantage-gains-from-trade-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "comparative-advantage-gains-from-trade-p1-c1",
+     "section": "answer",
+     "criterion": "Ranks by a*/a correctly",
+     "points": 34,
+     "guidance": "Ranks by a*/a correctly"
+    },
+    {
+     "id": "comparative-advantage-gains-from-trade-p1-c2",
+     "section": "answer",
+     "criterion": "Handles ties and reports exports/imports",
+     "points": 33,
+     "guidance": "Handles ties and reports exports/imports"
+    },
+    {
+     "id": "comparative-advantage-gains-from-trade-p1-c3",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt",
+     "points": 33,
+     "guidance": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Ranking by a*/a: good1 3.0, good2 2.0, good3 1.5, good4 1.5, good5 1.25. Home exports goods where a*/a > w/w* = 1.6, i.e. goods 1 and 2; goods 3-5 are imported (no exact tie at the cutoff in this case; code must still handle ties by reporting them as borderline). Core mechanism to credit: applies the wage cutoff w/w* to relative productivity correctly."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Principles of Economics 3e",
+     "url": "https://openstax.org/details/books/principles-economics-3e",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "comparative-advantage-gains-from-trade-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "comparative-advantage-gains-from-trade-p2-c1",
+     "section": "answer",
+     "criterion": "Uses comparative, not absolute, advantage",
+     "points": 34,
+     "guidance": "Uses comparative, not absolute, advantage"
+    },
+    {
+     "id": "comparative-advantage-gains-from-trade-p2-c2",
+     "section": "answer",
+     "criterion": "Separates aggregate gain from losers",
+     "points": 33,
+     "guidance": "Separates aggregate gain from losers"
+    },
+    {
+     "id": "comparative-advantage-gains-from-trade-p2-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Explains wage adjustment mechanism."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Principles of Economics 3e",
+     "url": "https://openstax.org/details/books/principles-economics-3e",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "factor-endowments-factor-prices-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "factor-endowments-factor-prices-p1-c1",
+     "section": "answer",
+     "criterion": "Correct relative abundance",
+     "points": 34,
+     "guidance": "Correct relative abundance"
+    },
+    {
+     "id": "factor-endowments-factor-prices-p1-c2",
+     "section": "answer",
+     "criterion": "Pattern follows theorem",
+     "points": 33,
+     "guidance": "Pattern follows theorem"
+    },
+    {
+     "id": "factor-endowments-factor-prices-p1-c3",
+     "section": "answer",
+     "criterion": "Arithmetic shown step by step with units and sign convention stated",
+     "points": 33,
+     "guidance": "Arithmetic shown step by step with units and sign convention stated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Correct intensity ranking."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "factor-endowments-factor-prices-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "factor-endowments-factor-prices-p2-c1",
+     "section": "answer",
+     "criterion": "States theorem conditions",
+     "points": 34,
+     "guidance": "States theorem conditions"
+    },
+    {
+     "id": "factor-endowments-factor-prices-p2-c2",
+     "section": "answer",
+     "criterion": "Notes technology and task margins",
+     "points": 33,
+     "guidance": "Notes technology and task margins"
+    },
+    {
+     "id": "factor-endowments-factor-prices-p2-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Distinguishes factor vs industry losses."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "scale-variety-gravity-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "scale-variety-gravity-p1-c1",
+     "section": "answer",
+     "criterion": "Implements formula correctly",
+     "points": 34,
+     "guidance": "Implements formula correctly"
+    },
+    {
+     "id": "scale-variety-gravity-p1-c2",
+     "section": "answer",
+     "criterion": "Reports ratio of predictions",
+     "points": 33,
+     "guidance": "Reports ratio of predictions"
+    },
+    {
+     "id": "scale-variety-gravity-p1-c3",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt",
+     "points": 33,
+     "guidance": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Handles sigma exponent sign."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "scale-variety-gravity-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "scale-variety-gravity-p2-c1",
+     "section": "answer",
+     "criterion": "Names zero-flow selection",
+     "points": 34,
+     "guidance": "Names zero-flow selection"
+    },
+    {
+     "id": "scale-variety-gravity-p2-c2",
+     "section": "answer",
+     "criterion": "Names omitted multilateral resistance",
+     "points": 33,
+     "guidance": "Names omitted multilateral resistance"
+    },
+    {
+     "id": "scale-variety-gravity-p2-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Names heteroskedasticity bias."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "heterogeneous-firms-gvcs-offshoring-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "heterogeneous-firms-gvcs-offshoring-p1-c1",
+     "section": "answer",
+     "criterion": "Draws and cutoffs implemented",
+     "points": 34,
+     "guidance": "Draws and cutoffs implemented"
+    },
+    {
+     "id": "heterogeneous-firms-gvcs-offshoring-p1-c2",
+     "section": "answer",
+     "criterion": "Reallocation effect shown",
+     "points": 33,
+     "guidance": "Reallocation effect shown"
+    },
+    {
+     "id": "heterogeneous-firms-gvcs-offshoring-p1-c3",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt",
+     "points": 33,
+     "guidance": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Exporter share computed."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "heterogeneous-firms-gvcs-offshoring-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "heterogeneous-firms-gvcs-offshoring-p2-c1",
+     "section": "answer",
+     "criterion": "Decomposes gross into value added",
+     "points": 34,
+     "guidance": "Decomposes gross into value added"
+    },
+    {
+     "id": "heterogeneous-firms-gvcs-offshoring-p2-c2",
+     "section": "answer",
+     "criterion": "Notes input-output assumptions",
+     "points": 33,
+     "guidance": "Notes input-output assumptions"
+    },
+    {
+     "id": "heterogeneous-firms-gvcs-offshoring-p2-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Keeps exposure argument separate."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "tariffs-quotas-protection-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "tariffs-quotas-protection-p1-c1",
+     "section": "answer",
+     "criterion": "Correct free-trade imports",
+     "points": 34,
+     "guidance": "Correct free-trade imports"
+    },
+    {
+     "id": "tariffs-quotas-protection-p1-c2",
+     "section": "answer",
+     "criterion": "Revenue and DWL separated",
+     "points": 33,
+     "guidance": "Revenue and DWL separated"
+    },
+    {
+     "id": "tariffs-quotas-protection-p1-c3",
+     "section": "answer",
+     "criterion": "Arithmetic shown step by step with units and sign convention stated",
+     "points": 33,
+     "guidance": "Arithmetic shown step by step with units and sign convention stated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Correct tariff price and imports."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "tariffs-quotas-protection-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "tariffs-quotas-protection-p2-c1",
+     "section": "answer",
+     "criterion": "Names specific learning externality",
+     "points": 34,
+     "guidance": "Names specific learning externality"
+    },
+    {
+     "id": "tariffs-quotas-protection-p2-c2",
+     "section": "answer",
+     "criterion": "Includes sunset and performance tests",
+     "points": 33,
+     "guidance": "Includes sunset and performance tests"
+    },
+    {
+     "id": "tariffs-quotas-protection-p2-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Compares tariff vs subsidy cost."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "trade-agreements-wto-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "trade-agreements-wto-p1-c1",
+     "section": "answer",
+     "criterion": "Correct tariff-inclusive prices",
+     "points": 34,
+     "guidance": "Correct tariff-inclusive prices"
+    },
+    {
+     "id": "trade-agreements-wto-p1-c2",
+     "section": "answer",
+     "criterion": "Classifies creation/diversion",
+     "points": 33,
+     "guidance": "Classifies creation/diversion"
+    },
+    {
+     "id": "trade-agreements-wto-p1-c3",
+     "section": "answer",
+     "criterion": "Arithmetic shown step by step with units and sign convention stated",
+     "points": 33,
+     "guidance": "Arithmetic shown step by step with units and sign convention stated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Correct sourcing switch."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "WTO agreements and dispute settlement",
+     "url": "https://www.wto.org/english/tratop_e/dispu_e/dsu_e.htm",
+     "kind": "official-data"
+    }
+   ]
+  },
+  {
+   "promptId": "trade-agreements-wto-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "trade-agreements-wto-p2-c1",
+     "section": "answer",
+     "criterion": "States unilateral gain correctly",
+     "points": 34,
+     "guidance": "States unilateral gain correctly"
+    },
+    {
+     "id": "trade-agreements-wto-p2-c2",
+     "section": "answer",
+     "criterion": "Adds domestic commitment value",
+     "points": 33,
+     "guidance": "Adds domestic commitment value"
+    },
+    {
+     "id": "trade-agreements-wto-p2-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Adds reciprocity externality."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "WTO agreements and dispute settlement",
+     "url": "https://www.wto.org/english/tratop_e/dispu_e/dsu_e.htm",
+     "kind": "official-data"
+    }
+   ]
+  },
+  {
+   "promptId": "exchange-rates-ppp-uip-overshooting-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "exchange-rates-ppp-uip-overshooting-p1-c1",
+     "section": "answer",
+     "criterion": "Convention stated and used consistently",
+     "points": 34,
+     "guidance": "Convention stated and used consistently"
+    },
+    {
+     "id": "exchange-rates-ppp-uip-overshooting-p1-c2",
+     "section": "answer",
+     "criterion": "Percentage changes correct",
+     "points": 33,
+     "guidance": "Percentage changes correct"
+    },
+    {
+     "id": "exchange-rates-ppp-uip-overshooting-p1-c3",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt",
+     "points": 33,
+     "guidance": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Real rate formula correct."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "exchange-rates-ppp-uip-overshooting-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "exchange-rates-ppp-uip-overshooting-p2-c1",
+     "section": "answer",
+     "criterion": "Identifies non-tradable content",
+     "points": 34,
+     "guidance": "Identifies non-tradable content"
+    },
+    {
+     "id": "exchange-rates-ppp-uip-overshooting-p2-c2",
+     "section": "answer",
+     "criterion": "Separates long-run tendency from fair value",
+     "points": 33,
+     "guidance": "Separates long-run tendency from fair value"
+    },
+    {
+     "id": "exchange-rates-ppp-uip-overshooting-p2-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Applies Balassa-Samuelson income effect."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "balance-of-payments-capital-flows-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "balance-of-payments-capital-flows-p1-c1",
+     "section": "answer",
+     "criterion": "Debt dynamics formula correct",
+     "points": 34,
+     "guidance": "Debt dynamics formula correct"
+    },
+    {
+     "id": "balance-of-payments-capital-flows-p1-c2",
+     "section": "answer",
+     "criterion": "Sensitivity to r-g shown",
+     "points": 33,
+     "guidance": "Sensitivity to r-g shown"
+    },
+    {
+     "id": "balance-of-payments-capital-flows-p1-c3",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt",
+     "points": 33,
+     "guidance": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Stabilizing trade balance identified."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "balance-of-payments-capital-flows-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "balance-of-payments-capital-flows-p2-c1",
+     "section": "answer",
+     "criterion": "Covers use of funds",
+     "points": 34,
+     "guidance": "Covers use of funds"
+    },
+    {
+     "id": "balance-of-payments-capital-flows-p2-c2",
+     "section": "answer",
+     "criterion": "Covers external balance sheet",
+     "points": 33,
+     "guidance": "Covers external balance sheet"
+    },
+    {
+     "id": "balance-of-payments-capital-flows-p2-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Covers currency and maturity mismatch."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "currency-regimes-crises-imf-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "currency-regimes-crises-imf-p1-c1",
+     "section": "answer",
+     "criterion": "Applies trilemma correctly",
+     "points": 34,
+     "guidance": "Applies trilemma correctly"
+    },
+    {
+     "id": "currency-regimes-crises-imf-p1-c2",
+     "section": "answer",
+     "criterion": "Assesses shock correlation with anchor",
+     "points": 33,
+     "guidance": "Assesses shock correlation with anchor"
+    },
+    {
+     "id": "currency-regimes-crises-imf-p1-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Weighs dollar-debt exposure both ways."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "currency-regimes-crises-imf-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "currency-regimes-crises-imf-p2-c1",
+     "section": "answer",
+     "criterion": "Ratios computed correctly",
+     "points": 34,
+     "guidance": "Ratios computed correctly"
+    },
+    {
+     "id": "currency-regimes-crises-imf-p2-c2",
+     "section": "answer",
+     "criterion": "No single adequacy verdict without context",
+     "points": 33,
+     "guidance": "No single adequacy verdict without context"
+    },
+    {
+     "id": "currency-regimes-crises-imf-p2-c3",
+     "section": "answer",
+     "criterion": "Arithmetic shown step by step with units and sign convention stated",
+     "points": 33,
+     "guidance": "Arithmetic shown step by step with units and sign convention stated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Each metric tied to scenario."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "development-measurement-growth-diagnostics-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "development-measurement-growth-diagnostics-p1-c1",
+     "section": "answer",
+     "criterion": "Decomposition correct",
+     "points": 34,
+     "guidance": "Decomposition correct"
+    },
+    {
+     "id": "development-measurement-growth-diagnostics-p1-c2",
+     "section": "answer",
+     "criterion": "Sensitivity over alpha shown",
+     "points": 33,
+     "guidance": "Sensitivity over alpha shown"
+    },
+    {
+     "id": "development-measurement-growth-diagnostics-p1-c3",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt",
+     "points": 33,
+     "guidance": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Residual computed as remainder."
+   },
+   "sources": [
+    {
+     "title": "Economic Development",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economic-development/P200000005609/9781292453323",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "development-measurement-growth-diagnostics-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "development-measurement-growth-diagnostics-p2-c1",
+     "section": "answer",
+     "criterion": "Line justified explicitly",
+     "points": 34,
+     "guidance": "Line justified explicitly"
+    },
+    {
+     "id": "development-measurement-growth-diagnostics-p2-c2",
+     "section": "answer",
+     "criterion": "Survey design addressed",
+     "points": 33,
+     "guidance": "Survey design addressed"
+    },
+    {
+     "id": "development-measurement-growth-diagnostics-p2-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Multiple indices reported."
+   },
+   "sources": [
+    {
+     "title": "Economic Development",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economic-development/P200000005609/9781292453323",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "institutions-geography-culture-development-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "institutions-geography-culture-development-p1-c1",
+     "section": "answer",
+     "criterion": "Measurement of institutions scrutinized",
+     "points": 34,
+     "guidance": "Measurement of institutions scrutinized"
+    },
+    {
+     "id": "institutions-geography-culture-development-p1-c2",
+     "section": "answer",
+     "criterion": "Sample and specification sensitivity",
+     "points": 33,
+     "guidance": "Sample and specification sensitivity"
+    },
+    {
+     "id": "institutions-geography-culture-development-p1-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Exclusion channels enumerated."
+   },
+   "sources": [
+    {
+     "title": "Economic Development",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economic-development/P200000005609/9781292453323",
+     "kind": "textbook"
+    },
+    {
+     "title": "MIT OCW 14.771 Development Economics",
+     "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/resources/lecture-videos/",
+     "kind": "university"
+    }
+   ]
+  },
+  {
+   "promptId": "institutions-geography-culture-development-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "institutions-geography-culture-development-p2-c1",
+     "section": "answer",
+     "criterion": "IV ratio correct",
+     "points": 34,
+     "guidance": "IV ratio correct"
+    },
+    {
+     "id": "institutions-geography-culture-development-p2-c2",
+     "section": "answer",
+     "criterion": "Bias direction explained",
+     "points": 33,
+     "guidance": "Bias direction explained"
+    },
+    {
+     "id": "institutions-geography-culture-development-p2-c3",
+     "section": "answer",
+     "criterion": "Arithmetic shown step by step with units and sign convention stated",
+     "points": 33,
+     "guidance": "Arithmetic shown step by step with units and sign convention stated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Contaminated estimate correct."
+   },
+   "sources": [
+    {
+     "title": "Economic Development",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economic-development/P200000005609/9781292453323",
+     "kind": "textbook"
+    },
+    {
+     "title": "MIT OCW 14.771 Development Economics",
+     "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/resources/lecture-videos/",
+     "kind": "university"
+    }
+   ]
+  },
+  {
+   "promptId": "micro-development-credit-savings-insurance-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "micro-development-credit-savings-insurance-p1-c1",
+     "section": "answer",
+     "criterion": "Difference in means correct",
+     "points": 34,
+     "guidance": "Difference in means correct"
+    },
+    {
+     "id": "micro-development-credit-savings-insurance-p1-c2",
+     "section": "answer",
+     "criterion": "Interval interpreted vs threshold",
+     "points": 33,
+     "guidance": "Interval interpreted vs threshold"
+    },
+    {
+     "id": "micro-development-credit-savings-insurance-p1-c3",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt",
+     "points": 33,
+     "guidance": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Standard error correct."
+   },
+   "sources": [
+    {
+     "title": "MIT OCW 14.771 Development Economics",
+     "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/resources/lecture-videos/",
+     "kind": "university"
+    },
+    {
+     "title": "Economic Development",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economic-development/P200000005609/9781292453323",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "micro-development-credit-savings-insurance-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "micro-development-credit-savings-insurance-p2-c1",
+     "section": "answer",
+     "criterion": "Unit addresses spillovers",
+     "points": 34,
+     "guidance": "Unit addresses spillovers"
+    },
+    {
+     "id": "micro-development-credit-savings-insurance-p2-c2",
+     "section": "answer",
+     "criterion": "Welfare beyond balances",
+     "points": 33,
+     "guidance": "Welfare beyond balances"
+    },
+    {
+     "id": "micro-development-credit-savings-insurance-p2-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Take-up and dormancy measured."
+   },
+   "sources": [
+    {
+     "title": "MIT OCW 14.771 Development Economics",
+     "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/resources/lecture-videos/",
+     "kind": "university"
+    },
+    {
+     "title": "Economic Development",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economic-development/P200000005609/9781292453323",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "aid-fdi-remittances-sovereign-debt-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "aid-fdi-remittances-sovereign-debt-p1-c1",
+     "section": "answer",
+     "criterion": "Dynamics correct",
+     "points": 34,
+     "guidance": "Dynamics correct"
+    },
+    {
+     "id": "aid-fdi-remittances-sovereign-debt-p1-c2",
+     "section": "answer",
+     "criterion": "Restructuring scenario compared",
+     "points": 33,
+     "guidance": "Restructuring scenario compared"
+    },
+    {
+     "id": "aid-fdi-remittances-sovereign-debt-p1-c3",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt",
+     "points": 33,
+     "guidance": "Runs under pure-stdlib Python 3, prints the requested quantities, and handles ties/edge cases named in the prompt"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Stabilizing balance derived."
+   },
+   "sources": [
+    {
+     "title": "Economic Development",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economic-development/P200000005609/9781292453323",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "aid-fdi-remittances-sovereign-debt-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "aid-fdi-remittances-sovereign-debt-p2-c1",
+     "section": "answer",
+     "criterion": "Fungibility addressed",
+     "points": 34,
+     "guidance": "Fungibility addressed"
+    },
+    {
+     "id": "aid-fdi-remittances-sovereign-debt-p2-c2",
+     "section": "answer",
+     "criterion": "Ownership tradeoff weighed",
+     "points": 33,
+     "guidance": "Ownership tradeoff weighed"
+    },
+    {
+     "id": "aid-fdi-remittances-sovereign-debt-p2-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Fiduciary safeguards specified."
+   },
+   "sources": [
+    {
+     "title": "Economic Development",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economic-development/P200000005609/9781292453323",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "structural-transformation-industrial-policy-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "structural-transformation-industrial-policy-p1-c1",
+     "section": "answer",
+     "criterion": "Exact identity verified numerically (terms sum to aggregate growth)",
+     "points": 34,
+     "guidance": "Exact identity verified numerically (terms sum to aggregate growth)"
+    },
+    {
+     "id": "structural-transformation-industrial-policy-p1-c2",
+     "section": "answer",
+     "criterion": "Level versus growth distinguished",
+     "points": 33,
+     "guidance": "Level versus growth distinguished"
+    },
+    {
+     "id": "structural-transformation-industrial-policy-p1-c3",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 and prints the requested quantities",
+     "points": 33,
+     "guidance": "Runs under pure-stdlib Python 3 and prints the requested quantities"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "P0 = 0.825, P1 = 0.9845, aggregate growth = 19.33%. Within term: each sector grows 10%, so output-share weighting gives 10.00%. Reallocation: [(-0.10)(0.44-0.825) + 0 + (0.10)(1.21-0.825)]/0.825 = 0.077/0.825 = 9.33%. Sum 19.33% exactly. Core mechanism to credit: final productivities in the reallocation term make the identity exact; using initial productivities leaves an interaction residual."
+   },
+   "sources": [
+    {
+     "title": "Economic Development",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economic-development/P200000005609/9781292453323",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "structural-transformation-industrial-policy-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "structural-transformation-industrial-policy-p2-c1",
+     "section": "answer",
+     "criterion": "Named market failure with evidence",
+     "points": 34,
+     "guidance": "Named market failure with evidence"
+    },
+    {
+     "id": "structural-transformation-industrial-policy-p2-c2",
+     "section": "answer",
+     "criterion": "Discipline and sunset enforceable",
+     "points": 33,
+     "guidance": "Discipline and sunset enforceable"
+    },
+    {
+     "id": "structural-transformation-industrial-policy-p2-c3",
+     "section": "answer",
+     "criterion": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer",
+     "points": 33,
+     "guidance": "Separates mechanism, evidence, and the policy or distribution conclusion; states what would change the answer"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Core mechanism to credit: Instrument targets failure directly."
+   },
+   "sources": [
+    {
+     "title": "Economic Development",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economic-development/P200000005609/9781292453323",
+     "kind": "textbook"
+    }
+   ]
+  }
+ ]
+}

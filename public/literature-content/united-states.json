@@ -1522,7 +1522,7 @@
    "accelerated": true,
    "entry": {
     "invitation": "One poet tries to contain a continent in a line; the other fits eternity into four short stanzas and a dash.",
-    "whyItMatters": "Whitman and Dickinson, near-contemporaries who never met, invented the two poles of American lyric: expansion and compression. Almost every later American poet positions a voice between them.",
+    "whyItMatters": "Whitman and Dickinson, near-contemporaries who never met, invented the two poles of American lyric: expansion and compression. Many later American poets have positioned a voice between, against, or beyond them.",
     "shortAnswer": "Walt Whitman's Leaves of Grass (first edition 1855) abandons regular metre for long, catalogue lines that list workers, bodies, cities, and grass itself as equally worthy of song. His speaker expands to contain multitudes and addresses the reader as a future companion. Emily Dickinson, writing in Amherst in the same decades, compressed poems into hymn-like stanzas broken by dashes, slant rhyme, near-rhyme that almost matches, and sudden metaphysical turns. Fewer than a dozen of her poems appeared in her lifetime, and editors later regularised her punctuation. Together they show that remaking a national poetry need not mean one style: Whitman democratises by including everything, Dickinson by trusting the smallest unit of perception to hold the largest questions. Reading a Whitman catalogue beside a Dickinson stanza, aloud, makes the contrast physical in a way summary cannot.",
     "canSay": [
      "Whitman's catalogue line enacts democratic inclusion.",
@@ -1537,14 +1537,14 @@
    },
    "primary": {
     "work": "Walt Whitman, 'Song of Myself', sections 1, 6, 15-16, 24 and 52, and 'When Lilacs Last in the Dooryard Bloom'd'; Emily Dickinson, 'I heard a Fly buzz', 'Because I could not stop for Death', 'Tell all the truth but tell it slant', 'Wild Nights' and 'My Life had stood a Loaded Gun' in manuscript transcriptions",
-    "edition": "Public-domain texts; Whitman read in Leaves of Grass (1891-92 deathbed edition) via Standard Ebooks and the Walt Whitman Archive (University of Iowa / Nebraska), section numbers as in that edition; Dickinson read in manuscript-based transcriptions at the Emily Dickinson Archive (Harvard University Press / Houghton Library), so dash and capital claims rest on the manuscripts, not on the regularised 1890s printed texts. Johnson and Franklin Dickinson editorial matter is in copyright",
+    "edition": "Whitman read in Leaves of Grass (1891-92 deathbed edition) via Standard Ebooks and the Walt Whitman Archive (University of Iowa / Nebraska), section numbers as in that edition; Dickinson read in manuscript-based transcriptions at the Emily Dickinson Archive (Harvard University Press / Houghton Library), so dash and capital claims rest on the manuscripts, not on the regularised 1890s printed texts. Johnson and Franklin Dickinson editorial matter is in copyright, and Harvard University Press asserts rights in the manuscript-based Dickinson texts, so Dickinson's status varies by poem and edition and must be checked before reprinting",
     "translator": null,
-    "rights": "public-domain",
+    "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "I celebrate myself, and sing myself, And what I assume you shall assume, For every atom belonging to me as good belongs to you.",
-     "attribution": "Walt Whitman, 'Song of Myself' (1855), public domain"
+     "attribution": "Walt Whitman, 'Song of Myself', section 1, in the 1881-and-later text (first published untitled in 1855, when the opening line read only 'I celebrate myself'; the title and 'and sing myself' date from 1881); public domain"
     },
-    "readingNote": "Read the excerpt, then 'Song of Myself' sections 1, 6, 15-16, 24 and 52, 'When Lilacs Last' whole, and the five named Dickinson poems in manuscript transcription. Poems are public domain; manuscript images and transcriptions are open at the Whitman and Dickinson archives. Name the transcription whenever you quote Dickinson punctuation or capitals."
+    "readingNote": "Read the excerpt, then 'Song of Myself' sections 1, 6, 15-16, 24 and 52, 'When Lilacs Last' whole, and the five named Dickinson poems in manuscript transcription. Whitman's poems are public domain. Dickinson's are not uniformly so: 'Tell all the truth but tell it slant' was first published in 1945 and 'My Life had stood a Loaded Gun' in 1929, and Harvard University Press asserts rights in the manuscript-based texts, so read them at the Emily Dickinson Archive for study and check permissions before reprinting or quoting at length. Manuscript images are open for viewing at the Whitman and Dickinson archives, with reuse terms set by the holding libraries. Name the transcription whenever you quote Dickinson punctuation or capitals."
    },
    "sections": [
     {
@@ -1589,7 +1589,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Whitman's opening 'I celebrate myself' immediately transfers the celebration: what he assumes, the reader shall assume, making the poem a contract rather than a confession.",
+       "text": "Whitman's opening line — 'I celebrate myself' in the untitled 1855 text, expanded in 1881 to 'I celebrate myself, and sing myself' when the poem took its title — immediately transfers the celebration: what he assumes, the reader shall assume, making the poem a contract rather than a confession.",
        "sourceRefs": [
         {
          "sourceId": "us4-primary-texts",
@@ -1766,9 +1766,9 @@
     },
     {
      "id": "us4-primary-texts",
-     "title": "Leaves of Grass named poems and sections; Dickinson named poems in manuscript transcriptions",
+     "title": "Leaves of Grass named poems and sections (Walt Whitman Archive / Standard Ebooks); Dickinson named poems in manuscript transcriptions (Emily Dickinson Archive)",
      "author": "Walt Whitman; Emily Dickinson",
-     "publisher": "Standard Ebooks / Project Gutenberg",
+     "publisher": "Walt Whitman Archive / Standard Ebooks; Emily Dickinson Archive (Harvard University Press / Houghton Library)",
      "kind": "primary-text"
     },
     {
@@ -5769,7 +5769,7 @@
      },
      {
       "label": "Repair, unsettled",
-        "detail": "Black women's communal action confronts Beloved; communal forgetting and the final refrain limit any claim of completed repair."
+      "detail": "Black women's communal action confronts Beloved; communal forgetting and the final refrain limit any claim of completed repair."
      }
     ]
    },

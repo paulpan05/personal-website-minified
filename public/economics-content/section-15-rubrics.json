@@ -1,0 +1,1433 @@
+{
+ "section": 15,
+ "RUBRICS": [
+  {
+   "promptId": "financial-system-map-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "financial-system-map-p1-c1",
+     "section": "answer",
+     "criterion": "Correct promise for each firm",
+     "points": 34,
+     "guidance": "Correct promise for each firm"
+    },
+    {
+     "id": "financial-system-map-p1-c2",
+     "section": "answer",
+     "criterion": "Correct first-loss bearer",
+     "points": 33,
+     "guidance": "Correct first-loss bearer"
+    },
+    {
+     "id": "financial-system-map-p1-c3",
+     "section": "answer",
+     "criterion": "Leverage thresholds 10% and 4% shown",
+     "points": 33,
+     "guidance": "Leverage thresholds 10% and 4% shown"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Bank par deposits/shareholders; fund market value/investors; insurer contingent claims/shareholders then policyholders; thresholds are 1/leverage."
+   },
+   "sources": [
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Financial Stability Report, November 2026: Purpose and Framework",
+     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-purpose-and-framework.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Basel III Monitoring Report, September 2026",
+     "url": "https://www.bis.org/publications/202609-qis-basel-iii-monitoring-report.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "About the Commission",
+     "url": "https://www.cftc.gov/About/AboutTheCommission",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "financial-system-map-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "financial-system-map-p2-c1",
+     "section": "answer",
+     "criterion": "Runs with pure standard library",
+     "points": 34,
+     "guidance": "Runs with pure standard library"
+    },
+    {
+     "id": "financial-system-map-p2-c2",
+     "section": "answer",
+     "criterion": "Correct leverage and wipe-out percentages",
+     "points": 33,
+     "guidance": "Correct leverage and wipe-out percentages"
+    },
+    {
+     "id": "financial-system-map-p2-c3",
+     "section": "answer",
+     "criterion": "Flag logic correct",
+     "points": 33,
+     "guidance": "Flag logic correct"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Loop over tuples, leverage=assets/equity, wipeout=100*equity/assets, flag leverage>20."
+   },
+   "sources": [
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Financial Stability Report, November 2026: Purpose and Framework",
+     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-purpose-and-framework.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Basel III Monitoring Report, September 2026",
+     "url": "https://www.bis.org/publications/202609-qis-basel-iii-monitoring-report.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "About the Commission",
+     "url": "https://www.cftc.gov/About/AboutTheCommission",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "market-microstructure-i-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "market-microstructure-i-p1-c1",
+     "section": "answer",
+     "criterion": "Spread 0.04, relative 8 bp",
+     "points": 34,
+     "guidance": "Spread 0.04, relative 8 bp"
+    },
+    {
+     "id": "market-microstructure-i-p1-c2",
+     "section": "answer",
+     "criterion": "Average price from walking the book",
+     "points": 33,
+     "guidance": "Average price from walking the book"
+    },
+    {
+     "id": "market-microstructure-i-p1-c3",
+     "section": "answer",
+     "criterion": "Cost in currency and basis points",
+     "points": 33,
+     "guidance": "Cost in currency and basis points"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Average = (400*50.02+900*50.04+200*50.09)/1500 = 50.0453; cost vs 50.00 midpoint is about 9.1 bp one-way."
+   },
+   "sources": [
+    {
+     "title": "Empirical Market Microstructure",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Market Microstructure Theory",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "market-microstructure-i-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "market-microstructure-i-p2-c1",
+     "section": "answer",
+     "criterion": "Pure standard library",
+     "points": 34,
+     "guidance": "Pure standard library"
+    },
+    {
+     "id": "market-microstructure-i-p2-c2",
+     "section": "answer",
+     "criterion": "Correct partial fills at levels",
+     "points": 33,
+     "guidance": "Correct partial fills at levels"
+    },
+    {
+     "id": "market-microstructure-i-p2-c3",
+     "section": "answer",
+     "criterion": "Handles quantity exceeding depth",
+     "points": 33,
+     "guidance": "Handles quantity exceeding depth"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Iterate levels taking min(remaining, qty), accumulate cost, report remainder."
+   },
+   "sources": [
+    {
+     "title": "Empirical Market Microstructure",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Market Microstructure Theory",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "market-microstructure-ii-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "market-microstructure-ii-p1-c1",
+     "section": "answer",
+     "criterion": "Posteriors computed by Bayes",
+     "points": 34,
+     "guidance": "Posteriors computed by Bayes"
+    },
+    {
+     "id": "market-microstructure-ii-p1-c2",
+     "section": "answer",
+     "criterion": "Ask 106, bid 94 at mu=0.3",
+     "points": 33,
+     "guidance": "Ask 106, bid 94 at mu=0.3"
+    },
+    {
+     "id": "market-microstructure-ii-p1-c3",
+     "section": "answer",
+     "criterion": "Spread narrows as mu falls",
+     "points": 33,
+     "guidance": "Spread narrows as mu falls"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "P(buy|high)=0.65, P(buy|low)=0.35, posterior 0.65, ask=106; symmetric bid 94; mu=0.1 gives ask 102, bid 98."
+   },
+   "sources": [
+    {
+     "title": "Market Microstructure Theory",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Empirical Market Microstructure",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "market-microstructure-ii-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "market-microstructure-ii-p2-c1",
+     "section": "answer",
+     "criterion": "Pure standard library",
+     "points": 34,
+     "guidance": "Pure standard library"
+    },
+    {
+     "id": "market-microstructure-ii-p2-c2",
+     "section": "answer",
+     "criterion": "Correct Bayes posteriors",
+     "points": 33,
+     "guidance": "Correct Bayes posteriors"
+    },
+    {
+     "id": "market-microstructure-ii-p2-c3",
+     "section": "answer",
+     "criterion": "Spread zero at mu=0, maximal at mu=1",
+     "points": 33,
+     "guidance": "Spread zero at mu=0, maximal at mu=1"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Posterior high given buy=(mu+ (1-mu)/2)/1 ... implement directly from joint probabilities."
+   },
+   "sources": [
+    {
+     "title": "Market Microstructure Theory",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Empirical Market Microstructure",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "trading-execution-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "trading-execution-p1-c1",
+     "section": "answer",
+     "criterion": "Filled cost 16,000x0.05=800",
+     "points": 34,
+     "guidance": "Filled cost 16,000x0.05=800"
+    },
+    {
+     "id": "trading-execution-p1-c2",
+     "section": "answer",
+     "criterion": "Unfilled opportunity 4,000x0.10=400",
+     "points": 33,
+     "guidance": "Unfilled opportunity 4,000x0.10=400"
+    },
+    {
+     "id": "trading-execution-p1-c3",
+     "section": "answer",
+     "criterion": "Total 1,200 = 24 bp of 500,000",
+     "points": 33,
+     "guidance": "Total 1,200 = 24 bp of 500,000"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Shortfall 1,200 on paper 500,000 is 24 bp."
+   },
+   "sources": [
+    {
+     "title": "Empirical Market Microstructure",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Trading Is Hazardous to Your Wealth",
+     "url": "https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html",
+     "kind": "paper"
+    },
+    {
+     "title": "Market Microstructure Theory",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "trading-execution-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "trading-execution-p2-c1",
+     "section": "answer",
+     "criterion": "Pure standard library",
+     "points": 34,
+     "guidance": "Pure standard library"
+    },
+    {
+     "id": "trading-execution-p2-c2",
+     "section": "answer",
+     "criterion": "Child sizes sum to total",
+     "points": 33,
+     "guidance": "Child sizes sum to total"
+    },
+    {
+     "id": "trading-execution-p2-c3",
+     "section": "answer",
+     "criterion": "Remainder handled explicitly",
+     "points": 33,
+     "guidance": "Remainder handled explicitly"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Base=qty//n, distribute remainder one each to early slices."
+   },
+   "sources": [
+    {
+     "title": "Empirical Market Microstructure",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Trading Is Hazardous to Your Wealth",
+     "url": "https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html",
+     "kind": "paper"
+    },
+    {
+     "title": "Market Microstructure Theory",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "prudential-regulation-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "prudential-regulation-p1-c1",
+     "section": "answer",
+     "criterion": "CET1 6.875% (below 7% with buffer)",
+     "points": 34,
+     "guidance": "CET1 6.875% (below 7% with buffer)"
+    },
+    {
+     "id": "prudential-regulation-p1-c2",
+     "section": "answer",
+     "criterion": "Leverage 2.5% (below 3%)",
+     "points": 33,
+     "guidance": "Leverage 2.5% (below 3%)"
+    },
+    {
+     "id": "prudential-regulation-p1-c3",
+     "section": "answer",
+     "criterion": "LCR 90%, NSFR 95% (both below 100%)",
+     "points": 33,
+     "guidance": "LCR 90%, NSFR 95% (both below 100%)"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "All four fall short of combined minima; leverage and liquidity bind hardest."
+   },
+   "sources": [
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Financial Stability Report, November 2026: Purpose and Framework",
+     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-purpose-and-framework.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Basel III Monitoring Report, September 2026",
+     "url": "https://www.bis.org/publications/202609-qis-basel-iii-monitoring-report.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Basel Framework, Definition of capital (CAP)",
+     "url": "http://bis.org/basel_framework/chapter/CAP/50.htm?inforce=20191215&tldate=20221231",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "prudential-regulation-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "prudential-regulation-p2-c1",
+     "section": "answer",
+     "criterion": "Pure standard library",
+     "points": 34,
+     "guidance": "Pure standard library"
+    },
+    {
+     "id": "prudential-regulation-p2-c2",
+     "section": "answer",
+     "criterion": "Correct ratio formulas",
+     "points": 33,
+     "guidance": "Correct ratio formulas"
+    },
+    {
+     "id": "prudential-regulation-p2-c3",
+     "section": "answer",
+     "criterion": "Flags match reference levels",
+     "points": 33,
+     "guidance": "Flags match reference levels"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Direct division with percentage formatting and comparisons."
+   },
+   "sources": [
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Financial Stability Report, November 2026: Purpose and Framework",
+     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-purpose-and-framework.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Basel III Monitoring Report, September 2026",
+     "url": "https://www.bis.org/publications/202609-qis-basel-iii-monitoring-report.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Basel Framework, Definition of capital (CAP)",
+     "url": "http://bis.org/basel_framework/chapter/CAP/50.htm?inforce=20191215&tldate=20221231",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "deposit-insurance-resolution-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "deposit-insurance-resolution-p1-c1",
+     "section": "answer",
+     "criterion": "Equity and subordinated wiped out (9)",
+     "points": 34,
+     "guidance": "Equity and subordinated wiped out (9)"
+    },
+    {
+     "id": "deposit-insurance-resolution-p1-c2",
+     "section": "answer",
+     "criterion": "Bail-in senior loses 5 of 8",
+     "points": 33,
+     "guidance": "Bail-in senior loses 5 of 8"
+    },
+    {
+     "id": "deposit-insurance-resolution-p1-c3",
+     "section": "answer",
+     "criterion": "Deposits untouched",
+     "points": 33,
+     "guidance": "Deposits untouched"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Loss 14 = 6+3+5; senior bail-in recovery 3/8; depositors whole."
+   },
+   "sources": [
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Deposit Insurance At A Glance",
+     "url": "https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Understanding Deposit Insurance",
+     "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Financial Stability Report, November 2026: Purpose and Framework",
+     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-purpose-and-framework.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "FDIC Board Approves Final Revised Rule to Strengthen Resolution Planning for Large Banks",
+     "url": "https://WWW.FDIC.GOV/news/press-releases/fdic-board-directors-approves-final-revised-rule-strengthen-resolution-planning",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Basel III Monitoring Report, September 2026",
+     "url": "https://www.bis.org/publications/202609-qis-basel-iii-monitoring-report.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "deposit-insurance-resolution-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "deposit-insurance-resolution-p2-c1",
+     "section": "answer",
+     "criterion": "Correct tools and hierarchy",
+     "points": 34,
+     "guidance": "Correct tools and hierarchy"
+    },
+    {
+     "id": "deposit-insurance-resolution-p2-c2",
+     "section": "answer",
+     "criterion": "Dated thresholds cited",
+     "points": 33,
+     "guidance": "Dated thresholds cited"
+    },
+    {
+     "id": "deposit-insurance-resolution-p2-c3",
+     "section": "answer",
+     "criterion": "Credibility risks specific, not generic",
+     "points": 33,
+     "guidance": "Credibility risks specific, not generic"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Memo should invoke comprehensive plan, bridge/P&A options, bail-in order, insured access Monday, uninsured treatment uncertainty."
+   },
+   "sources": [
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Deposit Insurance At A Glance",
+     "url": "https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Understanding Deposit Insurance",
+     "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Financial Stability Report, November 2026: Purpose and Framework",
+     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-purpose-and-framework.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "FDIC Board Approves Final Revised Rule to Strengthen Resolution Planning for Large Banks",
+     "url": "https://WWW.FDIC.GOV/news/press-releases/fdic-board-directors-approves-final-revised-rule-strengthen-resolution-planning",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Basel III Monitoring Report, September 2026",
+     "url": "https://www.bis.org/publications/202609-qis-basel-iii-monitoring-report.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "securities-regulation-disclosure-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "securities-regulation-disclosure-p1-c1",
+     "section": "answer",
+     "criterion": "Correct SEC/CFTC mapping",
+     "points": 34,
+     "guidance": "Correct SEC/CFTC mapping"
+    },
+    {
+     "id": "securities-regulation-disclosure-p1-c2",
+     "section": "answer",
+     "criterion": "Tool matched to product risk",
+     "points": 33,
+     "guidance": "Tool matched to product risk"
+    },
+    {
+     "id": "securities-regulation-disclosure-p1-c3",
+     "section": "answer",
+     "criterion": "Perimeter uncertainty flagged where real",
+     "points": 33,
+     "guidance": "Perimeter uncertainty flagged where real"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Shares/note SEC disclosure; futures/IRS CFTC; single-name CDS security-based swap SEC."
+   },
+   "sources": [
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "About the Commission",
+     "url": "https://www.cftc.gov/About/AboutTheCommission",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Market Microstructure Theory",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "securities-regulation-disclosure-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "securities-regulation-disclosure-p2-c1",
+     "section": "answer",
+     "criterion": "Expected penalty formula used",
+     "points": 34,
+     "guidance": "Expected penalty formula used"
+    },
+    {
+     "id": "securities-regulation-disclosure-p2-c2",
+     "section": "answer",
+     "criterion": "8m at 25% detection",
+     "points": 33,
+     "guidance": "8m at 25% detection"
+    },
+    {
+     "id": "securities-regulation-disclosure-p2-c3",
+     "section": "answer",
+     "criterion": "20m at 10% detection",
+     "points": 33,
+     "guidance": "20m at 10% detection"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Sanction = profit/p: 2/0.25=8m; 2/0.10=20m."
+   },
+   "sources": [
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "About the Commission",
+     "url": "https://www.cftc.gov/About/AboutTheCommission",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Market Microstructure Theory",
+     "url": "https://www.nhh.no/en/courses/trading-and-market-microstructure/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "financial-crises-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "financial-crises-p1-c1",
+     "section": "answer",
+     "criterion": "Multipliers 1.33, 2, 10",
+     "points": 34,
+     "guidance": "Multipliers 1.33, 2, 10"
+    },
+    {
+     "id": "financial-crises-p1-c2",
+     "section": "answer",
+     "criterion": "Losses 2%, 3%, 15%",
+     "points": 33,
+     "guidance": "Losses 2%, 3%, 15%"
+    },
+    {
+     "id": "financial-crises-p1-c3",
+     "section": "answer",
+     "criterion": "Tools: liquidity buffers, margin design, lender of last resort",
+     "points": 33,
+     "guidance": "Tools: liquidity buffers, margin design, lender of last resort"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Amplified loss = 1.5/(1-feedback) percent."
+   },
+   "sources": [
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Financial Stability Report, November 2026: Purpose and Framework",
+     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-purpose-and-framework.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Money Market Fund Reforms (final rule, Release Nos. 33-11211; 34-97876; IA-6344; IC-34959)",
+     "url": "https://www.sec.gov/rules/final/2023/33-11211.pdf",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "financial-crises-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "financial-crises-p2-c1",
+     "section": "answer",
+     "criterion": "Four-part structure complete",
+     "points": 34,
+     "guidance": "Four-part structure complete"
+    },
+    {
+     "id": "financial-crises-p2-c2",
+     "section": "answer",
+     "criterion": "Channels named specifically",
+     "points": 33,
+     "guidance": "Channels named specifically"
+    },
+    {
+     "id": "financial-crises-p2-c3",
+     "section": "answer",
+     "criterion": "Inference labelled as inference",
+     "points": 33,
+     "guidance": "Inference labelled as inference"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers separate observable fragility from hindsight narrative."
+   },
+   "sources": [
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Financial Stability Report, November 2026: Purpose and Framework",
+     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-purpose-and-framework.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Money Market Fund Reforms (final rule, Release Nos. 33-11211; 34-97876; IA-6344; IC-34959)",
+     "url": "https://www.sec.gov/rules/final/2023/33-11211.pdf",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "shadow-banking-mmf-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "shadow-banking-mmf-p1-c1",
+     "section": "answer",
+     "criterion": "Assets per initial share after payout",
+     "points": 34,
+     "guidance": "Assets per initial share after payout"
+    },
+    {
+     "id": "shadow-banking-mmf-p1-c2",
+     "section": "answer",
+     "criterion": "Remaining value about 0.9917",
+     "points": 33,
+     "guidance": "Remaining value about 0.9917"
+    },
+    {
+     "id": "shadow-banking-mmf-p1-c3",
+     "section": "answer",
+     "criterion": "Transfer identified",
+     "points": 33,
+     "guidance": "Transfer identified"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Remaining assets 0.995-0.40=0.595 over 0.60 shares = 0.9917; early redeemers gained 0.005 each at remainers' expense."
+   },
+   "sources": [
+    {
+     "title": "Money Market Fund Reforms (final rule, Release Nos. 33-11211; 34-97876; IA-6344; IC-34959)",
+     "url": "https://www.sec.gov/rules/final/2023/33-11211.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Financial Stability Report, November 2026: Purpose and Framework",
+     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-purpose-and-framework.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Understanding Deposit Insurance",
+     "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "shadow-banking-mmf-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "shadow-banking-mmf-p2-c1",
+     "section": "answer",
+     "criterion": "Mechanics cited with dates",
+     "points": 34,
+     "guidance": "Mechanics cited with dates"
+    },
+    {
+     "id": "shadow-banking-mmf-p2-c2",
+     "section": "answer",
+     "criterion": "Migration addressed",
+     "points": 33,
+     "guidance": "Migration addressed"
+    },
+    {
+     "id": "shadow-banking-mmf-p2-c3",
+     "section": "answer",
+     "criterion": "Prediction is falsifiable",
+     "points": 33,
+     "guidance": "Prediction is falsifiable"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers credit fee/liquidity design, note government-fund concentration, predict smaller prime outflows or fee activation."
+   },
+   "sources": [
+    {
+     "title": "Money Market Fund Reforms (final rule, Release Nos. 33-11211; 34-97876; IA-6344; IC-34959)",
+     "url": "https://www.sec.gov/rules/final/2023/33-11211.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Financial Stability Report, November 2026: Purpose and Framework",
+     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-purpose-and-framework.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Understanding Deposit Insurance",
+     "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "consumer-protection-conduct-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "consumer-protection-conduct-p1-c1",
+     "section": "answer",
+     "criterion": "Affected 12,000 customers",
+     "points": 34,
+     "guidance": "Affected 12,000 customers"
+    },
+    {
+     "id": "consumer-protection-conduct-p1-c2",
+     "section": "answer",
+     "criterion": "Redress $10.8m",
+     "points": 33,
+     "guidance": "Redress $10.8m"
+    },
+    {
+     "id": "consumer-protection-conduct-p1-c3",
+     "section": "answer",
+     "criterion": "With costs about $12.96m",
+     "points": 33,
+     "guidance": "With costs about $12.96m"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "80,000x0.15x900=10.8m; x1.2=12.96m."
+   },
+   "sources": [
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Supervision Overview",
+     "url": "https://www.consumerfinance.gov/compliance/supervision-examinations/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Financial Stability Report, November 2026: Purpose and Framework",
+     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-purpose-and-framework.htm",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "consumer-protection-conduct-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "consumer-protection-conduct-p2-c1",
+     "section": "answer",
+     "criterion": "Failures specific to journey steps",
+     "points": 34,
+     "guidance": "Failures specific to journey steps"
+    },
+    {
+     "id": "consumer-protection-conduct-p2-c2",
+     "section": "answer",
+     "criterion": "Tools matched correctly",
+     "points": 33,
+     "guidance": "Tools matched correctly"
+    },
+    {
+     "id": "consumer-protection-conduct-p2-c3",
+     "section": "answer",
+     "criterion": "Outcome test with denominator",
+     "points": 33,
+     "guidance": "Outcome test with denominator"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong audits test completion, comprehension and arrears outcomes by customer segment."
+   },
+   "sources": [
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "Supervision Overview",
+     "url": "https://www.consumerfinance.gov/compliance/supervision-examinations/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "Financial Stability Report, November 2026: Purpose and Framework",
+     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-purpose-and-framework.htm",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "aml-kyc-financial-crime-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "aml-kyc-financial-crime-p1-c1",
+     "section": "answer",
+     "criterion": "2% alert-to-report",
+     "points": 34,
+     "guidance": "2% alert-to-report"
+    },
+    {
+     "id": "aml-kyc-financial-crime-p1-c2",
+     "section": "answer",
+     "criterion": "5% usefulness",
+     "points": 33,
+     "guidance": "5% usefulness"
+    },
+    {
+     "id": "aml-kyc-financial-crime-p1-c3",
+     "section": "answer",
+     "criterion": "$160,000 per useful report; caveats on intelligence value and deterrence",
+     "points": 33,
+     "guidance": "$160,000 per useful report; caveats on intelligence value and deterrence"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Rates as computed; caveats: deterrence and network intelligence not captured."
+   },
+   "sources": [
+    {
+     "title": "Small Entity Compliance Guide: Customer Due Diligence Requirements for Financial Institutions",
+     "url": "https://www.fincen.gov/resources/statutes-regulations/guidance/beneficial-ownership-cdd-small-entity-compliance-guide/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "aml-kyc-financial-crime-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "aml-kyc-financial-crime-p2-c1",
+     "section": "answer",
+     "criterion": "Failures mapped to pillars",
+     "points": 34,
+     "guidance": "Failures mapped to pillars"
+    },
+    {
+     "id": "aml-kyc-financial-crime-p2-c2",
+     "section": "answer",
+     "criterion": "Remediation addresses capacity and governance",
+     "points": 33,
+     "guidance": "Remediation addresses capacity and governance"
+    },
+    {
+     "id": "aml-kyc-financial-crime-p2-c3",
+     "section": "answer",
+     "criterion": "Metrics are outcome-based",
+     "points": 33,
+     "guidance": "Metrics are outcome-based"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers fix escalation, staffing and accountability, not only software."
+   },
+   "sources": [
+    {
+     "title": "Small Entity Compliance Guide: Customer Due Diligence Requirements for Financial Institutions",
+     "url": "https://www.fincen.gov/resources/statutes-regulations/guidance/beneficial-ownership-cdd-small-entity-compliance-guide/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "global-regulation-arbitrage-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "global-regulation-arbitrage-p1-c1",
+     "section": "answer",
+     "criterion": "Capital home 550, host 412.5",
+     "points": 34,
+     "guidance": "Capital home 550, host 412.5"
+    },
+    {
+     "id": "global-regulation-arbitrage-p1-c2",
+     "section": "answer",
+     "criterion": "Saving 137.5 equity",
+     "points": 33,
+     "guidance": "Saving 137.5 equity"
+    },
+    {
+     "id": "global-regulation-arbitrage-p1-c3",
+     "section": "answer",
+     "criterion": "Annual gain 137.5x13%-4 = about 13.9",
+     "points": 33,
+     "guidance": "Annual gain 137.5x13%-4 = about 13.9"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Gain about 13.9 per year before tax/funding effects; this is the gross saving — net gain also subtracts replacement-funding cost."
+   },
+   "sources": [
+    {
+     "title": "Basel III applicable in almost all member jurisdictions by 2027",
+     "url": "https://www.bis.org/media-releases/20261005-basel-iii-applicable-almost-all-member-jurisdictions-2027",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Instructions for Basel III monitoring",
+     "url": "https://www.bis.org/publications/bcbs-qis/biiiimplmoninstr-55.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Basel III Monitoring Report, September 2026",
+     "url": "https://www.bis.org/publications/202609-qis-basel-iii-monitoring-report.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "About the Commission",
+     "url": "https://www.cftc.gov/About/AboutTheCommission",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Key Attributes of Effective Resolution Regimes for Financial Institutions (revised version)",
+     "url": "https://www.fsb.org/2024/04/key-attributes-of-effective-resolution-regimes-for-financial-institutions-revised-version-2024/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "FDIC Board Approves Final Revised Rule to Strengthen Resolution Planning for Large Banks",
+     "url": "https://WWW.FDIC.GOV/news/press-releases/fdic-board-directors-approves-final-revised-rule-strengthen-resolution-planning",
+     "kind": "official-doc"
+    },
+    {
+     "title": "FSB publishes 2026 G-SIB list",
+     "url": "https://www.fsb.org/2026/11/fsb-publishes-2026-g-sib-list/",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "global-regulation-arbitrage-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "global-regulation-arbitrage-p2-c1",
+     "section": "answer",
+     "criterion": "Incentives analysed per authority",
+     "points": 34,
+     "guidance": "Incentives analysed per authority"
+    },
+    {
+     "id": "global-regulation-arbitrage-p2-c2",
+     "section": "answer",
+     "criterion": "Loss absorption located correctly",
+     "points": 33,
+     "guidance": "Loss absorption located correctly"
+    },
+    {
+     "id": "global-regulation-arbitrage-p2-c3",
+     "section": "answer",
+     "criterion": "Reform changes payoffs",
+     "points": 33,
+     "guidance": "Reform changes payoffs"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers price defection, not just describe committees: home-host incentive conflicts, whether internal loss-absorbing capacity is genuinely pre-positioned and bail-in-able in the host, how booking models can arbitrage entity-level requirements, and one reform that changes payoffs (for example credible pre-positioning or joint decision triggers) rather than exhorting cooperation."
+   },
+   "sources": [
+    {
+     "title": "Basel III applicable in almost all member jurisdictions by 2027",
+     "url": "https://www.bis.org/media-releases/20261005-basel-iii-applicable-almost-all-member-jurisdictions-2027",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Instructions for Basel III monitoring",
+     "url": "https://www.bis.org/publications/bcbs-qis/biiiimplmoninstr-55.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+     "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Basel III Monitoring Report, September 2026",
+     "url": "https://www.bis.org/publications/202609-qis-basel-iii-monitoring-report.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "About the Division of Enforcement",
+     "url": "https://www.sec.gov/divisions/enforce/about.htm",
+     "kind": "official-doc"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    },
+    {
+     "title": "About the Commission",
+     "url": "https://www.cftc.gov/About/AboutTheCommission",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Key Attributes of Effective Resolution Regimes for Financial Institutions (revised version)",
+     "url": "https://www.fsb.org/2024/04/key-attributes-of-effective-resolution-regimes-for-financial-institutions-revised-version-2024/",
+     "kind": "official-doc"
+    },
+    {
+     "title": "FDIC Board Approves Final Revised Rule to Strengthen Resolution Planning for Large Banks",
+     "url": "https://WWW.FDIC.GOV/news/press-releases/fdic-board-directors-approves-final-revised-rule-strengthen-resolution-planning",
+     "kind": "official-doc"
+    },
+    {
+     "title": "FSB publishes 2026 G-SIB list",
+     "url": "https://www.fsb.org/2026/11/fsb-publishes-2026-g-sib-list/",
+     "kind": "official-doc"
+    }
+   ]
+  }
+ ]
+}

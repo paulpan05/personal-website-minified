@@ -4558,7 +4558,7 @@
    "code": "PA10",
    "slug": "modern-persian-hedayat-forugh",
    "title": "Modern Persian Literature: Hedayat and Forugh Farrokhzad",
-   "question": "How did modern Persian prose and poetry break with classical forms to register alienation, gender, and a changing Iran — before and after 1953 and 1979?",
+   "question": "How did modern Persian prose and poetry break with classical forms to register alienation, gender, and a changing Iran around the 1953 coup, and how was that pre-1979 writing reread after the 1979 revolution?",
    "prereqs": [
     "PA5",
     "LF3"
@@ -4567,7 +4567,7 @@
    "accelerated": false,
    "entry": {
     "invitation": "A narrator wakes into the same room, the same woman, the same dread; a young woman poet claims desire and sin in her own voice.",
-    "whyItMatters": "Hedayat and Forugh Farrokhzad remade Persian prose and poetry from inside a classical tradition of great prestige. Their work still frames how Iran narrates alienation and gender, before and after the upheavals of 1953 and 1979.",
+    "whyItMatters": "Hedayat and Forugh Farrokhzad remade Persian prose and poetry from inside a classical tradition of great prestige. Their work still frames how Iran narrates alienation and gender, across the 1953 coup that overthrew Prime Minister Mohammad Mossadegh and restored the Shah's power, and in readings reshaped after the 1979 revolution overthrew the monarchy. No post-1979 Persian text is assigned here, so the module traces that later rereading, not post-revolutionary writing itself.",
     "shortAnswer": "Sadegh Hedayat's The Blind Owl, written in the 1930s and published in Bombay in 1937, is a short novel of doubling and repetition. Its narrator, a painter of pen-case covers, recounts an encounter with an ethereal woman, her death, and a second part in which figures recur in degraded form: wife, butcher, old man, wine, a shadow on the wall. Nothing resolves; the loop is the meaning, an alienation from tradition, family and self. Forugh Farrokhzad broke a different barrier. From her first books of the 1950s — The Captive, The Wall and Rebellion — to Another Birth in 1964, she wrote desire, marriage, motherhood, divorce and the body in a woman's first person, moving Persian poetry toward free, speech-like lineation. She died in a car crash in 1967, before the 1979 revolution that later readers would read her through. Simin Daneshvar's Savushun, published in 1969, gives the historical novel a woman's centre in wartime Shiraz. Together they show modern Persian form being made against, and out of, the classical inheritance of Rumi, Hafez and Saadi.",
     "canSay": [
      "The Blind Owl uses doubling and repetition; its unresolved loop enacts alienation.",
@@ -4582,11 +4582,11 @@
    },
    "primary": {
     "work": "Sadegh Hedayat, The Blind Owl (complete); Forugh Farrokhzad, selected poems; Simin Daneshvar, Savushun (excerpt)",
-    "edition": "The Blind Owl, trans. D. P. Costello (Grove/Calder), alternative trans. Naveed Noori (Penguin); Sin: Selected Poems of Forugh Farrokhzad, trans. Sholeh Wolpe (University of Arkansas Press); Savushun, trans. M. R. Ghanoonparvar (Mage)",
-    "translator": "D. P. Costello (alternative Naveed Noori); Sholeh Wolpe; M. R. Ghanoonparvar",
+    "edition": "The Blind Owl, trans. D. P. Costello (Grove/Calder), alternatives trans. Naveed Noori (L'Aleph) or Sassan Tabatabai (Penguin Classics); Sin: Selected Poems of Forugh Farrokhzad, trans. Sholeh Wolpe (University of Arkansas Press); Savushun, trans. M. R. Ghanoonparvar (Mage)",
+    "translator": "D. P. Costello (alternatives Naveed Noori, Sassan Tabatabai); Sholeh Wolpe; M. R. Ghanoonparvar",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read The Blind Owl complete in Costello, ten Forugh poems in Wolpe, and a Savushun excerpt in Ghanoonparvar. Note publication dates against 1953 and 1979 as you read. All three translations are in copyright: quote briefly."
+    "readingNote": "Read The Blind Owl complete in Costello (or, if substituting, name the edition correctly: Naveed Noori for L'Aleph, Sassan Tabatabai for Penguin Classics), ten Forugh poems in Wolpe, and a Savushun excerpt in Ghanoonparvar. Note publication dates against 1953 and 1979 as you read. All three translations are in copyright: quote briefly."
    },
    "sections": [
     {
@@ -4735,7 +4735,7 @@
        ]
       },
       {
-       "text": "Reading pre-1979 writers only through the revolution distorts their own contexts and intentions.",
+       "text": "Reading pre-1979 writers only through the revolution distorts their own contexts and intentions; with no post-1979 text assigned, this module cannot show how later writers answered the revolution.",
        "sourceRefs": [
         {
          "sourceId": "milani-veils-words",

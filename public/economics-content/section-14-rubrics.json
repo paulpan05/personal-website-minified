@@ -1,0 +1,1369 @@
+{
+ "section": 14,
+ "RUBRICS": [
+  {
+   "promptId": "yield-curves-spot-forward-bootstrapping-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "yield-curves-spot-forward-bootstrapping-p1-c1",
+     "section": "answer",
+     "criterion": "Sequential solving, shortest maturity first",
+     "points": 25,
+     "guidance": "Sequential solving, shortest maturity first"
+    },
+    {
+     "id": "yield-curves-spot-forward-bootstrapping-p1-c2",
+     "section": "answer",
+     "criterion": "Discount factors carried forward correctly",
+     "points": 25,
+     "guidance": "Discount factors carried forward correctly"
+    },
+    {
+     "id": "yield-curves-spot-forward-bootstrapping-p1-c3",
+     "section": "answer",
+     "criterion": "Repricing check asserted, not eyeballed",
+     "points": 25,
+     "guidance": "Repricing check asserted, not eyeballed"
+    },
+    {
+     "id": "yield-curves-spot-forward-bootstrapping-p1-c4",
+     "section": "answer",
+     "criterion": "Forwards derived from discount-factor ratios",
+     "points": 25,
+     "guidance": "Forwards derived from discount-factor ratios"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "For maturity n with par coupon c: 100 = c*100*sum(D_i, i<n) + (100+c*100)*D_n, so D_n follows directly; spot=(1/D_n)^(1/n)-1; forward=D_{n-1}/D_n-1."
+   },
+   "sources": [
+    {
+     "title": "Bond Markets, Analysis, and Strategies",
+     "url": "https://books.google.com/books?id=a7WgBwAAQBAJ",
+     "kind": "textbook"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "10-Year Treasury Constant Maturity Minus 2-Year Treasury Constant Maturity (T10Y2Y)",
+     "url": "https://fred.stlouisfed.org/series/T10Y2Y/",
+     "kind": "official-data"
+    },
+    {
+     "title": "US Business Cycle Expansions and Contractions",
+     "url": "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions",
+     "kind": "official-data"
+    }
+   ]
+  },
+  {
+   "promptId": "yield-curves-spot-forward-bootstrapping-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "yield-curves-spot-forward-bootstrapping-p2-c1",
+     "section": "answer",
+     "criterion": "Each cash flow discounted at its own spot rate",
+     "points": 34,
+     "guidance": "Each cash flow discounted at its own spot rate"
+    },
+    {
+     "id": "yield-curves-spot-forward-bootstrapping-p2-c2",
+     "section": "answer",
+     "criterion": "Second price computed correctly",
+     "points": 33,
+     "guidance": "Second price computed correctly"
+    },
+    {
+     "id": "yield-curves-spot-forward-bootstrapping-p2-c3",
+     "section": "answer",
+     "criterion": "Difference attributed to curve shape, not arithmetic error",
+     "points": 33,
+     "guidance": "Difference attributed to curve shape, not arithmetic error"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "P=5/1.03+5/1.04^2+105/1.043^3≈4.854+4.623+92.54≈102.02. Discounting all at 4.3% gives ≈101.93; early cash flows deserve lower rates on an upward curve."
+   },
+   "sources": [
+    {
+     "title": "Bond Markets, Analysis, and Strategies",
+     "url": "https://books.google.com/books?id=a7WgBwAAQBAJ",
+     "kind": "textbook"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "10-Year Treasury Constant Maturity Minus 2-Year Treasury Constant Maturity (T10Y2Y)",
+     "url": "https://fred.stlouisfed.org/series/T10Y2Y/",
+     "kind": "official-data"
+    },
+    {
+     "title": "US Business Cycle Expansions and Contractions",
+     "url": "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions",
+     "kind": "official-data"
+    }
+   ]
+  },
+  {
+   "promptId": "duration-convexity-immunisation-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "duration-convexity-immunisation-p1-c1",
+     "section": "answer",
+     "criterion": "Cash-flow pricing, not a formula shortcut",
+     "points": 25,
+     "guidance": "Cash-flow pricing, not a formula shortcut"
+    },
+    {
+     "id": "duration-convexity-immunisation-p1-c2",
+     "section": "answer",
+     "criterion": "Duration and convexity from definitions",
+     "points": 25,
+     "guidance": "Duration and convexity from definitions"
+    },
+    {
+     "id": "duration-convexity-immunisation-p1-c3",
+     "section": "answer",
+     "criterion": "Exact repricing shown beside both estimates",
+     "points": 25,
+     "guidance": "Exact repricing shown beside both estimates"
+    },
+    {
+     "id": "duration-convexity-immunisation-p1-c4",
+     "section": "answer",
+     "criterion": "Error of duration-only estimate quantified",
+     "points": 25,
+     "guidance": "Error of duration-only estimate quantified"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "At 4% price=100; Macaulay≈8.44, modified≈8.11, convexity≈81 (annual compounding conventions vary slightly). Exact ±1pt moves bracket the linear estimate as convexity predicts."
+   },
+   "sources": [
+    {
+     "title": "Bond Markets, Analysis, and Strategies",
+     "url": "https://books.google.com/books?id=a7WgBwAAQBAJ",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "duration-convexity-immunisation-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "duration-convexity-immunisation-p2-c1",
+     "section": "answer",
+     "criterion": "Surplus change computed from both sensitivities",
+     "points": 34,
+     "guidance": "Surplus change computed from both sensitivities"
+    },
+    {
+     "id": "duration-convexity-immunisation-p2-c2",
+     "section": "answer",
+     "criterion": "Immunising trade raises asset duration to 9 (or hedges equivalently)",
+     "points": 33,
+     "guidance": "Immunising trade raises asset duration to 9 (or hedges equivalently)"
+    },
+    {
+     "id": "duration-convexity-immunisation-p2-c3",
+     "section": "answer",
+     "criterion": "Residual risk named: twist, convexity mismatch or drift",
+     "points": 33,
+     "guidance": "Residual risk named: twist, convexity mismatch or drift"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Assets +6%≈+3.0m; liability +9%≈+4.5m; surplus falls ≈1.5m. Extend asset duration to 9 (longer bonds or receive-fixed swap); twist/convexity risk remains."
+   },
+   "sources": [
+    {
+     "title": "Bond Markets, Analysis, and Strategies",
+     "url": "https://books.google.com/books?id=a7WgBwAAQBAJ",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "credit-risk-spreads-cds-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "credit-risk-spreads-cds-p1-c1",
+     "section": "answer",
+     "criterion": "Seed fixed and stated",
+     "points": 25,
+     "guidance": "Seed fixed and stated"
+    },
+    {
+     "id": "credit-risk-spreads-cds-p1-c2",
+     "section": "answer",
+     "criterion": "Independent and correlated cases both simulated",
+     "points": 25,
+     "guidance": "Independent and correlated cases both simulated"
+    },
+    {
+     "id": "credit-risk-spreads-cds-p1-c3",
+     "section": "answer",
+     "criterion": "Mean versus tail compared explicitly",
+     "points": 25,
+     "guidance": "Mean versus tail compared explicitly"
+    },
+    {
+     "id": "credit-risk-spreads-cds-p1-c4",
+     "section": "answer",
+     "criterion": "Conclusion separates idiosyncratic from systematic risk",
+     "points": 25,
+     "guidance": "Conclusion separates idiosyncratic from systematic risk"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Means are similar by construction; the correlated case has a far fatter tail. Diversification removes single-name variance, not common-shock losses."
+   },
+   "sources": [
+    {
+     "title": "Bond Markets, Analysis, and Strategies",
+     "url": "https://books.google.com/books?id=a7WgBwAAQBAJ",
+     "kind": "textbook"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "credit-risk-spreads-cds-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "credit-risk-spreads-cds-p2-c1",
+     "section": "answer",
+     "criterion": "Spread decomposed, not treated as free return",
+     "points": 25,
+     "guidance": "Spread decomposed, not treated as free return"
+    },
+    {
+     "id": "credit-risk-spreads-cds-p2-c2",
+     "section": "answer",
+     "criterion": "Bad-times concentration of losses addressed",
+     "points": 25,
+     "guidance": "Bad-times concentration of losses addressed"
+    },
+    {
+     "id": "credit-risk-spreads-cds-p2-c3",
+     "section": "answer",
+     "criterion": "Liquidity and mandate constraints mentioned",
+     "points": 25,
+     "guidance": "Liquidity and mandate constraints mentioned"
+    },
+    {
+     "id": "credit-risk-spreads-cds-p2-c4",
+     "section": "answer",
+     "criterion": "Falsifying evidence stated concretely",
+     "points": 25,
+     "guidance": "Falsifying evidence stated concretely"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers note the 180bp excess is compensation for bearing systematic, illiquid risk; evidence such as through-cycle realised losses net of costs would test the pitch."
+   },
+   "sources": [
+    {
+     "title": "Bond Markets, Analysis, and Strategies",
+     "url": "https://books.google.com/books?id=a7WgBwAAQBAJ",
+     "kind": "textbook"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "securitisation-mbs-tranching-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "securitisation-mbs-tranching-p1-c1",
+     "section": "answer",
+     "criterion": "Seed fixed; means shown comparable",
+     "points": 25,
+     "guidance": "Seed fixed; means shown comparable"
+    },
+    {
+     "id": "securitisation-mbs-tranching-p1-c2",
+     "section": "answer",
+     "criterion": "Senior impairment probability reported for both",
+     "points": 25,
+     "guidance": "Senior impairment probability reported for both"
+    },
+    {
+     "id": "securitisation-mbs-tranching-p1-c3",
+     "section": "answer",
+     "criterion": "Correlation mechanism explicit in code",
+     "points": 25,
+     "guidance": "Correlation mechanism explicit in code"
+    },
+    {
+     "id": "securitisation-mbs-tranching-p1-c4",
+     "section": "answer",
+     "criterion": "Conclusion ties safety to correlation assumption",
+     "points": 25,
+     "guidance": "Conclusion ties safety to correlation assumption"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Independent case: senior impairment near zero. Common-factor case: materially positive despite similar mean loss — the pre-2008 modelling lesson in miniature."
+   },
+   "sources": [
+    {
+     "title": "Bond Markets, Analysis, and Strategies",
+     "url": "https://books.google.com/books?id=a7WgBwAAQBAJ",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "securitisation-mbs-tranching-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "securitisation-mbs-tranching-p2-c1",
+     "section": "answer",
+     "criterion": "Correlation/tail-loss mechanism explained plainly",
+     "points": 25,
+     "guidance": "Correlation/tail-loss mechanism explained plainly"
+    },
+    {
+     "id": "securitisation-mbs-tranching-p2-c2",
+     "section": "answer",
+     "criterion": "Assumptions behind the rating identified",
+     "points": 25,
+     "guidance": "Assumptions behind the rating identified"
+    },
+    {
+     "id": "securitisation-mbs-tranching-p2-c3",
+     "section": "answer",
+     "criterion": "Leveraged, short-funded holders named as transmission channel",
+     "points": 25,
+     "guidance": "Leveraged, short-funded holders named as transmission channel"
+    },
+    {
+     "id": "securitisation-mbs-tranching-p2-c4",
+     "section": "answer",
+     "criterion": "No claim that securitisation is inherently illegitimate",
+     "points": 25,
+     "guidance": "No claim that securitisation is inherently illegitimate"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers separate the rating as a model output from safety as a tail statement, and trace losses to leveraged holders and funding runs."
+   },
+   "sources": [
+    {
+     "title": "Bond Markets, Analysis, and Strategies",
+     "url": "https://books.google.com/books?id=a7WgBwAAQBAJ",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "forwards-futures-cost-of-carry-hedging-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "forwards-futures-cost-of-carry-hedging-p1-c1",
+     "section": "answer",
+     "criterion": "Carry formula implemented with income yield",
+     "points": 25,
+     "guidance": "Carry formula implemented with income yield"
+    },
+    {
+     "id": "forwards-futures-cost-of-carry-hedging-p1-c2",
+     "section": "answer",
+     "criterion": "Both arbitrage directions handled",
+     "points": 25,
+     "guidance": "Both arbitrage directions handled"
+    },
+    {
+     "id": "forwards-futures-cost-of-carry-hedging-p1-c3",
+     "section": "answer",
+     "criterion": "Costs applied before concluding",
+     "points": 25,
+     "guidance": "Costs applied before concluding"
+    },
+    {
+     "id": "forwards-futures-cost-of-carry-hedging-p1-c4",
+     "section": "answer",
+     "criterion": "No forecast interpretation anywhere",
+     "points": 25,
+     "guidance": "No forecast interpretation anywhere"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Fair F≈101.51. At 103, cash-and-carry locks ≈1.49 (1.19 after cost). At 100.5, reverse arbitrage locks ≈1.01 if shorting/lending feasible."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "forwards-futures-cost-of-carry-hedging-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "forwards-futures-cost-of-carry-hedging-p2-c1",
+     "section": "answer",
+     "criterion": "h*=0.72 computed correctly",
+     "points": 34,
+     "guidance": "h*=0.72 computed correctly"
+    },
+    {
+     "id": "forwards-futures-cost-of-carry-hedging-p2-c2",
+     "section": "answer",
+     "criterion": "Contracts = 72 (rounded, stated)",
+     "points": 33,
+     "guidance": "Contracts = 72 (rounded, stated)"
+    },
+    {
+     "id": "forwards-futures-cost-of-carry-hedging-p2-c3",
+     "section": "answer",
+     "criterion": "Basis/estimation/liquidity reasons named",
+     "points": 33,
+     "guidance": "Basis/estimation/liquidity reasons named"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "h*=0.9×0.04/0.05=0.72; contracts=0.72×100,000/1,000=72. Basis moves and estimated ρ/σ instability remain."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "swaps-interest-rate-currency-clearing-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "swaps-interest-rate-currency-clearing-p1-c1",
+     "section": "answer",
+     "criterion": "Swap-rate formula applied to given factors",
+     "points": 25,
+     "guidance": "Swap-rate formula applied to given factors"
+    },
+    {
+     "id": "swaps-interest-rate-currency-clearing-p1-c2",
+     "section": "answer",
+     "criterion": "Payer value sign correct and explained",
+     "points": 25,
+     "guidance": "Payer value sign correct and explained"
+    },
+    {
+     "id": "swaps-interest-rate-currency-clearing-p1-c3",
+     "section": "answer",
+     "criterion": "DV01 by bump-and-reprice, not just approximation",
+     "points": 25,
+     "guidance": "DV01 by bump-and-reprice, not just approximation"
+    },
+    {
+     "id": "swaps-interest-rate-currency-clearing-p1-c4",
+     "section": "answer",
+     "criterion": "Zero rates recovered correctly from factors",
+     "points": 25,
+     "guidance": "Zero rates recovered correctly from factors"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Annuity=3.650; s=(1-0.850)/3.650≈4.11%. Payer at 3.5% is in the money: V≈(0.0411-0.035)×3.650×50m≈1.11m. DV01≈18k per bp."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Bond Markets, Analysis, and Strategies",
+     "url": "https://books.google.com/books?id=a7WgBwAAQBAJ",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "swaps-interest-rate-currency-clearing-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "swaps-interest-rate-currency-clearing-p2-c1",
+     "section": "answer",
+     "criterion": "Credit-repricing flaw identified",
+     "points": 25,
+     "guidance": "Credit-repricing flaw identified"
+    },
+    {
+     "id": "swaps-interest-rate-currency-clearing-p2-c2",
+     "section": "answer",
+     "criterion": "Apparent gain decomposed, not just denied",
+     "points": 25,
+     "guidance": "Apparent gain decomposed, not just denied"
+    },
+    {
+     "id": "swaps-interest-rate-currency-clearing-p2-c3",
+     "section": "answer",
+     "criterion": "Legitimate drivers: segmentation, liability transformation, funding separation",
+     "points": 25,
+     "guidance": "Legitimate drivers: segmentation, liability transformation, funding separation"
+    },
+    {
+     "id": "swaps-interest-rate-currency-clearing-p2-c4",
+     "section": "answer",
+     "criterion": "Margin/liquidity costs acknowledged",
+     "points": 25,
+     "guidance": "Margin/liquidity costs acknowledged"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers show the floating advantage is compensation for repricing risk, then rebuild the case on market segmentation or exposure transformation."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Bond Markets, Analysis, and Strategies",
+     "url": "https://books.google.com/books?id=a7WgBwAAQBAJ",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "options-i-payoffs-parity-bounds-strategies-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "options-i-payoffs-parity-bounds-strategies-p1-c1",
+     "section": "answer",
+     "criterion": "Payoff and profit distinguished in output",
+     "points": 25,
+     "guidance": "Payoff and profit distinguished in output"
+    },
+    {
+     "id": "options-i-payoffs-parity-bounds-strategies-p1-c2",
+     "section": "answer",
+     "criterion": "All four strategies implemented from payoff definitions",
+     "points": 25,
+     "guidance": "All four strategies implemented from payoff definitions"
+    },
+    {
+     "id": "options-i-payoffs-parity-bounds-strategies-p1-c3",
+     "section": "answer",
+     "criterion": "Break-evens derived, not hard-coded",
+     "points": 25,
+     "guidance": "Break-evens derived, not hard-coded"
+    },
+    {
+     "id": "options-i-payoffs-parity-bounds-strategies-p1-c4",
+     "section": "answer",
+     "criterion": "Table matches hand-checkable values at 100",
+     "points": 25,
+     "guidance": "Table matches hand-checkable values at 100"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Call break-even 106; protective put floors profit at -8 below 95; covered call caps profit at +14 above 110; straddle break-evens 89 and 111."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "options-i-payoffs-parity-bounds-strategies-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "options-i-payoffs-parity-bounds-strategies-p2-c1",
+     "section": "answer",
+     "criterion": "Parity value computed: C-P should equal 102-100e^{-0.02}≈3.98",
+     "points": 34,
+     "guidance": "Parity value computed: C-P should equal 102-100e^{-0.02}≈3.98"
+    },
+    {
+     "id": "options-i-payoffs-parity-bounds-strategies-p2-c2",
+     "section": "answer",
+     "criterion": "Quoted C-P=5 exceeds parity; sell call/buy put package against stock/bond appropriately",
+     "points": 33,
+     "guidance": "Quoted C-P=5 exceeds parity; sell call/buy put package against stock/bond appropriately"
+    },
+    {
+     "id": "options-i-payoffs-parity-bounds-strategies-p2-c3",
+     "section": "answer",
+     "criterion": "Bid-ask, borrow, dividends named as explanations for small gaps",
+     "points": 33,
+     "guidance": "Bid-ask, borrow, dividends named as explanations for small gaps"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "C-P=5 > 3.98, so the synthetic forward via options is dear: short call, long put, long stock, borrow PV(K) locks ≈1.02 before costs."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "options-ii-binomial-black-scholes-greeks-smile-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "options-ii-binomial-black-scholes-greeks-smile-p1-c1",
+     "section": "answer",
+     "criterion": "N(x) via erf, no external libraries",
+     "points": 25,
+     "guidance": "N(x) via erf, no external libraries"
+    },
+    {
+     "id": "options-ii-binomial-black-scholes-greeks-smile-p1-c2",
+     "section": "answer",
+     "criterion": "Parity verified numerically",
+     "points": 25,
+     "guidance": "Parity verified numerically"
+    },
+    {
+     "id": "options-ii-binomial-black-scholes-greeks-smile-p1-c3",
+     "section": "answer",
+     "criterion": "Binomial u/d/p from σ and Δt",
+     "points": 25,
+     "guidance": "Binomial u/d/p from σ and Δt"
+    },
+    {
+     "id": "options-ii-binomial-black-scholes-greeks-smile-p1-c4",
+     "section": "answer",
+     "criterion": "Convergence reported, oscillation noted if seen",
+     "points": 25,
+     "guidance": "Convergence reported, oscillation noted if seen"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Call≈10.45, put≈5.57 by parity (10.45-100+95.12), delta≈0.64. Binomial prices approach 10.45 as n grows."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Stochastic Calculus for Finance II: Continuous-Time Models",
+     "url": "https://link.springer.com/book/9780387401010",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "options-ii-binomial-black-scholes-greeks-smile-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "options-ii-binomial-black-scholes-greeks-smile-p2-c1",
+     "section": "answer",
+     "criterion": "Assumption failures named specifically",
+     "points": 25,
+     "guidance": "Assumption failures named specifically"
+    },
+    {
+     "id": "options-ii-binomial-black-scholes-greeks-smile-p2-c2",
+     "section": "answer",
+     "criterion": "Formula's surviving uses defended with reasons",
+     "points": 25,
+     "guidance": "Formula's surviving uses defended with reasons"
+    },
+    {
+     "id": "options-ii-binomial-black-scholes-greeks-smile-p2-c3",
+     "section": "answer",
+     "criterion": "Implied vol defined as inverted price, not guarantee",
+     "points": 25,
+     "guidance": "Implied vol defined as inverted price, not guarantee"
+    },
+    {
+     "id": "options-ii-binomial-black-scholes-greeks-smile-p2-c4",
+     "section": "answer",
+     "criterion": "Smile interpreted as tail pricing",
+     "points": 25,
+     "guidance": "Smile interpreted as tail pricing"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers keep both truths: dynamics assumption is false, yet formula plus smile is a coherent quoting/hedging system."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Stochastic Calculus for Finance II: Continuous-Time Models",
+     "url": "https://link.springer.com/book/9780387401010",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "volatility-variance-products-vix-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "volatility-variance-products-vix-p1-c1",
+     "section": "answer",
+     "criterion": "Seed fixed; annualisation correct",
+     "points": 25,
+     "guidance": "Seed fixed; annualisation correct"
+    },
+    {
+     "id": "volatility-variance-products-vix-p1-c2",
+     "section": "answer",
+     "criterion": "Variance (not vol) payoff implemented",
+     "points": 25,
+     "guidance": "Variance (not vol) payoff implemented"
+    },
+    {
+     "id": "volatility-variance-products-vix-p1-c3",
+     "section": "answer",
+     "criterion": "Distribution over paths reported, not one path",
+     "points": 25,
+     "guidance": "Distribution over paths reported, not one path"
+    },
+    {
+     "id": "volatility-variance-products-vix-p1-c4",
+     "section": "answer",
+     "criterion": "Interpretation separates simulation truth from market premium",
+     "points": 25,
+     "guidance": "Interpretation separates simulation truth from market premium"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "With true vol 25% above 20% strike, long variance profits on most paths and mean payoff positive; in markets strike embeds premium above expected realised."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "volatility-variance-products-vix-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "volatility-variance-products-vix-p2-c1",
+     "section": "answer",
+     "criterion": "Roll/contango cost quantified as question",
+     "points": 25,
+     "guidance": "Roll/contango cost quantified as question"
+    },
+    {
+     "id": "volatility-variance-products-vix-p2-c2",
+     "section": "answer",
+     "criterion": "Spot-versus-futures distinction explicit",
+     "points": 25,
+     "guidance": "Spot-versus-futures distinction explicit"
+    },
+    {
+     "id": "volatility-variance-products-vix-p2-c3",
+     "section": "answer",
+     "criterion": "Path dependence of resets addressed",
+     "points": 25,
+     "guidance": "Path dependence of resets addressed"
+    },
+    {
+     "id": "volatility-variance-products-vix-p2-c4",
+     "section": "answer",
+     "criterion": "Sizing relative to portfolio asked",
+     "points": 25,
+     "guidance": "Sizing relative to portfolio asked"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers force the seller to state expected calm-market decay and crisis payoff per unit of portfolio, not spot VIX charts."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "risk-measures-var-expected-shortfall-stress-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "risk-measures-var-expected-shortfall-stress-p1-c1",
+     "section": "answer",
+     "criterion": "Seed fixed; quantile and tail-mean computed from sorted losses",
+     "points": 25,
+     "guidance": "Seed fixed; quantile and tail-mean computed from sorted losses"
+    },
+    {
+     "id": "risk-measures-var-expected-shortfall-stress-p1-c2",
+     "section": "answer",
+     "criterion": "Both distributions reported side by side",
+     "points": 25,
+     "guidance": "Both distributions reported side by side"
+    },
+    {
+     "id": "risk-measures-var-expected-shortfall-stress-p1-c3",
+     "section": "answer",
+     "criterion": "Normal-formula comparison included",
+     "points": 25,
+     "guidance": "Normal-formula comparison included"
+    },
+    {
+     "id": "risk-measures-var-expected-shortfall-stress-p1-c4",
+     "section": "answer",
+     "criterion": "Tail interpretation explicit",
+     "points": 25,
+     "guidance": "Tail interpretation explicit"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Normal case matches ≈46.5k/53.3k. Mixture has similar body but much larger ES and higher ES/VaR ratio: tail shape, not σ alone, drives ES."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "risk-measures-var-expected-shortfall-stress-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "risk-measures-var-expected-shortfall-stress-p2-c1",
+     "section": "answer",
+     "criterion": "Joint spot/vol/spread shocks, not one-factor",
+     "points": 25,
+     "guidance": "Joint spot/vol/spread shocks, not one-factor"
+    },
+    {
+     "id": "risk-measures-var-expected-shortfall-stress-p2-c2",
+     "section": "answer",
+     "criterion": "Margin/liquidity second-round effects included",
+     "points": 25,
+     "guidance": "Margin/liquidity second-round effects included"
+    },
+    {
+     "id": "risk-measures-var-expected-shortfall-stress-p2-c3",
+     "section": "answer",
+     "criterion": "Reverse stress element present",
+     "points": 25,
+     "guidance": "Reverse stress element present"
+    },
+    {
+     "id": "risk-measures-var-expected-shortfall-stress-p2-c4",
+     "section": "answer",
+     "criterion": "Governance/independence addressed",
+     "points": 25,
+     "guidance": "Governance/independence addressed"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers shock correlations toward crisis values and include cash demands, not just mark-to-market losses."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "insurance-economics-pooling-reinsurance-cat-bonds-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "insurance-economics-pooling-reinsurance-cat-bonds-p1-c1",
+     "section": "answer",
+     "criterion": "Seed fixed; both pool sizes simulated efficiently",
+     "points": 25,
+     "guidance": "Seed fixed; both pool sizes simulated efficiently"
+    },
+    {
+     "id": "insurance-economics-pooling-reinsurance-cat-bonds-p1-c2",
+     "section": "answer",
+     "criterion": "Correlated case implemented as common shock",
+     "points": 25,
+     "guidance": "Correlated case implemented as common shock"
+    },
+    {
+     "id": "insurance-economics-pooling-reinsurance-cat-bonds-p1-c3",
+     "section": "answer",
+     "criterion": "Mean versus SD distinguished in conclusion",
+     "points": 25,
+     "guidance": "Mean versus SD distinguished in conclusion"
+    },
+    {
+     "id": "insurance-economics-pooling-reinsurance-cat-bonds-p1-c4",
+     "section": "answer",
+     "criterion": "Law-of-large-numbers conditions stated",
+     "points": 25,
+     "guidance": "Law-of-large-numbers conditions stated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Independent SD of average loss = 995/sqrt(n): about 99.5 per policy at n=100 falling to about 9.95 at n=10,000; common-shock SD stays about 995. Correlation, not pool size, is binding."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "insurance-economics-pooling-reinsurance-cat-bonds-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "insurance-economics-pooling-reinsurance-cat-bonds-p2-c1",
+     "section": "answer",
+     "criterion": "Selection and mandate interaction addressed",
+     "points": 25,
+     "guidance": "Selection and mandate interaction addressed"
+    },
+    {
+     "id": "insurance-economics-pooling-reinsurance-cat-bonds-p2-c2",
+     "section": "answer",
+     "criterion": "Land-use moral hazard identified",
+     "points": 25,
+     "guidance": "Land-use moral hazard identified"
+    },
+    {
+     "id": "insurance-economics-pooling-reinsurance-cat-bonds-p2-c3",
+     "section": "answer",
+     "criterion": "Classification/solidarity trade-off explicit",
+     "points": 25,
+     "guidance": "Classification/solidarity trade-off explicit"
+    },
+    {
+     "id": "insurance-economics-pooling-reinsurance-cat-bonds-p2-c4",
+     "section": "answer",
+     "criterion": "Tail bearer named, not assumed away",
+     "points": 25,
+     "guidance": "Tail bearer named, not assumed away"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers show mandate solves selection while creating cross-subsidy and development incentives needing zoning/pricing complements."
+   },
+   "sources": [
+    {
+     "title": "Investments",
+     "url": "https://libcat.canterbury.ac.nz/Record/3288192",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economics of Money, Banking, and Financial Markets",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economics-of-money-banking-and-financial-markets-the/P200000005989/9780136894148",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "enterprise-hedging-policy-tail-governance-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "enterprise-hedging-policy-tail-governance-p1-c1",
+     "section": "answer",
+     "criterion": "Seed fixed; three policies on same paths",
+     "points": 25,
+     "guidance": "Seed fixed; three policies on same paths"
+    },
+    {
+     "id": "enterprise-hedging-policy-tail-governance-p1-c2",
+     "section": "answer",
+     "criterion": "Shortfall probability and mean both reported",
+     "points": 25,
+     "guidance": "Shortfall probability and mean both reported"
+    },
+    {
+     "id": "enterprise-hedging-policy-tail-governance-p1-c3",
+     "section": "answer",
+     "criterion": "Hedge costs included, not free insurance",
+     "points": 25,
+     "guidance": "Hedge costs included, not free insurance"
+    },
+    {
+     "id": "enterprise-hedging-policy-tail-governance-p1-c4",
+     "section": "answer",
+     "criterion": "Conclusion tied to frictions, not market view",
+     "points": 25,
+     "guidance": "Conclusion tied to frictions, not market view"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Unhedged shortfall probability ≈16% (z=-1); forward hedge cuts it near zero at small mean cost; option floor keeps upside at premium drag."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "enterprise-hedging-policy-tail-governance-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "enterprise-hedging-policy-tail-governance-p2-c1",
+     "section": "answer",
+     "criterion": "Ratio bands tied to exposure certainty",
+     "points": 25,
+     "guidance": "Ratio bands tied to exposure certainty"
+    },
+    {
+     "id": "enterprise-hedging-policy-tail-governance-p2-c2",
+     "section": "answer",
+     "criterion": "Prohibited structures named (embedded sold options)",
+     "points": 25,
+     "guidance": "Prohibited structures named (embedded sold options)"
+    },
+    {
+     "id": "enterprise-hedging-policy-tail-governance-p2-c3",
+     "section": "answer",
+     "criterion": "Liquidity and limits quantified",
+     "points": 25,
+     "guidance": "Liquidity and limits quantified"
+    },
+    {
+     "id": "enterprise-hedging-policy-tail-governance-p2-c4",
+     "section": "answer",
+     "criterion": "Reporting uses sensitivities/scenarios, not notional alone",
+     "points": 25,
+     "guidance": "Reporting uses sensitivities/scenarios, not notional alone"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong policies are decided before positions, ban view-taking, and report scenario losses the board can interrogate."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "stochastic-calculus-for-pricing-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "stochastic-calculus-for-pricing-p1-c1",
+     "section": "answer",
+     "criterion": "Exact lognormal sampling or justified discretisation",
+     "points": 25,
+     "guidance": "Exact lognormal sampling or justified discretisation"
+    },
+    {
+     "id": "stochastic-calculus-for-pricing-p1-c2",
+     "section": "answer",
+     "criterion": "Mean/median compared with Ito-derived theory",
+     "points": 25,
+     "guidance": "Mean/median compared with Ito-derived theory"
+    },
+    {
+     "id": "stochastic-calculus-for-pricing-p1-c3",
+     "section": "answer",
+     "criterion": "Risk-neutral drift used for pricing, not μ",
+     "points": 25,
+     "guidance": "Risk-neutral drift used for pricing, not μ"
+    },
+    {
+     "id": "stochastic-calculus-for-pricing-p1-c4",
+     "section": "answer",
+     "criterion": "Monte Carlo standard error reported",
+     "points": 25,
+     "guidance": "Monte Carlo standard error reported"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Mean≈222.6, median≈162.8 up to sampling error. Risk-neutral MC call ≈10.45 within a few standard errors; using μ would overprice."
+   },
+   "sources": [
+    {
+     "title": "Stochastic Calculus for Finance II: Continuous-Time Models",
+     "url": "https://link.springer.com/book/9780387401010",
+     "kind": "textbook"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "stochastic-calculus-for-pricing-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "stochastic-calculus-for-pricing-p2-c1",
+     "section": "answer",
+     "criterion": "Ito expansion correct with correction term",
+     "points": 25,
+     "guidance": "Ito expansion correct with correction term"
+    },
+    {
+     "id": "stochastic-calculus-for-pricing-p2-c2",
+     "section": "answer",
+     "criterion": "Delta choice eliminates dW term",
+     "points": 25,
+     "guidance": "Delta choice eliminates dW term"
+    },
+    {
+     "id": "stochastic-calculus-for-pricing-p2-c3",
+     "section": "answer",
+     "criterion": "Risk-free growth condition imposed explicitly",
+     "points": 25,
+     "guidance": "Risk-free growth condition imposed explicitly"
+    },
+    {
+     "id": "stochastic-calculus-for-pricing-p2-c4",
+     "section": "answer",
+     "criterion": "Assumptions located in derivation steps",
+     "points": 25,
+     "guidance": "Assumptions located in derivation steps"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "d(V-V_S S) has no dW term; setting its drift to r(V-V_S S) yields V_t+rSV_S+½σ²S²V_SS-rV=0."
+   },
+   "sources": [
+    {
+     "title": "Stochastic Calculus for Finance II: Continuous-Time Models",
+     "url": "https://link.springer.com/book/9780387401010",
+     "kind": "textbook"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "interest-rate-credit-derivatives-models-xva-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "interest-rate-credit-derivatives-models-xva-p1-c1",
+     "section": "answer",
+     "criterion": "Seed fixed; discretisation stated",
+     "points": 25,
+     "guidance": "Seed fixed; discretisation stated"
+    },
+    {
+     "id": "interest-rate-credit-derivatives-models-xva-p1-c2",
+     "section": "answer",
+     "criterion": "Analytic formula implemented for comparison",
+     "points": 25,
+     "guidance": "Analytic formula implemented for comparison"
+    },
+    {
+     "id": "interest-rate-credit-derivatives-models-xva-p1-c3",
+     "section": "answer",
+     "criterion": "Standard error reported",
+     "points": 25,
+     "guidance": "Standard error reported"
+    },
+    {
+     "id": "interest-rate-credit-derivatives-models-xva-p1-c4",
+     "section": "answer",
+     "criterion": "Negative-rate paths counted and discussed",
+     "points": 25,
+     "guidance": "Negative-rate paths counted and discussed"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "MC and analytic prices agree within a few SE. Negative rates occur on a small share of paths: Gaussian convenience versus realism trade-off."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Stochastic Calculus for Finance II: Continuous-Time Models",
+     "url": "https://link.springer.com/book/9780387401010",
+     "kind": "textbook"
+    },
+    {
+     "title": "About LIBOR transition",
+     "url": "https://www.fca.org.uk/markets/libor-transition",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Revised Guidance on Model Risk Management (SR 26-2)",
+     "url": "https://www.federalreserve.gov/supervisionreg/srletters/SR2602.pdf",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "interest-rate-credit-derivatives-models-xva-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "interest-rate-credit-derivatives-models-xva-p2-c1",
+     "section": "answer",
+     "criterion": "Calibration-versus-validation distinction central",
+     "points": 25,
+     "guidance": "Calibration-versus-validation distinction central"
+    },
+    {
+     "id": "interest-rate-credit-derivatives-models-xva-p2-c2",
+     "section": "answer",
+     "criterion": "Slope/twist hedging gap identified",
+     "points": 25,
+     "guidance": "Slope/twist hedging gap identified"
+    },
+    {
+     "id": "interest-rate-credit-derivatives-models-xva-p2-c3",
+     "section": "answer",
+     "criterion": "XVA drivers: tenor, exposure profile, counterparty quality",
+     "points": 25,
+     "guidance": "XVA drivers: tenor, exposure profile, counterparty quality"
+    },
+    {
+     "id": "interest-rate-credit-derivatives-models-xva-p2-c4",
+     "section": "answer",
+     "criterion": "Independent validation and reserves proposed",
+     "points": 25,
+     "guidance": "Independent validation and reserves proposed"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong reviews quantify exposure growth with tenor and demand hedge-performance evidence, not fit statistics."
+   },
+   "sources": [
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    },
+    {
+     "title": "Stochastic Calculus for Finance II: Continuous-Time Models",
+     "url": "https://link.springer.com/book/9780387401010",
+     "kind": "textbook"
+    },
+    {
+     "title": "About LIBOR transition",
+     "url": "https://www.fca.org.uk/markets/libor-transition",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Revised Guidance on Model Risk Management (SR 26-2)",
+     "url": "https://www.federalreserve.gov/supervisionreg/srletters/SR2602.pdf",
+     "kind": "official-doc"
+    }
+   ]
+  }
+ ]
+}

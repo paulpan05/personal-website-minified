@@ -19,8 +19,8 @@
    "summary": "Climate sensitivity measures equilibrium warming per doubling of carbon dioxide. The Planck response damps warming, water vapour and ice-albedo feedbacks amplify it, clouds add the largest uncertainty, and the IPCC Sixth Assessment Report assesses likely equilibrium sensitivity of 2.5 to 4 degrees Celsius.",
    "entry": {
     "invitation": "Doubling carbon dioxide directly warms Earth by only about one degree; everything beyond that is feedbacks responding to the initial warming.",
-    "whyItMatters": "Sensitivity converts emissions into eventual temperature change, so it anchors every projection. Its uncertainty range, narrowed by multiple evidence lines, is physical science with direct consequences for how much warming a given carbon budget implies.",
-    "shortAnswer": "Adding greenhouse gases reduces outgoing infrared radiation, creating an effective radiative forcing of about 3.9 watts per square metre for doubled carbon dioxide in the IPCC Sixth Assessment Report. Warming itself increases infrared emission, the Planck feedback, which alone would limit warming to roughly 1.2 degrees Celsius. But warmer air holds about 7 percent more water vapour per kelvin, and water vapour is a greenhouse gas, amplifying warming; changes in lapse rate partly offset this. Melting snow and sea ice expose darker surfaces that absorb more sunlight, another amplification, strongest in the Arctic. Clouds both reflect sunlight and trap infrared, and how their amount, height, and type change remains the largest feedback uncertainty. Combining instrumental records, process understanding, and paleoclimate evidence, the IPCC Sixth Assessment Report, an assessment of peer-reviewed literature whose summaries are government-approved, assesses equilibrium climate sensitivity likely between 2.5 and 4 degrees Celsius per doubling, with a best estimate near 3 degrees. Transient warming while oceans still take up heat is smaller.",
+    "whyItMatters": "Equilibrium climate sensitivity converts a doubling of atmospheric carbon dioxide concentration into eventual equilibrium warming; converting emissions into warming additionally requires the carbon cycle that sets concentration and the forcing calculation, summarised for cumulative emissions by the transient climate response to cumulative carbon emissions. Its uncertainty range, narrowed by multiple evidence lines, is physical science with direct consequences for how much warming a given carbon budget implies.",
+    "shortAnswer": "Adding greenhouse gases reduces outgoing infrared radiation, creating an effective radiative forcing of about 3.9 watts per square metre for doubled carbon dioxide in the IPCC Sixth Assessment Report. Warming itself increases infrared emission, the Planck feedback, which alone would limit warming to roughly 1.2 degrees Celsius. But warmer air holds about 7 percent more water vapour per kelvin, and water vapour is a greenhouse gas, amplifying warming; changes in lapse rate partly offset this. Melting snow and sea ice expose darker surfaces that absorb more sunlight, another amplification, strongest in the Arctic. Clouds both reflect sunlight and trap infrared, and how their amount, height, and type change remains the largest feedback uncertainty. Combining instrumental records, process understanding, and paleoclimate evidence, the IPCC Sixth Assessment Report, an assessment of the published literature whose Summary for Policymakers is government-approved, assesses equilibrium climate sensitivity likely between 2.5 and 4 degrees Celsius per doubling, with a best estimate near 3 degrees. Transient warming while oceans still take up heat is smaller.",
     "canSay": [
      "Doubled carbon dioxide effective forcing is about 3.9 W/m2 in IPCC AR6 (older adjusted estimate 3.7).",
      "Planck feedback alone gives roughly 1.2 °C warming; other feedbacks amplify it.",
@@ -155,7 +155,7 @@
        ]
       },
       {
-       "text": "Arctic amplification, assessed in IPCC AR6 as warming at more than twice the global rate in recent decades (some post-AR6 analyses find higher ratios over shorter periods), evidences surface albedo and lapse-rate feedbacks at high latitudes. Sea-ice loss exposes dark ocean in summer, delaying freeze-up and releasing stored heat in autumn, a seasonal fingerprint models reproduce qualitatively.",
+       "text": "Arctic amplification, assessed in IPCC AR6 as warming at more than twice the global rate in recent decades, evidences surface albedo and lapse-rate feedbacks at high latitudes. Sea-ice loss exposes dark ocean in summer, delaying freeze-up and releasing stored heat in autumn, a seasonal fingerprint models reproduce qualitatively.",
        "claimIds": [
         "C05"
        ],
@@ -180,7 +180,7 @@
        ]
       },
       {
-       "text": "The IPCC Sixth Assessment Report synthesises instrumental, process, emergent-constraint, and paleoclimate lines, assessing equilibrium sensitivity likely 2.5 to 4 degrees Celsius, very likely 2 to 5, best estimate 3. The IPCC assesses peer-reviewed literature; its summaries are government-approved, while chapters carry the evidence.",
+       "text": "The IPCC Sixth Assessment Report synthesises instrumental, process, emergent-constraint, and paleoclimate lines, assessing equilibrium sensitivity likely 2.5 to 4 degrees Celsius, very likely 2 to 5, best estimate 3. The IPCC assesses published literature, mainly peer-reviewed with qualifying non-peer-reviewed material admitted under its rules; Summaries for Policymakers undergo government approval, while chapters carry the evidence under different review and acceptance procedures.",
        "claimIds": [
         "C07",
         "C11"
@@ -199,7 +199,7 @@
      "title": "Quantitative treatment: feedback parameter arithmetic",
      "bullets": [
       {
-       "text": "Write net feedback parameter as Planck damping minus amplifying feedbacks. With forcing 3.9 watts per square metre and net parameter near 1.2 watts per square metre per kelvin, equilibrium warming is about 3.3 degrees; parameter 0.9 gives 4.3 degrees, showing sensitivity to small feedback differences.",
+       "text": "Write net feedback parameter as Planck damping minus amplifying feedbacks. With forcing 3.9 watts per square metre and net parameter near 1.2 watts per square metre per kelvin, equilibrium warming is 3.25 degrees; parameter 0.9 gives about 4.3 degrees, showing sensitivity to small feedback differences.",
        "claimIds": [
         "C01",
         "C07"
@@ -339,25 +339,25 @@
    "code": {
     "language": "python",
     "title": "Sensitivity from feedback parameter",
-    "code": "F=3.9  # W/m2 AR6 effective forcing for doubled CO2\nfor lam in [3.2,1.5,1.2,0.9]:  # net feedback W/m2/K\n    print(f'lambda={lam}: ECS={F/lam:.1f} C')",
+    "code": "F=3.9  # W/m2 AR6 effective forcing for doubled CO2\nfor lam in [3.2,1.5,1.2,0.9]:  # net feedback W/m2/K\n    print(f'lambda={lam}: ECS={F/lam:.2f} C')",
     "explanation": "Equilibrium warming equals forcing divided by net feedback parameter; Planck-only lambda gives about 1.2 °C, feedbacks reduce lambda and raise sensitivity."
    },
    "practice": {
     "title": "Feedback arithmetic",
-    "prompt": "Given: effective forcing for doubled carbon dioxide is 3.9 W/m2. Planck damping is 3.2 W/m2/K and amplifying feedbacks total 2.0 W/m2/K. Compute net feedback parameter and equilibrium warming in °C.",
+    "prompt": "Given: effective forcing for doubled carbon dioxide is 3.9 W/m2. Planck damping is 3.2 W/m2/K and amplifying feedbacks total 1.7 W/m2/K. Compute net feedback parameter and equilibrium warming in °C.",
     "checker": {
      "type": "numeric",
-     "expected": 3.25,
+     "expected": 2.6,
      "tolerance": 0.1,
      "unit": "degC"
     },
     "rubric": [
      "Subtracts amplifying feedbacks from Planck damping",
-     "Gets net parameter 1.2 W/m2/K",
+     "Gets net parameter 1.5 W/m2/K",
      "Divides forcing by net parameter",
-     "Reports about 3.25 °C equilibrium warming"
+     "Reports about 2.6 °C equilibrium warming"
     ],
-    "solution": "Net lambda = 3.2 - 2.0 = 1.2 W/m2/K. Equilibrium warming = 3.9/1.2 = 3.25 °C per doubling."
+    "solution": "Net lambda = 3.2 - 1.7 = 1.5 W/m2/K. Equilibrium warming = 3.9/1.5 = 2.6 °C per doubling."
    },
    "cards": [
     {
@@ -2361,9 +2361,9 @@
    ],
    "datedFacts": [
     {
-     "fact": "Antarctic ice-core records span about 800,000 years; modern CO2 about 425 ppm (2024 annual mean)",
-     "asOf": "2024",
-     "sourceId": "bradley-paleoclimatology-3e"
+     "fact": "Antarctic ice-core records span about 800,000 years; modern carbon dioxide was about 410 ppm in 2019 as assessed in IPCC AR6",
+     "asOf": "2021 (IPCC AR6 WG1)",
+     "sourceId": "ipcc-ar6"
     }
    ]
   },
@@ -3955,7 +3955,7 @@
     {
      "fact": "Warm-water coral reefs face a further 70–90 percent decline at 1.5 °C of warming",
      "asOf": "IPCC AR6 Synthesis Report (2023)",
-     "sourceId": "ipcc-ar6"
+     "sourceId": "ipcc-ar6-synthesis"
     },
     {
      "fact": "Permafrost carbon release proceeds gradually over centuries as thaw deepens, rather than as one abrupt pulse",
@@ -3987,11 +3987,11 @@
    "entry": {
     "invitation": "Thermometers, satellites, tide gauges, ocean floats, and shrinking glaciers are independent witnesses; they tell a consistent story.",
     "whyItMatters": "Observed evidence is the foundation on which attribution and projection rest. Separating what is measured, with uncertainty, from why it happened keeps the physical science clear and testable.",
-    "shortAnswer": "Global surface temperature in 2011–2020 averaged about 1.1 degrees Celsius above 1850–1900, assessed by the IPCC Sixth Assessment Report, a UN assessment of peer-reviewed literature whose summaries are government-approved. Warming since the 1970s has proceeded near 0.2 degrees per decade, faster over land and in the Arctic. Oceans have absorbed over 90 percent of excess energy, warming through depth measured by Argo floats. Global mean sea level rose about 0.20 metres between 1901 and 2018, accelerating from roughly 1.3 millimetres per year early in the record to about 3.7 in 2006–2018, from thermal expansion and land-ice loss. Arctic sea ice, glaciers worldwide, and Greenland and Antarctic ice sheets have lost mass; ocean surface pH has fallen as carbon dioxide dissolves. Hot extremes have become more frequent and intense, cold extremes less so, and heavy precipitation has increased in many regions. Stratospheric cooling alongside surface warming matches greenhouse physics. Each record carries uncertainty, yet independent methods converge.",
+    "shortAnswer": "Global surface temperature in 2011–2020 averaged about 1.1 degrees Celsius above 1850–1900, assessed by the IPCC Sixth Assessment Report, a UN assessment of peer-reviewed literature whose summaries are government-approved. Warming since the 1970s has proceeded near 0.2 degrees per decade, faster over land and in the Arctic. Oceans have absorbed about 91 percent of excess energy over their full depth, with Argo floats profiling the upper 2,000 metres of that warming. Global mean sea level rose about 0.20 metres between 1901 and 2018, accelerating from roughly 1.3 millimetres per year early in the record to about 3.7 in 2006–2018, from thermal expansion and land-ice loss. Arctic sea ice, glaciers worldwide, and Greenland and Antarctic ice sheets have lost mass; ocean surface pH has fallen as carbon dioxide dissolves. Hot extremes have become more frequent and intense, cold extremes less so, and heavy precipitation has increased in many regions. Stratospheric cooling alongside surface warming matches greenhouse physics. Each record carries uncertainty, yet independent methods converge.",
     "canSay": [
      "2011–2020 warming was about 1.1 °C above 1850–1900 in IPCC AR6 assessment.",
      "Sea-level rise accelerated to about 3.7 mm/yr in 2006–2018.",
-     "Oceans absorbed over 90 percent of excess energy accumulation.",
+     "The full-depth ocean absorbed about 91 percent of excess energy accumulation (1971–2018); Argo profiles its upper 2,000 metres.",
      "Arctic sea ice, glaciers, and ice sheets have lost mass in recent decades."
     ],
     "shouldNotClaim": [
@@ -4012,7 +4012,7 @@
     },
     {
      "id": "C03",
-     "claim": "Ocean heat content increase accounts for over 90 percent of excess energy accumulation."
+     "claim": "Full-depth ocean heat content increase accounts for about 91 percent of excess energy accumulation from 1971 to 2018; Argo observes the upper 2,000 metres of it."
     },
     {
      "id": "C04",
@@ -4066,7 +4066,7 @@
        ]
       },
       {
-       "text": "Satellites measure tropospheric temperature from microwave emissions, sea level by altimetry since 1993, ice extent and mass change by gravimetry and altimetry, and outgoing radiation spectra. Each has calibration challenges, addressed by overlapping instruments and comparison with independent in-situ records.",
+       "text": "Satellites measure tropospheric temperature from microwave emissions, sea level by altimetry since 1993, sea-ice extent by passive-microwave radiometry, and ice-sheet mass change by gravimetry and altimetry, plus outgoing radiation spectra. Each has calibration challenges, addressed by overlapping instruments and comparison with independent in-situ records.",
        "claimIds": [
         "C11",
         "C04"
@@ -4123,7 +4123,7 @@
        ]
       },
       {
-       "text": "Ocean heat content rose throughout the upper 2,000 metres, accounting for over 90 percent of energy accumulated in the climate system since 1971 in assessments. This is the largest energy reservoir change and confirms planetary energy imbalance independent of surface thermometers.",
+       "text": "Ocean heat content rose throughout the upper 2,000 metres that Argo floats profile, and the full-depth ocean — including warming below 2,000 metres — accounts for about 91 percent of the energy accumulated in the climate system from 1971 to 2018 in the IPCC assessment. The Argo-observed layer is most of that inventory, not all of it. This is the largest energy reservoir change and confirms planetary energy imbalance independent of surface thermometers.",
        "claimIds": [
         "C03"
        ],
@@ -4197,7 +4197,7 @@
        ]
       },
       {
-       "text": "Ocean acidification is measured directly: surface pH fell about 0.1 units since preindustrial times, a roughly 30 percent increase in hydrogen ion concentration, tracking dissolved carbon dioxide. Repeat hydrographic surveys and time-series stations document the trend chemically, not by temperature inference.",
+       "text": "Ocean acidification is measured directly in the modern record, while the preindustrial baseline is reconstructed: surface pH has fallen about 0.1 units since preindustrial times, a roughly 30 percent increase in hydrogen ion concentration, tracking dissolved carbon dioxide. Repeat hydrographic surveys and time-series stations document the recent trend chemically, not by temperature inference; the preindustrial value comes from carbon-chemistry reconstruction, not direct pH measurement.",
        "claimIds": [
         "C08"
        ],
@@ -4240,7 +4240,7 @@
        ]
       },
       {
-       "text": "Stratospheric cooling of roughly half a degree per decade in lower stratosphere, alongside tropospheric warming, is observed by radiosondes and satellites. This vertical pattern matches greenhouse gas increase and ozone changes, and differs from solar-driven warming, which would warm both layers.",
+       "text": "Stratospheric cooling of roughly half a degree per decade in the lower stratosphere over recent decades — the rate varies substantially by altitude layer, period, and dataset — alongside tropospheric warming, is observed by radiosondes and satellites. This vertical pattern matches greenhouse gas increase and ozone changes, and differs from solar-driven warming, which would warm both layers.",
        "claimIds": [
         "C10"
        ],
@@ -4264,7 +4264,7 @@
        ]
       },
       {
-       "text": "Regional trends vary: some areas cooled temporarily, rainfall trends are mixed, and Antarctic sea ice showed little net trend for much of the satellite era, then fell to record lows in 2023–2024, unlike the steadier Arctic decline. Global means summarise, but regional physical processes explain the observed pattern of regional exceptions.",
+       "text": "Regional trends vary: some areas cooled temporarily, rainfall trends are mixed, and Antarctic sea ice showed little net trend for much of the satellite era, then its extent fell to record daily and monthly minima in 2023, with 2024 again near record lows, unlike the steadier Arctic decline. Global means summarise, but regional physical processes explain the observed pattern of regional exceptions.",
        "claimIds": [
         "C06",
         "C02"
@@ -4310,8 +4310,8 @@
    "code": {
     "language": "python",
     "title": "Linear trend with uncertainty from given annual anomalies",
-    "code": "import numpy as np\nyear=np.arange(2000,2020,dtype=float)\nanom=np.array([0.40,0.42,0.48,0.50,0.49,0.55,0.53,0.57,0.56,0.60,\n               0.65,0.62,0.64,0.68,0.70,0.75,0.80,0.78,0.82,0.85])\nslope,intercept=np.polyfit(year,anom,1)\nprint(f'trend = {slope*10:.2f} C per decade')",
-    "explanation": "Given illustrative anomalies demonstrate least-squares trend estimation; real records add autocorrelation-aware uncertainty and homogenisation."
+    "code": "import numpy as np\nyear=np.arange(2000,2020,dtype=float)\nanom=np.array([0.40,0.42,0.48,0.50,0.49,0.55,0.53,0.57,0.56,0.60,\n               0.65,0.62,0.64,0.68,0.70,0.75,0.80,0.78,0.82,0.85])\nslope,intercept=np.polyfit(year,anom,1)\nresid=anom-(slope*year+intercept)\n# Ordinary least squares slope standard error. Assumes independent,\n# equal-variance residuals; real climate series are autocorrelated\n# (ENSO etc.), so this understates the true trend uncertainty.\ns2=np.sum(resid**2)/(len(year)-2)\nse_slope=np.sqrt(s2/np.sum((year-year.mean())**2))\nprint(f'trend = {slope*10:.3f} +/- {se_slope*10:.3f} C per decade (1 sigma, OLS)')",
+    "explanation": "Given illustrative anomalies demonstrate least-squares trend estimation with its ordinary-least-squares standard error. That uncertainty assumes independent, equal-variance residuals; real records need autocorrelation-aware uncertainty and homogenisation, which widen it."
    },
    "practice": {
     "title": "Decadal trend from given means",
@@ -4362,7 +4362,7 @@
     {
      "id": "k3",
      "front": "Ocean share of excess energy?",
-     "back": "Over 90 percent accumulated as ocean heat.",
+     "back": "About 91 percent accumulated as full-depth ocean heat (1971–2018); Argo profiles the upper 2,000 metres.",
      "claimIds": [
       "C03"
      ],
@@ -4504,7 +4504,7 @@
       "no measurable excess energy yet"
      ],
      "answerIndex": 2,
-     "explanation": "Ocean dominates planetary energy accumulation.",
+     "explanation": "The full-depth ocean dominates planetary energy accumulation, about 91 percent from 1971 to 2018.",
      "claimIds": [
       "C03"
      ],
@@ -4769,7 +4769,7 @@
      "sourceId": "ipcc-ar6"
     },
     {
-     "fact": "Antarctic sea ice reached record lows in 2023-2024 after little net trend for much of the satellite era",
+     "fact": "Antarctic sea-ice extent reached record daily/monthly minima in 2023 and near-record lows in 2024, after little net trend for much of the satellite era",
      "asOf": "2024",
      "sourceId": "nsidc"
     }

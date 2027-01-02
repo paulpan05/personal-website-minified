@@ -1,0 +1,1165 @@
+{
+ "section": 10,
+ "RUBRICS": [
+  {
+   "promptId": "malthus-to-modern-growth-10.1-practice-1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "malthus-to-modern-growth-10.1-practice-1-c1",
+     "section": "answer",
+     "criterion": "Correct steady-state condition y=1 applied in both cases",
+     "points": 25,
+     "guidance": "Correct steady-state condition y=1 applied in both cases"
+    },
+    {
+     "id": "malthus-to-modern-growth-10.1-practice-1-c2",
+     "section": "answer",
+     "criterion": "Population factor 1.21^2=1.4641 for exponent 0.5",
+     "points": 25,
+     "guidance": "Population factor 1.21^2=1.4641 for exponent 0.5"
+    },
+    {
+     "id": "malthus-to-modern-growth-10.1-practice-1-c3",
+     "section": "answer",
+     "criterion": "Population factor 1.21^4 about 2.14 for exponent 0.25",
+     "points": 25,
+     "guidance": "Population factor 1.21^4 about 2.14 for exponent 0.25"
+    },
+    {
+     "id": "malthus-to-modern-growth-10.1-practice-1-c4",
+     "section": "answer",
+     "criterion": "States long-run income unchanged in both, with explanation",
+     "points": 25,
+     "guidance": "States long-run income unchanged in both, with explanation"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Set A(T/L)^alpha=1 before and after; L scales by (A_new/A_old)^(1/alpha). Smaller alpha (weaker diminishing returns) means a larger population absorbs the same gain."
+   },
+   "sources": [
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Maddison Project Database 2023",
+     "url": "https://research.rug.nl/en/datasets/maddison-project-database-2023/",
+     "kind": "official-data"
+    },
+    {
+     "title": "The British Industrial Revolution in Global Perspective",
+     "url": "https://www.cambridge.org/us/universitypress/subjects/history/british-history-after-1450/british-industrial-revolution-global-perspective?format=PB",
+     "kind": "academic-book"
+    },
+    {
+     "title": "The Enlightened Economy: An Economic History of Britain, 1700-1850",
+     "url": "https://drupal.yalebooks.yale.edu/book/9780300189513/enlightened-economy",
+     "kind": "academic-book"
+    },
+    {
+     "title": "The Great Divergence: China, Europe, and the Making of the Modern World Economy",
+     "url": "https://press.princeton.edu/books/paperback/9780691217185/the-great-divergence",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "malthus-to-modern-growth-10.1-practice-2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "malthus-to-modern-growth-10.1-practice-2-c1",
+     "section": "answer",
+     "criterion": "Simulation runs with pure standard library",
+     "points": 25,
+     "guidance": "Simulation runs with pure standard library"
+    },
+    {
+     "id": "malthus-to-modern-growth-10.1-practice-2-c2",
+     "section": "answer",
+     "criterion": "Shock applied at the stated period with capped growth",
+     "points": 25,
+     "guidance": "Shock applied at the stated period with capped growth"
+    },
+    {
+     "id": "malthus-to-modern-growth-10.1-practice-2-c3",
+     "section": "answer",
+     "criterion": "Printed values show income returning toward 1 and population higher",
+     "points": 25,
+     "guidance": "Printed values show income returning toward 1 and population higher"
+    },
+    {
+     "id": "malthus-to-modern-growth-10.1-practice-2-c4",
+     "section": "answer",
+     "criterion": "Comment connects result to the steady-state prediction",
+     "points": 25,
+     "guidance": "Comment connects result to the steady-state prediction"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "With T=L=10,000 initially, income spikes to 1.44 after period 50, then decays toward 1 as L rises toward about 20,700 (10,000 x 1.44^2), matching the steady-state prediction."
+   },
+   "sources": [
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Maddison Project Database 2023",
+     "url": "https://research.rug.nl/en/datasets/maddison-project-database-2023/",
+     "kind": "official-data"
+    },
+    {
+     "title": "The British Industrial Revolution in Global Perspective",
+     "url": "https://www.cambridge.org/us/universitypress/subjects/history/british-history-after-1450/british-industrial-revolution-global-perspective?format=PB",
+     "kind": "academic-book"
+    },
+    {
+     "title": "The Enlightened Economy: An Economic History of Britain, 1700-1850",
+     "url": "https://drupal.yalebooks.yale.edu/book/9780300189513/enlightened-economy",
+     "kind": "academic-book"
+    },
+    {
+     "title": "The Great Divergence: China, Europe, and the Making of the Modern World Economy",
+     "url": "https://press.princeton.edu/books/paperback/9780691217185/the-great-divergence",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "great-divergence-colonialism-slavery-10.2-practice-1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "great-divergence-colonialism-slavery-10.2-practice-1-c1",
+     "section": "answer",
+     "criterion": "Estimand stated precisely (which places, which outcome, which horizon)",
+     "points": 20,
+     "guidance": "Estimand stated precisely (which places, which outcome, which horizon)"
+    },
+    {
+     "id": "great-divergence-colonialism-slavery-10.2-practice-1-c2",
+     "section": "answer",
+     "criterion": "At least two concrete confounders named",
+     "points": 20,
+     "guidance": "At least two concrete confounders named"
+    },
+    {
+     "id": "great-divergence-colonialism-slavery-10.2-practice-1-c3",
+     "section": "answer",
+     "criterion": "Alternative design with its key assumption stated and critiqued",
+     "points": 20,
+     "guidance": "Alternative design with its key assumption stated and critiqued"
+    },
+    {
+     "id": "great-divergence-colonialism-slavery-10.2-practice-1-c4",
+     "section": "answer",
+     "criterion": "Mechanism-persistence evidence specified",
+     "points": 20,
+     "guidance": "Mechanism-persistence evidence specified"
+    },
+    {
+     "id": "great-divergence-colonialism-slavery-10.2-practice-1-c5",
+     "section": "answer",
+     "criterion": "Conclusion weighted by design quality, not by side",
+     "points": 20,
+     "guidance": "Conclusion weighted by design quality, not by side"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers separate channel predictions, prefer local or well-defended IV designs, and state what evidence would change the conclusion."
+   },
+   "sources": [
+    {
+     "title": "Maddison Project Database 2023",
+     "url": "https://research.rug.nl/en/datasets/maddison-project-database-2023/",
+     "kind": "official-data"
+    },
+    {
+     "title": "The Great Divergence: China, Europe, and the Making of the Modern World Economy",
+     "url": "https://press.princeton.edu/books/paperback/9780691217185/the-great-divergence",
+     "kind": "academic-book"
+    },
+    {
+     "title": "Global Economic History: A Very Short Introduction",
+     "url": "https://academic.oup.com/book/458",
+     "kind": "academic-book"
+    },
+    {
+     "title": "The Long-term Effects of Africa's Slave Trades",
+     "url": "https://ideas.repec.org/a/oup/qjecon/v123y2008i1p139-176..html",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "great-divergence-colonialism-slavery-10.2-practice-2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "great-divergence-colonialism-slavery-10.2-practice-2-c1",
+     "section": "answer",
+     "criterion": "A growth about 3.5/202 = 1.73 percent per year",
+     "points": 25,
+     "guidance": "A growth about 3.5/202 = 1.73 percent per year"
+    },
+    {
+     "id": "great-divergence-colonialism-slavery-10.2-practice-2-c2",
+     "section": "answer",
+     "criterion": "B growth about 1.8/202 = 0.89 percent per year",
+     "points": 25,
+     "guidance": "B growth about 1.8/202 = 0.89 percent per year"
+    },
+    {
+     "id": "great-divergence-colonialism-slavery-10.2-practice-2-c3",
+     "section": "answer",
+     "criterion": "2022 log gap 1.7, i.e. income ratio about 5.5",
+     "points": 25,
+     "guidance": "2022 log gap 1.7, i.e. income ratio about 5.5"
+    },
+    {
+     "id": "great-divergence-colonialism-slavery-10.2-practice-2-c4",
+     "section": "answer",
+     "criterion": "Uncertainty range for post-1820 divergence stated",
+     "points": 25,
+     "guidance": "Uncertainty range for post-1820 divergence stated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Log differences divided by 202 years; exponentiate 1.7 for the ratio; shift B's starting point to bound the divergence attributable to the period."
+   },
+   "sources": [
+    {
+     "title": "Maddison Project Database 2023",
+     "url": "https://research.rug.nl/en/datasets/maddison-project-database-2023/",
+     "kind": "official-data"
+    },
+    {
+     "title": "The Great Divergence: China, Europe, and the Making of the Modern World Economy",
+     "url": "https://press.princeton.edu/books/paperback/9780691217185/the-great-divergence",
+     "kind": "academic-book"
+    },
+    {
+     "title": "Global Economic History: A Very Short Introduction",
+     "url": "https://academic.oup.com/book/458",
+     "kind": "academic-book"
+    },
+    {
+     "title": "The Long-term Effects of Africa's Slave Trades",
+     "url": "https://ideas.repec.org/a/oup/qjecon/v123y2008i1p139-176..html",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "gold-standard-depression-bretton-woods-10.3-practice-1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "gold-standard-depression-bretton-woods-10.3-practice-1-c1",
+     "section": "answer",
+     "criterion": "Initial ratio 500/600 = 0.833",
+     "points": 25,
+     "guidance": "Initial ratio 500/600 = 0.833"
+    },
+    {
+     "id": "gold-standard-depression-bretton-woods-10.3-practice-1-c2",
+     "section": "answer",
+     "criterion": "After deflation income 480, ratio about 1.042",
+     "points": 25,
+     "guidance": "After deflation income 480, ratio about 1.042"
+    },
+    {
+     "id": "gold-standard-depression-bretton-woods-10.3-practice-1-c3",
+     "section": "answer",
+     "criterion": "Ratio reaches 1.0 when income falls to 500, a 16.7 percent deflation",
+     "points": 25,
+     "guidance": "Ratio reaches 1.0 when income falls to 500, a 16.7 percent deflation"
+    },
+    {
+     "id": "gold-standard-depression-bretton-woods-10.3-practice-1-c4",
+     "section": "answer",
+     "criterion": "Interpretation connects ratio to solvency pressure",
+     "points": 25,
+     "guidance": "Interpretation connects ratio to solvency pressure"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Divide fixed nominal debt by deflated nominal income; solve 500/(600(1-d))=1 for d."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "gold-standard-depression-bretton-woods-10.3-practice-2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "gold-standard-depression-bretton-woods-10.3-practice-2-c1",
+     "section": "answer",
+     "criterion": "Outcome and treatment defined with dates",
+     "points": 20,
+     "guidance": "Outcome and treatment defined with dates"
+    },
+    {
+     "id": "gold-standard-depression-bretton-woods-10.3-practice-2-c2",
+     "section": "answer",
+     "criterion": "Comparison group justified",
+     "points": 20,
+     "guidance": "Comparison group justified"
+    },
+    {
+     "id": "gold-standard-depression-bretton-woods-10.3-practice-2-c3",
+     "section": "answer",
+     "criterion": "Confounders named with concrete handling strategies",
+     "points": 20,
+     "guidance": "Confounders named with concrete handling strategies"
+    },
+    {
+     "id": "gold-standard-depression-bretton-woods-10.3-practice-2-c4",
+     "section": "answer",
+     "criterion": "Falsifying pattern stated in advance",
+     "points": 20,
+     "guidance": "Falsifying pattern stated in advance"
+    },
+    {
+     "id": "gold-standard-depression-bretton-woods-10.3-practice-2-c5",
+     "section": "answer",
+     "criterion": "Uncertainty and scope of conclusion stated",
+     "points": 20,
+     "guidance": "Uncertainty and scope of conclusion stated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong designs use exit-date variation, pre-trends in prices and output, and controls for banking crises and fiscal stance."
+   },
+   "sources": [
+    {
+     "title": "International Economics: Theory and Policy",
+     "url": "https://www.pearson.com/en-us/pearsonplus/p/9780137465699.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "postwar-golden-age-varieties-of-capitalism-10.4-practice-1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "postwar-golden-age-varieties-of-capitalism-10.4-practice-1-c1",
+     "section": "answer",
+     "criterion": "Log gap ln(2.5)=0.916",
+     "points": 25,
+     "guidance": "Log gap ln(2.5)=0.916"
+    },
+    {
+     "id": "postwar-golden-age-varieties-of-capitalism-10.4-practice-1-c2",
+     "section": "answer",
+     "criterion": "Extra growth 0.03x0.916=2.75 points, total about 4.75 percent",
+     "points": 25,
+     "guidance": "Extra growth 0.03x0.916=2.75 points, total about 4.75 percent"
+    },
+    {
+     "id": "postwar-golden-age-varieties-of-capitalism-10.4-practice-1-c3",
+     "section": "answer",
+     "criterion": "Remaining gap 0.916xexp(-0.75)=0.433",
+     "points": 25,
+     "guidance": "Remaining gap 0.916xexp(-0.75)=0.433"
+    },
+    {
+     "id": "postwar-golden-age-varieties-of-capitalism-10.4-practice-1-c4",
+     "section": "answer",
+     "criterion": "Ratio exp(-0.433) about 0.65 of frontier",
+     "points": 25,
+     "guidance": "Ratio exp(-0.433) about 0.65 of frontier"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Apply g = frontier growth + lambda x log gap; gap decays exponentially."
+   },
+   "sources": [
+    {
+     "title": "Global Economic History: A Very Short Introduction",
+     "url": "https://academic.oup.com/book/458",
+     "kind": "academic-book"
+    },
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "Revenue Statistics 2024",
+     "url": "https://www.oecd.org/en/publications/revenue-statistics-2024_c87a3da5-en/full-report.html",
+     "kind": "official-data"
+    },
+    {
+     "title": "Varieties of Capitalism: The Institutional Foundations of Comparative Advantage",
+     "url": "https://www.oup.com.au/books/higher-education/business-marketing/9780199247745",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "postwar-golden-age-varieties-of-capitalism-10.4-practice-2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "postwar-golden-age-varieties-of-capitalism-10.4-practice-2-c1",
+     "section": "answer",
+     "criterion": "Criteria and weights stated before comparison",
+     "points": 25,
+     "guidance": "Criteria and weights stated before comparison"
+    },
+    {
+     "id": "postwar-golden-age-varieties-of-capitalism-10.4-practice-2-c2",
+     "section": "answer",
+     "criterion": "Measurable indicator named for each margin",
+     "points": 25,
+     "guidance": "Measurable indicator named for each margin"
+    },
+    {
+     "id": "postwar-golden-age-varieties-of-capitalism-10.4-practice-2-c3",
+     "section": "answer",
+     "criterion": "Tradeoffs on each margin described with mechanisms",
+     "points": 25,
+     "guidance": "Tradeoffs on each margin described with mechanisms"
+    },
+    {
+     "id": "postwar-golden-age-varieties-of-capitalism-10.4-practice-2-c4",
+     "section": "answer",
+     "criterion": "Ranking flip under alternative weights demonstrated",
+     "points": 25,
+     "guidance": "Ranking flip under alternative weights demonstrated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers use OECD-style fiscal data plus outcome measures and refuse a weight-free ranking."
+   },
+   "sources": [
+    {
+     "title": "Global Economic History: A Very Short Introduction",
+     "url": "https://academic.oup.com/book/458",
+     "kind": "academic-book"
+    },
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "Revenue Statistics 2024",
+     "url": "https://www.oecd.org/en/publications/revenue-statistics-2024_c87a3da5-en/full-report.html",
+     "kind": "official-data"
+    },
+    {
+     "title": "Varieties of Capitalism: The Institutional Foundations of Comparative Advantage",
+     "url": "https://www.oup.com.au/books/higher-education/business-marketing/9780199247745",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "central-planning-reform-transition-10.5-practice-1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "central-planning-reform-transition-10.5-practice-1-c1",
+     "section": "answer",
+     "criterion": "At least three candidate explanations across the named categories",
+     "points": 25,
+     "guidance": "At least three candidate explanations across the named categories"
+    },
+    {
+     "id": "central-planning-reform-transition-10.5-practice-1-c2",
+     "section": "answer",
+     "criterion": "Discriminating evidence specified for each",
+     "points": 25,
+     "guidance": "Discriminating evidence specified for each"
+    },
+    {
+     "id": "central-planning-reform-transition-10.5-practice-1-c3",
+     "section": "answer",
+     "criterion": "Confounding acknowledged explicitly",
+     "points": 25,
+     "guidance": "Confounding acknowledged explicitly"
+    },
+    {
+     "id": "central-planning-reform-transition-10.5-practice-1-c4",
+     "section": "answer",
+     "criterion": "Non-conclusions stated, including speed-only attribution",
+     "points": 25,
+     "guidance": "Non-conclusions stated, including speed-only attribution"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers treat speed as one variable among correlated conditions and demand mechanism evidence."
+   },
+   "sources": [
+    {
+     "title": "The Socialist System: The Political Economy of Communism",
+     "url": "https://press.princeton.edu/books/ebook/9780691228020/the-socialist-system",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "central-planning-reform-transition-10.5-practice-2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "central-planning-reform-transition-10.5-practice-2-c1",
+     "section": "answer",
+     "criterion": "Simulation runs with pure standard library",
+     "points": 25,
+     "guidance": "Simulation runs with pure standard library"
+    },
+    {
+     "id": "central-planning-reform-transition-10.5-practice-2-c2",
+     "section": "answer",
+     "criterion": "Proportional rationing implemented correctly",
+     "points": 25,
+     "guidance": "Proportional rationing implemented correctly"
+    },
+    {
+     "id": "central-planning-reform-transition-10.5-practice-2-c3",
+     "section": "answer",
+     "criterion": "Reported need rises with inflation while true need is fixed",
+     "points": 25,
+     "guidance": "Reported need rises with inflation while true need is fixed"
+    },
+    {
+     "id": "central-planning-reform-transition-10.5-practice-2-c4",
+     "section": "answer",
+     "criterion": "Comment connects hoarding to manufactured shortage",
+     "points": 25,
+     "guidance": "Comment connects hoarding to manufactured shortage"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Reported need reaches 6,500 at uniform 30 percent inflation against 5,000 supply, and proportional rationing gives each manager exactly 100, so unmet true need is 0. A real shortage requires heterogeneous inflation or delivery failure; state that scope condition in the comment."
+   },
+   "sources": [
+    {
+     "title": "The Socialist System: The Political Economy of Communism",
+     "url": "https://press.princeton.edu/books/ebook/9780691228020/the-socialist-system",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "comparing-economic-systems-fairly-10.6-practice-1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "comparing-economic-systems-fairly-10.6-practice-1-c1",
+     "section": "answer",
+     "criterion": "Equal weights: A=6.8, B=6.8, a tie",
+     "points": 25,
+     "guidance": "Equal weights: A=6.8, B=6.8, a tie"
+    },
+    {
+     "id": "comparing-economic-systems-fairly-10.6-practice-1-c2",
+     "section": "answer",
+     "criterion": "Second weights: A=0.8+0.9+1.6+1.5+0.8=5.6; B=0.7+0.6+3.2+2.1+0.6=7.2",
+     "points": 25,
+     "guidance": "Second weights: A=0.8+0.9+1.6+1.5+0.8=5.6; B=0.7+0.6+3.2+2.1+0.6=7.2"
+    },
+    {
+     "id": "comparing-economic-systems-fairly-10.6-practice-1-c3",
+     "section": "answer",
+     "criterion": "Ranking flips from tie to B ahead",
+     "points": 25,
+     "guidance": "Ranking flips from tie to B ahead"
+    },
+    {
+     "id": "comparing-economic-systems-fairly-10.6-practice-1-c4",
+     "section": "answer",
+     "criterion": "Interpretation: weights are value choices that must be exposed",
+     "points": 25,
+     "guidance": "Interpretation: weights are value choices that must be exposed"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Weighted sums per criterion; identical evidence supports different rankings under different defensible weights."
+   },
+   "sources": [
+    {
+     "title": "Maddison Project Database 2023",
+     "url": "https://research.rug.nl/en/datasets/maddison-project-database-2023/",
+     "kind": "official-data"
+    }
+   ]
+  },
+  {
+   "promptId": "comparing-economic-systems-fairly-10.6-practice-2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "comparing-economic-systems-fairly-10.6-practice-2-c1",
+     "section": "answer",
+     "criterion": "Criteria and indicators stated before evidence",
+     "points": 20,
+     "guidance": "Criteria and indicators stated before evidence"
+    },
+    {
+     "id": "comparing-economic-systems-fairly-10.6-practice-2-c2",
+     "section": "answer",
+     "criterion": "Matching and counterfactual specified with imperfections named",
+     "points": 20,
+     "guidance": "Matching and counterfactual specified with imperfections named"
+    },
+    {
+     "id": "comparing-economic-systems-fairly-10.6-practice-2-c3",
+     "section": "answer",
+     "criterion": "Uncertainty reported, including data limits",
+     "points": 20,
+     "guidance": "Uncertainty reported, including data limits"
+    },
+    {
+     "id": "comparing-economic-systems-fairly-10.6-practice-2-c4",
+     "section": "answer",
+     "criterion": "Weight-sensitivity range computed or bounded",
+     "points": 20,
+     "guidance": "Weight-sensitivity range computed or bounded"
+    },
+    {
+     "id": "comparing-economic-systems-fairly-10.6-practice-2-c5",
+     "section": "answer",
+     "criterion": "Conclusion stated conditionally",
+     "points": 20,
+     "guidance": "Conclusion stated conditionally"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong rewrites often end as conditional statements; that is the intended output, not a failure."
+   },
+   "sources": [
+    {
+     "title": "Maddison Project Database 2023",
+     "url": "https://research.rug.nl/en/datasets/maddison-project-database-2023/",
+     "kind": "official-data"
+    }
+   ]
+  },
+  {
+   "promptId": "decolonization-development-states-10.7-practice-1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "decolonization-development-states-10.7-practice-1-c1",
+     "section": "answer",
+     "criterion": "World value added 80; domestic price 260, parts cost 132, domestic value added 128",
+     "points": 25,
+     "guidance": "World value added 80; domestic price 260, parts cost 132, domestic value added 128"
+    },
+    {
+     "id": "decolonization-development-states-10.7-practice-1-c2",
+     "section": "answer",
+     "criterion": "Effective protection (128-80)/80 = 60 percent",
+     "points": 25,
+     "guidance": "Effective protection (128-80)/80 = 60 percent"
+    },
+    {
+     "id": "decolonization-development-states-10.7-practice-1-c3",
+     "section": "answer",
+     "criterion": "Zero when parts cost 180, i.e. a 50 percent parts tariff",
+     "points": 25,
+     "guidance": "Zero when parts cost 180, i.e. a 50 percent parts tariff"
+    },
+    {
+     "id": "decolonization-development-states-10.7-practice-1-c4",
+     "section": "answer",
+     "criterion": "Interpretation stated in value-added terms",
+     "points": 25,
+     "guidance": "Interpretation stated in value-added terms"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Effective protection compares value added at domestic versus world prices; solve 260-120(1+t)=80."
+   },
+   "sources": [
+    {
+     "title": "Economic Development",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economic-development/P200000005609/9781292453323",
+     "kind": "textbook"
+    },
+    {
+     "title": "Global Economic History: A Very Short Introduction",
+     "url": "https://academic.oup.com/book/458",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "decolonization-development-states-10.7-practice-2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "decolonization-development-states-10.7-practice-2-c1",
+     "section": "answer",
+     "criterion": "Precedent cited with its conditions attached",
+     "points": 20,
+     "guidance": "Precedent cited with its conditions attached"
+    },
+    {
+     "id": "decolonization-development-states-10.7-practice-2-c2",
+     "section": "answer",
+     "criterion": "Performance test measurable by outsiders, such as exports",
+     "points": 20,
+     "guidance": "Performance test measurable by outsiders, such as exports"
+    },
+    {
+     "id": "decolonization-development-states-10.7-practice-2-c3",
+     "section": "answer",
+     "criterion": "Sunset and withdrawal rules specified in advance",
+     "points": 20,
+     "guidance": "Sunset and withdrawal rules specified in advance"
+    },
+    {
+     "id": "decolonization-development-states-10.7-practice-2-c4",
+     "section": "answer",
+     "criterion": "Consumer and fiscal cost per job reported",
+     "points": 20,
+     "guidance": "Consumer and fiscal cost per job reported"
+    },
+    {
+     "id": "decolonization-development-states-10.7-practice-2-c5",
+     "section": "answer",
+     "criterion": "State-capacity preconditions assessed honestly",
+     "points": 20,
+     "guidance": "State-capacity preconditions assessed honestly"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong answers convert precedent into conditional design rather than blanket permission or refusal."
+   },
+   "sources": [
+    {
+     "title": "Economic Development",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/economic-development/P200000005609/9781292453323",
+     "kind": "textbook"
+    },
+    {
+     "title": "Global Economic History: A Very Short Introduction",
+     "url": "https://academic.oup.com/book/458",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "agglomeration-spatial-equilibrium-10.8-practice-1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "agglomeration-spatial-equilibrium-10.8-practice-1-c1",
+     "section": "answer",
+     "criterion": "Rent premium costs 0.3x30=9 percent of income",
+     "points": 25,
+     "guidance": "Rent premium costs 0.3x30=9 percent of income"
+    },
+    {
+     "id": "agglomeration-spatial-equilibrium-10.8-practice-1-c2",
+     "section": "answer",
+     "criterion": "Wage shortfall adds 10 percent, total compensation gap 19 percent",
+     "points": 25,
+     "guidance": "Wage shortfall adds 10 percent, total compensation gap 19 percent"
+    },
+    {
+     "id": "agglomeration-spatial-equilibrium-10.8-practice-1-c3",
+     "section": "answer",
+     "criterion": "Implied amenities worth about 19 percent of income",
+     "points": 25,
+     "guidance": "Implied amenities worth about 19 percent of income"
+    },
+    {
+     "id": "agglomeration-spatial-equilibrium-10.8-practice-1-c4",
+     "section": "answer",
+     "criterion": "Invalid if workers differ systematically or moving is blocked",
+     "points": 25,
+     "guidance": "Invalid if workers differ systematically or moving is blocked"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Utility equalization: amenity value offsets wage plus housing-cost disadvantages."
+   },
+   "sources": [
+    {
+     "title": "Urban Economics",
+     "url": "https://www.mheducation.com/highered/product/Urban-Economics-OSullivan.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Triumph of the City: How Our Greatest Invention Makes Us Richer, Smarter, Greener, Healthier, and Happier",
+     "url": "https://www.hks.harvard.edu/publications/triumph-city",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "agglomeration-spatial-equilibrium-10.8-practice-2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "agglomeration-spatial-equilibrium-10.8-practice-2-c1",
+     "section": "answer",
+     "criterion": "Simulation runs with pure standard library",
+     "points": 25,
+     "guidance": "Simulation runs with pure standard library"
+    },
+    {
+     "id": "agglomeration-spatial-equilibrium-10.8-practice-2-c2",
+     "section": "answer",
+     "criterion": "Migration responds to utility differences",
+     "points": 25,
+     "guidance": "Migration responds to utility differences"
+    },
+    {
+     "id": "agglomeration-spatial-equilibrium-10.8-practice-2-c3",
+     "section": "answer",
+     "criterion": "Rent and wage feedbacks both implemented",
+     "points": 25,
+     "guidance": "Rent and wage feedbacks both implemented"
+    },
+    {
+     "id": "agglomeration-spatial-equilibrium-10.8-practice-2-c4",
+     "section": "answer",
+     "criterion": "Final state approximates utility equalization",
+     "points": 25,
+     "guidance": "Final state approximates utility equalization"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Populations settle where utility equalizes despite different wages, rents and amenities."
+   },
+   "sources": [
+    {
+     "title": "Urban Economics",
+     "url": "https://www.mheducation.com/highered/product/Urban-Economics-OSullivan.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Triumph of the City: How Our Greatest Invention Makes Us Richer, Smarter, Greener, Healthier, and Happier",
+     "url": "https://www.hks.harvard.edu/publications/triumph-city",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "housing-land-zoning-rent-control-10.9-practice-1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "housing-land-zoning-rent-control-10.9-practice-1-c1",
+     "section": "answer",
+     "criterion": "Constrained: price up 12/0.9=13.3 percent, quantity up 0.3x13.3=4 percent",
+     "points": 25,
+     "guidance": "Constrained: price up 12/0.9=13.3 percent, quantity up 0.3x13.3=4 percent"
+    },
+    {
+     "id": "housing-land-zoning-rent-control-10.9-practice-1-c2",
+     "section": "answer",
+     "criterion": "Elastic: price up 12/2.4=5 percent, quantity up 1.8x5=9 percent",
+     "points": 25,
+     "guidance": "Elastic: price up 12/2.4=5 percent, quantity up 1.8x5=9 percent"
+    },
+    {
+     "id": "housing-land-zoning-rent-control-10.9-practice-1-c3",
+     "section": "answer",
+     "criterion": "Comparison stated: prices versus building",
+     "points": 25,
+     "guidance": "Comparison stated: prices versus building"
+    },
+    {
+     "id": "housing-land-zoning-rent-control-10.9-practice-1-c4",
+     "section": "answer",
+     "criterion": "Formula use shown",
+     "points": 25,
+     "guidance": "Formula use shown"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Price change equals demand shift divided by sum of elasticities; quantity growth is supply elasticity times price change."
+   },
+   "sources": [
+    {
+     "title": "Urban Economics",
+     "url": "https://www.mheducation.com/highered/product/Urban-Economics-OSullivan.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "housing-land-zoning-rent-control-10.9-practice-2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "housing-land-zoning-rent-control-10.9-practice-2-c1",
+     "section": "answer",
+     "criterion": "Design features specified before predictions",
+     "points": 20,
+     "guidance": "Design features specified before predictions"
+    },
+    {
+     "id": "housing-land-zoning-rent-control-10.9-practice-2-c2",
+     "section": "answer",
+     "criterion": "Effects separated by population and horizon",
+     "points": 20,
+     "guidance": "Effects separated by population and horizon"
+    },
+    {
+     "id": "housing-land-zoning-rent-control-10.9-practice-2-c3",
+     "section": "answer",
+     "criterion": "Mechanisms named for each predicted effect",
+     "points": 20,
+     "guidance": "Mechanisms named for each predicted effect"
+    },
+    {
+     "id": "housing-land-zoning-rent-control-10.9-practice-2-c4",
+     "section": "answer",
+     "criterion": "Evaluation design with identifying assumption stated",
+     "points": 20,
+     "guidance": "Evaluation design with identifying assumption stated"
+    },
+    {
+     "id": "housing-land-zoning-rent-control-10.9-practice-2-c5",
+     "section": "answer",
+     "criterion": "Uncertainty and scope stated",
+     "points": 20,
+     "guidance": "Uncertainty and scope stated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong evaluations are design-conditional and estimand-specific rather than for or against rent control in general."
+   },
+   "sources": [
+    {
+     "title": "Urban Economics",
+     "url": "https://www.mheducation.com/highered/product/Urban-Economics-OSullivan.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "transport-congestion-infrastructure-10.10-practice-1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "transport-congestion-infrastructure-10.10-practice-1-c1",
+     "section": "answer",
+     "criterion": "At 1,500: external delay 1,500x0.008=12 vehicle-minutes, charge 3.00",
+     "points": 25,
+     "guidance": "At 1,500: external delay 1,500x0.008=12 vehicle-minutes, charge 3.00"
+    },
+    {
+     "id": "transport-congestion-infrastructure-10.10-practice-1-c2",
+     "section": "answer",
+     "criterion": "At 500: external delay 4 vehicle-minutes, charge 1.00",
+     "points": 25,
+     "guidance": "At 500: external delay 4 vehicle-minutes, charge 1.00"
+    },
+    {
+     "id": "transport-congestion-infrastructure-10.10-practice-1-c3",
+     "section": "answer",
+     "criterion": "Charge rises with volume, supporting peak-differentiated pricing",
+     "points": 25,
+     "guidance": "Charge rises with volume, supporting peak-differentiated pricing"
+    },
+    {
+     "id": "transport-congestion-infrastructure-10.10-practice-1-c4",
+     "section": "answer",
+     "criterion": "Private time cost distinguished from external cost",
+     "points": 25,
+     "guidance": "Private time cost distinguished from external cost"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Marginal external cost is Q times dt/dQ times value of time."
+   },
+   "sources": [
+    {
+     "title": "Urban Economics",
+     "url": "https://www.mheducation.com/highered/product/Urban-Economics-OSullivan.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Triumph of the City: How Our Greatest Invention Makes Us Richer, Smarter, Greener, Healthier, and Happier",
+     "url": "https://www.hks.harvard.edu/publications/triumph-city",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "transport-congestion-infrastructure-10.10-practice-2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "transport-congestion-infrastructure-10.10-practice-2-c1",
+     "section": "answer",
+     "criterion": "Simulation or algebra runs with pure standard library",
+     "points": 25,
+     "guidance": "Simulation or algebra runs with pure standard library"
+    },
+    {
+     "id": "transport-congestion-infrastructure-10.10-practice-2-c2",
+     "section": "answer",
+     "criterion": "Unpriced volume 1,333 (demand equals private cost)",
+     "points": 25,
+     "guidance": "Unpriced volume 1,333 (demand equals private cost)"
+    },
+    {
+     "id": "transport-congestion-infrastructure-10.10-practice-2-c3",
+     "section": "answer",
+     "criterion": "Optimal volume 800 (demand equals social cost)",
+     "points": 25,
+     "guidance": "Optimal volume 800 (demand equals social cost)"
+    },
+    {
+     "id": "transport-congestion-infrastructure-10.10-practice-2-c4",
+     "section": "answer",
+     "criterion": "Charge at optimum equals social minus private cost, 16",
+     "points": 25,
+     "guidance": "Charge at optimum equals social minus private cost, 16"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Unpriced volume about 1,333, optimal about 800, charge about 16 currency units."
+   },
+   "sources": [
+    {
+     "title": "Urban Economics",
+     "url": "https://www.mheducation.com/highered/product/Urban-Economics-OSullivan.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Triumph of the City: How Our Greatest Invention Makes Us Richer, Smarter, Greener, Healthier, and Happier",
+     "url": "https://www.hks.harvard.edu/publications/triumph-city",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "regional-inequality-place-based-policy-10.11-practice-1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "regional-inequality-place-based-policy-10.11-practice-1-c1",
+     "section": "answer",
+     "criterion": "Net jobs 2,000x(1-0.25-0.35)=800",
+     "points": 25,
+     "guidance": "Net jobs 2,000x(1-0.25-0.35)=800"
+    },
+    {
+     "id": "regional-inequality-place-based-policy-10.11-practice-1-c2",
+     "section": "answer",
+     "criterion": "Cost per net job 75,000",
+     "points": 25,
+     "guidance": "Cost per net job 75,000"
+    },
+    {
+     "id": "regional-inequality-place-based-policy-10.11-practice-1-c3",
+     "section": "answer",
+     "criterion": "Without displacement net 1,500, cost per net job 40,000",
+     "points": 25,
+     "guidance": "Without displacement net 1,500, cost per net job 40,000"
+    },
+    {
+     "id": "regional-inequality-place-based-policy-10.11-practice-1-c4",
+     "section": "answer",
+     "criterion": "Interpretation: displacement assumptions drive cost-effectiveness",
+     "points": 25,
+     "guidance": "Interpretation: displacement assumptions drive cost-effectiveness"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Apply net accounting identity, then divide program cost by net jobs under both assumptions."
+   },
+   "sources": [
+    {
+     "title": "Urban Economics",
+     "url": "https://www.mheducation.com/highered/product/Urban-Economics-OSullivan.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "People, Places, and Public Policy: Some Simple Welfare Economics of Local Economic Development Programs",
+     "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-080213-041024",
+     "kind": "paper"
+    },
+    {
+     "title": "Triumph of the City: How Our Greatest Invention Makes Us Richer, Smarter, Greener, Healthier, and Happier",
+     "url": "https://www.hks.harvard.edu/publications/triumph-city",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "regional-inequality-place-based-policy-10.11-practice-2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "regional-inequality-place-based-policy-10.11-practice-2-c1",
+     "section": "answer",
+     "criterion": "Failure diagnosed before instrument chosen",
+     "points": 20,
+     "guidance": "Failure diagnosed before instrument chosen"
+    },
+    {
+     "id": "regional-inequality-place-based-policy-10.11-practice-2-c2",
+     "section": "answer",
+     "criterion": "Evaluation design with identifying assumption stated",
+     "points": 20,
+     "guidance": "Evaluation design with identifying assumption stated"
+    },
+    {
+     "id": "regional-inequality-place-based-policy-10.11-practice-2-c3",
+     "section": "answer",
+     "criterion": "Deadweight, displacement and capitalization all measured",
+     "points": 20,
+     "guidance": "Deadweight, displacement and capitalization all measured"
+    },
+    {
+     "id": "regional-inequality-place-based-policy-10.11-practice-2-c4",
+     "section": "answer",
+     "criterion": "Sunset and withdrawal criteria pre-registered",
+     "points": 20,
+     "guidance": "Sunset and withdrawal criteria pre-registered"
+    },
+    {
+     "id": "regional-inequality-place-based-policy-10.11-practice-2-c5",
+     "section": "answer",
+     "criterion": "People-based complement specified",
+     "points": 20,
+     "guidance": "People-based complement specified"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Strong designs state net-effect accounting and incidence before spending begins."
+   },
+   "sources": [
+    {
+     "title": "Urban Economics",
+     "url": "https://www.mheducation.com/highered/product/Urban-Economics-OSullivan.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "People, Places, and Public Policy: Some Simple Welfare Economics of Local Economic Development Programs",
+     "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-080213-041024",
+     "kind": "paper"
+    },
+    {
+     "title": "Triumph of the City: How Our Greatest Invention Makes Us Richer, Smarter, Greener, Healthier, and Happier",
+     "url": "https://www.hks.harvard.edu/publications/triumph-city",
+     "kind": "academic-book"
+    }
+   ]
+  }
+ ]
+}
