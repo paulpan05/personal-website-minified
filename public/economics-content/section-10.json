@@ -4621,7 +4621,7 @@
        ]
       },
       {
-       "text": "In named design-conditional studies — Diamond, McQuade and Qian on San Francisco rent control (2019), and Autor, Palmer and Pathak on Cambridge, Massachusetts decontrol (2014) — evidence patterns match the design logic: sitting tenants gain stability and lower rents, mobility falls as tenants hold controlled units, and supply and maintenance effects grow with coverage breadth and horizon.",
+       "text": "In named design-conditional studies — Diamond, McQuade and Qian on San Francisco rent control (2019), and Autor, Palmer and Pathak on Cambridge, Massachusetts decontrol (2014) — sitting tenants gain stability and lower rents and mobility falls (Diamond, McQuade and Qian, San Francisco); decontrol raised nearby property values (Autor, Palmer and Pathak, Cambridge). Supply and maintenance effects more broadly depend on coverage breadth, design and horizon.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4774,7 +4774,7 @@
      ]
     },
     {
-     "text": "In named design-conditional studies — Diamond, McQuade and Qian on San Francisco rent control (2019), and Autor, Palmer and Pathak on Cambridge, Massachusetts decontrol (2014) — evidence patterns match the design logic: sitting tenants gain stability and lower rents, mobility falls as tenants hold controlled units, and supply and maintenance effects grow with coverage breadth and horizon.",
+     "text": "In named design-conditional studies — Diamond, McQuade and Qian on San Francisco rent control (2019), and Autor, Palmer and Pathak on Cambridge, Massachusetts decontrol (2014) — sitting tenants gain stability and lower rents and mobility falls (Diamond, McQuade and Qian, San Francisco); decontrol raised nearby property values (Autor, Palmer and Pathak, Cambridge). Supply and maintenance effects more broadly depend on coverage breadth, design and horizon.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -8056,7 +8056,7 @@
     "Queues for controlled units"
    ],
    "correct": 1,
-   "explanation": "Exemption keeps the building margin profitable.",
+   "explanation": "Exemption preserves building incentives relative to coverage; profitability remains conditional.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -8107,7 +8107,7 @@
    "unitId": "housing-land-zoning-rent-control",
    "question": "The bid-rent gradient is steeper when:",
    "options": [
-    "Commuting is cheap and lots are large,",
+    "Commuting is cheap and lots are large",
     "Agricultural land is very valuable",
     "Firms value central access at zero",
     "Transport cost per mile is high relative to lot size"

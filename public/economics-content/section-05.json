@@ -3485,7 +3485,7 @@
        }
       },
       {
-       "text": "Critics (for example Binmore and Shaked) stress experimenter demand and confusion; defenders reply that costly rejection — giving up real money — is hard for confusion alone to explain, though it does not by itself identify which fairness norm is at work.",
+       "text": "Critics stress experimenter demand and confusion, and Binmore and Shaked criticise the evidence and parameter choices behind Fehr-Schmidt-style models; defenders reply that costly rejection — giving up real money — is hard for confusion alone to explain, though it does not by itself identify which fairness norm is at work.",
        "sourceRefs": [
         {
          "sourceId": "camerer-loewenstein-rabin-2004",
@@ -3704,7 +3704,7 @@
      }
     },
     {
-     "text": "Critics (for example Binmore and Shaked) stress experimenter demand and confusion; defenders reply that costly rejection — giving up real money — is hard for confusion alone to explain, though it does not by itself identify which fairness norm is at work.",
+     "text": "Critics stress experimenter demand and confusion, and Binmore and Shaked criticise the evidence and parameter choices behind Fehr-Schmidt-style models; defenders reply that costly rejection — giving up real money — is hard for confusion alone to explain, though it does not by itself identify which fairness norm is at work.",
      "sourceRefs": [
       {
        "sourceId": "camerer-loewenstein-rabin-2004",
@@ -8435,7 +8435,7 @@
    "unitId": "social-preferences-fairness-reciprocity-altruism",
    "question": "Cross-cultural variation in ultimatum offers is attributed by researchers to:",
    "options": [
-    "Random error with no pattern at all",
+    "Random error with no pattern",
     "Identical norms in every society studied",
     "Differing norms and market integration",
     "A universal fairness parameter value"

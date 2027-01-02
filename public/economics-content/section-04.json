@@ -5890,7 +5890,7 @@
    "id": "mixed-strategies-rationalisability-c3",
    "unitId": "mixed-strategies-rationalisability",
    "front": "Whose payoffs determine your mixing probability?",
-   "back": "The opponent's: your mixture makes the opponent indifferent.",
+   "back": "The opponent's payoffs: in a non-degenerate game your fully mixed mixture makes the opponent indifferent.",
    "sourceRefs": [
     {
      "sourceId": "osborne-rubinstein-2023",
@@ -7037,7 +7037,7 @@
    "options": [
     "Equal expected payoffs against the rival",
     "Equal payoffs in every single outcome",
-    "The highest payoff in the whole matrix for every player",
+    "The highest payoff in the whole matrix",
     "Payoffs independent of rival behaviour"
    ],
    "correct": 0,
@@ -7071,7 +7071,7 @@
   {
    "id": "mixed-strategies-rationalisability-q3",
    "unitId": "mixed-strategies-rationalisability",
-   "question": "Your equilibrium mixture in a two-by-two game is pinned down by:",
+   "question": "In a non-degenerate two-by-two game, your fully mixed equilibrium mixture is pinned down by:",
    "options": [
     "Your own payoff gaps between actions",
     "The sum of both players' payoffs",
@@ -7091,7 +7091,7 @@
    "options": [
     "Eliminated under rationalisability",
     "Always part of some Nash equilibrium",
-    "A strictly dominant strategy for sure",
+    "A strictly dominant strategy",
     "Played with probability one half"
    ],
    "correct": 0,
@@ -7125,7 +7125,7 @@
   {
    "id": "mixed-strategies-rationalisability-q6",
    "unitId": "mixed-strategies-rationalisability",
-   "question": "If a pure strategy outside the support paid strictly more than those inside, the player would:",
+   "question": "If a pure strategy outside the support paid strictly more than those inside, which deviation is guaranteed to improve expected payoff?",
    "options": [
     "Keep mixing exactly as before",
     "Randomise uniformly over all strategies",

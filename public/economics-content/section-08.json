@@ -5654,7 +5654,7 @@
     "steps": [
      "Stock growth peaks at 25 per year when stock is 50 (illustrative logistic).",
      "A manager targeting maximum sustainable yield sets harvest 25 and holds stock at 50 if the stock starts there; a fixed catch of 25 depletes the stock further if it falls below 50, which is why fixed MSY quotas are fragile to adverse shocks.",
-     "Under open access, boats enter while revenue exceeds cost and rents dissipate. Where the stock settles depends on price, cost and catchability: with harvest H=qES, the zero-profit stock is c/(pq), which is below the MSY stock of 50 only when price is high relative to cost — as in this example, where those parameters put it below 50.",
+     "Under open access, boats enter while revenue exceeds cost and rents dissipate. Where the stock settles depends on price, cost and catchability: with harvest H=qES, the zero-profit stock is c/(pq), which is below the MSY stock of 50 only when price is high relative to cost — for example with price p=1, effort cost c=2 and catchability q=0.05, the zero-profit stock is c/(pq)=40, below 50.",
      "With costly harvesting, the economic optimum holds stock above the open-access level, possibly above or below 50 depending on prices, costs, and discounting."
     ],
     "result": "Biology sets the growth curve; economics and institutions decide where on it the fishery sits."

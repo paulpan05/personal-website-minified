@@ -4510,7 +4510,7 @@
    "figure": {
     "kind": "diagram",
     "description": "Hypothetical feedback loop: more sellers attract more buyers, which attracts more sellers; congestion and multihoming damp the loop.",
-    "alt": "Circular diagram with buyers and sellers reinforcing each other through the platform, with multihoming and congestion as brakes.",
+    "alt": "Illustrative participation levels as the platform grows: sellers 100 to 200 to 400, buyers rising 60% then 50%, transactions index rising 70% then about 53%. Congestion and multihoming can brake this feedback loop; the table shows levels, not the brakes.",
     "dataTable": [
      [
       "sellers",
@@ -8423,7 +8423,7 @@
    "id": "platforms-network-effects-c1",
    "unitId": "platforms-network-effects",
    "front": "Define a two-sided platform.",
-   "back": "An intermediary serving two groups whose participation raises each other's value.",
+   "back": "An intermediary serving two groups whose participation decisions are interdependent; cross-side effects can be positive or negative.",
    "sourceRefs": [
     {
      "sourceId": "belleflamme-peitz-platforms-2021",
@@ -8447,7 +8447,7 @@
    "id": "platforms-network-effects-c3",
    "unitId": "platforms-network-effects",
    "front": "Direct versus indirect network effects?",
-   "back": "Direct: same-side participation raises value. Indirect: other-side participation raises value.",
+   "back": "Direct: value depends on same-side participation (can be negative through congestion). Indirect: value depends on other-side participation (sign varies, e.g. advertising).",
    "sourceRefs": [
     {
      "sourceId": "belleflamme-peitz-platforms-2021",
@@ -9870,7 +9870,7 @@
     "Network effects are strong and switching costs are high",
     "One platform starts with a large participation advantage",
     "Multihoming is cheap and platforms are strongly differentiated",
-    "Users value only the size of the other side's participation, given the stated assumptions"
+    "Users value only the size of the other side's participation"
    ],
    "correct": 2,
    "explanation": "Cheap multihoming and differentiation brake feedback loops. The other conditions strengthen tipping forces.",
@@ -9888,7 +9888,7 @@
    "options": [
     "Sellers never observe the prices charged to platform users",
     "Participation on each side responds to its own side's price",
-    "Total price is always irrelevant to platform profitability,",
+    "Total price is always irrelevant to platform profitability",
     "Regulators set each side's price independently by law"
    ],
    "correct": 1,
@@ -9923,7 +9923,7 @@
    "options": [
     "Expand effective network size while reducing lock-in advantages",
     "Raise switching costs for users of the smaller platform",
-    "Make platform governance rules identical across competitors under the stated assumptions",
+    "Make platform governance rules identical across competitors",
     "Eliminate all network effects from both platforms involved"
    ],
    "correct": 0,

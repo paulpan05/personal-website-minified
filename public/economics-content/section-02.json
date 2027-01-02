@@ -4092,7 +4092,7 @@
        ]
       },
       {
-       "text": "Two consecutive quarters of declining real GDP is a media rule of thumb; US recession dating by the NBER weighs depth, diffusion and duration instead, not the NBER definition.",
+       "text": "Two consecutive quarters of declining real GDP is a media rule of thumb; US recession dating by the NBER weighs depth, diffusion and duration instead of the two-quarter shorthand, which is not the NBER criterion.",
        "sourceRefs": [
         {
          "sourceId": "romer-advanced-5e",
@@ -4332,7 +4332,7 @@
      ]
     },
     {
-     "text": "Two consecutive quarters of declining real GDP is a media rule of thumb; US recession dating by the NBER weighs depth, diffusion and duration instead, not the NBER definition.",
+     "text": "Two consecutive quarters of declining real GDP is a media rule of thumb; US recession dating by the NBER weighs depth, diffusion and duration instead of the two-quarter shorthand, which is not the NBER criterion.",
      "sourceRefs": [
       {
        "sourceId": "romer-advanced-5e",
@@ -4647,7 +4647,7 @@
      "assessedBy": "card c6"
     },
     {
-     "claim": "Detrending separates trend from cycle using filters or production-function methods, each imposing assumptions.",
+     "claim": "Compare detrending methods and their assumptions",
      "assessedBy": "card c7 and quiz q5"
     },
     {
@@ -4659,7 +4659,7 @@
      "assessedBy": "card c9"
     },
     {
-     "claim": "Policymakers observe preliminary data later revised; real-time datasets preserve what was known when.",
+     "claim": "Choose appropriate data vintages for real-time analysis",
      "assessedBy": "card c10 and quiz q6"
     },
     {
@@ -11429,7 +11429,7 @@
    "id": "business-cycles-facts-measurement-c2",
    "unitId": "business-cycles-facts-measurement",
    "front": "2.7 · Recession dating: what is it and why does it matter?",
-   "back": "Dating committees such as the NBER weigh depth, diffusion, and duration across many indicators. Two consecutive quarters of declining real GDP is a media rule of thumb; US recession dating by the NBER weighs depth, diffusion and duration instead, not the NBER definition.",
+   "back": "Dating committees such as the NBER weigh depth, diffusion, and duration across many indicators. Two consecutive quarters of declining real GDP is a media rule of thumb; US recession dating by the NBER weighs depth, diffusion and duration instead of the two-quarter shorthand, which is not the NBER criterion.",
    "sourceRefs": [
     {
      "sourceId": "blanchard-macro-9e",

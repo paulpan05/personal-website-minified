@@ -5976,7 +5976,7 @@
      "heading": "Financial literacy evidence, attributed",
      "bullets": [
       {
-       "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; just-in-time and default-design interventions perform better in both accounts.",
+       "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; just-in-time prompts perform better in both accounts; default design is a separate intervention class, not evaluated as education in either meta-analysis.",
        "sourceRefs": [
         {
          "sourceId": "bodie13",
@@ -6159,7 +6159,7 @@
      }
     },
     {
-     "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; just-in-time and default-design interventions perform better in both accounts.",
+     "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; just-in-time prompts perform better in both accounts; default design is a separate intervention class, not evaluated as education in either meta-analysis.",
      "sourceRefs": [
       {
        "sourceId": "bodie13",
@@ -8835,7 +8835,7 @@
    "id": "consumer-protection-conduct-c6",
    "unitId": "consumer-protection-conduct",
    "front": "Literacy intervention evidence?",
-   "back": "Fernandes, Lynch and Netemeyer (2014) found small average behaviour effects decaying over time; Kaiser et al. (2022), meta-analysing randomised trials, report larger effects without rapid decay. Just-in-time and defaults do better in both.",
+   "back": "Fernandes, Lynch and Netemeyer (2014) found small average behaviour effects decaying over time; Kaiser et al. (2022), meta-analysing randomised trials, report larger effects without rapid decay. Just-in-time prompts do better in both; defaults are a separate intervention class.",
    "sourceRefs": [
     {
      "sourceId": "bodie13",
@@ -10354,7 +10354,7 @@
    "unitId": "consumer-protection-conduct",
    "question": "Suitability duties primarily shift responsibility to:",
    "options": [
-    "The customer reading disclosures under current rules",
+    "The customer reading disclosures",
     "The product manufacturer alone",
     "The adviser making the recommendation",
     "The complaints ombudsman only"
@@ -10379,7 +10379,7 @@
     "No effect in any study ever run"
    ],
    "correct": 0,
-   "explanation": "That meta-analysis found small, decaying average effects; a later meta-analysis of randomised trials (Kaiser, Lusardi, Menkhoff and Urban, 2022) reports larger effects and does not support rapid decay, so the finding is attributed, not settled. Effects are modest; defaults and just-in-time help outperform classroom alone.",
+   "explanation": "That meta-analysis found small, decaying average effects; a later meta-analysis of randomised trials (Kaiser, Lusardi, Menkhoff and Urban, 2022) reports larger effects and does not support rapid decay, so the finding is attributed, not settled. The two meta-analyses disagree on size and decay; just-in-time prompts help, and defaults are a separate intervention class.",
    "sourceRefs": [
     {
      "sourceId": "bodie13",
@@ -10450,7 +10450,7 @@
    "question": "Complaint spikes should be treated by supervisors as:",
    "options": [
     "Noise to be ignored completely",
-    "Automatic triggers for product bans in the standard case",
+    "Automatic triggers for product bans",
     "Proof of misconduct by themselves",
     "Signals to investigate, not verdicts"
    ],

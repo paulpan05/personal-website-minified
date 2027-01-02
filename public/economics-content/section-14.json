@@ -10198,7 +10198,7 @@
    "unitId": "yield-curves-spot-forward-bootstrapping",
    "question": "Evidence that forward rates systematically over-predict future spot rates supports:",
    "options": [
-    "A positive term premium on long bonds",
+    "Positive forward premiums (forwards systematically above expected future spot rates)",
     "The pure expectations hypothesis exactly",
     "Arbitrage between spot and forward markets",
     "That long bonds are riskless to hold"

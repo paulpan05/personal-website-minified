@@ -4434,7 +4434,7 @@
    "accelerated": false,
    "entry": {
     "why": "Eligibility cutoffs — test scores, income thresholds, age rules — create near-experiments: units just above and below a cutoff are comparable except for treatment IF potential outcomes evolve continuously through the cutoff and nothing else changes there — comparability is an assumption to defend, not a gift of the cutoff.",
-    "plainAnswer": "Regression discontinuity uses a cutoff (a test score, an income threshold) that determines treatment: units just either side are nearly alike, so a jump in outcomes at the cutoff, beyond any smooth trend, is attributed to treatment locally.",
+    "plainAnswer": "Regression discontinuity uses a cutoff (a test score, an income threshold) that determines treatment: IF units just either side are comparable (potential outcomes continuous through the cutoff, nothing else changing there), a jump in outcomes at the cutoff, beyond any smooth trend, is attributed to treatment locally.",
     "canSay": [
      "State the continuity assumption and the local estimand of an RDD.",
      "Distinguish sharp from fuzzy designs and their estimators.",
@@ -9196,7 +9196,7 @@
    "options": [
     "2.0, the raw outcome jump itself",
     "5.0, the ratio of the two jumps",
-    "2.4, the sum of the two jumps here",
+    "2.4, the sum of the two jumps",
     "0.8, the product of the two jumps"
    ],
    "correct": 1,
@@ -9219,7 +9219,7 @@
     "continuity holds especially well there"
    ],
    "correct": 0,
-   "explanation": "Excess mass on the eligible side indicates sorting/manipulation, breaking comparability at the threshold.",
+   "explanation": "Excess mass on the eligible side is a warning of possible sorting/manipulation that can undermine comparability at the threshold and warrants investigation.",
    "sourceRefs": [
     {
      "sourceId": "angrist-pischke-2009",
@@ -9272,7 +9272,7 @@
    "options": [
     "standard errors need clustering by bin",
     "the treatment effect is heterogeneous",
-    "bandwidth is optimally chosen already",
+    "bandwidth is optimally chosen",
     "sorting or another policy at same cutoff"
    ],
    "correct": 3,

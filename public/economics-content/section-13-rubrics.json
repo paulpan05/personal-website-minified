@@ -974,9 +974,9 @@
     {
      "id": "term-structure-risk-premia-p2-c1",
      "section": "answer",
-     "criterion": "Seeded persistent-predictor simulation unrelated to returns",
+     "criterion": "Seeded simulation: true slope zero, persistent predictor, innovation correlation -0.9 versus a zero-correlation control",
      "points": 34,
-     "guidance": "Seeded persistent-predictor simulation unrelated to returns"
+     "guidance": "Seeded simulation: true slope zero, persistent predictor, innovation correlation -0.9 versus a zero-correlation control"
     },
     {
      "id": "term-structure-risk-premia-p2-c2",

@@ -4613,7 +4613,7 @@
        ]
       },
       {
-       "text": "Crypto assets are not covered by United States FDIC deposit insurance (the $250,000 per-depositor, per-bank limit applies to insured deposits, not crypto assets), including when held through platforms that also offer insured deposits.",
+       "text": "Crypto assets are not covered by United States FDIC deposit insurance (the $250,000 per-depositor, per-bank, per-ownership-category limit applies to insured deposits, not crypto assets), including when held through platforms that also offer insured deposits.",
        "sourceRefs": [
         {
          "sourceId": "fdic-deposits-at-a-glance",
@@ -4747,7 +4747,7 @@
      ]
     },
     {
-     "text": "Crypto assets are not covered by United States FDIC deposit insurance (the $250,000 per-depositor, per-bank limit applies to insured deposits, not crypto assets), including when held through platforms that also offer insured deposits.",
+     "text": "Crypto assets are not covered by United States FDIC deposit insurance (the $250,000 per-depositor, per-bank, per-ownership-category limit applies to insured deposits, not crypto assets), including when held through platforms that also offer insured deposits.",
      "sourceRefs": [
       {
        "sourceId": "fdic-deposits-at-a-glance",
@@ -6294,7 +6294,7 @@
    "id": "crypto-mechanism-market-structure-c1",
    "unitId": "crypto-mechanism-market-structure",
    "front": "What controls a crypto asset?",
-   "back": "The private key: whoever holds it can authorise transfers, generally irreversibly.",
+   "back": "In ordinary single-key self-custody without backup or recovery: whoever holds the private key can authorise transfers, generally irreversibly (multisignature and recovery arrangements change this; signing authority is not legal ownership).",
    "sourceRefs": [
     {
      "sourceId": "cftc-digital-asset-terms",
@@ -7298,7 +7298,7 @@
    "question": "An asset falls from 200 to 100, then rises 50%. Its price becomes:",
    "options": [
     "200, back to the starting level",
-    "100, unchanged by the rise at all",
+    "100, unchanged by the rise",
     "250, above the starting level",
     "150, still below the starting level"
    ],
@@ -7316,7 +7316,7 @@
     "Guaranteed high returns with low risk",
     "Fees vary across trading venues widely",
     "Prices can fall sharply without warning",
-    "Custody involves counterparty risk here"
+    "Custody involves counterparty risk"
    ],
    "correct": 0,
    "explanation": "Guaranteed high, steady returns match documented fraud typologies and contradict the asset’s documented volatility; treat the promise as a warning sign. The other statements are accurate warnings.",
@@ -7338,7 +7338,7 @@
     "Deposit insurance repays the balance"
    ],
    "correct": 2,
-   "explanation": "Control follows the key and there is no intermediary to restore access or insure the loss.",
+   "explanation": "Control follows the key and in single-key self-custody without backup or recovery there is no intermediary to restore access or insure the loss.",
    "sourceRefs": [
     {
      "sourceId": "cftc-digital-asset-terms",

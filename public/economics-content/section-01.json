@@ -2483,7 +2483,7 @@
      "assessedBy": "quiz q1 and card c2"
     },
     {
-     "claim": "Explain why monotone transformations preserve choice but change marginal utility",
+     "claim": "Evaluate the effects of utility transformations on choice and marginal utility",
      "assessedBy": "quiz q2 and card c3"
     },
     {
@@ -11418,7 +11418,7 @@
    "id": "preferences-utility-c8",
    "unitId": "preferences-utility",
    "front": "Quasilinear utility special property?",
-   "back": "No income effect for the nonlinear good, simplifying welfare measurement.",
+   "back": "No income effect for the nonlinear good at an interior optimum, simplifying welfare measurement.",
    "sourceRefs": [
     {
      "sourceId": "varian-intermediate-9e",
@@ -13519,8 +13519,8 @@
    "question": "Perfect complements are consumed:",
    "options": [
     "In fixed proportions at the kink",
-    "Only at corner solutions in general",
-    "With constant MRS everywhere here",
+    "Only at corner solutions",
+    "With constant MRS",
     "In shares equal to price ratios"
    ],
    "correct": 0,
@@ -13538,7 +13538,7 @@
    "question": "Diminishing MRS is equivalent, for smooth convex preferences, to:",
    "options": [
     "Diminishing marginal utility always",
-    "Utility being a cardinal measure in this setting",
+    "Utility being a cardinal measure",
     "Indifference curves bowing to the origin",
     "Income effects being exactly zero"
    ],
@@ -13574,7 +13574,7 @@
    "options": [
     "It represents perfect complements",
     "It needs no budget constraint",
-    "It removes income effects for x",
+    "It removes income effects for x at an interior optimum",
     "It makes MRS constant everywhere"
    ],
    "correct": 2,

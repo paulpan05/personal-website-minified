@@ -5098,7 +5098,7 @@
     "title": "Cell supply arithmetic",
     "steps": [
      "A skill cell's labor supply rises 10 percent; substitution elasticity is 2.",
-     "Approximate wage change is -10/2 = -5 percent with capital fixed.",
+     "Approximate relative wage change is -10/2 = -5 percent, holding aggregates constant (relative supply up 10%, elasticity 2).",
      "Capital adjustment can restore the average wage level over time; it does not erase this relative skill-cell term, which is why relative effects can persist."
     ],
     "result": "The -5 percent is a short-run, within-cell, fixed-capital figure, not a national average effect."
@@ -8461,7 +8461,7 @@
    "id": "immigration-mobility-local-labor-markets-c8",
    "unitId": "immigration-mobility-local-labor-markets",
    "front": "Price effect of immigration on services?",
-   "back": "Lowers prices of immigrant-intensive services.",
+   "back": "Puts downward pressure on prices of immigrant-intensive services in the substitution model; measured effects vary.",
    "sourceRefs": [
     {
      "sourceId": "borjas",
@@ -10084,9 +10084,9 @@
   {
    "id": "immigration-mobility-local-labor-markets-q3",
    "unitId": "immigration-mobility-local-labor-markets",
-   "question": "With capital fixed, a 10 percent cell supply rise and elasticity 2 implies wages do what?",
+   "question": "Holding aggregates constant, a 10 percent relative cell supply rise with substitution elasticity 2 implies the relative wage does what?",
    "options": [
-    "Fall about 5 percent in that cell",
+    "Fall about 5 percent relative to other cells",
     "Fall about 20 percent in that cell",
     "Rise about 5 percent in that cell",
     "Stay exactly unchanged in that cell"
@@ -10126,7 +10126,7 @@
    "options": [
     "Level of government and arrival age",
     "Only by gateway city rents",
-    "Only by immigrant origin country as a general rule",
+    "Only by immigrant origin country",
     "Only by national average wage"
    ],
    "correct": 0,
@@ -10149,7 +10149,7 @@
     "That place, shock, and horizon"
    ],
    "correct": 3,
-   "explanation": "A refugee inflow identifies effects for that place, shock, and horizon. It does not estimate all immigration everywhere, only national fiscal balances, or long-run effects with full adjustment.",
+   "explanation": "A credibly identified refugee-inflow natural experiment estimates effects for that place, shock and horizon. It does not estimate all immigration everywhere, only national fiscal balances, or long-run effects with full adjustment.",
    "sourceRefs": [
     {
      "sourceId": "borjas",
