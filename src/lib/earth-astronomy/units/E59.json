@@ -305,7 +305,15 @@
    "kind": "cross-section",
    "spec": "Cross-section 0-6000 km horizontal, depth 0-10 km vertical exaggerated: passive margin shelf-slope-rise with sediment wedge left, abyssal plain 5 km, mid-ocean ridge 2.5 km centre, trench 8 km and volcanic arc right; age labels increasing from ridge; scale and vertical exaggeration stated.",
    "caption": "One transect shows ridge creation, margin types, and trench consumption.",
-   "alt": "Schematic cross-section figure \u2014 Basin cross-section, passive to active margin: One transect shows ridge creation, margin types, and trench consumption."
+   "alt": "Schematic cross-section figure — Basin cross-section, passive to active margin: One transect shows ridge creation, margin types, and trench consumption.",
+   "labels": {
+    "parts": [
+     "Passive margin shelf, slope and rise",
+     "Abyssal plain",
+     "Mid-ocean ridge",
+     "Trench and volcanic arc"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -313,7 +321,15 @@
    "kind": "map",
    "spec": "World ocean schematic map with legend: terrigenous near margins and big river fans, calcareous ooze in warm shallow-deep basins above compensation depth, siliceous ooze Southern Ocean and equatorial Pacific, red clay deepest Pacific; north arrow, scale bar, projection named.",
    "caption": "Sediment type maps source, productivity, and dissolution together. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic map figure \u2014 Sediment type map logic: Sediment type maps source, productivity, and dissolution together."
+   "alt": "Schematic map figure — Sediment type map logic: Sediment type maps source, productivity, and dissolution together.",
+   "labels": {
+    "parts": [
+     "Terrigenous sediment near margins and river fans",
+     "Calcareous ooze above compensation depth",
+     "Siliceous ooze in Southern Ocean and equatorial Pacific",
+     "Red clay in deepest Pacific"
+    ]
+   }
   }
  ],
  "code": null,

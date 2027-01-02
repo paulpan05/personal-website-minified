@@ -309,7 +309,14 @@
    "kind": "timeline",
    "spec": "Two horizontal timelines, age Ma decreasing rightward. End-Permian panel 254-248 Ma: Siberian Traps pulse band 252.3-251.5 Ma (schematic pulse positions), boundary line 251.9 Ma, carbon-isotope excursion and anoxia band 252-250 Ma. End-Cretaceous panel 68-64 Ma: single impact horizon at 66.0 Ma, iridium spike marker, crater marker. Annotate duration contrast 10^5-10^6 yr pulsed forcing versus days-to-years impact forcing; age uncertainty bars +/-0.1 Ma (end-Cretaceous) and +/-0.3 Ma (end-Permian), labelled schematic.",
    "caption": "Schematic timelines: a LIP crisis is prolonged pulsed forcing; the end-Cretaceous impact is a near-instant horizon with a long ecological aftermath. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic timeline figure \u2014 Event stratigraphy for two crises: Schematic timelines: a LIP crisis is prolonged pulsed forcing; the end-Cretaceous impact is a near-instant horizon with a long ecological aftermath."
+   "alt": "Schematic timeline figure — Event stratigraphy for two crises: Schematic timelines: a LIP crisis is prolonged pulsed forcing; the end-Cretaceous impact is a near-instant horizon with a long ecological aftermath.",
+   "labels": {
+    "parts": [
+     "End-Permian: Siberian Traps pulses over 10⁵–10⁶ years",
+     "Boundary at 251.9 Ma with anoxia",
+     "End-Cretaceous: single impact horizon at 66.0 Ma"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -317,7 +324,12 @@
    "kind": "plot",
    "spec": "Log-log plot: impactor diameter 0.1-20 km (x, log) versus kinetic energy joules (y, log), E=0.5*(4/3*pi*r^3*rho)*v^2, rho=3000 kg/m3, v=20 km/s. Computed points to plot: 0.1 km = 3.14e17 J; 1 km = 3.14e20 J; 10 km = 3.14e23 J; 20 km = 2.51e24 J. Mark 1 km and 10 km; annotate transient crater roughly 10-20x impactor diameter as a stated range, not a data series.",
    "caption": "Energy rises with diameter cubed, so modest size increases cross planetary thresholds.",
-   "alt": "Schematic plot figure \u2014 Crater geometry and energy scaling: Energy rises with diameter cubed, so modest size increases cross planetary thresholds."
+   "alt": "Schematic plot figure — Crater geometry and energy scaling: Energy rises with diameter cubed, so modest size increases cross planetary thresholds.",
+   "labels": {
+    "x": "Impactor diameter (km, log scale)",
+    "y": "Kinetic energy (joules, log scale)",
+    "series": "Energy rising with diameter cubed; transient crater 10–20× impactor diameter"
+   }
   }
  ],
  "practice": {

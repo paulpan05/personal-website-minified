@@ -296,7 +296,16 @@
    "kind": "cross-section",
    "spec": "Valley cross-section 0-2 km wide, elevation 0-15 m, schematic: active channel bed at 8 m elevation, levee crests 12 m, distal floodplain 9 m, crevasse splay wedge 0.5-2 m thick, abandoned channel mud plug, older channel-belt sandstone ribbon 5 m thick encased in mudstone below 5 m. Annotate active-belt superelevation about 3 m above distal floodplain. Label schematic.",
    "caption": "Schematic section: levee growth superelevates the belt until avulsion relocates the channel. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic cross-section figure \u2014 Floodplain cross-section and avulsion: Schematic section: levee growth superelevates the belt until avulsion relocates the channel."
+   "alt": "Schematic cross-section figure — Floodplain cross-section and avulsion: Schematic section: levee growth superelevates the belt until avulsion relocates the channel.",
+   "labels": {
+    "parts": [
+     "Active channel and levee crests",
+     "Crevasse splay wedge",
+     "Distal floodplain",
+     "Abandoned channel mud plug",
+     "Older channel-belt sandstone"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -304,7 +313,15 @@
    "kind": "plot",
    "spec": "Ternary river-wave-tide influence (percent, summing to 100) with illustrative positions: river-dominated 70/15/15, wave-dominated 20/65/15, tide-dominated 20/15/65, labelled illustrative. Beside it budget bars in million m3/yr for the pinned example: supply 62, wave/tide removal 15, accommodation 40, net +7 (progradation).",
    "caption": "Delta shape follows process dominance; growth follows the volume budget. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Delta dominance ternary and budget: Delta shape follows process dominance; growth follows the volume budget."
+   "alt": "Schematic plot figure — Delta dominance ternary and budget: Delta shape follows process dominance; growth follows the volume budget.",
+   "labels": {
+    "parts": [
+     "River-dominated delta",
+     "Wave-dominated delta",
+     "Tide-dominated delta",
+     "Supply, removal and accommodation budget"
+    ]
+   }
   }
  ],
  "practice": {

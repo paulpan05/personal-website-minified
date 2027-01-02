@@ -297,7 +297,12 @@
    "kind": "profile",
    "spec": "X distance from divide 0-50 km, y elevation 0-2000 m. Steady concave profile from slope S=0.05*A^-0.45 (A drainage area km2): slope checkpoints A=1, 0.050; A=10, 0.018; A=100, 0.0063; A=1000, 0.0022. Integrate downstream with area growing 1 to 1000 km2. Second profile identical upstream, knickpoint at 30 km separating relict upstream reach from incised downstream reach 200 m lower; terrace treads marked above channel.",
    "caption": "Concavity and knickpoints record incision history and perturbations.",
-   "alt": "Schematic profile figure \u2014 River long profile and knickpoint: Concavity and knickpoints record incision history and perturbations."
+   "alt": "Schematic profile figure — River long profile and knickpoint: Concavity and knickpoints record incision history and perturbations.",
+   "labels": {
+    "x": "Distance from divide (km)",
+    "y": "Elevation (m)",
+    "series": "Steady concave profile against profile with knickpoint and terraces"
+   }
   },
   {
    "id": "d2",
@@ -305,7 +310,12 @@
    "kind": "plot",
    "spec": "X local relief 0-3000 m, y erosion rate 0.001-10 mm/yr log scale declared. Schematic bands (labelled schematic, not plotted measurements): craton relief 0-300 m, 0.01-0.05 mm/yr; moderate relief 300-1000 m, about 0.1 mm/yr; active orogen 1000-3000 m, 1-5+ mm/yr. Method symbols: sediment yield (years-decades), cosmogenic (millennia), dated surface (10^4-10^6 yr), with averaging timescales annotated.",
    "caption": "Schematic bands: erosion rises with relief and activity across orders of magnitude, by method and timescale. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Erosion rate versus relief: Schematic bands: erosion rises with relief and activity across orders of magnitude, by method and timescale."
+   "alt": "Schematic plot figure — Erosion rate versus relief: Schematic bands: erosion rises with relief and activity across orders of magnitude, by method and timescale.",
+   "labels": {
+    "x": "Local relief (m)",
+    "y": "Erosion rate (mm/yr, log scale)",
+    "series": "Craton, moderate relief and active orogen bands by measurement method"
+   }
   }
  ],
  "practice": {

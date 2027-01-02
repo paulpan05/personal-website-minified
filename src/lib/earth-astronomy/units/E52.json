@@ -302,7 +302,15 @@
    "kind": "cross-section",
    "spec": "Cross-section 0-5000 m horizontal, 0-200 m depth: water table sloping from 180 m to 120 m elevation, confined sand aquifer between clay aquitards, potentiometric surface dashed, equipotential lines every 5 m head, flow lines with arrows, recharge and discharge zones labelled.",
    "caption": "Head contours, not topography alone, set flow direction from recharge to discharge.",
-   "alt": "Schematic cross-section figure — Aquifer cross-section and flow net: Head contours, not topography alone, set flow direction from recharge to discharge."
+   "alt": "Schematic cross-section figure — Aquifer cross-section and flow net: Head contours, not topography alone, set flow direction from recharge to discharge.",
+   "labels": {
+    "parts": [
+     "Water table sloping to discharge",
+     "Confined sand aquifer between clay aquitards",
+     "Equipotential lines and flow lines",
+     "Recharge and discharge zones"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -310,7 +318,12 @@
    "kind": "plot",
    "spec": "Log-scale horizontal bars, hydraulic conductivity m/s from 1e-12 to 1e-1 (log declared): clay 1e-10, silt 1e-7, fine sand 1e-5, coarse sand 1e-4, gravel 1e-2, fractured rock range 1e-7 to 1e-4 shown as span bar.",
    "caption": "Conductivity spans many orders of magnitude; aquifers and aquitards differ by contrast.",
-   "alt": "Schematic plot figure — Conductivity by material: Conductivity spans many orders of magnitude; aquifers and aquitards differ by contrast."
+   "alt": "Schematic plot figure — Conductivity by material: Conductivity spans many orders of magnitude; aquifers and aquitards differ by contrast.",
+   "labels": {
+    "x": "Hydraulic conductivity (m/s, log scale)",
+    "y": "Material",
+    "series": "Clay, silt, fine sand, coarse sand, gravel and fractured rock"
+   }
   }
  ],
  "code": {
