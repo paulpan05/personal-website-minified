@@ -78,6 +78,11 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  *                   and https://economics.panpaul.com/api/auth/callback/google;
  *                   inert until the owner creates the project and
  *                   sets both values — email/password meanwhile)
+ *     life          LIFE_GOOGLE_CLIENT_ID + LIFE_GOOGLE_CLIENT_SECRET
+ *                   (own project; redirect URIs
+ *                   https://life.paulpan.net/api/auth/callback/google
+ *                   and https://life.panpaul.com/api/auth/callback/google;
+ *                   inert until console setup)
  *   (dev-serving hosts — localhost, Workers previews — use the
  *   study GOOGLE_* pair, as before.) Until BOTH of a surface's
  *   secrets are set, that surface's provider and button stay off
@@ -204,6 +209,8 @@ export function getAuthEnv(): AuthEnv {
     ),
     ECON_GOOGLE_CLIENT_ID: clean(process.env.ECON_GOOGLE_CLIENT_ID),
     ECON_GOOGLE_CLIENT_SECRET: clean(process.env.ECON_GOOGLE_CLIENT_SECRET),
+    LIFE_GOOGLE_CLIENT_ID: clean(process.env.LIFE_GOOGLE_CLIENT_ID),
+    LIFE_GOOGLE_CLIENT_SECRET: clean(process.env.LIFE_GOOGLE_CLIENT_SECRET),
   }
   try {
     const { env } = getCloudflareContext()
@@ -292,6 +299,11 @@ export function getAuthEnv(): AuthEnv {
       ECON_GOOGLE_CLIENT_SECRET:
         clean(cf.ECON_GOOGLE_CLIENT_SECRET) ??
         fromProcess.ECON_GOOGLE_CLIENT_SECRET,
+      LIFE_GOOGLE_CLIENT_ID:
+        clean(cf.LIFE_GOOGLE_CLIENT_ID) ?? fromProcess.LIFE_GOOGLE_CLIENT_ID,
+      LIFE_GOOGLE_CLIENT_SECRET:
+        clean(cf.LIFE_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.LIFE_GOOGLE_CLIENT_SECRET,
     }
   } catch {
     return fromProcess
@@ -326,6 +338,8 @@ function appNameForHost(host: string): string {
               ? 'Physics'
             : surface === 'economics'
               ? 'Economics & Finance'
+            : surface === 'life'
+              ? 'Practical Life'
               : 'Study Hub'
 }
 
@@ -359,7 +373,9 @@ function originForHost(host: string): string {
     h === 'physics.paulpan.net' ||
     h === 'physics.panpaul.com' ||
     h === 'economics.paulpan.net' ||
-    h === 'economics.panpaul.com'
+    h === 'economics.panpaul.com' ||
+    h === 'life.paulpan.net' ||
+    h === 'life.panpaul.com'
   ) {
     return `https://${h}`
   }
@@ -475,6 +491,8 @@ export function createAuth(requestHeaders: Headers) {
       'https://physics.panpaul.com',
       'https://economics.paulpan.net',
       'https://economics.panpaul.com',
+      'https://life.paulpan.net',
+      'https://life.panpaul.com',
       originForHost(host),
     ],
     database: { db, type: 'sqlite' },

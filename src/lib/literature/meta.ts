@@ -8,7 +8,7 @@ import type { LitModuleMeta } from './types'
 
 export const LITERATURE_CONTENT_PIN: ContentPin = {
  "surface": "literature",
- "version": "a709e95f422d6b91",
+ "version": "2c940f0513584e3e",
  "counts": {
   "sections": 18,
   "units": 224,
@@ -17,93 +17,93 @@ export const LITERATURE_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "foundations-of-reading": {
-   "sha256": "c8dbdbdd95e6f1a71f4b1ecf705d530461eb62d26852d62f1d692880e684768e",
-   "bytes": 288883,
+   "sha256": "e410e613570e21a36d29a8267b8472b439b5dc034872666df2edc79338f0f11f",
+   "bytes": 290675,
    "units": 12
   },
   "literary-theory-criticism": {
-   "sha256": "b06e49181f32cc434814033f8d79cc11deea6b5e16a0013e693fa9b9e5e23cf4",
-   "bytes": 304336,
+   "sha256": "e4da0e3b375456e6377042fb8aacba513648c6f1d1c9ee261f34ca663826b1be",
+   "bytes": 305500,
    "units": 14
   },
   "ancient-worlds": {
-   "sha256": "ac7d45ecafb391597058298f494b8072ac0d99ac8481104639bc4e772d65955b",
-   "bytes": 253994,
+   "sha256": "42a988577c7d55cc13bbb7b7569557dc2233339bf7ea590b02a02a76e892021c",
+   "bytes": 254988,
    "units": 14
   },
   "south-asian": {
-   "sha256": "64590a5e8ff760e2987a4bddd99ef703642e561ded23a48361001cee6d5b226d",
-   "bytes": 237259,
+   "sha256": "3e792541a9c653f9a4496484d47ebc8213d05a04b2ff3ff61fa37abecd459932",
+   "bytes": 238527,
    "units": 12
   },
   "chinese": {
-   "sha256": "214f8a6eb6b540a62cfb06df68f63e21ba74e6ddba91dd053e1a55bb05c071b9",
-   "bytes": 261503,
+   "sha256": "5ef32dc31f849b6615925b8687dd5fa7bf9fc7d4b2ba393a1eca1b781c45899b",
+   "bytes": 261739,
    "units": 14
   },
   "japanese-korean": {
-   "sha256": "1bc7c333d7660f7fe0d6e0623b3bccf9c8315af62cd2e25286c035fcd413a695",
-   "bytes": 229800,
+   "sha256": "70bbd5633b27647bbc951efa8fe5e0c592797e275d5401e71459c41fdf439a7a",
+   "bytes": 231871,
    "units": 12
   },
   "persian-arabic-turkish": {
-   "sha256": "770457694c96fbf461ba0ed337603d7d73007519a1b470873572c1c17fa9a66f",
-   "bytes": 253160,
+   "sha256": "2cd462dec8a036ef4c96d8fcc25041057ee85a14ca9a0539febc6242eeb1f849",
+   "bytes": 257847,
    "units": 12
   },
   "african": {
-   "sha256": "4dac9afe002bffc971366b50f0866051b1a03da751ab4e658a5ce75f661d52aa",
-   "bytes": 245404,
+   "sha256": "d60d4cfcf5dcde3a9b346438e0af46299d70bfa2cc6b7d73114636790186193c",
+   "bytes": 247852,
    "units": 12
   },
   "indigenous-pacific-oral": {
-   "sha256": "0bd86b3b1bb49f6efb380f9bc62889f4b2bce305c6129aea98674255aa16b703",
-   "bytes": 221584,
+   "sha256": "fc85277d69928277fb250b053a97dd943b31e083fb4970abd84f049fea028142",
+   "bytes": 223172,
    "units": 10
   },
   "medieval-renaissance-europe": {
-   "sha256": "a242eb546d8ff99bb64e947ea6156fd89403cba421878b3181c711f5b7a12914",
-   "bytes": 271937,
+   "sha256": "3979d0c66b9990533664e6a8f096abd8ba61056ee5dde50d84da26468d4f08cc",
+   "bytes": 273257,
    "units": 14
   },
   "europe-russia-18-19": {
-   "sha256": "b024ee1ce849080995a06d06fb811e1b22d5b0e0fd2d0eb8f25595b1c9c4bc2d",
-   "bytes": 273474,
+   "sha256": "08b9facffc512d1cfed1c81496b26b61a88cbfd04af123dc6ec60390cd1bf7e2",
+   "bytes": 274725,
    "units": 14
   },
   "united-states": {
-   "sha256": "3fe45d9b640075d8bf20a66f1760054427bd1d415a6db1c19a386c62f901114c",
-   "bytes": 240108,
+   "sha256": "03f75dbac3bb1f9dcc53204f36033751e5282066d76917ee698e7df0fdb79ff5",
+   "bytes": 242988,
    "units": 12
   },
   "latin-american-caribbean": {
-   "sha256": "2bd4f2cfcfe6ce3d2e34b213b26285c0e54cbb3f0e3182143919e857fc4cbb58",
-   "bytes": 249415,
+   "sha256": "bbd100a0562a4c5702323a6287f8d0bb15bccb5a60ea286145ca11f374879a7c",
+   "bytes": 250066,
    "units": 12
   },
   "global-modernism": {
-   "sha256": "59192d1e46bf5aba4ccfef20ba54861f9d46818af0216f295c0001c3fbd33ac4",
-   "bytes": 237269,
+   "sha256": "fd0eab55a5b75732ccef010e1f149e2af5b8e560b5fab46a5f7c787810994f61",
+   "bytes": 237512,
    "units": 12
   },
   "postcolonial-contemporary": {
-   "sha256": "fe6b3b5b07f32ad2c832a40d41ad7f7abe75afa95c2dce98d9ee85d34fc1cb1e",
-   "bytes": 298849,
+   "sha256": "d92ecf9c2650fab6fe8e339198b23266adf1130edb8578d102eb821aa5b47e4c",
+   "bytes": 299681,
    "units": 14
   },
   "drama-performance": {
-   "sha256": "401a54f940e7cd8350da98b13276ee1ccf9ce8d480240d5689b4ae80a551e1ff",
-   "bytes": 245839,
+   "sha256": "02fd5bab43e9f5365dee45e4271c5aa985fa6c910bf11971068bb6e7ad285d36",
+   "bytes": 247555,
    "units": 12
   },
   "poetry-poetics": {
-   "sha256": "3e671e48232582b294e4d8014f474ff54b6cb50f2a5786aae0067ac53a44f185",
-   "bytes": 243294,
+   "sha256": "18cdd8fb0c0f72261a36f13aae639dd705b5de79f609b83cd42d6c1ded8fc592",
+   "bytes": 245755,
    "units": 12
   },
   "genre-childrens-graphic": {
-   "sha256": "43bbbf3a6a0a96e819c50c74d89fe73db13f6a0d12e97ccf47e1e55947078705",
-   "bytes": 187076,
+   "sha256": "2066bc4891c49400c1e187af06ff80b348e17aa44e96b22e0e9b3256093fafb2",
+   "bytes": 190520,
    "units": 10
   }
  }
@@ -1423,8 +1423,8 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
  {
   "code": "PA12",
   "slug": "translation-reception-arabic-persian-turkish",
-  "title": "Translation and Reception: How Arabic, Persian, and Turkish Literatures Travel",
-  "question": "Who translates these literatures, from which editions, for which markets — and how do Orientalist framing, bestseller adaptation (Rumi, the Nights), and translator invisibility reshape what global readers think these traditions are?",
+  "title": "Translation and Reception: How Arabic and Persian Literatures Travel in English",
+  "question": "Who translates Arabic and Persian literatures into English, from which editions, for which markets — and how do Orientalist framing, bestseller adaptation (Rumi, the Nights), and translator invisibility reshape what global readers think these traditions are? Turkish literature's translation and reception are not covered here; PA8 and PA11 teach Ottoman and modern Turkish texts themselves.",
   "hours": 7,
   "accelerated": true,
   "sectionSlug": "persian-arabic-turkish",
@@ -1570,8 +1570,8 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
  {
   "code": "AF10",
   "slug": "south-african-apartheid-after",
-  "title": "South African Literatures: Apartheid and After",
-  "question": "How did writers in English, Afrikaans, isiZulu, isiXhosa, and Sesotho narrate apartheid and its aftermath — and what does \"after\" literature refuse to reconcile?",
+  "title": "South African Writing in English: Apartheid and After",
+  "question": "How did South African writers in English — the language of every text assigned here — narrate apartheid and its aftermath, what does that post-1994 writing refuse to reconcile, and what wider multilingual literatures in Afrikaans, isiZulu, isiXhosa, and Sesotho does this English-only selection leave untaught?",
   "hours": 9,
   "accelerated": false,
   "sectionSlug": "african",
@@ -1659,7 +1659,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "IN4",
   "slug": "native-north-american-oral-early-written",
   "title": "Native North American Oral Tradition and Early Written Literature",
-  "question": "How do trickster cycles, origin narratives, and early Native-authored print (Apess, Zitkala-Ša, Mourning Dove) negotiate oral form, English literacy, and colonial mediation?",
+  "question": "How do a Ho-Chunk trickster cycle recorded in syllabary and early Native-authored print (Apess, Zitkala-Ša, Mourning Dove) negotiate oral form, English literacy, and colonial mediation? No origin narrative is assigned in this module.",
   "hours": 8,
   "accelerated": true,
   "sectionSlug": "indigenous-pacific-oral",
@@ -1962,7 +1962,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "ER1",
   "slug": "rise-of-novel",
   "title": "The Rise of the Novel: Defoe, Richardson, Fielding",
-  "question": "What formal inventions let prose fiction claim to tell the truth about ordinary life?",
+  "question": "What formal adaptations and innovations let prose fiction claim to tell the truth about ordinary life?",
   "hours": 7,
   "accelerated": true,
   "sectionSlug": "europe-russia-18-19",

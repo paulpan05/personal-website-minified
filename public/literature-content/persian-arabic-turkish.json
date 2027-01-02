@@ -5551,8 +5551,8 @@
   {
    "code": "PA12",
    "slug": "translation-reception-arabic-persian-turkish",
-   "title": "Translation and Reception: How Arabic, Persian, and Turkish Literatures Travel",
-   "question": "Who translates these literatures, from which editions, for which markets — and how do Orientalist framing, bestseller adaptation (Rumi, the Nights), and translator invisibility reshape what global readers think these traditions are?",
+   "title": "Translation and Reception: How Arabic and Persian Literatures Travel in English",
+   "question": "Who translates Arabic and Persian literatures into English, from which editions, for which markets — and how do Orientalist framing, bestseller adaptation (Rumi, the Nights), and translator invisibility reshape what global readers think these traditions are? Turkish literature's translation and reception are not covered here; PA8 and PA11 teach Ottoman and modern Turkish texts themselves.",
    "prereqs": [
     "PA5",
     "PA6",
@@ -5561,30 +5561,30 @@
    "hours": 7,
    "accelerated": true,
    "entry": {
-    "invitation": "The Rumi on a bestseller list, the Nights in a children's edition and the Hafez in a scholarly crib may share titles and little else.",
-    "whyItMatters": "Most global readers meet these literatures only in translation, often adapted, abridged or re-voiced. This module makes that mediation visible, using the section's own texts as evidence.",
-    "shortAnswer": "Translation is never a clear window. Edward FitzGerald's Rubaiyat of Omar Khayyam, from 1859, made quatrains attributed to Khayyam into a Victorian poem of fate and wine; it is an adaptation, loosely tied to Persian sources, and it taught English readers what Persian poetry sounded like. R. A. Nicholson and A. J. Arberry, by contrast, translated Rumi and Hafez with scholarly closeness, at the cost of archaic English. Coleman Barks's popular Rumi versions were made from other scholars' English translations rather than from Persian, removing much Islamic context. The Nights travelled through tales Hanna Diyab told Galland, uncredited, and through Burton's Victorian performance, before Haddawy returned to Mahdi's Syrian manuscript — fourteenth-century for Mahdi, fifteenth for Heinz Grotzfeld — as the Nights module showed. Edward Said argued Orientalist scholarship framed such texts for imperial consumption, a claim later scholars qualify in detail. Lawrence Venuti shows how fluent, invisible translation hides the translator's choices, and Emily Apter questions what world literature loses when everything must be translatable. The practical skill is auditing any version: who translated, from what, for whom, and what was changed?",
+    "invitation": "The Rumi on a bestseller list, the Nights in a children's edition and a scholarly Hafez translation made to stay close to the Persian may share titles and little else.",
+    "whyItMatters": "Most English-language readers meet Arabic and Persian literatures only in translation, often adapted, abridged or re-voiced. This module makes that mediation visible, using the section's Arabic and Persian texts as evidence. It does not audit how Turkish literature travels in translation.",
+    "shortAnswer": "Translation is never a clear window. Edward FitzGerald's Rubaiyat of Omar Khayyam, from 1859, made quatrains attributed to Khayyam into a Victorian poem of fate and wine; it is an adaptation, loosely tied to Persian sources, and it taught English readers what Persian poetry sounded like. R. A. Nicholson and A. J. Arberry, by contrast, translated Rumi and Hafez with scholarly closeness, at the cost of archaic English. The popular Rumi versions credited to Coleman Barks with John Moyne were re-voiced from other scholars' English translations rather than translated by Barks from Persian, removing much Islamic context. The Nights travelled through tales Hanna Diyab told Galland in Paris in 1709 — first published, uncredited, in the volume of 1712 — and through Burton's Victorian performance, before Husain Haddawy based his version on an early Syrian manuscript that scholars date to the fourteenth or fifteenth century. Edward Said argued that Orientalist scholarship and art framed such texts in ways that served imperial power; critics such as Aijaz Ahmad, who charged Said with theoretical inconsistency and overgeneralisation, and Robert Irwin, who defended many Orientalist scholars' motives and accuracy against the charge of serving empire, have disputed how far that thesis holds. Lawrence Venuti shows how fluent, invisible translation hides the translator's choices, and Emily Apter questions what world literature loses when everything must be translatable. The practical skill is auditing any version: who translated, from what, for whom, and what was changed?",
     "canSay": [
      "FitzGerald's Rubaiyat is a Victorian adaptation that shaped English ideas of Persian poetry.",
-     "Nicholson and Arberry translate closely and archaically; popular Rumi versions may not come from Persian at all.",
+     "Nicholson and Arberry translate closely and archaically; the popular Rumi versions credited to Barks with John Moyne were re-voiced from English translations, not made by Barks from Persian.",
      "Auditing a version means asking who translated, from which edition, for which market."
     ],
     "shouldNotClaim": [
      "Do not call an adaptation a translation without qualification when the maker did not work from the source language.",
-     "Do not treat Said's Orientalism as either wholly proven or wholly refuted; later scholarship qualifies it in detail."
+     "Do not treat Said's Orientalism as either wholly proven or wholly refuted: Aijaz Ahmad's charge of inconsistency and overgeneralisation and Robert Irwin's defence of Orientalist scholars' motives and accuracy are specific objections to answer, not a vague later qualification."
     ],
-    "sixtySeconds": "FitzGerald adapted Khayyam for Victorian England, Nicholson and Arberry translated closely, and popular Rumi versions were re-voiced from English, not Persian. Said, Venuti and Apter give tools to audit such mediation. Always ask who translated, from what, and for whom."
+    "sixtySeconds": "FitzGerald adapted Khayyam for Victorian England, Nicholson and Arberry translated closely, and the popular Rumi versions credited to Coleman Barks with John Moyne were re-voiced from English, not translated by Barks from Persian. Said's argument that Orientalist representation served imperial power, and the objections of critics such as Ahmad and Irwin, together with Venuti and Apter, give tools to audit such mediation. Always ask who translated, from what, and for whom."
    },
    "primary": {
-    "work": "Paired passages: Hafez or Rumi in Nicholson or Arberry against a popular adaptation; a Nights tale in Galland, Burton and Haddawy; FitzGerald's Rubaiyat as reception",
-    "edition": "Masnavi, trans. R. A. Nicholson; Divan selections, trans. A. J. Arberry and Gertrude Bell; Rubaiyat of Omar Khayyam, trans. Edward FitzGerald (1859); Nights versions by Galland, Burton and Haddawy",
-    "translator": "R. A. Nicholson; A. J. Arberry; Gertrude Bell; Edward FitzGerald (adapter); Coleman Barks (versions from English translations); Antoine Galland; Richard Burton; Husain Haddawy",
+    "work": "Paired passages of the same text: a Rumi or Hafez passage in Nicholson or Arberry against the corresponding popular adaptation; a Nights tale present in Galland, Burton, and Haddawy's Mahdi-based volume (not Aladdin, which is absent from that volume); FitzGerald's Rubaiyat as reception",
+    "edition": "Masnavi, trans. R. A. Nicholson; Divan selections, trans. A. J. Arberry and Gertrude Bell; The Essential Rumi, versions by Coleman Barks with John Moyne; Rubaiyat of Omar Khayyam, trans. Edward FitzGerald (1859); Nights versions by Galland and Burton, and Husain Haddawy's Mahdi-based volume (Aladdin appears only in Haddawy's separate second volume)",
+    "translator": "R. A. Nicholson; A. J. Arberry; Gertrude Bell; Edward FitzGerald (adapter); Coleman Barks with John Moyne (versions from English translations); Antoine Galland; Richard Burton; Husain Haddawy",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "The Moving Finger writes; and, having writ, Moves on: nor all thy Piety nor Wit Shall lure it back to cancel half a Line, Nor all thy Tears wash out a Word of it.",
      "attribution": "Edward FitzGerald, Rubaiyat of Omar Khayyam (first published 1859; wording as in his later editions), reception and adaptation, not a literal translation"
     },
-    "readingNote": "Read paired short passages only: one ghazal or Masnavi passage in Nicholson or Arberry against a popular adaptation, one Nights passage across Galland, Burton and Haddawy, and FitzGerald quatrains as reception. Public-domain versions may be reproduced; in-copyright versions are brief, attributed quotation for comparison."
+    "readingNote": "Read paired short passages of the same text only: one ghazal or Masnavi passage in Nicholson or Arberry against the corresponding popular adaptation, one Nights tale that appears in Galland, Burton, and Haddawy's Mahdi-based volume, and FitzGerald quatrains as reception. Aladdin cannot serve as the shared Nights passage: it is absent from Haddawy's Mahdi-based volume and appears in his separate second volume. Public-domain versions may be reproduced; in-copyright versions are brief, attributed quotation for comparison."
    },
    "sections": [
     {
@@ -5610,7 +5610,7 @@
        ]
       },
       {
-       "text": "Bestseller and wellness markets since the 1990s have rewarded smooth, decontextualised versions, especially of Rumi: Coleman Barks's Essential Rumi (1995) is the assigned case.",
+       "text": "Bestseller and wellness markets since the 1990s have rewarded smooth, decontextualised versions, especially of Rumi: The Essential Rumi (1995), credited to Coleman Barks with John Moyne, is the assigned case.",
        "sourceRefs": [
         {
          "sourceId": "barks-essential-rumi",
@@ -5634,7 +5634,7 @@
        ]
       },
       {
-       "text": "A Barks Rumi passage typically removes Islamic terminology and formal patterning present in Nicholson’s close rendering of the same material, which is why the pairing, not either text alone, is the evidence.",
+       "text": "A passage in the Rumi versions credited to Coleman Barks with John Moyne typically removes Islamic terminology and formal patterning present in Nicholson's close rendering of the same passage, which is why the pairing of the same passage, not either text alone, is the evidence.",
        "sourceRefs": [
         {
          "sourceId": "barks-essential-rumi",
@@ -5647,7 +5647,7 @@
        ]
       },
       {
-       "text": "Aladdin as Hanna Diyab told it to Galland, Burton's archaisms and Haddawy's manuscript-based plainness make three different Nights from one title, with Diyab's authorship hidden inside Galland's.",
+       "text": "Aladdin, which Hanna Diyab told Galland in Paris in 1709 and which first appeared in print, uncredited, in Galland's volume of 1712, is absent from the early Arabic manuscripts and from Haddawy's Mahdi-based volume, appearing only in Haddawy's separate second volume; it therefore shows how a tale could enter the Nights through European publication, while a tale shared by Galland, Burton, and Haddawy is needed to compare their handling of the same passage.",
        "sourceRefs": [
         {
          "sourceId": "irwin-companion",
@@ -5695,7 +5695,7 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Edward Said's Orientalism argues that scholarly and artistic representation served imperial power, a thesis later scholars qualify and debate.",
+       "text": "Edward Said's Orientalism argues that scholarly and artistic representation of the East served imperial power. That thesis is disputed on specific grounds: Aijaz Ahmad (In Theory, 1992) charged Said with theoretical inconsistency and with generalising across very different national scholarly traditions, while Robert Irwin (Dangerous Knowledge, 2006) argued that many Orientalist scholars were accurate, disinterested, or even opposed to colonial policy, so representation cannot simply be read off from empire. A strong answer states Said's evidence and answers one of those objections, rather than invoking later qualification in the abstract.",
        "sourceRefs": [
         {
          "sourceId": "said-orientalism",
@@ -5744,18 +5744,27 @@
          "locator": "introduction and ch. 1, 'Invisibility', on fluency and domestication"
         }
        ]
+      },
+      {
+       "text": "Scope limit: this module audits Arabic and Persian literatures in English translation only. It teaches no Turkish text, translator, or reception history, so its conclusions must not be extended to Turkish literature, whose texts are taught in PA8 and PA11.",
+       "sourceRefs": [
+        {
+         "sourceId": "venuti-invisibility",
+         "locator": "introduction on fluency, canon formation and how translations are framed"
+        }
+       ]
       }
      ]
     }
    ],
    "diagram": {
     "kind": "timeline",
-    "title": "Reception timeline for this section",
+    "title": "Reception timeline: Arabic and Persian literatures in English",
     "caption": "Each era remakes these literatures for its own market and idea of the East.",
     "items": [
      {
       "label": "1704-17",
-      "detail": "Galland's Nights makes an Arabic collection a European sensation; from 1709 it includes tales told by Hanna Diyab, uncredited."
+      "detail": "Galland's Nights makes an Arabic collection a European sensation; tales Hanna Diyab told him in Paris in 1709 first appear in print, uncredited, in the volume of 1712."
      },
      {
       "label": "1859",
@@ -5771,7 +5780,7 @@
      },
      {
       "label": "Late 20th c.",
-      "detail": "Bestseller Rumi adaptations and Haddawy's manuscript-based Nights diverge."
+      "detail": "Bestseller Rumi versions credited to Coleman Barks with John Moyne and Haddawy's manuscript-based Nights diverge."
      }
     ]
    },
@@ -5807,7 +5816,7 @@
     {
      "id": "barks-essential-rumi",
      "title": "The Essential Rumi",
-     "author": "versions by Coleman Barks",
+     "author": "versions by Coleman Barks with John Moyne",
      "publisher": "HarperOne",
      "kind": "primary-text"
     },
@@ -5833,8 +5842,8 @@
     },
     {
      "id": "PA12-C2",
-     "front": "How were Coleman Barks's Rumi versions made?",
-     "back": "From other scholars' English translations rather than from Persian, removing much Islamic context.",
+     "front": "How were the popular Rumi versions credited to Coleman Barks with John Moyne made?",
+     "back": "Barks re-voiced other scholars' English translations rather than translating from Persian himself, removing much Islamic context; the volume credits Coleman Barks with John Moyne.",
      "sourceRefs": [
       {
        "sourceId": "barks-essential-rumi",
@@ -5867,7 +5876,7 @@
     {
      "id": "PA12-C5",
      "front": "What does Said argue in Orientalism?",
-     "back": "That scholarly and artistic representation of the East served imperial power, a thesis later qualified in detail.",
+     "back": "That scholarly and artistic representation of the East served imperial power — disputed by Aijaz Ahmad on grounds of inconsistency and overgeneralisation, and by Robert Irwin, who defended many Orientalist scholars' motives and accuracy.",
      "sourceRefs": [
       {
        "sourceId": "said-orientalism",
@@ -5908,7 +5917,7 @@
     },
     {
      "id": "PA12-Q2",
-     "question": "Coleman Barks's popular Rumi versions were made from what?",
+     "question": "The popular Rumi versions credited to Coleman Barks with John Moyne were made from what?",
      "options": [
       "Nicholson's unpublished notebooks and marginalia",
       "Manuscripts he edited in Konya and Tehran archives",
@@ -5916,7 +5925,7 @@
       "Oral recitations recorded from Mevlevi dervishes"
      ],
      "correct": 2,
-     "explanation": "That method is why scholars resist calling them simply translations.",
+     "explanation": "Barks re-voiced other scholars' English translations, which is why scholars resist calling the versions simply translations; the volume credits Barks with John Moyne.",
      "sourceRefs": [
       {
        "sourceId": "barks-essential-rumi",
@@ -5962,15 +5971,15 @@
     },
     {
      "id": "PA12-Q5",
-     "question": "Said's Orientalism should be presented in this module how?",
+     "question": "Which pairing best states Said's argument in Orientalism and a substantive scholarly objection to it?",
      "options": [
-      "As a defence of Victorian adaptation practices",
-      "As a work of fiction with no scholarly reception or influence",
-      "As a neutral summary of all translation practice",
-      "As an influential argument later qualified in detail"
+      "Said: Orientalist representation was politically innocent; Irwin: it was uniformly accurate scholarship",
+      "Said: only novelists, not scholars, misrepresented the East; Ahmad: scholars were wholly consistent",
+      "Said: translation is always domesticating; Venuti: Orientalist scholars opposed empire",
+      "Said: Orientalist representation served imperial power; Ahmad and Irwin dispute its consistency, scope, and account of scholars' motives and accuracy"
      ],
      "correct": 3,
-     "explanation": "Its reception includes substantial scholarly debate.",
+     "explanation": "Said links representation to imperial power. Aijaz Ahmad charges inconsistency and overgeneralisation across national traditions; Robert Irwin argues many Orientalist scholars were accurate, disinterested, or opposed to colonial policy.",
      "sourceRefs": [
       {
        "sourceId": "said-orientalism",
@@ -5988,7 +5997,7 @@
       "Arabic manuscripts differ little from one another"
      ],
      "correct": 0,
-     "explanation": "Additions, archaism and manuscript basis remake the Nights.",
+     "explanation": "Additions, archaism and manuscript basis remake the Nights; Aladdin, told by Diyab to Galland in 1709 and printed uncredited in 1712, is absent from Haddawy's Mahdi-based volume.",
      "sourceRefs": [
       {
        "sourceId": "irwin-companion",
@@ -6000,7 +6009,7 @@
    "practice": {
     "id": "PA12-P1",
     "title": "Audit a version",
-    "prompt": "Choose one paired passage from this module. Audit both versions: translator, source edition or language, market, and specific changes. Argue what each version makes the tradition seem to be.",
+    "prompt": "Choose one paired passage from this module — the same passage in both versions, such as a Masnavi passage in Nicholson and in the corresponding version credited to Coleman Barks with John Moyne, or a Nights tale present in both Galland or Burton and Haddawy's Mahdi-based volume. Audit both versions: translator, source edition or language, market, and specific changes. Argue what each version makes the tradition seem to be.",
     "answerSections": [
      {
       "id": "claim",
@@ -6039,14 +6048,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Galland's Aladdin — Hanna Diyab's tale, published without his name — makes the Nights seem a treasury of marvellous tales Europe could complete, while Haddawy's Mahdi-based text makes it a leaner early Syrian collection; Burton's archaising version makes it a Victorian cabinet of curiosities.",
-     "evidence": "Aladdin is absent from the early Arabic manuscripts and entered after Diyab told it to Galland in Paris in 1709, Burton expands and annotates for a Victorian market, and Haddawy follows the Syrian witness — fourteenth-century in Mahdi's dating, fifteenth in Grotzfeld's — in plainer narration, so teller, translator, source and market differ at every step of the audit.",
-     "counter": "One might defend Galland and Burton purely as makers of a beloved classic. That defence succeeds for reception and fails for labelling: calling their additions the original Arabic collection misdates the tales and hides the translators' work."
+     "claim": "For the same Masnavi passage, Nicholson's close scholarly rendering makes Rumi seem a Persian Sufi teacher working inside Islamic vocabulary and formal patterning, while the corresponding version credited to Coleman Barks with John Moyne makes him seem a contemporary English-language sage of universal spirituality.",
+     "evidence": "The passage is shared, so the comparison is passage-level: Nicholson translates from the Persian with the Islamic terminology and patterned form visible, at the cost of archaic English, whereas the Barks-Moyne version, re-voiced by Barks from earlier English translations rather than made by him from Persian, smooths the passage into fluent free-standing lines and drops much of that Islamic terminology and formal patterning for a bestseller market. Translator, source language, market, and changes therefore differ at every step of the audit, and the credit line itself — Coleman Barks with John Moyne — is part of the evidence.",
+     "counter": "One might defend the Barks-Moyne version purely as a beloved English poem that brings readers to Rumi. That defence succeeds for reception and fails for labelling: calling a re-voicing from English translations, stripped of Islamic context, simply Rumi in translation hides the translators' work and misstates what tradition the reader is meeting."
     },
     "sourceRefs": [
      {
-      "sourceId": "irwin-companion",
-      "locator": "the recension chapters and the Galland chapter"
+      "sourceId": "barks-essential-rumi",
+      "locator": "preface and source acknowledgements; versions by Coleman Barks with John Moyne, made from English translations"
      },
      {
       "sourceId": "venuti-invisibility",

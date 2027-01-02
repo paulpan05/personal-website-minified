@@ -1581,7 +1581,7 @@
    "entry": {
     "invitation": "Verse is language organised in time. Scansion is how we write down what our ears already notice.",
     "whyItMatters": "Later poetry modules assume you can hear and mark metre. Learning it across several traditions prevents mistaking English stress patterns for the only way verse can measure time.",
-    "shortAnswer": "Metre is a recurring pattern that organises verse in time, and scansion is the notation of that pattern. Traditions measure differently. English verse is mainly accentual-syllabic: patterns of stressed and unstressed syllables, as in iambic pentameter, five iambs (unstressed-stressed) per line. Classical Greek and Latin verse is quantitative: patterns of long and short syllables, as in Homeric dactylic hexameter. The Sanskrit sloka, a verse form of four eight-syllable quarters, counts syllables with regulated weight in certain positions. Arabic prosody, systematised by al-Khalil ibn Ahmad, analyses metres into patterns of moving and quiescent letters. Derek Attridge argues that English metre is best heard as beats, like music, rather than counted mechanically. Scansion records a hearing, and rival scansions of one line can both be defensible if each explains the performance it implies.",
+    "shortAnswer": "Metre is a recurring pattern that organises verse in time, and scansion is the notation of that pattern. Traditions measure differently. English verse is mainly accentual-syllabic: patterns of stressed and unstressed syllables, as in iambic pentameter, five iambs (unstressed-stressed) per line. Classical Greek and Latin verse is quantitative: patterns of long and short syllables, as in Homeric dactylic hexameter. The Sanskrit sloka, a verse form of four eight-syllable quarters, counts syllables with regulated weight in certain positions. Arabic prosody, systematised by al-Khalil ibn Ahmad, analyses metres into patterns of letters with a vowel ('moving') and without one ('quiescent'). Derek Attridge argues that English metre is best heard as beats, like music, rather than counted mechanically. Scansion records a hearing, and rival scansions of one line can both be defensible if each explains the performance it implies.",
     "canSay": [
      "Metre is a recurring temporal pattern; scansion is its notation.",
      "Traditions measure by stress, syllable weight, syllable count, or letter patterns.",
@@ -1594,15 +1594,15 @@
     "sixtySeconds": "Verse measures time, but traditions measure differently: English by stress, Greek and Latin by syllable length, Sanskrit and Arabic by their own systems. Scansion notates a hearing you can defend, beat by beat."
    },
    "primary": {
-    "work": "Verse set across traditions: Homer, Iliad Book 1 in Alexander Pope's translation (1720); a Sanskrit sloka from the Bhagavad Gita in Edwin Arnold's The Song Celestial (1885); an Arabic qasida (ode) by Imru al-Qays in Charles James Lyall's translation (1885); Shakespeare's Sonnet 18 in English iambic pentameter",
-    "edition": "Pope's Iliad (1720), Arnold's Song Celestial (1885), and Lyall's Translations of Ancient Arabian Poetry (1885), all public domain; Shakespeare's sonnets in the Folger Shakespeare Editions (open)",
+    "work": "Verse set across traditions: Homer, Iliad Book 1 in Alexander Pope's translation (Book 1, 1715; complete translation, 1720); a Sanskrit sloka from the Bhagavad Gita in Edwin Arnold's The Song Celestial (1885); an Arabic qasida (ode) by Imru al-Qays in Charles James Lyall's translation (1885); Shakespeare's Sonnet 18 in English iambic pentameter",
+    "edition": "Pope's Iliad (Book 1, 1715; complete, 1720), Arnold's Song Celestial (1885), and Lyall's Translations of Ancient Arabian Poetry (1885), all public domain; Shakespeare's sonnets as in the Folger Shakespeare Editions (consulted for reference; the underlying text is public domain, while Folger's edited text carries its own terms)",
     "translator": "Alexander Pope (Homer); Edwin Arnold (Bhagavad Gita); Charles James Lyall (Imru al-Qays)",
     "rights": "public-domain",
     "excerpt": {
-     "text": "Shall I compare thee to a summer's day?\nThou art more lovely and more temperate:",
+     "text": "Shall I compare thee to a summer's day?\nThou art more lovely and more temperate.",
      "attribution": "William Shakespeare, Sonnet 18, lines 1-2, public domain"
     },
-    "readingNote": "Read the verse set aloud before scanning silently; metre is heard before it is counted. Shakespeare's sonnets are openly available in the Folger Shakespeare Editions. The translated examples are public-domain English versions, so their stress patterns belong to Pope, Arnold, and Lyall, not to the Greek, Sanskrit, or Arabic metres they imitate."
+    "readingNote": "Read the verse set aloud before scanning silently; metre is heard before it is counted. Shakespeare's sonnets are available in the Folger Shakespeare Editions, whose edited text carries its own terms; the excerpt above is the public-domain underlying text. The translated examples are public-domain English versions, so their stress patterns belong to Pope, Arnold, and Lyall, not to the Greek, Sanskrit, or Arabic metres behind them. Pope, for example, does not imitate Homer's hexameter at all: he recasts it in rhymed iambic pentameter couplets (heroic couplets)."
    },
    "sections": [
     {
@@ -1661,15 +1661,19 @@
        ]
       },
       {
-       "text": "In translation the object changes: an English hexameter imitation of Homer substitutes stress patterns for quantity, so observations about 'Homer's rhythm' in English are observations about the translator's craft unless the Greek is consulted.",
+       "text": "In translation the object changes. An English hexameter imitation of Homer would substitute stress patterns for syllable quantity; Pope does something different again, recasting Homer's quantitative hexameter into rhymed iambic pentameter couplets. Either way, observations about 'Homer's rhythm' in English are observations about the translator's craft unless the Greek is consulted.",
        "sourceRefs": [
         {
          "sourceId": "princeton-encyclopedia-meter",
          "locator": "entry “Meter”"
         },
         {
+         "sourceId": "pope-iliad",
+         "locator": "Book 1 (1715; complete translation 1720), rhymed iambic pentameter couplets"
+        },
+        {
          "sourceId": "verse-set-translations",
-         "locator": "Iliad Book 1, trans. Alexander Pope"
+         "locator": "verse set in Pope's, Arnold's, and Lyall's translations"
         }
        ]
       }
@@ -1680,7 +1684,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Feet (iamb, trochee, anapest, dactyl) name local units; metre names the line's overall pattern; rhythm names the actual movement of a performed line, which may syncopate against the metre. Confusing the three produces most beginner errors.",
+       "text": "Feet (iamb, trochee, anapest, dactyl) name local units; metre names the line's overall pattern; rhythm names the actual movement of a performed line, which may syncopate against the metre. Keeping the three distinct prevents a local unit, a line pattern, and a performance from being mistaken for one another.",
        "sourceRefs": [
         {
          "sourceId": "princeton-encyclopedia-meter",
@@ -1794,7 +1798,7 @@
      },
      {
       "label": "Arabic 'arud",
-      "detail": "Patterns of moving and quiescent letters systematised by al-Khalil."
+      "detail": "Patterns of letters with a vowel ('moving') and without one ('quiescent'), systematised by al-Khalil."
      },
      {
       "label": "Free verse",
@@ -1819,7 +1823,7 @@
     },
     {
      "id": "folger-sonnets",
-     "title": "Folger Shakespeare Editions: Sonnets (open)",
+     "title": "Folger Shakespeare Editions: Sonnets (reference edition; edited text under Folger's terms)",
      "author": "William Shakespeare",
      "publisher": "Folger Shakespeare Library",
      "kind": "primary-text"
@@ -1833,9 +1837,16 @@
     },
     {
      "id": "verse-set-translations",
-     "title": "Iliad Book 1, trans. Alexander Pope (1720); The Song Celestial, trans. Edwin Arnold (1885); Translations of Ancient Arabian Poetry, trans. Charles James Lyall (1885); Sonnet 18 (Folger Shakespeare Editions)",
+     "title": "Iliad Book 1, trans. Alexander Pope (Book 1, 1715; complete, 1720); The Song Celestial, trans. Edwin Arnold (1885); Translations of Ancient Arabian Poetry, trans. Charles James Lyall (1885); Sonnet 18 (Folger Shakespeare Editions)",
      "author": "Homer; Bhagavad Gita; Imru al-Qays; William Shakespeare",
      "publisher": "Public-domain editions; Folger Shakespeare Library",
+     "kind": "primary-text"
+    },
+    {
+     "id": "pope-iliad",
+     "title": "The Iliad of Homer, translated by Alexander Pope (Book 1, 1715; complete, 1720)",
+     "author": "Homer, trans. Alexander Pope",
+     "publisher": "public-domain edition",
      "kind": "primary-text"
     }
    ],
@@ -1967,12 +1978,12 @@
      "question": "Scanning Shakespeare by modern pronunciation alone risks…",
      "options": [
       "Removing the need to read lines aloud",
-      "Making lines scan more regularly than they should",
+      "Mistaking the sonnet's rhyme scheme for blank verse",
       "Confusing sonnets with dramatic blank verse",
       "Manufacturing irregularities absent for his audience"
      ],
      "correct": 3,
-     "explanation": "Early modern syllable counts and rhymes differ; modern sounds can create false irregularities.",
+     "explanation": "Early modern syllable counts and rhymes differ from modern ones; judging by modern sounds alone can manufacture irregularities that were not there for Shakespeare's audience.",
      "sourceRefs": [
       {
        "sourceId": "princeton-encyclopedia-meter",
@@ -2022,7 +2033,7 @@
     "prompt": "Scan the first quatrain of Shakespeare's Sonnet 18, marking beats and any departures from iambic pentameter. Then argue how the metrical behaviour you found supports or complicates a claim about the poem's tone, acknowledging one rival scansion.",
     "modelAnswer": {
      "claim": "The quatrain's largely regular pentameter performs the orderliness the compliment asserts, so form corroborates tone.",
-     "evidence": "Scanning all four lines (beats in capitals): “Shall I comPARE thee TO a SUMmer’s DAY”, “Thou ART more LOVEly AND more TEMperate”, “Rough WINDS do SHAKE the DARling BUDS of MAY”, “And SUMmer’s LEASE hath ALL too SHORT a DATE”. The ABAB rhyme (day/May, temperate/date) and five-beat lines hold throughout; the one real choice is the opening, where a reader may throw weight onto “Shall I” or “Rough” and hear a trochaic start that the beat structure then absorbs, as Attridge’s account predicts.",
+     "evidence": "Scanning all four lines (beats in capitals, five per line): “Shall I comPARE thee TO a SUMmer’s DAY”, “Thou ART more LOVEly AND more TEMperATE”, “Rough WINDS do SHAKE the DARling BUDS of MAY”, “And SUMmer’s LEASE hath ALL too SHORT a DATE”. Line 2 is the instructive one: it reaches five beats only if the reader promotes the weak 'and' and gives the final syllable of 'temperate' metrical (secondary) stress, TEM-per-ATE. Read with the reduced final syllable of casual modern pronunciation ('TEM-pret') it sounds like a four-beat line, and its rhyme with 'date' goes slant; the fuller final syllable the metre and rhyme both ask for is part of the line's historical sound. The ABAB scheme (day/May; temperate/date, on that pronunciation) and the five-beat frame thus hold throughout, but not without a performance choice the scansion must show. The other real choice is the openings, where a reader may throw weight onto “Shall” or “Rough” and hear a trochaic start that the beat structure then absorbs, as Attridge’s account predicts.",
      "counter": "A rival hearing stresses the interrogative opening as hesitation, making the regularity sound like persuasion covering doubt. That performance is defensible; the essay should concede that metre underdetermines tone and that the claim rests on the fit between regularity and the poem's later argument about permanence."
     },
     "id": "LF4-P1",

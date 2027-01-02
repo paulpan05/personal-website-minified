@@ -4682,8 +4682,8 @@
   {
    "code": "AF10",
    "slug": "south-african-apartheid-after",
-   "title": "South African Literatures: Apartheid and After",
-   "question": "How did writers in English, Afrikaans, isiZulu, isiXhosa, and Sesotho narrate apartheid and its aftermath — and what does \"after\" literature refuse to reconcile?",
+   "title": "South African Writing in English: Apartheid and After",
+   "question": "How did South African writers in English — the language of every text assigned here — narrate apartheid and its aftermath, what does that post-1994 writing refuse to reconcile, and what wider multilingual literatures in Afrikaans, isiZulu, isiXhosa, and Sesotho does this English-only selection leave untaught?",
    "prereqs": [
     "AF6"
    ],
@@ -4691,10 +4691,10 @@
    "accelerated": false,
    "entry": {
     "invitation": "A white family flees to its servant's village; a disgraced professor faces a changed country; a professional mourner invents a job from grief.",
-    "whyItMatters": "South Africa's literatures, in many languages, record apartheid and test what reconciliation can and cannot mean after 1994. Protest, the ordinary, and refusal all have canonical statements here.",
-    "shortAnswer": "Sol T. Plaatje's Mhudi, published in 1930, is often described as the first English novel by a Black South African, retelling nineteenth-century wars through a Tswana heroine. Under apartheid, the legislated system of racial segregation from 1948, writers faced banning, exile, and prison: Dennis Brutus's poems in Sirens, Knuckles, Boots appeared in 1963 while he was banned and later imprisoned on Robben Island. Nadine Gordimer's July's People in 1981 imagines a white liberal family fleeing civil war to the village of their servant July, where dependence reverses. After the first democratic election in 1994, J. M. Coetzee's Disgrace in 1999 follows a disgraced professor and his daughter after a violent attack, refusing easy reconciliation. Zakes Mda's Ways of Dying in 1995 makes Toloki, a professional mourner, its centre amid township funerals. Writing in Afrikaans, isiZulu, isiXhosa, and Sesotho runs alongside the English canon throughout.",
+    "whyItMatters": "The English-language texts assigned here record apartheid and test what reconciliation can and cannot mean after 1994, within a much wider multilingual South African literature that this module names but does not assign. Protest, the ordinary, and refusal all have canonical statements here.",
+    "shortAnswer": "Sol T. Plaatje's Mhudi, published in 1930, is often described as the first English novel by a Black South African, retelling nineteenth-century wars through a Tswana heroine; it is not the start of South African writing in English, which includes Olive Schreiner's The Story of an African Farm (1883). Under apartheid, the legislated system of racial segregation from 1948, writers faced banning, exile, and prison: Dennis Brutus's poems in Sirens, Knuckles, Boots appeared in 1963 while he was banned and later imprisoned on Robben Island. Nadine Gordimer's July's People in 1981 imagines a white liberal family fleeing civil war to the village of their servant July, where dependence reverses. After the first democratic election in 1994, J. M. Coetzee's Disgrace in 1999 follows a disgraced professor and his daughter after a violent attack, refusing easy reconciliation. Zakes Mda's Ways of Dying in 1995 makes Toloki, a professional mourner, its centre amid township funerals. All of these assigned or discussed texts are in English. Writing in Afrikaans, isiZulu, isiXhosa, and Sesotho — for example Thomas Mofolo's Sesotho novel Chaka (1925) — runs alongside them throughout, but no text in those languages is assigned here, so this module's conclusions are scoped to writing in English.",
     "canSay": [
-     "Plaatje's Mhudi (1930) precedes apartheid and the English canon.",
+     "Plaatje's Mhudi (1930) precedes apartheid and is often described as the first English novel by a Black South African; South African writing in English is older, including Schreiner's The Story of an African Farm (1883).",
      "Banning, exile, and prison shaped apartheid-era writing.",
      "Post-1994 fiction often refuses easy reconciliation."
     ],
@@ -4702,15 +4702,15 @@
      "Do not reduce South African literature to English only.",
      "Do not read Disgrace as a verdict on the whole country."
     ],
-    "sixtySeconds": "Plaatje wrote before apartheid; Brutus and Gordimer wrote under banning and emergency; Coetzee and Mda wrote after 1994 without offering tidy reconciliation. Across English, Afrikaans, and African languages, the literature tests what after can mean."
+    "sixtySeconds": "Plaatje wrote before apartheid; Brutus and Gordimer wrote under banning and emergency; Coetzee and Mda wrote after 1994 without offering tidy reconciliation. Every text assigned here is in English: Afrikaans, isiZulu, isiXhosa, and Sesotho writing is acknowledged as the wider field, not taught in this module."
    },
    "primary": {
     "work": "Nadine Gordimer, July's People, excerpt; J. M. Coetzee, Disgrace, excerpt; Zakes Mda, Ways of Dying, excerpt. Sol T. Plaatje's Mhudi (1930) and Dennis Brutus's poems are discussed through the Cambridge History account, not assigned as excerpts here",
     "edition": "July's People (Jonathan Cape / Penguin); Disgrace (Secker and Warburg / Vintage); Ways of Dying (Oxford University Press)",
-    "translator": "None for the excerpts here, which were written in English; no Afrikaans, isiZulu, isiXhosa or Sesotho text is set in translation here, and those literatures are named through the Cambridge History account",
+    "translator": "None for the excerpts here, which were written in English; no Afrikaans, isiZulu, isiXhosa, or Sesotho text is set in translation here — Sesotho writing in particular receives no assigned text — and those literatures are named only through the Cambridge History account",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the Gordimer, Coetzee and Mda excerpts in chronological order, noting language of composition for each; Plaatje and Brutus are met through the Cambridge History account. Library copies; quote briefly."
+    "readingNote": "Read the Gordimer, Coetzee and Mda excerpts in chronological order, noting that each was written in English; Plaatje and Brutus are met through the Cambridge History account. No Afrikaans, isiZulu, isiXhosa, or Sesotho text is assigned, so do not generalise from these excerpts to those literatures. Library copies; quote briefly."
    },
    "sections": [
     {
@@ -4760,7 +4760,7 @@
        ]
       },
       {
-       "text": "Disgrace withholds sympathy and judgement in equal measure around David Lurie, forcing readers to sit with disgrace without a reconciling frame.",
+       "text": "Disgrace is narrated in the third person but focalised closely through David Lurie, so readers receive his self-justifications without an omniscient verdict on him; Lucy's choices and other characters' judgements press against his account. Whether that withholding is an ethical refusal of easy judgement or an evasion that centres Lurie is a live interpretive question, not a settled balance of sympathy and judgement.",
        "sourceRefs": [
         {
          "sourceId": "coetzee-disgrace",
@@ -4784,11 +4784,11 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Gordimer's present-tense, fragmented narration enacts a liberal consciousness losing its certainties.",
+       "text": "July's People is narrated predominantly retrospectively, in the past tense; its marked shift into the present tense in the final chapter, as Maureen runs toward the helicopter, breaks that retrospective frame and enacts a liberal consciousness losing its certainties. The tense change, not a general present-tense narration, is the formal event.",
        "sourceRefs": [
         {
-         "sourceId": "barnard-apartheid-beyond",
-         "locator": "the Gordimer chapter, on July's People and place"
+         "sourceId": "gordimer-julys-people",
+         "locator": "the novel throughout (predominantly past-tense narration) and the final chapter (shift into the present tense)"
         }
        ]
       },
@@ -4802,7 +4802,7 @@
        ]
       },
       {
-       "text": "Mhudi joins historical romance, oral tradition, and political argument in one early novel form.",
+       "text": "Mhudi joins historical romance, oral tradition, and political argument in one early novel form, decades after Schreiner's The Story of an African Farm (1883) had established a South African novel in English.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-south-african",
@@ -4850,7 +4850,7 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "English-language excerpts underrepresent the Afrikaans and African-language writing the module names — for example Ingrid Jonker in Afrikaans, Mazisi Kunene's isiZulu epic writing, and A. C. Jordan's isiXhosa novel Ingqumbo Yeminyanya — none of which is assigned here in translation.",
+       "text": "English-language excerpts underrepresent the Afrikaans and African-language writing the module names — for example Ingrid Jonker in Afrikaans, Mazisi Kunene's isiZulu epic writing, A. C. Jordan's isiXhosa novel Ingqumbo Yeminyanya, and Thomas Mofolo's Sesotho novel Chaka (1925) — none of which is assigned here in translation, and Sesotho writing receives no literary treatment beyond being named. The governing question is therefore answered only for writing in English.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-south-african",
@@ -5009,7 +5009,7 @@
     {
      "id": "AF10-C6",
      "front": "How does Disgrace handle reconciliation?",
-     "back": "It withholds easy reconciliation around Lurie and his daughter after violence.",
+     "back": "It withholds easy reconciliation around Lurie and his daughter after violence, focalising narration through Lurie without an omniscient verdict; whether that withholding refuses judgement or evades it is contested.",
      "sourceRefs": [
       {
        "sourceId": "coetzee-disgrace",
@@ -5170,14 +5170,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Gordimer's fragmented present tense enacts liberal certainty collapsing, while Coetzee's narration in Disgrace withholds the reconciling summary readers expect after 1994.",
-     "evidence": "July's People reverses dependence scene by scene in July's village; Disgrace centres Lurie's disgrace and his daughter's refusal of his scripts without closing judgement or repair.",
+     "claim": "Gordimer's predominantly retrospective, past-tense narration breaks into the present tense only in the final chapter, enacting liberal certainty collapsing at the moment of flight, while Coetzee's narration in Disgrace, focalised through Lurie, withholds the reconciling summary readers expect after 1994.",
+     "evidence": "July's People reverses dependence scene by scene in July's village under past-tense narration, then shifts to the present tense as Maureen runs to the helicopter in the final chapter; Disgrace centres Lurie's disgrace and his daughter's refusal of his scripts without closing judgement or repair, and its close focalisation through Lurie leaves Lucy's counter-judgement to press against his account.",
      "counter": "A rival reading, in Rita Barnard's spatial terms, stresses that both novels map segregated geographies rather than refuse reconciliation as such. That mapping is real, but in Disgrace the withheld summary is itself the point: place is shown, reconciliation is not granted."
     },
     "sourceRefs": [
      {
       "sourceId": "gordimer-julys-people",
-      "locator": "village chapters"
+      "locator": "village chapters (past-tense narration) and final chapter (shift into the present tense)"
      },
      {
       "sourceId": "coetzee-disgrace",

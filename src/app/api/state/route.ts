@@ -9,6 +9,7 @@ import {
   isGeographyServingHost,
   isHistoryServingHost,
   isFaithTechServingHost,
+  isLifeServingHost,
   isPhysicsServingHost,
   isMathServingHost,
   isLiteratureServingHost,
@@ -40,7 +41,8 @@ function hostBlock(request: Request): Response | null {
     isFaithTechServingHost(host) ||
     isEarthAstronomyServingHost(host) ||
     isPhysicsServingHost(host) ||
-    isEconomicsServingHost(host)
+    isEconomicsServingHost(host) ||
+    isLifeServingHost(host)
     ? null
     : Response.json({ error: 'not found' }, { status: 404 })
 }

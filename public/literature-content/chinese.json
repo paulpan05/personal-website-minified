@@ -5558,7 +5558,7 @@
    "entry": {
     "invitation": "First literature must serve the revolution; then, after catastrophe, it must show the wound.",
     "whyItMatters": "Mao-era literary policy shaped what could be written, published, and survived. Scar literature after 1976 is how a generation first narrated the Cultural Revolution in public.",
-    "shortAnswer": "In 1942, at Yan'an, Mao Zedong's Talks on Literature and Art required writers to serve workers, peasants, and soldiers, and subordinated art to politics. After 1949 the People's Republic institutionalised socialist realism: positive heroes, class struggle, and optimistic endings, with campaigns punishing deviation. Ding Ling and Zhao Shuli, once celebrated, were attacked in turn. During the Cultural Revolution (1966-76) model operas and approved works narrowed culture drastically, while writers were sent down, imprisoned, or silenced. After Mao's death, scar literature — named for Lu Xinhua's story The Wounded (1978) — narrated persecution, broken families, and lost youth. Yang Jiang's memoir of cadre school does so with dry restraint. The question throughout is what forms remain possible under command, and what testimony can repair.",
+    "shortAnswer": "In 1942, at Yan'an, Mao Zedong's Talks on Literature and Art required writers to serve workers, peasants, and soldiers, and subordinated art to politics. In the early People's Republic, with official endorsement developing especially in 1951-53, socialist realism was institutionalised: positive heroes, class struggle, and optimistic endings, with campaigns punishing deviation. Ding Ling and Zhao Shuli, once celebrated, were attacked in turn. During the Cultural Revolution (1966-76) model operas and approved works narrowed culture drastically, while writers were sent down, imprisoned, or silenced. After Mao's death, scar literature — named for Lu Xinhua's story The Wounded (1978) — narrated persecution, broken families, and lost youth. Yang Jiang's memoir of cadre school does so with dry restraint. The question throughout is what forms remain possible under command, and what testimony can repair.",
     "canSay": [
      "The Yan'an Talks subordinated art to politics.",
      "Socialist realism demanded positive heroes.",
@@ -5572,11 +5572,11 @@
    },
    "primary": {
     "work": "Mao Zedong, Talks at the Yan'an Forum excerpts; Lu Xinhua, The Wounded; Yang Jiang, Six Chapters from My Life Downunder",
-    "edition": "Bonnie S. McDougall, Mao Zedong's Talks at the Yan'an Conference on Literature and Art: A Translation of the 1943 Text with Commentary (University of Michigan Press, 1980); Lu Xinhua, The Wounded, in Geremie Barmé and Bennett Lee (eds.), The Wounded: New Stories of the Cultural Revolution 77-78 (Joint Publishing, 1979), with the story's translator credited in the anthology and to be named from that credit; Yang Jiang, Six Chapters from My Life Downunder, translated by Howard Goldblatt (University of Washington Press). Zhao Shuli and Ding Ling are discussed from scholarship, not assigned in translation.",
-    "translator": "Bonnie S. McDougall (Yan'an Talks); Howard Goldblatt (Yang Jiang); The Wounded's translator as credited in Barmé and Lee (eds.)",
+    "edition": "Bonnie S. McDougall, Mao Zedong's Talks at the Yan'an Conference on Literature and Art: A Translation of the 1943 Text with Commentary (University of Michigan Press, 1980); Lu Xinhua, The Wounded, translated by Bennett Lee and Geremie Barmé, in Geremie Barmé and Bennett Lee (eds.), The Wounded: New Stories of the Cultural Revolution 77-78 (Joint Publishing, 1979); Yang Jiang, Six Chapters from My Life Downunder, translated by Howard Goldblatt (University of Washington Press). Zhao Shuli and Ding Ling are discussed from scholarship, not assigned in translation.",
+    "translator": "Bonnie S. McDougall (Yan'an Talks); Bennett Lee and Geremie Barmé (The Wounded); Howard Goldblatt (Yang Jiang)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Yan'an Talks excerpts in McDougall, The Wounded in Barmé and Lee recording the translator credited there, and Yang Jiang in Goldblatt. No excerpt is quoted here because the assigned translations are in copyright and no official wording is quoted with certainty."
+    "readingNote": "Read Yan'an Talks excerpts in McDougall, The Wounded in Bennett Lee and Geremie Barmé's translation in Barmé and Lee (eds.), and Yang Jiang in Goldblatt. No excerpt is quoted here because the assigned translations are in copyright and no official wording is quoted with certainty."
    },
    "sections": [
     {
@@ -5584,7 +5584,7 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "The 1942 Yan'an Talks answered wartime base-area needs and became doctrine after 1949.",
+       "text": "The 1942 Yan'an Talks answered wartime base-area needs and became doctrine in the early People's Republic, as socialist realism was officially endorsed especially in 1951-53.",
        "sourceRefs": [
         {
          "sourceId": "mcdougall-yanan",
@@ -5692,7 +5692,7 @@
        ]
       },
       {
-       "text": "Richard King's contributors assess socialist writing's craft and constraints together, against both blanket dismissal and official celebration of the period.",
+       "text": "Richard King, in his authored monograph Milestones on a Golden Road, assesses socialist writing's craft and constraints together, against both blanket dismissal and official celebration of the period.",
        "sourceRefs": [
         {
          "sourceId": "king-milestones",
@@ -5746,8 +5746,8 @@
       "detail": "Yan'an Talks subordinate art"
      },
      {
-      "label": "1949",
-      "detail": "PRC institutionalises socialist realism"
+      "label": "1949-53",
+      "detail": "PRC founded; socialist realism officially endorsed, especially 1951-53"
      },
      {
       "label": "1966-76",
@@ -5774,7 +5774,7 @@
     {
      "id": "king-milestones",
      "title": "Milestones on a Golden Road: Writing for Chinese Socialism, 1945-80",
-     "author": "Richard King (ed.)",
+     "author": "Richard King",
      "publisher": "University of British Columbia Press, 2013",
      "kind": "academic-book"
     },
@@ -5795,7 +5795,7 @@
     {
      "id": "barme-wounded",
      "title": "The Wounded: New Stories of the Cultural Revolution 77-78",
-     "author": "Geremie Barmé and Bennett Lee (eds.)",
+     "author": "Geremie Barmé and Bennett Lee (eds.); Lu Xinhua, 'The Wounded', translated by Bennett Lee and Geremie Barmé",
      "publisher": "Joint Publishing, 1979",
      "kind": "primary-text"
     }
@@ -5874,7 +5874,7 @@
      "question": "The Yan'an Talks were delivered in:",
      "options": [
       "1942, at a forum on literature and art",
-      "1936, at the start of the Long March",
+      "1934, at the start of the Long March",
       "1966, at the Cultural Revolution's start",
       "1949, at the founding of the PRC"
      ],
@@ -6022,7 +6022,7 @@
     "modelAnswer": {
      "claim": "The Yan'an Talks in McDougall's translation can stage collective purpose but not doubt about the command itself; Yang Jiang in Goldblatt's translation can name injury through restraint, refusing both slogan and denunciation.",
      "evidence": "The Talks assign literature its audience and political task in advance, while Yang Jiang's cadre-school scenes let exact, dry detail accumulate until the waste of lives is unmistakable without an editorial verdict.",
-     "counter": "Richard King's contributors note real craft and popular reach in socialist writing; constraint and achievement coexist, which is why the period needs reading, not dismissal."
+     "counter": "Richard King notes real craft and popular reach in socialist writing; constraint and achievement coexist, which is why the period needs reading, not dismissal."
     },
     "sourceRefs": [
      {

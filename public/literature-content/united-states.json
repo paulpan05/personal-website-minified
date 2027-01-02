@@ -5554,19 +5554,19 @@
    "hours": 9,
    "accelerated": true,
    "entry": {
-    "invitation": "A house is haunted by a murdered child, and the haunting is also an archive: what slavery did to memory, a novel makes literal.",
+    "invitation": "A house is haunted by a murdered child. Think of that haunting as a stored record of the past — an archive kept in rooms and bodies rather than in documents — that people can walk into and be hurt by: what slavery did to memory, the novel makes literal.",
     "whyItMatters": "Morrison is the inheritor and reviser of this whole section — Faulkner's county, Ellison's invisibility, Hurston's folk voice — and the clearest case of fiction reworking national history.",
-    "shortAnswer": "Toni Morrison's Beloved (1987) is set after the American Civil War, in a Cincinnati house haunted by the baby Sethe killed rather than surrender to slavery. Morrison calls the past's persistence 'rememory': memory located in places and bodies, encountered whether willed or not. The novel draws on the historical Margaret Garner case and on slave narratives, but refuses to let documents have the last word; community, especially Black women's knowledge, must do the work of exorcism and repair. Morrison inherits Hurston's folk speech, Ellison's unseen narrator, Baldwin's witness, and Faulkner's haunted county, and revises each. Her Nobel lecture (1993) argues language itself can be an act of survival. Contemporary companions such as Marilynne Robinson and Colson Whitehead extend the history-haunting question differently. That inheritance is why Morrison closes this section: she gathers its arguments and refuses to leave them unchanged.",
+    "shortAnswer": "Toni Morrison's Beloved (1987) is set after the American Civil War, in a Cincinnati house haunted by the baby Sethe killed rather than surrender to slavery. Morrison calls the past's persistence 'rememory': Sethe explains it to Denver as memory located outside the self, in places and bodies, which someone else might encounter whether they will it or not. The novel draws on the historical Margaret Garner case and on slave narratives, but refuses to let documents have the last word; community, especially Black women's knowledge, confronts the haunting — but the ending leaves repair partial, since Beloved vanishes, the community also forgets, and the closing refrain warns against both repeating and burying the story. Morrison inherits Hurston's folk speech, Ellison's unseen narrator, Baldwin's witness, and Faulkner's haunted county, and revises each. Her Nobel lecture (1993) argues language itself can be an act of survival. Marilynne Robinson's Gilead, a dying minister's letter to his young son, asks how grace and family history can be handed on; Colson Whitehead's The Underground Railroad makes the railroad literal and sends Cora through states that each embody a different regime of American racism. That inheritance is why Morrison closes this section: she gathers its arguments and refuses to leave them unchanged.",
     "canSay": [
      "Rememory makes the past a place one can encounter.",
      "Beloved revises slave narrative and Faulknerian haunting.",
-     "Community, not documents alone, performs repair."
+     "Community women confront the haunting; repair remains partial and contested, not completed."
     ],
     "shouldNotClaim": [
      "Beloved is a documentary retelling of one case.",
      "The haunting is only a metaphor with no literal force in the novel."
     ],
-    "sixtySeconds": "Sethe's house is haunted by the child she killed rather than surrender to slavery, and Morrison calls that persistence rememory. The novel inherits Hurston, Ellison, Baldwin, and Faulkner and revises each. Community must do the repair documents cannot."
+    "sixtySeconds": "Sethe's house is haunted by the child she killed rather than surrender to slavery, and Morrison calls that persistence rememory. The novel inherits Hurston, Ellison, Baldwin, and Faulkner and revises each. Community women confront the haunting, but the ending's communal forgetting and closing refrain leave repair unsettled."
    },
    "primary": {
     "work": "Toni Morrison, Beloved (opening, Clearing sermon, haunted-house monologues and ending) and Nobel lecture (1993); Marilynne Robinson, Gilead (opening letter) and Colson Whitehead, The Underground Railroad, \"Georgia\" chapter, as companions",
@@ -5643,6 +5643,15 @@
          "locator": "Beloved, ending (community women at 124 and the closing refrain)"
         }
        ]
+      },
+      {
+       "text": "The companions answer Morrison differently: Gilead's opening letter, from the dying minister John Ames to his young son, treats history as something handed on in love and fallible memory, while Whitehead's 'Georgia' chapter makes the Underground Railroad a literal railroad carrying Cora out of slavery, so escape becomes a journey through distinct systems of American racism rather than into a single free North.",
+       "sourceRefs": [
+        {
+         "sourceId": "us12-primary-texts",
+         "locator": "Robinson, Gilead, opening letter; Whitehead, The Underground Railroad, 'Georgia' chapter"
+        }
+       ]
       }
      ]
     },
@@ -5651,11 +5660,11 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Chronology circles and revisits scenes as rememory dictates, so revelation follows emotional readiness rather than calendar order.",
+       "text": "On one influential reading, chronology circles and revisits scenes under rememory's pressure, so revelation often follows what characters can bear to know rather than calendar order alone; Morrison's withholding also controls what readers may know, and when.",
        "sourceRefs": [
         {
          "sourceId": "us12-primary-texts",
-         "locator": "Beloved, Sethe and Paul D rememory conversation"
+         "locator": "Beloved, Sethe's rememory conversation with Denver"
         }
        ]
       },
@@ -5706,7 +5715,7 @@
        ]
       },
       {
-       "text": "Jill Matus reads the exorcism ending as communal repair shadowed by the final refrain's warning against forgetting; repair and warning remain in tension.",
+       "text": "Jill Matus reads the exorcism ending as communal repair shadowed by the final refrain's warning against forgetting; repair, communal forgetting, and warning remain in tension.",
        "sourceRefs": [
         {
          "sourceId": "matus-morrison",
@@ -5730,7 +5739,7 @@
        ]
       },
       {
-       "text": "Companion writers Robinson and Whitehead risk token pairing; each needs its own terms, not only Morrison's shadow.",
+       "text": "Companion writers Robinson and Whitehead appear here only in an opening letter and a single chapter; each needs reading on its own terms, not only as Morrison's successor, and excerpting them risks token pairing.",
        "sourceRefs": [
         {
          "sourceId": "us12-primary-texts",
@@ -5759,8 +5768,8 @@
       "detail": "The young woman calling herself Beloved embodies what the community could not bury."
      },
      {
-      "label": "Repair",
-      "detail": "Black women's communal action exorcises and reclaims."
+      "label": "Repair, unsettled",
+        "detail": "Black women's communal action confronts Beloved; communal forgetting and the final refrain limit any claim of completed repair."
      }
     ]
    },
@@ -5805,11 +5814,11 @@
     {
      "id": "US12-C1",
      "front": "What is rememory in Beloved?",
-     "back": "Morrison's term for memory located in places and bodies, encountered whether willed or not, not merely recalled.",
+     "back": "Sethe's term, explained to Denver, for memory located outside the self in places and bodies, which another person might encounter whether they will it or not — not merely private recall.",
      "sourceRefs": [
       {
        "sourceId": "us12-primary-texts",
-       "locator": "Beloved, Sethe and Paul D rememory conversation"
+       "locator": "Beloved, Sethe's rememory conversation with Denver"
       }
      ]
     },
@@ -5860,7 +5869,7 @@
     {
      "id": "US12-C6",
      "front": "How does Morrison inherit Faulkner and revise him?",
-     "back": "She takes the haunted county and scrambled time but centres Black women's knowledge and communal repair.",
+     "back": "She takes the haunted place and scrambled time but centres Black women's knowledge and a communal confrontation whose repair stays partial, shadowed by forgetting.",
      "sourceRefs": [
       {
        "sourceId": "matus-morrison",
@@ -5880,11 +5889,11 @@
       "Easily forgotten once the house is sold"
      ],
      "correct": 1,
-     "explanation": "The past is encountered in house and flesh, unbidden.",
+     "explanation": "As Sethe tells Denver, the past is located outside the self and encountered in house and flesh, unbidden.",
      "sourceRefs": [
       {
        "sourceId": "us12-primary-texts",
-       "locator": "Beloved, Sethe and Paul D rememory conversation"
+       "locator": "Beloved, Sethe's rememory conversation with Denver"
       }
      ]
     },
@@ -5926,19 +5935,19 @@
     },
     {
      "id": "US12-Q4",
-     "question": "The novel's circling chronology follows...",
+     "question": "In this module's rememory reading, the novel's circling chronology is best described as following...",
      "options": [
-      "Newspaper dates for the Garner case",
-      "Emotional readiness and rememory's pressure",
-      "Calendar order from slavery to freedom",
-      "A detective's inquiry into the haunting"
+      "A strictly documented sequence of Garner-case dates",
+      "What characters can bear to know, under rememory's pressure",
+      "Paul D's chronological investigation of 124",
+      "Denver's diary entries, dated day by day"
      ],
      "correct": 1,
-     "explanation": "Revelation arrives as characters can bear it.",
+     "explanation": "On this reading — one account of the form, not its sole cause — revelation often arrives as characters can bear it, while Morrison's withholding governs the reader's knowledge too.",
      "sourceRefs": [
       {
        "sourceId": "us12-primary-texts",
-       "locator": "Beloved, Sethe and Paul D rememory conversation"
+       "locator": "Beloved, Sethe's rememory conversation with Denver"
       }
      ]
     },
@@ -5962,7 +5971,7 @@
     },
     {
      "id": "US12-Q6",
-     "question": "The ending's communal exorcism chiefly shows repair as...",
+     "question": "The ending's communal confrontation chiefly shows the haunting being met by...",
      "options": [
       "Black women's collective action at the house",
       "Paul D's departure from the haunted house",
@@ -5970,7 +5979,7 @@
       "A legal verdict delivered by the court"
      ],
      "correct": 0,
-     "explanation": "Community women confront the haunting together.",
+     "explanation": "Community women confront the haunting together; Beloved's disappearance still does not settle repair, as the communal forgetting and closing refrain show.",
      "sourceRefs": [
       {
        "sourceId": "us12-primary-texts",
@@ -6021,9 +6030,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Morrison inherits Faulkner's haunted place and scrambled time but transfers authority to Black women's communal knowledge, so haunting ends in repair rather than endurance.",
-     "evidence": "Like Yoknapatawpha, 124 holds generations in one address; unlike Benjy's continuous loss in The Sound and the Fury, the community women who gather at 124 at the ending change the house's terms, and Baby Suggs's Clearing sermon supplies the theology of loved flesh that Faulkner's county lacks.",
-     "counter": "A rival reading calls Beloved simply Faulknerian; the Garner source, rememory's definition, and the exorcism's agents show a deliberate revision, not imitation."
+     "claim": "Morrison inherits Faulkner's haunted place and scrambled time but transfers authority to Black women's communal knowledge; the result is not clean repair but a communal confrontation whose gains are shadowed by forgetting.",
+     "evidence": "Like Yoknapatawpha, 124 holds generations in one address, and Sethe's account of rememory to Denver makes that holding literal: the past waits in places for others to encounter. Unlike Benjy's continuous loss in The Sound and the Fury, the community women who gather at 124 at the ending change the house's terms, and Baby Suggs's Clearing sermon supplies a theology of loved flesh; yet the closing forgetting and the refrain about a story not to pass on refuse to certify that change as completed repair.",
+     "counter": "A serious rival grants Morrison's distinct historical material — the Garner source, slave narrative, and Black folk practice — but argues that scrambled time and the haunted house are broadly modernist and Faulknerian inheritances, and that communal authority is overstated: the same community ostracised Sethe and later forgets Beloved. That rival is right about the debt and about repair's limits. The revision claim survives more narrowly: not an escape from inheritance or a completed cure, but a change in who knows and who acts, grounded in rememory as Sethe defines it to Denver."
     },
     "sourceRefs": [
      {

@@ -3510,9 +3510,9 @@
    "entry": {
     "invitation": "Young adult fiction sits between children's books and adult novels, and its borders are policed by shelving as much as by style.",
     "whyItMatters": "YA is where many readers first meet dystopia, first-person voice, and arguments about power. Its market category shapes what gets written.",
-    "shortAnswer": "Young adult literature is defined by a cluster: a teenage protagonist, a voice close to adolescent experience, and a market category with its own shelves, prizes, and gatekeepers. S. E. Hinton's The Outsiders, begun when she was a teenager, gave working-class gang loyalty a first-person voice adult fiction had rarely granted it. Roberta Seelinger Trites argues adolescent literature is about power: protagonists learn how institutions, families, and their own bodies constrain and enable them. Dystopian YA such as Suzanne Collins's The Hunger Games literalises that lesson, turning state spectacle and media into the machinery a teenager must read to survive. Translated YA such as Cornelia Funke’s Inkheart, in Anthea Bell’s translation, complicates any single model of adolescence, since school, family duty, and coming of age are organised differently across cultures.",
+    "shortAnswer": "Young adult literature is defined by a cluster: typically a teenage protagonist, a voice close to adolescent experience, and a market category with its own shelves, prizes, and gatekeepers. S. E. Hinton's The Outsiders, begun when she was a teenager, gave working-class gang loyalty a first-person voice adult fiction had rarely granted it. Roberta Seelinger Trites argues adolescent literature is about power: protagonists learn how institutions, families, and their own bodies constrain and enable them. Dystopian YA such as Suzanne Collins's The Hunger Games literalises that lesson, turning state spectacle and media into the machinery a teenager must read to survive. Cornelia Funke's Inkheart, in Anthea Bell's translation, tests that cluster from the global side: its protagonist Meggie is twelve, below the teenage-protagonist criterion, and the book sits at the children's/YA crossover boundary, yet its questions of identity, family duty, and who holds power over stories are the module's questions. Global YA therefore is not just a US teenage model exported; translated boundary cases show school, family duty, and coming of age organised differently across cultures.",
     "canSay": [
-     "YA is protagonist, voice, and market category together.",
+     "YA is protagonist, voice, and market category together — and boundary cases such as twelve-year-old Meggie in Inkheart show age is a criterion, not an absolute.",
      "Adolescent literature centrally negotiates power.",
      "Dystopia literalises institutional control over teenagers."
     ],
@@ -3520,18 +3520,18 @@
      "YA is defined by protagonist age alone.",
      "Dystopian YA is only an escape from real politics."
     ],
-    "sixtySeconds": "YA combines a teenage protagonist, an adolescent voice, and a market shelf with gatekeepers. Hinton grants gang loyalty first-person dignity, and Collins turns state spectacle into survival reading. Trites's key word is power: who constrains the teenager, and how they answer."
+    "sixtySeconds": "YA combines a teenage protagonist, an adolescent voice, and a market shelf with gatekeepers. Hinton grants gang loyalty first-person dignity, and Collins turns state spectacle into survival reading. Trites's key word is power: who constrains the young protagonist, and how they answer — a question Inkheart, with twelve-year-old Meggie in Anthea Bell's translation, poses at the children's/YA boundary."
    },
    "primary": {
     "work": "S. E. Hinton, The Outsiders (1967), brief quotation only; Suzanne Collins, The Hunger Games (2008), brief quotation only; Cornelia Funke, Inkheart, trans. Anthea Bell, brief quotation only; Louisa May Alcott, Little Women (1868-69) excerpt for contrast",
-    "edition": "Library copies for Hinton and Collins; Project Gutenberg for Alcott",
+    "edition": "Library copies for Hinton, Collins, and Funke in Anthea Bell's translation; Project Gutenberg for Alcott",
     "translator": "Anthea Bell (Cornelia Funke, Inkheart)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "“Christmas won't be Christmas without any presents,” grumbled Jo, lying on the rug.",
      "attribution": "Louisa May Alcott, Little Women (1868), chapter 1, Project Gutenberg text"
     },
-    "readingNote": "Hinton and Collins are excerpt-first from library copies; no in-copyright passage is reproduced here. Alcott is read openly at Project Gutenberg as a pre-YA antecedent for contrast."
+    "readingNote": "Hinton and Collins are excerpt-first from library copies; no in-copyright passage is reproduced here. Read the opening chapters of Inkheart in Anthea Bell's translation from a library copy, noting that Meggie is twelve and asking why the book is shelved at the children's/YA boundary and who controls stories and reading in it. Alcott is read openly at Project Gutenberg as a pre-YA antecedent for contrast."
    },
    "sections": [
     {
@@ -3557,11 +3557,15 @@
        ]
       },
       {
-       "text": "Dystopian series in the 2000s made YA a global commercial category with film tie-ins.",
+       "text": "Suzanne Collins's The Hunger Games appeared in print in 2008; its film adaptation and tie-ins followed in 2012 and helped make dystopian YA a global commercial category. Print success and later film amplification are distinct steps, not one 2000s event.",
        "sourceRefs": [
         {
-         "sourceId": "cart",
-         "locator": "ch. 7, 'Genre on the Agenda' (3rd ed., 2016; later series postdate it)"
+         "sourceId": "collins-hungergames",
+         "locator": "The Hunger Games (Scholastic, 2008), title page and Part I"
+        },
+        {
+         "sourceId": "hunger-games-film",
+         "locator": "The Hunger Games film (2012) and its tie-in editions"
         }
        ]
       }
@@ -3590,11 +3594,15 @@
        ]
       },
       {
-       "text": "Alcott's Jo already chafes at prescribed girlhood, but within a family novel addressed across ages.",
+       "text": "Alcott's Jo already chafes at prescribed girlhood, but within a family novel addressed across ages; Funke's Meggie, twelve in Inkheart (trans. Anthea Bell), likewise tests the category from below the teenage threshold, as identity and power over stories are negotiated inside family duty rather than a US high-school frame.",
        "sourceRefs": [
         {
          "sourceId": "alcott",
          "locator": "Little Women, ch. 1, 'Playing Pilgrims'"
+        },
+        {
+         "sourceId": "alcott",
+         "locator": "Inkheart, opening chapters, in Anthea Bell's translation (Meggie, aged twelve)"
         }
        ]
       }
@@ -3605,11 +3613,15 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "First-person present-tense voice became a YA signature, signalling immediacy and limited knowledge.",
+       "text": "First-person present-tense voice became a YA signature, signalling immediacy and limited knowledge — but it is not universal: Inkheart's third-person narration around twelve-year-old Meggie is a translated boundary case shelved near YA without either that voice or a teenage protagonist.",
        "sourceRefs": [
         {
          "sourceId": "cart",
          "locator": "ch. 6, 'A New Literature for a New Millennium?'"
+        },
+        {
+         "sourceId": "alcott",
+         "locator": "Inkheart, opening chapters, in Anthea Bell's translation (third-person narration; Meggie, aged twelve)"
         }
        ]
       },
@@ -3675,11 +3687,15 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "A market category can narrow adolescence to one country's school and family patterns.",
+       "text": "A market category can narrow adolescence to one country's school and family patterns: Inkheart, a German novel in Anthea Bell's translation with a twelve-year-old protagonist, sits at the children's/YA boundary and warns against treating the US teenage-protagonist model as the global norm for identity, power, or coming of age.",
        "sourceRefs": [
         {
          "sourceId": "cart",
          "locator": "ch. 1, 'From Sue Barton to the Sixties'; ch. 2, 'The Sixties and Seventies'"
+        },
+        {
+         "sourceId": "alcott",
+         "locator": "Inkheart, opening chapters, in Anthea Bell's translation (Meggie, aged twelve)"
         }
        ]
       },
@@ -3709,12 +3725,12 @@
       "detail": "The Outsiders: realist adolescent voice"
      },
      {
-      "label": "2000s",
-      "detail": "Dystopian series go global with film"
+      "label": "2008",
+      "detail": "The Hunger Games in print; dystopian YA expands"
      },
      {
-      "label": "Now",
-      "detail": "Translation and crossover reshape shelves"
+      "label": "2012–now",
+      "detail": "Film tie-ins globalise dystopian series; translation and crossover (e.g. Inkheart) reshape shelves"
      }
     ]
    },
@@ -3753,13 +3769,20 @@
      "author": "Suzanne Collins",
      "publisher": "Scholastic",
      "kind": "primary-text"
+    },
+    {
+     "id": "hunger-games-film",
+     "author": "Lionsgate",
+     "title": "The Hunger Games (film, 2012)",
+     "publisher": "Lionsgate",
+     "kind": "reference"
     }
    ],
    "cards": [
     {
      "id": "GE8-C1",
      "front": "What three things define YA together?",
-     "back": "Teenage protagonist, adolescent voice, and a market category with gatekeepers.",
+     "back": "Typically a teenage protagonist, adolescent voice, and a market category with gatekeepers; boundary cases such as twelve-year-old Meggie in Inkheart test the age criterion.",
      "sourceRefs": [
       {
        "sourceId": "cart",
@@ -3813,8 +3836,8 @@
     },
     {
      "id": "GE8-C6",
-     "front": "Why does global YA complicate the category?",
-     "back": "School, family duty, and coming of age are organised differently across cultures.",
+     "front": "How does Inkheart complicate global YA?",
+     "back": "Meggie is twelve, below the teenage criterion, in a German novel read in Anthea Bell's translation at the children's/YA boundary; identity, family duty, and power over stories are organised differently from the US teenage model.",
      "sourceRefs": [
       {
        "sourceId": "cart",
@@ -3834,7 +3857,7 @@
       "Protagonist age and school setting"
      ],
      "correct": 0,
-     "explanation": "Age alone does not explain shelving, voice, or gatekeeping.",
+     "explanation": "Age alone does not explain shelving, voice, or gatekeeping — twelve-year-old Meggie in Inkheart is shelved at the children's/YA boundary despite failing the teenage criterion.",
      "sourceRefs": [
       {
        "sourceId": "cart",
@@ -3880,15 +3903,15 @@
     },
     {
      "id": "GE8-Q4",
-     "question": "In The Hunger Games, state power operates largely through what?",
+     "question": "In The Hunger Games, which combination best captures how state power operates?",
      "options": [
-      "Scarcity managed through district quotas alone",
-      "Surveillance by districts without any spectacle",
-      "Propaganda broadcasts with no arena at all",
+      "Quotas, hunger, and peacekeeper violence",
+      "Surveillance, informers, and district punishment",
+      "Propaganda, ceremony, and Capitol display",
       "Spectacle, surveillance, and televised arena"
      ],
      "correct": 3,
-     "explanation": "The Games turn media performance into survival.",
+     "explanation": "Quotas, violence, and propaganda all matter, but the Games combine them into televised spectacle under surveillance, with the arena as the enforcing stage.",
      "sourceRefs": [
       {
        "sourceId": "collins-hungergames",
@@ -3936,7 +3959,7 @@
    "practice": {
     "id": "GE8-P1",
     "title": "Power, voice, shelf",
-    "prompt": "Compare an excerpt from Hinton or Collins with Alcott's opening. Argue how voice and institutional power differ across the category boundary.",
+    "prompt": "Compare an excerpt from Hinton, Collins, or Funke's Inkheart in Anthea Bell's translation with Alcott's opening. Argue how voice and institutional power differ across the category boundary, addressing protagonist age and shelving if you choose Inkheart (Meggie is twelve).",
     "answerSections": [
      {
       "id": "claim",
@@ -3977,12 +4000,16 @@
     "modelAnswer": {
      "claim": "Hinton's first-person voice claims judgement for a classified delinquent, while Alcott's narrator mediates Jo for a family audience.",
      "evidence": "Ponyboy interprets his own gang loyalty from inside, whereas Jo's grumble is framed by a narrator who explains the household to readers of several ages.",
-     "counter": "A rival reading says both simply centre spirited youth; the difference is who controls interpretation and which institutions answer back."
+     "counter": "A rival reading says both simply centre spirited youth; the difference is who controls interpretation and which institutions answer back. Inkheart sharpens the point globally: twelve-year-old Meggie fails the teenage criterion yet negotiates identity, family duty, and power over stories at the children's/YA boundary."
     },
     "sourceRefs": [
      {
       "sourceId": "trites",
       "locator": "Introduction"
+     },
+     {
+      "sourceId": "alcott",
+      "locator": "Inkheart, opening chapters, in Anthea Bell's translation (Meggie, aged twelve); Little Women, ch. 1"
      }
     ]
    }

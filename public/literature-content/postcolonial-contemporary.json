@@ -3104,7 +3104,7 @@
    },
    "primary": {
     "work": "Elena Ferrante, My Brilliant Friend (2011); Olga Tokarczuk, Flights (2007) as counterpoint",
-    "edition": "Europa Editions (Ferrante); Fitzcarraldo Editions / Riverhead (Tokarczuk)",
+    "edition": "Europa Editions (Ferrante); Fitzcarraldo Editions, 2017 (UK) / Riverhead, 2018 (US) (Tokarczuk)",
     "translator": "Ann Goldstein (Ferrante, from Italian); Jennifer Croft (Tokarczuk, from Polish)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
@@ -3200,7 +3200,7 @@
        ]
       },
       {
-       "text": "Tokarczuk's fragment form refuses hierarchy among its pieces, so an airport note and a historical life carry equal weight.",
+       "text": "Tokarczuk's fragments are set side by side without a continuous plot ranking them, but they are not equal in length, recurrence or thematic weight: brief travel notes gain force by juxtaposition with longer historical lives, so any claim of non-hierarchy must be argued from those relations, not assumed from fragmentation alone.",
        "sourceRefs": [
         {
          "sourceId": "tokarczuk-flights",
@@ -3312,7 +3312,7 @@
      "id": "tokarczuk-flights",
      "author": "Olga Tokarczuk, trans. Jennifer Croft",
      "title": "Flights",
-     "publisher": "Fitzcarraldo Editions / Riverhead, 2017 (Polish original 2007)",
+     "publisher": "Fitzcarraldo Editions, 2017 (UK); Riverhead, 2018 (US); Polish original 2007",
      "kind": "primary-text"
     },
     {
@@ -3489,13 +3489,13 @@
      "id": "CW7-Q5",
      "question": "Milkova reads Ferrante chiefly as what?",
      "options": [
-      "World literature travelling through translation",
-      "Children's author misread by adults",
-      "Poet whose novels are secondary work",
-      "Regional writer unknown outside Naples and Italy"
+      "World literature travelling through translation and adaptation",
+      "A national realist whose Naples setting fixes her meaning at home",
+      "A pseudonymous author whose concealed identity is the main object of study",
+      "A serial novelist whose quartet circulates mainly in its first language"
      ],
      "correct": 0,
-     "explanation": "Her book examines that global circulation.",
+     "explanation": "Milkova examines how Naples specificity travels through translation and adaptation, rather than treating pseudonym, serial form or national setting as a sufficient account.",
      "sourceRefs": [
       {
        "sourceId": "milkova-ferrante",
@@ -3566,7 +3566,7 @@
     "modelAnswer": {
      "claim": "Ferrante's saga better represents lives bound to a neighbourhood, because its returns enact how place keeps collecting debts.",
      "evidence": "The childhood dolls thrown into the cellar, the Solaras' violence, and injuries from the neighbourhood reappear across the quartet decades later, while Elena's narration shows escape to Pisa and marriage never cancelling origin. Tokarczuk's fragment on the anatomist Philip Verheyen writing letters to his amputated leg does the opposite work: a life is assembled from travel, body parts and brief encounters, movement without a home neighbourhood to return to.",
-     "counter": "Tokarczuk's fragments better fit mobile lives, and Ferrante's continuity may flatter readers who want lives to cohere."
+     "counter": "Tokarczuk's fragments better fit mobile lives, and Ferrante's continuity may flatter readers who want lives to cohere. That is a real limit, but it does not overturn the claim for neighbourhood-bound lives: Ferrante's returns show coherence being imposed by Elena's narration and contested by Lila's vanishing, while the debts themselves recur whether Elena wants them or not; Tokarczuk's constellation is stronger precisely where movement, not return, structures a life."
     },
     "sourceRefs": [
      {

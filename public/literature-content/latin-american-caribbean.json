@@ -4516,19 +4516,19 @@
    "hours": 8.0,
    "accelerated": false,
    "entry": {
-    "invitation": "Homer retold among St Lucian fishermen, a Trinidadian clerk dreaming of a house, and Jane Eyre's madwoman given a name.",
+    "invitation": "Homer retold among St Lucian fishermen, a Trinidadian clerk dreaming of a house, and Jane Eyre's Bertha Mason reimagined as Antoinette Cosway.",
     "whyItMatters": "The English-speaking Caribbean inherited English from empire and slavery. Walcott, Naipaul, and Rhys each write that language back: as epic, as comedy of dependence and mimicry of colonial respectability, and as a counter-narrative that answers a canonical English novel.",
-    "shortAnswer": "Derek Walcott of St Lucia won the Nobel Prize in 1992. His Omeros (1990) retells Homer among Caribbean fishermen — Achille, Hector, and Helen — in long rhyming lines that carry slavery, colonial history, and the sea itself. V. S. Naipaul, born in Trinidad to a family of Indian descent, wrote A House for Mr Biswas (1961), in which Mohun Biswas, a sign-painter turned journalist, struggles to escape his wife's family's house and own a home of his own; the comedy is exact and the sadness underneath it is about colonial dependence. Jean Rhys, born in Dominica, wrote Wide Sargasso Sea (1966), giving Jane Eyre's Bertha Mason a name, Antoinette Cosway, a Caribbean childhood, and a marriage to the unnamed Rochester that destroys her. Empire's language, in all three, is neither simply rejected nor simply accepted: it is inhabited, bent, and made to testify.",
+    "shortAnswer": "Derek Walcott of St Lucia won the Nobel Prize in 1992. His Omeros (1990) retells Homer through St Lucian fishermen Achille and Hector and Helen, a waitress and domestic worker, in long rhyming lines that carry slavery, colonial history, and the sea itself. V. S. Naipaul, born in Trinidad to a family of Indian descent, wrote A House for Mr Biswas (1961), in which Mohun Biswas, a sign-painter turned journalist, struggles to escape his wife's family's house and own a home of his own; the comedy is exact and the sadness underneath it is about colonial dependence. Jean Rhys, born in Dominica, wrote Wide Sargasso Sea (1966), reimagining Jane Eyre's Bertha Antoinetta Mason as Antoinette Cosway, giving her a Caribbean childhood and a marriage that destroys her. Empire's language, in all three, is neither simply rejected nor simply accepted: it is inhabited, bent, and made to testify.",
     "canSay": [
      "Walcott claims epic scale for Caribbean fishermen and the sea that carries their history.",
      "Naipaul's house plot turns colonial dependence into comedy and quiet tragedy.",
-     "Rhys answers Jane Eyre by naming Antoinette and narrating her destruction."
+     "Rhys answers Jane Eyre by reimagining Bertha Antoinetta Mason as Antoinette Cosway and narrating her destruction."
     ],
     "shouldNotClaim": [
      "Do not call these writers simply English or simply anti-English; each inhabits and bends the language differently.",
      "Do not treat Omeros as a copy of Homer; the parallels are transformed by slavery and the Caribbean sea."
     ],
-    "sixtySeconds": "Walcott gives St Lucian fishermen Homeric names and epic lines that carry slavery's history. Naipaul makes Mr Biswas's hunger for a house a comedy of colonial dependence in Trinidad. Rhys names Jane Eyre's madwoman Antoinette and shows the marriage and empire that unmade her."
+    "sixtySeconds": "Walcott gives St Lucian fishermen Homeric names and epic lines that carry slavery's history. Naipaul makes Mr Biswas's hunger for a house a comedy of colonial dependence in Trinidad. Rhys reimagines Jane Eyre's Bertha Mason as Antoinette Cosway and shows the marriage and empire that unmade her."
    },
    "primary": {
     "work": "Derek Walcott, Omeros (1990), Books 1–2; V. S. Naipaul, A House for Mr Biswas (1961), Prologue and ‘The Tulsis’; Jean Rhys, Wide Sargasso Sea (1966), Parts One and Two",
@@ -4688,7 +4688,7 @@
        ]
       },
       {
-       "text": "Rhys's Antoinette is a white Creole; centring her does not centre Black Caribbean women, a limit later writers addressed.",
+       "text": "Rhys's Antoinette is a white Creole, so centring her does not centre Black Caribbean women in this novel; that is a limit of Rhys's focalisation, not a timeline in which Black Caribbean women's centrality arrived later — Mary Prince's first-person narrative of enslavement appeared in 1831, more than a century before Wide Sargasso Sea.",
        "sourceRefs": [
         {
          "sourceId": "s2",
@@ -4723,7 +4723,7 @@
      },
      {
       "label": "Brontë to Rhys",
-      "detail": "Bertha Mason becomes Antoinette Cosway, with a childhood and a voice."
+      "detail": "Brontë's Bertha Antoinetta Mason is reimagined as Antoinette Cosway, with a childhood and a voice."
      },
      {
       "label": "English itself",
@@ -4765,7 +4765,7 @@
     {
      "id": "LA10-C1",
      "front": "Whom does Omeros give Homeric names to?",
-     "back": "St Lucian fishermen such as Achille and Hector, and Helen, in an epic of the Caribbean sea.",
+     "back": "Fishermen Achille and Hector, and Helen — a waitress and domestic worker, not a fisherman — in an epic of the Caribbean sea.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -4787,7 +4787,7 @@
     {
      "id": "LA10-C3",
      "front": "Who is Antoinette Cosway?",
-     "back": "Rhys's name and history for Bertha Mason, the madwoman in Jane Eyre's attic.",
+     "back": "Rhys's reimagining of Brontë's Bertha Antoinetta Mason, given a Caribbean childhood, history and voice before the attic in Jane Eyre.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -4820,7 +4820,7 @@
     {
      "id": "LA10-C6",
      "front": "What limit does centring Antoinette leave?",
-     "back": "She is a white Creole; Black Caribbean women's centrality came from later writers.",
+     "back": "She is a white Creole, so the novel does not centre Black Caribbean women; Mary Prince's first-person slavery narrative (1831) shows their centrality in print long predates Rhys.",
      "sourceRefs": [
       {
        "sourceId": "s2",
@@ -4835,12 +4835,12 @@
      "question": "Walcott's Omeros retells which epic tradition?",
      "options": [
       "Virgil's Aeneid in colonial Jamaica and Barbados",
-      "Homer's Iliad and Odyssey in the Caribbean",
       "The Norse sagas in the North Atlantic",
+      "Homer's Iliad and Odyssey in the Caribbean",
       "Dante's Inferno in Port of Spain"
      ],
-     "correct": 1,
-     "explanation": "Achille, Hector, and Helen carry Homer into St Lucian waters.",
+     "correct": 2,
+     "explanation": "Fishermen Achille and Hector, and Helen, a waitress and domestic worker, carry Homer into St Lucian waters.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -4888,12 +4888,12 @@
      "id": "LA10-Q4",
      "question": "Naipaul was born in Trinidad to a family of what descent?",
      "options": [
-      "Portuguese descent from Madeiran settlers",
       "Indian descent from indentured labourers",
+      "Portuguese descent from Madeiran settlers",
       "Chinese descent from merchant traders",
       "African descent from enslaved ancestors"
      ],
-     "correct": 1,
+     "correct": 0,
      "explanation": "His family came from India's indentured migration to Trinidad.",
      "sourceRefs": [
       {
@@ -4907,11 +4907,11 @@
      "question": "Donnell's history of Caribbean literature resists what?",
      "options": [
       "Including writers living in diaspora in London and Toronto",
-      "Drawing a single line from nationalism to maturity and diaspora",
+      "Reading poetry alongside fiction, drama, and memoir",
       "Mentioning gender or race at all",
-      "Reading poetry alongside fiction, drama, and memoir"
+      "Drawing a single line from nationalism to maturity and diaspora"
      ],
-     "correct": 1,
+     "correct": 3,
      "explanation": "She attends to gender, race, and region against one master plot.",
      "sourceRefs": [
       {
@@ -4925,11 +4925,11 @@
      "question": "Rhys's opening line shows white Creoles doing what?",
      "options": [
       "Building a school for Creole children",
-      "Closing ranks when trouble comes",
       "Freeing enslaved people before the law",
+      "Closing ranks when trouble comes",
       "Leaving Dominica for England at once"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "The line announces race and fear after emancipation.",
      "sourceRefs": [
       {
@@ -4981,7 +4981,7 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Rhys inhabits Brontë's novel and bends it until its madwoman becomes a person: English narration itself is split, so Rochester's account convicts him in his own words.",
+     "claim": "Rhys inhabits Brontë's novel and bends it until Bertha Antoinetta Mason, reimagined as Antoinette Cosway, speaks with a history of her own: English narration itself is split, so Rochester's account convicts him in his own words.",
      "evidence": "Antoinette's Part One childhood narration establishes a Caribbean world Rochester reads as excess and threat, beginning ‘They say when trouble comes close ranks, and so the white people did.’ His Part Two sections, meant to justify him, record his coldness and purchase of a wife, so the canonical form testifies against its hero.",
      "counter": "A counter-reading notes Antoinette remains a white Creole and the novel still orbits an English book. True, and Rhys knows it: the counter-narrative works from inside the house it cannot fully leave, which is its subject."
     },

@@ -5651,28 +5651,28 @@
    "entry": {
     "invitation": "Lovers flee to a wood where fairies scramble their desires; a prince drinks in a tavern while rebellion gathers. Comedy and history both ask who should rule, and by what right.",
     "whyItMatters": "Shakespeare's comedies and histories built English theatre's range. Pairing them shows festive disorder and political disorder as two mirrors of legitimate order.",
-    "shortAnswer": "In A Midsummer Night's Dream, Athenian law threatens Hermia with death or a nunnery for refusing her father's choice, so lovers flee to a wood where fairy magic scrambles desire and identity. Comedy lets disorder expose how arbitrary the city's order was, then reorders couples in marriage, though the fairy king's power and Bottom's transformation leave residue. Henry IV Part 1 asks the same question in politics. Henry IV took the throne from Richard II, so his legitimacy is haunted; rebellion claims to restore right. Prince Hal moves between court and Falstaff's tavern, learning kingship among thieves while promising to cast them off. Festive comedy and chronicle history thus mirror each other: both stage misrule, carnival or rebellion, to test what order deserves obedience.",
+    "shortAnswer": "In A Midsummer Night's Dream, Athenian law threatens Hermia with death or a nunnery for refusing her father's choice, so lovers flee to a wood where fairy magic scrambles desire and identity. Comedy lets disorder expose how arbitrary the city's order was, then reorders couples in marriage, though the settlement is not wholly free: Demetrius remains under the love juice, Titania has been manipulated, and Bottom is left with a dream he cannot explain. Henry IV Part 1 asks the same question in politics. Henry IV took the throne from Richard II, so his legitimacy is haunted; rebellion claims to restore right. Prince Hal moves between court and Falstaff's tavern, learning kingship among thieves while promising to cast them off. Festive comedy and chronicle history thus mirror each other: both stage misrule, carnival or rebellion, to test what order deserves obedience.",
     "canSay": [
      "Comedy's wood exposes the city's arbitrary law.",
      "History's rebellion tests a usurping king's legitimacy.",
      "Hal and Falstaff stage misrule inside the state."
     ],
     "shouldNotClaim": [
-     "Do not claim comedy simply restores order without residue or coercion.",
+     "Do not claim comedy simply restores order: Demetrius's continuing enchantment and Titania's manipulation are coercion inside the settlement.",
      "Do not treat Shakespeare's history plays as accurate chronicle record."
     ],
-    "sixtySeconds": "Midsummer's wood scrambles lovers whom Athenian law would crush, then marries them off with residue. Henry IV faces rebellion against a taken throne while Hal learns rule in Falstaff's tavern. Both genres stage misrule to test legitimate order."
+    "sixtySeconds": "Midsummer's wood scrambles lovers whom Athenian law would crush, then marries the couples off — but Demetrius is still enchanted and Titania was manipulated, so the happy ending is not wholly consensual. Henry IV faces rebellion against a taken throne while Hal learns rule in Falstaff's tavern. Both genres stage misrule to test legitimate order."
    },
    "primary": {
     "work": "A Midsummer Night's Dream and Henry IV Part 1, complete",
-    "edition": "Folger Shakespeare Library open editions; Standard Ebooks",
+    "edition": "Folger Shakespeare Library open editions (Shakespeare's underlying plays are public domain; Folger's edited text is under its stated licence and attribution terms); Standard Ebooks",
     "translator": null,
     "rights": "public-domain",
     "excerpt": {
-     "text": "If we shadows have offended, / Think but this, and all is mended, / That you have but slumber'd here / While these visions did appear.",
-     "attribution": "William Shakespeare, A Midsummer Night's Dream, Puck's epilogue"
+     "text": "If we shadows have offended, / Think but this and all is mended: / That you have but slumbered here / While these visions did appear.",
+     "attribution": "William Shakespeare, A Midsummer Night's Dream, 5.1, Puck's epilogue (Folger text)"
     },
-    "readingNote": "Read both plays complete in the Folger open editions, and watch a staged performance if possible. Folger and Arden notes are in copyright: use them for study and quote editorial matter only briefly."
+    "readingNote": "Read both plays complete in the Folger open editions, and watch a staged performance if possible. Shakespeare's underlying plays are public domain, but Folger's edited text carries its stated licence and attribution terms, and Folger and Arden notes are in copyright: use them for study and quote editorial matter only briefly."
    },
    "sections": [
     {
@@ -5713,7 +5713,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Puck's love juice makes Lysander and Demetrius pursue Helena, exposing desire as transferable and law as blind to it.",
+       "text": "The flower's juice, applied by Puck to Lysander (by mistake) and by Oberon himself to Demetrius, makes both men pursue Helena, exposing desire as transferable and law as blind to it.",
        "sourceRefs": [
         {
          "sourceId": "folger-texts",
@@ -5856,7 +5856,7 @@
      },
      {
       "label": "Marriage ending",
-      "detail": "Couples reordered, residue remains"
+      "detail": "Couples reordered, but Demetrius stays enchanted and Titania was manipulated"
      },
      {
       "label": "Falstaff's tavern",
@@ -5919,8 +5919,8 @@
     },
     {
      "id": "MR12-C2",
-     "front": "What does Puck's love juice reveal?",
-     "back": "Desire's transferability: lovers switch objects overnight.",
+     "front": "What does the love juice, applied by Puck and Oberon, reveal?",
+     "back": "Desire's transferability: Puck anoints Lysander and Oberon anoints Demetrius, and both switch to Helena overnight.",
      "sourceRefs": [
       {
        "sourceId": "folger-texts",
@@ -6012,11 +6012,11 @@
     },
     {
      "id": "MR12-Q3",
-     "question": "Rebellion in Henry IV Part 1 claims to",
+     "question": "The rebels' stated justification in Henry IV Part 1 is chiefly to",
      "options": [
-      "Abolish monarchy and proclaim a commonwealth in England",
-      "Crown Falstaff and divide England among the rebel lords",
-      "Install Falstaff as king, with Hal as his chief counsellor then in London",
+      "Defend Henry's title by defeating Mortimer's rival claim in Wales",
+      "Restore Richard II himself, alive, to the throne he lost",
+      "Make Hotspur king in place of both Henry and Mortimer",
       "Restore right and legitimacy against a king who took the throne"
      ],
      "correct": 3,
@@ -6126,8 +6126,8 @@
     ],
     "modelAnswer": {
      "claim": "Disorder exposes the arbitrariness or violence inside official order, even when the ending restores it.",
-     "evidence": "Athenian law would kill or cloister Hermia, while the wood's scramble shows desire's contingency; likewise Falstaff's tavern parodies court honour while Henry's taken throne invites the rebellion that mirrors it.",
-     "counter": "A rival reading sees endings simply endorsing order. The residue, coerced marriages and Hal's promised rejection, keeps the cost of order visible."
+     "evidence": "Athenian law would kill or cloister Hermia, while the wood's scramble — Puck anointing Lysander, Oberon anointing Demetrius, whose enchantment is never lifted — shows desire's contingency inside the marriage settlement; likewise Falstaff's tavern parodies court honour while Henry's taken throne invites the rebellion that mirrors it.",
+     "counter": "Barber's festive-comedy account, and Greenblatt's argument that subversion is staged, licensed, and contained, give the strong rival: holiday disorder clarifies and renews the order it interrupts, the marriages and the crown really are restored, and the apparent residue may be a licensed safety valve rather than a challenge. That restoration is real, and the claim must concede it. What survives is narrower: the renewed order still rests on visible coercion — Demetrius left enchanted, Titania manipulated, Hal's promised rejection of Falstaff — so renewal and cost have to be read together."
     },
     "sourceRefs": [
      {

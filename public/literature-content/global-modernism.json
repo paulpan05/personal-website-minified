@@ -4597,7 +4597,7 @@
    "entry": {
     "invitation": "Dream images cross the Atlantic and meet a poet who turns them toward death, earth, and New York crowds.",
     "whyItMatters": "Surrealism travelled and changed. Lorca shows a Spanish poet taking automatism and dream imagery into his own theatre and a New York sequence that judges modern capitalism and racial violence.",
-    "shortAnswer": "Automatism means writing or drawing with deliberate control relaxed, so unconscious associations surface. André Breton's Surrealist Manifesto of 1924 defined surrealism through such psychic automatism and the dream, and the Paris group used games, collage, and film to practise it. Federico García Lorca, formed by Andalusian song, classical Spanish theatre, and avant-garde Madrid, distrusted pure automatism and spoke instead of poetic logic and, in his 1933 duende lecture, of duende, a dark earthly force in art. In Poet in New York, written during his 1929–30 stay and published posthumously in 1940, surreal images of crowds, money, and animals accuse the city, including its treatment of Black Americans in Ode to the King of Harlem. His plays, such as Blood Wedding, join folk ritual to dreamlike symbol. Lorca was murdered by Nationalist forces in 1936, early in the Spanish Civil War.",
+    "shortAnswer": "Automatism means writing or drawing with deliberate control relaxed, so unconscious associations surface. André Breton's Surrealist Manifesto of 1924 defined surrealism through such psychic automatism and the dream, and the Paris group used games, collage, and film to practise it. Federico García Lorca, formed by Andalusian song, classical Spanish theatre, and avant-garde Madrid, distrusted pure automatism and spoke instead of poetic logic and, in his 1933 duende lecture, of duende, a dark earthly force in art. In Poet in New York, written during his 1929–30 stay and published posthumously in 1940, surreal images of crowds, money, and animals accuse the city, including its treatment of Black Americans in The King of Harlem. His plays, such as Blood Wedding, join folk ritual to dreamlike symbol. Lorca was murdered by Nationalist forces in 1936, early in the Spanish Civil War.",
     "canSay": [
      "Breton defined surrealism through psychic automatism and dream.",
      "Lorca adapted dream imagery to duende and poetic logic, not pure automatism.",
@@ -4610,8 +4610,8 @@
     "sixtySeconds": "Breton frees the unconscious through automatism. Lorca bends dream images toward earth, death, and New York crowds. His theatre joins folk ritual to symbol."
    },
    "primary": {
-    "work": "André Breton, Manifesto of Surrealism (1924), definition and automatism sections; Federico García Lorca, Poet in New York: ‘Dawn’, ‘Ode to the King of Harlem’, ‘City That Does Not Sleep’, and ‘Landscape of a Vomiting Multitude’; Blood Wedding (1933), Act 3 forest scene; ‘Theory and Play of the Duende’ lecture (1933)",
-    "edition": "Breton trans. Richard Seaver and Helen R. Lane (University of Michigan Press); Lorca trans. Pablo Medina and Mark Statman (Grove Press); Blood Wedding trans. Michael Dewell and Carmen Zapata (Theatre Communications Group); duende lecture in In Search of Duende, trans. Christopher Maurer (New Directions)",
+    "work": "André Breton, Manifesto of Surrealism (1924), definition and automatism sections; Federico García Lorca, Poet in New York: ‘Dawn’, ‘The King of Harlem’, ‘City Without Sleep’, and ‘Landscape of the Vomiting Crowd’; Blood Wedding (1933), Act 3 forest scene; ‘Play and Theory of the Duende’ lecture (1933)",
+    "edition": "Breton trans. Richard Seaver and Helen R. Lane (University of Michigan Press); Lorca trans. Pablo Medina and Mark Statman (Grove Press); Blood Wedding trans. Michael Dewell and Carmen Zapata (Farrar, Straus and Giroux); duende lecture in In Search of Duende, trans. Christopher Maurer (New Directions)",
     "translator": "Richard Seaver and Helen R. Lane (Breton); Pablo Medina and Mark Statman (Poet in New York); Michael Dewell and Carmen Zapata (Blood Wedding); Christopher Maurer (duende lecture)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
@@ -4665,7 +4665,7 @@
        ]
       },
       {
-       "text": "Ode to the King of Harlem addresses Black New York directly, joining surreal image to racial protest.",
+       "text": "The King of Harlem addresses Black New York directly, joining surreal image to racial protest.",
        "sourceRefs": [
         {
          "sourceId": "breton-lorca",
@@ -4816,7 +4816,7 @@
      "id": "breton-lorca",
      "title": "Manifesto of Surrealism definition and automatism sections; four named Poet in New York poems; Blood Wedding Act 3 forest scene; duende lecture",
      "author": "André Breton, trans. Richard Seaver and Helen R. Lane; Federico García Lorca, trans. Pablo Medina, Mark Statman, Michael Dewell, Carmen Zapata, and Christopher Maurer",
-     "publisher": "University of Michigan Press; Grove Press; Theatre Communications Group; New Directions",
+     "publisher": "University of Michigan Press; Grove Press; Farrar, Straus and Giroux; New Directions",
      "kind": "primary-text"
     },
     {
@@ -4878,13 +4878,13 @@
      "sourceRefs": [
       {
        "sourceId": "lorca-duende",
-       "locator": "‘Theory and Play of the Duende’ lecture"
+       "locator": "‘Play and Theory of the Duende’ lecture"
       }
      ]
     },
     {
      "id": "GM10-C4",
-     "front": "What does Ode to the King of Harlem join?",
+     "front": "What does The King of Harlem join?",
      "back": "Surreal image to protest against racial violence in New York.",
      "sourceRefs": [
       {
@@ -4949,7 +4949,7 @@
      "sourceRefs": [
       {
        "sourceId": "breton-lorca",
-       "locator": "‘Theory and Play of the Duende’ lecture"
+       "locator": "‘Play and Theory of the Duende’ lecture"
       }
      ]
     },
@@ -5029,7 +5029,7 @@
    "practice": {
     "id": "GM10-P1",
     "title": "Trace one image chain",
-    "prompt": "Follow the blood-and-knife image chain through ‘Ode to the King of Harlem’ and the Blood Wedding Act 3 forest scene. Argue what the chain means and where it resists meaning.",
+    "prompt": "Follow the blood-and-knife image chain through ‘The King of Harlem’ and the Blood Wedding Act 3 forest scene. Argue what the chain means and where it resists meaning.",
     "answerSections": [
      {
       "id": "claim",
@@ -5069,7 +5069,7 @@
     ],
     "modelAnswer": {
      "claim": "Lorca's blood and knife build a private mythology of death and desire that folk ritual makes public.",
-     "evidence": "In ‘Ode to the King of Harlem’ blood and wounded bodies accuse New York's money and racial violence, so the image carries protest, not only dream. In Blood Wedding Act 3 the Moon and the knives in the forest turn an elopement into ritual sacrifice, and blood already spilled governs what the living may do. Recurrence across poem and play gathers force until the chain means more than any single appearance.",
+     "evidence": "In ‘The King of Harlem’ (Poet in New York, trans. Pablo Medina and Mark Statman, Grove Press) the knife link is explicit: furious blood beneath the skin is alive on the dagger's spine, so blood and blade together accuse New York's money and racial violence rather than merely dreaming. In Blood Wedding Act 3 (trans. Michael Dewell and Carmen Zapata, Farrar, Straus and Giroux) the Moon lights the forest where the Bridegroom and Leonardo kill each other with knives, turning an elopement into ritual sacrifice. Recurrence across poem and play gathers force until the chain means more than any single appearance, while the dagger in Harlem also stays a surreal image, not a literal weapon in a plot.",
      "counter": "Some links stay associative, and forcing one meaning repeats the error Lorca warned against in distinguishing poetic logic from pure automatism. The chain resists full decoding even as it organises the work."
     },
     "sourceRefs": [

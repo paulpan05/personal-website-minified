@@ -2020,17 +2020,17 @@
    "entry": {
     "invitation": "Hamlet speaks his most famous question not in a darkened theatre, but in daylight, a few feet from people standing in the yard.",
     "whyItMatters": "Shakespeare wrote for a specific machine: a thrust stage, shared light, a company of sharers (actor-shareholders) and boys, and audiences who could see each other. Staging choices today still answer that machine, whether they copy or reject it.",
-    "shortAnswer": "The Globe, built in 1599, was an open-air amphitheatre. A platform stage thrust into a yard where groundlings stood, with galleries around them and a tiring-house behind the stage for entrances, costume changes, and an upper playing level. Plays ran in afternoon daylight, so night, storms, and ghosts were created by words and acting rather than lighting. A company of roughly a dozen adult sharers, actor-shareholders in the company, plus boy apprentices who played women's roles, doubled many parts. Actors often learned from cue scripts, or parts, containing their own lines and cues, not the whole play. Soliloquies could address the crowd directly. Modern productions gain control of light, sound, and intimacy indoors, but they can lose shared visibility, speed of scene change, and the sense that the audience is part of the event.",
+    "shortAnswer": "The Globe, built in 1599, was an open-air amphitheatre. A platform stage thrust into a yard where groundlings stood, with galleries around them and a tiring-house behind the stage for entrances, costume changes, and an upper playing level. Plays ran in afternoon daylight, so night, storms, and ghosts were signalled chiefly by words and acting rather than controlled lighting — though companies also used practical effects, including artificial lightning, thunder machinery, and smoke. A company of roughly a dozen adult sharers, actor-shareholders in the company, plus boy apprentices who played women's roles, doubled many parts. Actors often learned from cue scripts, or parts, containing their own lines and cues, not the whole play. Soliloquies could address the crowd directly. Modern productions gain control of light, sound, and intimacy indoors, but they can lose shared visibility, speed of scene change, and the sense that the audience is part of the event.",
     "canSay": [
      "The thrust stage and shared daylight made audience and actors visible to each other.",
      "Doubling and boy actors were normal company practice, not emergency measures.",
-     "Words did scenic work that lighting and sets do in many modern theatres."
+     "Words and acting did much scenic work that lighting and sets do in many modern theatres, supplemented by practical effects such as artificial lightning, thunder machinery, and smoke."
     ],
     "shouldNotClaim": [
      "Do not claim every Shakespeare play was written only for the Globe; companies also played court and indoor halls.",
      "Do not present reconstruction details as certain where evidence is indirect."
     ],
-    "sixtySeconds": "Shakespeare's playhouse thrust actors into a daylight crowd that could see itself. Doubling, boy actors, and bare staging made language carry place and weather. Modern theatres gain control and intimacy, but risk losing that shared, rapid public event."
+    "sixtySeconds": "Shakespeare's playhouse thrust actors into a daylight crowd that could see itself. Doubling, boy actors, and relatively bare staging made language and acting — supplemented by practical effects such as thunder, smoke, and artificial lightning — carry place and weather. Modern theatres gain control and intimacy, but risk losing that shared, rapid public event."
    },
    "primary": {
     "work": "William Shakespeare, Hamlet and A Midsummer Night's Dream",
@@ -2038,10 +2038,10 @@
     "translator": "Written in English; no translator (Folger edition)",
     "rights": "public-domain",
     "excerpt": {
-     "text": "To be, or not to be, that is the question: Whether 'tis nobler in the mind to suffer The slings and arrows of outrageous fortune, Or to take arms against a sea of troubles And by opposing end them.",
+     "text": "To be, or not to be—that is the question:\nWhether 'tis nobler in the mind to suffer\nThe slings and arrows of outrageous fortune,\nOr to take arms against a sea of troubles,\nAnd, by opposing, end them.",
      "attribution": "William Shakespeare, Hamlet, act 3, scene 1 (Folger Shakespeare Library edition)"
     },
-    "readingNote": "Read Hamlet in full in the Folger open edition, then the mechanicals' scenes of A Midsummer Night's Dream. Mark every direct address and every place where words create setting. Shakespeare's text is public domain; the Folger edition is openly available online under the Folger's stated terms, so credit the edition when you quote it."
+    "readingNote": "Read Hamlet in full in the Folger open edition, then the mechanicals' scenes of A Midsummer Night's Dream. Mark every direct address and every place where words, acting, or practical effects (artificial lightning, thunder machinery, smoke) create setting. Shakespeare's underlying text is public domain, but the Folger edited text is not thereby public domain: it is openly available online under the Folger's stated licensing and attribution terms, including a noncommercial restriction, so credit the edition and check its terms when you quote it."
    },
    "sections": [
     {
@@ -2091,7 +2091,7 @@
        ]
       },
       {
-       "text": "In A Midsummer Night's Dream, the mechanicals' amateur staging parodies professional practice and exposes how little scenery illusion needs.",
+       "text": "In A Midsummer Night's Dream, the mechanicals' amateur staging parodies professional practice and exposes how little scenery illusion needs — though professional companies could still supplement words and acting with practical effects.",
        "sourceRefs": [
         {
          "sourceId": "folger-shakespeare",
@@ -2115,11 +2115,15 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "The tiring-house facade offered doors, a discovery space or curtain, and an upper level for balconies, walls, and gods.",
+       "text": "The tiring-house facade offered doors, a discovery space or curtain, and an upper level for balconies, walls, and gods; daylight playing relied chiefly on words and acting for night and weather, but companies supplemented them with practical effects such as artificial lightning, thunder machinery, and smoke, so 'no effects' would overstate the case.",
        "sourceRefs": [
         {
          "sourceId": "gurr-shakespearean-stage",
          "locator": "chapters on the tiring-house facade, doors and upper level"
+        },
+        {
+         "sourceId": "globe-special-effects",
+         "locator": "'Special effects' (artificial lightning, thunder machinery, smoke and other early modern stage effects)"
         }
        ]
       },
@@ -2220,7 +2224,7 @@
      },
      {
       "label": "Shared daylight",
-      "detail": "Night and weather made by language and acting."
+      "detail": "Night and weather signalled chiefly by language and acting, supplemented by practical effects (artificial lightning, thunder, smoke)."
      },
      {
       "label": "Doubling",
@@ -2256,6 +2260,13 @@
      "title": "The Empty Space",
      "publisher": "MacGibbon & Kee, 1968",
      "kind": "academic-book"
+    },
+    {
+     "id": "globe-special-effects",
+     "author": "Shakespeare's Globe",
+     "title": "Special Effects in Shakespeare's Theatre",
+     "publisher": "Shakespeare's Globe, Discover",
+     "kind": "reference"
     }
    ],
    "cards": [
@@ -2306,11 +2317,15 @@
     {
      "id": "DR5-C5",
      "front": "What did daylight performance require?",
-     "back": "Language and acting to create night, storms, and place without lighting effects.",
+     "back": "Language and acting did most of that work without controlled lighting, supplemented by practical effects such as artificial lightning, thunder machinery, and smoke.",
      "sourceRefs": [
       {
        "sourceId": "gurr-shakespearean-stage",
-       "locator": "chapters on daylight performance and language creating night and weather"
+       "locator": "chapters on daylight performance and daylight performance and language and acting signalling night and weather"
+      },
+      {
+       "sourceId": "globe-special-effects",
+       "locator": "'Special effects' (artificial lightning, thunder machinery, smoke and other early modern stage effects)"
       }
      ]
     },
