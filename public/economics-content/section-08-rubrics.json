@@ -1,0 +1,1359 @@
+{
+ "section": 8,
+ "RUBRICS": [
+  {
+   "promptId": "public-goods-externalities-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "public-goods-externalities-p1-c1",
+     "section": "answer",
+     "criterion": "Sums marginal benefits unit by unit (25, 20, 15, 9)",
+     "points": 25,
+     "guidance": "Sums marginal benefits unit by unit (25, 20, 15, 9)"
+    },
+    {
+     "id": "public-goods-externalities-p1-c2",
+     "section": "answer",
+     "criterion": "Units 1-2 add positive surplus; unit 3 exactly breaks even, so both two and three units maximise surplus",
+     "points": 25,
+     "guidance": "Units 1-2 add positive surplus; unit 3 exactly breaks even, so both two and three units maximise surplus"
+    },
+    {
+     "id": "public-goods-externalities-p1-c3",
+     "section": "answer",
+     "criterion": "Lindahl prices at unit 3 are 6, 5, 4, summing to marginal cost 15; shares are 40%, 33.3%, and 26.7%",
+     "points": 25,
+     "guidance": "Lindahl prices at unit 3 are 6, 5, 4, summing to marginal cost 15; shares are 40%, 33.3%, and 26.7%"
+    },
+    {
+     "id": "public-goods-externalities-p1-c4",
+     "section": "answer",
+     "criterion": "Notes no single household would fund unit 3 alone",
+     "points": 25,
+     "guidance": "Notes no single household would fund unit 3 alone"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Two or three units tie as optima (third unit adds zero surplus); Lindahl prices 6/5/4 per unit at the margin."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "Principles of Economics 3e",
+     "url": "https://openstax.org/details/books/principles-economics-3e",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "public-goods-externalities-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "public-goods-externalities-p2-c1",
+     "section": "answer",
+     "criterion": "Sums marginal benefits across people for each unit",
+     "points": 25,
+     "guidance": "Sums marginal benefits across people for each unit"
+    },
+    {
+     "id": "public-goods-externalities-p2-c2",
+     "section": "answer",
+     "criterion": "Reports every quantity attaining maximal surplus, including ties where summed benefit exactly equals cost",
+     "points": 25,
+     "guidance": "Reports every quantity attaining maximal surplus, including ties where summed benefit exactly equals cost"
+    },
+    {
+     "id": "public-goods-externalities-p2-c3",
+     "section": "answer",
+     "criterion": "Accumulates surplus as summed benefit minus cost per provided unit",
+     "points": 25,
+     "guidance": "Accumulates surplus as summed benefit minus cost per provided unit"
+    },
+    {
+     "id": "public-goods-externalities-p2-c4",
+     "section": "answer",
+     "criterion": "Handles unequal list lengths by treating missing values as zero",
+     "points": 25,
+     "guidance": "Handles unequal list lengths by treating missing values as zero"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Transpose with zip_longest(fillvalue=0), accumulate while sum>=mc."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "Principles of Economics 3e",
+     "url": "https://openstax.org/details/books/principles-economics-3e",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "tax-incidence-excess-burden-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "tax-incidence-excess-burden-p1-c1",
+     "section": "answer",
+     "criterion": "Buyer share 1.4/2.0 = 70%, seller share 30%",
+     "points": 25,
+     "guidance": "Buyer share 1.4/2.0 = 70%, seller share 30%"
+    },
+    {
+     "id": "tax-incidence-excess-burden-p1-c2",
+     "section": "answer",
+     "criterion": "Buyer price rises about 0.70 (7%), quantity falls about 0.6*7% = 4.2% to roughly 958",
+     "points": 25,
+     "guidance": "Buyer price rises about 0.70 (7%), quantity falls about 0.6*7% = 4.2% to roughly 958"
+    },
+    {
+     "id": "tax-incidence-excess-burden-p1-c3",
+     "section": "answer",
+     "criterion": "Revenue about 958",
+     "points": 25,
+     "guidance": "Revenue about 958"
+    },
+    {
+     "id": "tax-incidence-excess-burden-p1-c4",
+     "section": "answer",
+     "criterion": "Deadweight loss about 0.5*1*42 = 21",
+     "points": 25,
+     "guidance": "Deadweight loss about 0.5*1*42 = 21"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Shares 70/30; quantity about 958; revenue about 958; DWL about 21."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "Principles of Economics 3e",
+     "url": "https://openstax.org/details/books/principles-economics-3e",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "tax-incidence-excess-burden-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "tax-incidence-excess-burden-p2-c1",
+     "section": "answer",
+     "criterion": "Computes buyer share from the elasticity formula with signed demand elasticity",
+     "points": 25,
+     "guidance": "Computes buyer share from the elasticity formula with signed demand elasticity"
+    },
+    {
+     "id": "tax-incidence-excess-burden-p2-c2",
+     "section": "answer",
+     "criterion": "Approximates quantity change from demand elasticity and buyer price change",
+     "points": 25,
+     "guidance": "Approximates quantity change from demand elasticity and buyer price change"
+    },
+    {
+     "id": "tax-incidence-excess-burden-p2-c3",
+     "section": "answer",
+     "criterion": "Revenue is tax times new quantity; DWL is half tax times quantity fall",
+     "points": 25,
+     "guidance": "Revenue is tax times new quantity; DWL is half tax times quantity fall"
+    },
+    {
+     "id": "tax-incidence-excess-burden-p2-c4",
+     "section": "answer",
+     "criterion": "Rejects or handles a zero denominator",
+     "points": 25,
+     "guidance": "Rejects or handles a zero denominator"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "share=e_s/(e_s-e_d); dq=qty*e_d*(share*tax/price); revenue=tax*(qty+dq); dwl=0.5*tax*abs(dq)."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "Principles of Economics 3e",
+     "url": "https://openstax.org/details/books/principles-economics-3e",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "optimal-income-taxation-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "optimal-income-taxation-p1-c1",
+     "section": "answer",
+     "criterion": "a*e = 0.8 in first two cases, 1.6 in third",
+     "points": 25,
+     "guidance": "a*e = 0.8 in first two cases, 1.6 in third"
+    },
+    {
+     "id": "optimal-income-taxation-p1-c2",
+     "section": "answer",
+     "criterion": "Rates: 1/1.8=56%, 0.75/1.55=48%, 1/2.6=38%",
+     "points": 25,
+     "guidance": "Rates: 1/1.8=56%, 0.75/1.55=48%, 1/2.6=38%"
+    },
+    {
+     "id": "optimal-income-taxation-p1-c3",
+     "section": "answer",
+     "criterion": "Identifies doubling elasticity as the larger move here",
+     "points": 25,
+     "guidance": "Identifies doubling elasticity as the larger move here"
+    },
+    {
+     "id": "optimal-income-taxation-p1-c4",
+     "section": "answer",
+     "criterion": "States weights are ethical choices, not estimates",
+     "points": 25,
+     "guidance": "States weights are ethical choices, not estimates"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "56%, 48%, 38%; elasticity change dominates in this example."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "optimal-income-taxation-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "optimal-income-taxation-p2-c1",
+     "section": "answer",
+     "criterion": "Asks for the taxable-income elasticity and its source population",
+     "points": 25,
+     "guidance": "Asks for the taxable-income elasticity and its source population"
+    },
+    {
+     "id": "optimal-income-taxation-p2-c2",
+     "section": "answer",
+     "criterion": "Asks for the welfare weight and Pareto parameter assumed",
+     "points": 25,
+     "guidance": "Asks for the welfare weight and Pareto parameter assumed"
+    },
+    {
+     "id": "optimal-income-taxation-p2-c3",
+     "section": "answer",
+     "criterion": "Notes avoidance opportunities differ across tax systems",
+     "points": 25,
+     "guidance": "Notes avoidance opportunities differ across tax systems"
+    },
+    {
+     "id": "optimal-income-taxation-p2-c4",
+     "section": "answer",
+     "criterion": "Separates the positive estimate from the ethical weight",
+     "points": 25,
+     "guidance": "Separates the positive estimate from the ethical weight"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Demand e, g, and a; show the rate is conditional on all three."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "consumption-capital-corporate-taxation-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "consumption-capital-corporate-taxation-p1-c1",
+     "section": "answer",
+     "criterion": "Remittances: 8, 12, 15, 15",
+     "points": 25,
+     "guidance": "Remittances: 8, 12, 15, 15"
+    },
+    {
+     "id": "consumption-capital-corporate-taxation-p1-c2",
+     "section": "answer",
+     "criterion": "Total 50 equals 10% of final price 500",
+     "points": 25,
+     "guidance": "Total 50 equals 10% of final price 500"
+    },
+    {
+     "id": "consumption-capital-corporate-taxation-p1-c3",
+     "section": "answer",
+     "criterion": "Each remittance is 10% of stage value added",
+     "points": 25,
+     "guidance": "Each remittance is 10% of stage value added"
+    },
+    {
+     "id": "consumption-capital-corporate-taxation-p1-c4",
+     "section": "answer",
+     "criterion": "Notes total 50 is 10% of the tax-exclusive final price; economic incidence depends on elasticities, not remittance",
+     "points": 25,
+     "guidance": "Notes total 50 is 10% of the tax-exclusive final price; economic incidence depends on elasticities, not remittance"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "8+12+15+15=50=10% of the tax-exclusive final price 500; incidence then depends on elasticities."
+   },
+   "sources": [
+    {
+     "title": "OECD tax policy topic page",
+     "url": "https://www.oecd.org/en/topics/tax-policy.html",
+     "kind": "official-data"
+    },
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "consumption-capital-corporate-taxation-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "consumption-capital-corporate-taxation-p2-c1",
+     "section": "answer",
+     "criterion": "Remittance per stage is rate times sales minus inputs",
+     "points": 25,
+     "guidance": "Remittance per stage is rate times sales minus inputs"
+    },
+    {
+     "id": "consumption-capital-corporate-taxation-p2-c2",
+     "section": "answer",
+     "criterion": "Total equals rate times final sales when chain starts from zero inputs",
+     "points": 25,
+     "guidance": "Total equals rate times final sales when chain starts from zero inputs"
+    },
+    {
+     "id": "consumption-capital-corporate-taxation-p2-c3",
+     "section": "answer",
+     "criterion": "Handles an exempt stage flag by denying input credit if implemented",
+     "points": 25,
+     "guidance": "Handles an exempt stage flag by denying input credit if implemented"
+    },
+    {
+     "id": "consumption-capital-corporate-taxation-p2-c4",
+     "section": "answer",
+     "criterion": "Returns both list and total",
+     "points": 25,
+     "guidance": "Returns both list and total"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "[rate*(s-i) for s,i in stages]; sum and compare with rate*last sales."
+   },
+   "sources": [
+    {
+     "title": "OECD tax policy topic page",
+     "url": "https://www.oecd.org/en/topics/tax-policy.html",
+     "kind": "official-data"
+    },
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "social-insurance-pensions-ui-disability-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "social-insurance-pensions-ui-disability-p1-c1",
+     "section": "answer",
+     "criterion": "Initial rate 0.45*0.3 = 13.5%",
+     "points": 25,
+     "guidance": "Initial rate 0.45*0.3 = 13.5%"
+    },
+    {
+     "id": "social-insurance-pensions-ui-disability-p1-c2",
+     "section": "answer",
+     "criterion": "New rate 0.45*0.45 = 20.25%",
+     "points": 25,
+     "guidance": "New rate 0.45*0.45 = 20.25%"
+    },
+    {
+     "id": "social-insurance-pensions-ui-disability-p1-c3",
+     "section": "answer",
+     "criterion": "Frozen rate implies replacement 13.5/45 = 30%",
+     "points": 25,
+     "guidance": "Frozen rate implies replacement 13.5/45 = 30%"
+    },
+    {
+     "id": "social-insurance-pensions-ui-disability-p1-c4",
+     "section": "answer",
+     "criterion": "Names alternative margins: retirement age, other revenue",
+     "points": 25,
+     "guidance": "Names alternative margins: retirement age, other revenue"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "13.5% to 20.25%; frozen rate forces replacement to 30%."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "social-insurance-pensions-ui-disability-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "social-insurance-pensions-ui-disability-p2-c1",
+     "section": "answer",
+     "criterion": "Applies budget identity each year",
+     "points": 25,
+     "guidance": "Applies budget identity each year"
+    },
+    {
+     "id": "social-insurance-pensions-ui-disability-p2-c2",
+     "section": "answer",
+     "criterion": "Grows wages at the stated rate",
+     "points": 25,
+     "guidance": "Grows wages at the stated rate"
+    },
+    {
+     "id": "social-insurance-pensions-ui-disability-p2-c3",
+     "section": "answer",
+     "criterion": "Returns a series of contribution rates",
+     "points": 25,
+     "guidance": "Returns a series of contribution rates"
+    },
+    {
+     "id": "social-insurance-pensions-ui-disability-p2-c4",
+     "section": "answer",
+     "criterion": "Handles zero workers as an error case",
+     "points": 25,
+     "guidance": "Handles zero workers as an error case"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "rate_t = replacement*retirees_t/workers_t for each year."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "redistribution-poverty-welfare-design-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "redistribution-poverty-welfare-design-p1-c1",
+     "section": "answer",
+     "criterion": "Transfers: 9,000; 6,000; 0; -3,000",
+     "points": 25,
+     "guidance": "Transfers: 9,000; 6,000; 0; -3,000"
+    },
+    {
+     "id": "redistribution-poverty-welfare-design-p1-c2",
+     "section": "answer",
+     "criterion": "Totals: 9,000; 16,000; 30,000; 37,000",
+     "points": 25,
+     "guidance": "Totals: 9,000; 16,000; 30,000; 37,000"
+    },
+    {
+     "id": "redistribution-poverty-welfare-design-p1-c3",
+     "section": "answer",
+     "criterion": "Break-even earnings 30,000",
+     "points": 25,
+     "guidance": "Break-even earnings 30,000"
+    },
+    {
+     "id": "redistribution-poverty-welfare-design-p1-c4",
+     "section": "answer",
+     "criterion": "UBI 9,000 with 30% flat tax matches net schedule",
+     "points": 25,
+     "guidance": "UBI 9,000 with 30% flat tax matches net schedule"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Break-even 30,000; UBI 9,000 plus 30% tax is equivalent."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "redistribution-poverty-welfare-design-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "redistribution-poverty-welfare-design-p2-c1",
+     "section": "answer",
+     "criterion": "Headcount is share below line",
+     "points": 25,
+     "guidance": "Headcount is share below line"
+    },
+    {
+     "id": "redistribution-poverty-welfare-design-p2-c2",
+     "section": "answer",
+     "criterion": "Gap averages normalized shortfalls over whole population",
+     "points": 25,
+     "guidance": "Gap averages normalized shortfalls over whole population"
+    },
+    {
+     "id": "redistribution-poverty-welfare-design-p2-c3",
+     "section": "answer",
+     "criterion": "Squared gap squares normalized shortfalls",
+     "points": 25,
+     "guidance": "Squared gap squares normalized shortfalls"
+    },
+    {
+     "id": "redistribution-poverty-welfare-design-p2-c4",
+     "section": "answer",
+     "criterion": "Handles empty input",
+     "points": 25,
+     "guidance": "Handles empty input"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "FGT indices with alpha 0, 1, 2 over all incomes."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "fiscal-federalism-local-public-goods-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "fiscal-federalism-local-public-goods-p1-c1",
+     "section": "answer",
+     "criterion": "A grant 1,000; B grant 0 (capacity exceeds need)",
+     "points": 25,
+     "guidance": "A grant 1,000; B grant 0 (capacity exceeds need)"
+    },
+    {
+     "id": "fiscal-federalism-local-public-goods-p1-c2",
+     "section": "answer",
+     "criterion": "Full clawback: A's grant falls to 500, net gain zero",
+     "points": 25,
+     "guidance": "Full clawback: A's grant falls to 500, net gain zero"
+    },
+    {
+     "id": "fiscal-federalism-local-public-goods-p1-c3",
+     "section": "answer",
+     "criterion": "50% clawback: grant falls to 750, net gain 250",
+     "points": 25,
+     "guidance": "50% clawback: grant falls to 750, net gain 250"
+    },
+    {
+     "id": "fiscal-federalism-local-public-goods-p1-c4",
+     "section": "answer",
+     "criterion": "States incentive implication",
+     "points": 25,
+     "guidance": "States incentive implication"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "A 1,000, B 0; clawback rate determines marginal incentive."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "OECD tax policy topic page",
+     "url": "https://www.oecd.org/en/topics/tax-policy.html",
+     "kind": "official-data"
+    }
+   ]
+  },
+  {
+   "promptId": "fiscal-federalism-local-public-goods-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "fiscal-federalism-local-public-goods-p2-c1",
+     "section": "answer",
+     "criterion": "Refuse local: low spillover, varied preferences",
+     "points": 25,
+     "guidance": "Refuse local: low spillover, varied preferences"
+    },
+    {
+     "id": "fiscal-federalism-local-public-goods-p2-c2",
+     "section": "answer",
+     "criterion": "Flood defence regional/central: cross-border spillovers",
+     "points": 25,
+     "guidance": "Flood defence regional/central: cross-border spillovers"
+    },
+    {
+     "id": "fiscal-federalism-local-public-goods-p2-c3",
+     "section": "answer",
+     "criterion": "UI central: redistribution plus migration and stabilization",
+     "points": 25,
+     "guidance": "UI central: redistribution plus migration and stabilization"
+    },
+    {
+     "id": "fiscal-federalism-local-public-goods-p2-c4",
+     "section": "answer",
+     "criterion": "Curriculum mixed: local delivery, possible central standards for mobility/spillovers",
+     "points": 25,
+     "guidance": "Curriculum mixed: local delivery, possible central standards for mobility/spillovers"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Apply assignment criteria case by case; mixed assignments allowed with reasons."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "OECD tax policy topic page",
+     "url": "https://www.oecd.org/en/topics/tax-policy.html",
+     "kind": "official-data"
+    }
+   ]
+  },
+  {
+   "promptId": "cost-benefit-analysis-discounting-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "cost-benefit-analysis-discounting-p1-c1",
+     "section": "answer",
+     "criterion": "PV at 5%: 30*3.546 = 106.4, NPV about +26.4",
+     "points": 25,
+     "guidance": "PV at 5%: 30*3.546 = 106.4, NPV about +26.4"
+    },
+    {
+     "id": "cost-benefit-analysis-discounting-p1-c2",
+     "section": "answer",
+     "criterion": "PV at 15%: 30*2.855 = 85.6, NPV about +5.6",
+     "points": 25,
+     "guidance": "PV at 15%: 30*2.855 = 85.6, NPV about +5.6"
+    },
+    {
+     "id": "cost-benefit-analysis-discounting-p1-c3",
+     "section": "answer",
+     "criterion": "Accept under both, margin shrinks with rate",
+     "points": 25,
+     "guidance": "Accept under both, margin shrinks with rate"
+    },
+    {
+     "id": "cost-benefit-analysis-discounting-p1-c4",
+     "section": "answer",
+     "criterion": "Notes financing-cost scaling could flip the 15% case",
+     "points": 25,
+     "guidance": "Notes financing-cost scaling could flip the 15% case"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "NPV about +26 at 5%, +6 at 15%."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "cost-benefit-analysis-discounting-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "cost-benefit-analysis-discounting-p2-c1",
+     "section": "answer",
+     "criterion": "Discounts each flow by (1+r)^year",
+     "points": 25,
+     "guidance": "Discounts each flow by (1+r)^year"
+    },
+    {
+     "id": "cost-benefit-analysis-discounting-p2-c2",
+     "section": "answer",
+     "criterion": "Bisection over a stated rate interval",
+     "points": 25,
+     "guidance": "Bisection over a stated rate interval"
+    },
+    {
+     "id": "cost-benefit-analysis-discounting-p2-c3",
+     "section": "answer",
+     "criterion": "Reports no crossing if NPV has same sign at both ends",
+     "points": 25,
+     "guidance": "Reports no crossing if NPV has same sign at both ends"
+    },
+    {
+     "id": "cost-benefit-analysis-discounting-p2-c4",
+     "section": "answer",
+     "criterion": "Handles year-zero flows undiscounted",
+     "points": 25,
+     "guidance": "Handles year-zero flows undiscounted"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Sum cf/(1+r)**t; bisect between low and high rates."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "pollution-policy-taxes-caps-standards-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "pollution-policy-taxes-caps-standards-p1-c1",
+     "section": "answer",
+     "criterion": "A abates 25 (2a=50), B abates 20 (10+2b=50), total 45",
+     "points": 25,
+     "guidance": "A abates 25 (2a=50), B abates 20 (10+2b=50), total 45"
+    },
+    {
+     "id": "pollution-policy-taxes-caps-standards-p1-c2",
+     "section": "answer",
+     "criterion": "Tax cost: integral A = 625, B = 200+400=600, total 1,225",
+     "points": 25,
+     "guidance": "Tax cost: integral A = 625, B = 200+400=600, total 1,225"
+    },
+    {
+     "id": "pollution-policy-taxes-caps-standards-p1-c3",
+     "section": "answer",
+     "criterion": "Uniform 22.5 each: A cost 506.25, B cost 225+506.25=731.25, total about 1,237.5",
+     "points": 25,
+     "guidance": "Uniform 22.5 each: A cost 506.25, B cost 225+506.25=731.25, total about 1,237.5"
+    },
+    {
+     "id": "pollution-policy-taxes-caps-standards-p1-c4",
+     "section": "answer",
+     "criterion": "Tax achieves target at lower total cost",
+     "points": 25,
+     "guidance": "Tax achieves target at lower total cost"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Abatement 25 and 20; tax cost 1,225 vs uniform about 1,238."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Climate Change 2022: Mitigation of Climate Change (AR6 WGIII)",
+     "url": "https://ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Citation.pdf",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "pollution-policy-taxes-caps-standards-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "pollution-policy-taxes-caps-standards-p2-c1",
+     "section": "answer",
+     "criterion": "Abatement max(0,(tax-c)/s) per firm",
+     "points": 25,
+     "guidance": "Abatement max(0,(tax-c)/s) per firm"
+    },
+    {
+     "id": "pollution-policy-taxes-caps-standards-p2-c2",
+     "section": "answer",
+     "criterion": "Cost integrates MAC: c*a + 0.5*s*a^2",
+     "points": 25,
+     "guidance": "Cost integrates MAC: c*a + 0.5*s*a^2"
+    },
+    {
+     "id": "pollution-policy-taxes-caps-standards-p2-c3",
+     "section": "answer",
+     "criterion": "Returns per-firm and totals",
+     "points": 25,
+     "guidance": "Returns per-firm and totals"
+    },
+    {
+     "id": "pollution-policy-taxes-caps-standards-p2-c4",
+     "section": "answer",
+     "criterion": "Handles firms with intercept above tax",
+     "points": 25,
+     "guidance": "Handles firms with intercept above tax"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Apply first-order condition firm by firm with zero floor."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Climate Change 2022: Mitigation of Climate Change (AR6 WGIII)",
+     "url": "https://ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Citation.pdf",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "climate-damages-social-cost-of-carbon-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "climate-damages-social-cost-of-carbon-p1-c1",
+     "section": "answer",
+     "criterion": "Annuity factor at 1%: about 63.0, PV about 126",
+     "points": 25,
+     "guidance": "Annuity factor at 1%: about 63.0, PV about 126"
+    },
+    {
+     "id": "climate-damages-social-cost-of-carbon-p1-c2",
+     "section": "answer",
+     "criterion": "Annuity factor at 4%: about 24.5, PV about 49",
+     "points": 25,
+     "guidance": "Annuity factor at 4%: about 24.5, PV about 49"
+    },
+    {
+     "id": "climate-damages-social-cost-of-carbon-p1-c3",
+     "section": "answer",
+     "criterion": "Ratio about 2.6",
+     "points": 25,
+     "guidance": "Ratio about 2.6"
+    },
+    {
+     "id": "climate-damages-social-cost-of-carbon-p1-c4",
+     "section": "answer",
+     "criterion": "States physical stream identical; rate drives difference",
+     "points": 25,
+     "guidance": "States physical stream identical; rate drives difference"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "PV about 126 at 1%, 49 at 4%, ratio about 2.6."
+   },
+   "sources": [
+    {
+     "title": "Climate Change 2022: Mitigation of Climate Change (AR6 WGIII)",
+     "url": "https://ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Citation.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "World Energy Outlook 2026: overview and key findings",
+     "url": "https://www.iea.org/reports/world-energy-outlook-2026/overview-and-key-findings",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "climate-damages-social-cost-of-carbon-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "climate-damages-social-cost-of-carbon-p2-c1",
+     "section": "answer",
+     "criterion": "Discounts year t damage by (1+r)^t",
+     "points": 25,
+     "guidance": "Discounts year t damage by (1+r)^t"
+    },
+    {
+     "id": "climate-damages-social-cost-of-carbon-p2-c2",
+     "section": "answer",
+     "criterion": "Tabulates the four rates",
+     "points": 25,
+     "guidance": "Tabulates the four rates"
+    },
+    {
+     "id": "climate-damages-social-cost-of-carbon-p2-c3",
+     "section": "answer",
+     "criterion": "Handles empty damage list",
+     "points": 25,
+     "guidance": "Handles empty damage list"
+    },
+    {
+     "id": "climate-damages-social-cost-of-carbon-p2-c4",
+     "section": "answer",
+     "criterion": "Labels rates in output structure",
+     "points": 25,
+     "guidance": "Labels rates in output structure"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Sum d/(1+r)**t over enumerated years starting at 1."
+   },
+   "sources": [
+    {
+     "title": "Climate Change 2022: Mitigation of Climate Change (AR6 WGIII)",
+     "url": "https://ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Citation.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "World Energy Outlook 2026: overview and key findings",
+     "url": "https://www.iea.org/reports/world-energy-outlook-2026/overview-and-key-findings",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "energy-markets-electricity-pricing-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "energy-markets-electricity-pricing-p1-c1",
+     "section": "answer",
+     "criterion": "Order: wind 25, hydro 15 (40), nuclear 10 (50), gas next",
+     "points": 25,
+     "guidance": "Order: wind 25, hydro 15 (40), nuclear 10 (50), gas next"
+    },
+    {
+     "id": "energy-markets-electricity-pricing-p1-c2",
+     "section": "answer",
+     "criterion": "At 60 GW, gas marginal, price 70",
+     "points": 25,
+     "guidance": "At 60 GW, gas marginal, price 70"
+    },
+    {
+     "id": "energy-markets-electricity-pricing-p1-c3",
+     "section": "answer",
+     "criterion": "At 95 GW, cumulative before peaker 90, peaker marginal, price 250",
+     "points": 25,
+     "guidance": "At 95 GW, cumulative before peaker 90, peaker marginal, price 250"
+    },
+    {
+     "id": "energy-markets-electricity-pricing-p1-c4",
+     "section": "answer",
+     "criterion": "States rents accrue to infra-marginal units",
+     "points": 25,
+     "guidance": "States rents accrue to infra-marginal units"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "60 GW clears at 70; 95 GW clears at 250."
+   },
+   "sources": [
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "World Energy Outlook 2026: overview and key findings",
+     "url": "https://www.iea.org/reports/world-energy-outlook-2026/overview-and-key-findings",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Climate Change 2022: Mitigation of Climate Change (AR6 WGIII)",
+     "url": "https://ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Citation.pdf",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "energy-markets-electricity-pricing-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "energy-markets-electricity-pricing-p2-c1",
+     "section": "answer",
+     "criterion": "Sorts by marginal cost",
+     "points": 25,
+     "guidance": "Sorts by marginal cost"
+    },
+    {
+     "id": "energy-markets-electricity-pricing-p2-c2",
+     "section": "answer",
+     "criterion": "Dispatches greedily until demand met",
+     "points": 25,
+     "guidance": "Dispatches greedily until demand met"
+    },
+    {
+     "id": "energy-markets-electricity-pricing-p2-c3",
+     "section": "answer",
+     "criterion": "Clearing price is marginal plant's cost",
+     "points": 25,
+     "guidance": "Clearing price is marginal plant's cost"
+    },
+    {
+     "id": "energy-markets-electricity-pricing-p2-c4",
+     "section": "answer",
+     "criterion": "Flags shortfall if capacity insufficient",
+     "points": 25,
+     "guidance": "Flags shortfall if capacity insufficient"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Merit-order greedy dispatch with shortfall flag."
+   },
+   "sources": [
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "World Energy Outlook 2026: overview and key findings",
+     "url": "https://www.iea.org/reports/world-energy-outlook-2026/overview-and-key-findings",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Climate Change 2022: Mitigation of Climate Change (AR6 WGIII)",
+     "url": "https://ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Citation.pdf",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "exhaustible-renewable-resources-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "exhaustible-renewable-resources-p1-c1",
+     "section": "answer",
+     "criterion": "10 years: 40*1.05^10, about 65.2",
+     "points": 25,
+     "guidance": "10 years: 40*1.05^10, about 65.2"
+    },
+    {
+     "id": "exhaustible-renewable-resources-p1-c2",
+     "section": "answer",
+     "criterion": "20 years: 40*1.05^20, about 106.1",
+     "points": 25,
+     "guidance": "20 years: 40*1.05^20, about 106.1"
+    },
+    {
+     "id": "exhaustible-renewable-resources-p1-c3",
+     "section": "answer",
+     "criterion": "Reach 90 when 1.05^t=2.25, t about 16.6 years",
+     "points": 25,
+     "guidance": "Reach 90 when 1.05^t=2.25, t about 16.6 years"
+    },
+    {
+     "id": "exhaustible-renewable-resources-p1-c4",
+     "section": "answer",
+     "criterion": "Notes backstop caps price thereafter in simple model",
+     "points": 25,
+     "guidance": "Notes backstop caps price thereafter in simple model"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "About 65 at 10 years, 106 at 20, backstop reached near year 17."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Climate Change 2022: Mitigation of Climate Change (AR6 WGIII)",
+     "url": "https://ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Citation.pdf",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "exhaustible-renewable-resources-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "exhaustible-renewable-resources-p2-c1",
+     "section": "answer",
+     "criterion": "Updates stock by growth minus harvest each period",
+     "points": 25,
+     "guidance": "Updates stock by growth minus harvest each period"
+    },
+    {
+     "id": "exhaustible-renewable-resources-p2-c2",
+     "section": "answer",
+     "criterion": "Floors stock at zero and flags collapse",
+     "points": 25,
+     "guidance": "Floors stock at zero and flags collapse"
+    },
+    {
+     "id": "exhaustible-renewable-resources-p2-c3",
+     "section": "answer",
+     "criterion": "Parameters r, K, harvest, initial stock, periods",
+     "points": 25,
+     "guidance": "Parameters r, K, harvest, initial stock, periods"
+    },
+    {
+     "id": "exhaustible-renewable-resources-p2-c4",
+     "section": "answer",
+     "criterion": "Returns the path",
+     "points": 25,
+     "guidance": "Returns the path"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Iterate S += r*S*(1-S/K) - harvest with zero floor."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Climate Change 2022: Mitigation of Climate Change (AR6 WGIII)",
+     "url": "https://ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Citation.pdf",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "political-economy-of-policy-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "political-economy-of-policy-p1-c1",
+     "section": "answer",
+     "criterion": "Worker gains 30 million; consumer costs 60 million; tariff revenue 10 million; net -20 million on the stated exhaustive accounting",
+     "points": 25,
+     "guidance": "Worker gains 30 million; consumer costs 60 million; tariff revenue 10 million; net -20 million on the stated exhaustive accounting"
+    },
+    {
+     "id": "political-economy-of-policy-p1-c2",
+     "section": "answer",
+     "criterion": "Stakes 15,000 versus 3 explain organization asymmetry",
+     "points": 25,
+     "guidance": "Stakes 15,000 versus 3 explain organization asymmetry"
+    },
+    {
+     "id": "political-economy-of-policy-p1-c3",
+     "section": "answer",
+     "criterion": "Predicts persistence absent counter-mobilization",
+     "points": 25,
+     "guidance": "Predicts persistence absent counter-mobilization"
+    },
+    {
+     "id": "political-economy-of-policy-p1-c4",
+     "section": "answer",
+     "criterion": "Remedy: transparency, sunset, or compensation with credible design",
+     "points": 25,
+     "guidance": "Remedy: transparency, sunset, or compensation with credible design"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Net -20 million once tariff revenue is counted; concentrated stakes predict survival."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "political-economy-of-policy-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "political-economy-of-policy-p2-c1",
+     "section": "answer",
+     "criterion": "Identifies concentrated losers and diffuse winners, or reverse",
+     "points": 25,
+     "guidance": "Identifies concentrated losers and diffuse winners, or reverse"
+    },
+    {
+     "id": "political-economy-of-policy-p2-c2",
+     "section": "answer",
+     "criterion": "Applies rational ignorance to the diffuse side",
+     "points": 25,
+     "guidance": "Applies rational ignorance to the diffuse side"
+    },
+    {
+     "id": "political-economy-of-policy-p2-c3",
+     "section": "answer",
+     "criterion": "Names a capture or agenda channel specifically",
+     "points": 25,
+     "guidance": "Names a capture or agenda channel specifically"
+    },
+    {
+     "id": "political-economy-of-policy-p2-c4",
+     "section": "answer",
+     "criterion": "Remedies matched to diagnosis with responsiveness costs stated",
+     "points": 25,
+     "guidance": "Remedies matched to diagnosis with responsiveness costs stated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Diagnosis first, remedies tied to mechanism, trade-offs explicit."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    }
+   ]
+  }
+ ]
+}

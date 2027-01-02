@@ -32,13 +32,11 @@ const loadSection = (nn: string): EconomicsSectionContent =>
       "utf8",
     ),
   );
-const section01 = loadSection("01");
-const section02 = loadSection("02");
-const section11 = loadSection("11");
-const section16 = loadSection("16");
-
 const ORIGIN = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
-const LIVE_CONTENT = [section01, section02, section11, section16];
+// Registry order (§§1–16); every section is live.
+const LIVE_CONTENT = ECONOMICS_SECTIONS.map((section) =>
+	loadSection(String(section.number).padStart(2, "0")),
+);
 
 test("host mapping: economics pair, pairing, auth surface", () => {
 	expect(economicsHostForMainHost("paulpan.net")).toBe(
@@ -95,9 +93,12 @@ test("google credentials: ECON prefix, inert until both set, never shared", () =
 	});
 });
 
-test("registry: 16 sections, Wave 1 live, manifest counts derived", () => {
+test("registry: 16 sections, all live, manifest counts derived", () => {
 	expect(ECONOMICS_SECTIONS).toHaveLength(16);
-	expect(LIVE_ECONOMICS_SECTIONS.map((s) => s.number)).toEqual([1, 2, 11, 16]);
+	expect(LIVE_ECONOMICS_SECTIONS.map((s) => s.number)).toEqual([
+			1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
+		]);
+		expect(ECONOMICS_CONTENT_PIN.counts.units).toBe(207);
 	const slugs = new Set(ECONOMICS_SECTIONS.map((s) => s.slug));
 	expect(slugs.size).toBe(16);
 	LIVE_ECONOMICS_SECTIONS.forEach((section, i) => {
@@ -170,10 +171,15 @@ test("quiz cueing: correct answer not uniquely longest/shortest", () => {
 test("no disclosure wording in economics data or components", () => {
 	const pattern =
 		/needs-review|not-human-reviewed|not-yet-owner-reviewed|ai-generated|ai-drafted/i;
-	const dirs = ["src/lib/economics", "src/components/Economics", "src/app/economics"];
+	const dirs = [
+		"src/lib/economics",
+		"src/components/Economics",
+		"src/app/economics",
+		"public/economics-content",
+	];
 	for (const dir of dirs) {
 		for (const file of readdirSync(dir, { recursive: true }) as string[]) {
-			if (!/\.(ts|tsx)$/.test(file)) continue;
+			if (!/\.(ts|tsx|json)$/.test(file)) continue;
 			const text = readFileSync(join(dir, file), "utf8");
 			expect(pattern.test(text), `${dir}/${file}`).toBe(false);
 		}
@@ -186,7 +192,10 @@ test("lecture whitelist: economics sections parse, others do not", () => {
 	expect(
 		parseLectureKey("econ-micro-theory", "models-optimisation-equilibrium", "short.mp4")?.key,
 	).toBe("lectures/econ-micro-theory/models-optimisation-equilibrium/short.mp4");
-	expect(parseLectureKey("econ-econometrics", "x", "short.mp4")).toBeNull();
+	expect(
+			parseLectureKey("econ-econometrics", "x", "short.mp4")?.key,
+		).toBe("lectures/econ-econometrics/x/short.mp4");
+		expect(parseLectureKey("econ-not-a-section", "x", "short.mp4")).toBeNull();
 	expect(
 		parseMetadataKey("lectures/econ-macroeconomics/some-unit/metadata.json"),
 	).toEqual({
@@ -206,10 +215,10 @@ test("host matrix: economics hosts serve hub/sections, cross-host 404", async ({
 		const html = await home.text();
 		expect(html, host).toContain("Economics &amp; Finance");
 		expect(html, host).toContain('name="robots" content="noindex, nofollow"');
-		// All 16 sections listed; later waves labelled, no dead links.
-		expect(html, host).toContain("Coming in Wave 2");
-		expect(html, host).toContain("Coming in Wave 3");
-		expect(html, host).not.toContain("/economics/econometrics-causal-inference");
+		// All 16 sections listed and linked (Waves 2–3 live).
+		expect(html, host).not.toContain("Coming in Wave");
+		expect(html, host).toContain("/economics/econometrics-causal-inference");
+		expect(html, host).toMatch(/207(<!-- -->)? units/);
 		for (const section of LIVE_ECONOMICS_SECTIONS) {
 			const res = await request.get(
 				`${ORIGIN}${economicsSectionRoute(section)}`,
@@ -287,7 +296,9 @@ test("signed-out walk: hub, section, entry, formula, quiz persistence, phone", a
 	await expect(
 		page.getByRole("heading", { name: "Economics & Finance", exact: true }),
 	).toBeVisible({ timeout: 60_000 });
-	await expect(page.getByText("Coming in Wave 2").first()).toBeVisible({ timeout: 60_000 });
+	await expect(
+		page.locator('a[href="/economics/econometrics-causal-inference"]:visible').first(),
+	).toBeVisible({ timeout: 60_000 });
 
 	await page
 		.locator(
