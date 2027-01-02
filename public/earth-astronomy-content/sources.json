@@ -469,6 +469,36 @@
    "id": "riess-2024-jwst-cepheids",
    "half": "astronomy",
    "cite": "Riess et al., JWST Observations Reject Unrecognized Crowding of Cepheid Photometry as an Explanation for the Hubble Tension at 8σ Confidence, ApJ Letters 962, L17 (2024)"
+  },
+  {
+   "id": "li-2021-change5",
+   "half": "astronomy",
+   "cite": "Li et al., Two-billion-year-old volcanism on the Moon from Chang'e-5 basalts, Nature 600, 54-58 (2021)"
+  },
+  {
+   "id": "eht-2019-m87",
+   "half": "astronomy",
+   "cite": "Event Horizon Telescope Collaboration, First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole, ApJL 875, L1 (2019)"
+  },
+  {
+   "id": "eht-2022-sgra",
+   "half": "astronomy",
+   "cite": "Event Horizon Telescope Collaboration, First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way, ApJL 930, L12 (2022)"
+  },
+  {
+   "id": "ligo-virgo-kagra-gwtc3-gr",
+   "half": "astronomy",
+   "cite": "Abbott et al. (LIGO Scientific, Virgo, KAGRA), Tests of General Relativity with GWTC-3, arXiv:2112.06861 (2021)"
+  },
+  {
+   "id": "heyer-dame-2015",
+   "half": "astronomy",
+   "cite": "Heyer & Dame, Molecular Clouds in the Milky Way, ARA&A 53, 583-629 (2015)"
+  },
+  {
+   "id": "desi-2024-vi",
+   "half": "astronomy",
+   "cite": "DESI Collaboration, DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations, JCAP 02 (2025) 021, arXiv:2404.03002"
   }
  ]
 }

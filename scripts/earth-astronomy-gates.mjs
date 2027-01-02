@@ -64,6 +64,25 @@
  *   explicit unit-id references must match the registry neighbour /
  *   named unit's topic; a topic matching a different unit's title
  *   while matching the referenced unit not at all fires.
+ * - residue class: doubled words ("hand hand"), authoring-note
+ *   fragments ("given these given", "stated without", "provenance
+ *   as in E74", "supports post-2015", "postdating the"), template
+ *   metadata in rendered text ("quantitative work here is",
+ *   "computation is not the method", "diagrams carry"), and bare
+ *   fragment quiz options ("Garnet-omphacite pack") fire. Spelled
+ *   decimals and hyphen compounds are not doubled words. The
+ *   internal codeNaReason field is authoring metadata: it must not
+ *   be rendered (component gate), so template wording there is not
+ *   student-facing, but doubled words there still fire.
+ * - dated-fact staleness: prospective observation phrasing for an
+ *   accomplished observation ("aims to resolve", "would image")
+ *   in reading text fires unless explicitly future/planned, and a
+ *   dated fact naming an edition year that differs from the cited
+ *   source year fires.
+ * - heading/content mismatch: a colon section title whose topic
+ *   words appear in no bullet of its own section but in at least
+ *   two topic words across other sections fires (the E42 case:
+ *   Manning/Shields/power heading over meandering/gauge bullets).
  *
  * --self-test proves every gate can fail on known-bad fixtures; it must
  * pass before trusting a green run.
@@ -328,6 +347,8 @@ export function componentGateErrors(componentSources) {
     }
     if (/Checking for lecture/.test(src))
       errors.push(`${name}: unresolved lecture checking placeholder in server-rendered state`)
+    if (src.includes('codeNaReason') || src.includes('Quantitative work'))
+      errors.push(`${name}: renders internal codeNaReason template metadata`)
   }
   return errors
 }
@@ -495,6 +516,211 @@ export function citationChronologyErrors(units, sources) {
         `${q.question} ${(q.options ?? []).join(' ')} ${q.explanation ?? ''}`,
         q.sourceRefs,
       )
+  }
+  return errors
+}
+
+
+// ---------------------------------------------------------------------------
+// Loop 6 class gates: residue, dated-fact staleness, heading mismatch.
+// Re-audit 5 found these classes live after earlier gates passed:
+// "hand hand" in six codeNaReason fields (rendered as a Quantitative
+// work card), "given these given" (E90), "stated without" (AS55
+// dated fact), "provenance as in E74/E79" source notes, a bare
+// "Garnet-omphacite pack" quiz fragment, prospective EHT wording for
+// imaging published in 2019/2022, a Dingman edition-year conflict,
+// and E42 section headings over the other section's bullets.
+// ---------------------------------------------------------------------------
+
+const NUMBER_WORDS = new Set([
+  'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven',
+  'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen',
+  'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty',
+  'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety',
+  'hundred', 'thousand', 'million', 'billion', 'point',
+])
+
+const AUTHORING_NOTE_PATTERNS = [
+  [/\bgiven these given\b/i, 'authoring-note residue "given these given"'],
+  [/\bstated without\b/i, 'authoring-note residue "stated without"'],
+  [/\bprovenance as in (?:E|AS)\d{2}\b/i, 'cross-unit provenance note residue'],
+  [/\bsupports post-\d{4}\b/i, 'authoring-note residue "supports post-YYYY"'],
+  [/\bpostdating the\b/i, 'authoring-note residue "postdating the"'],
+]
+
+// Template metadata is only residue where a student can read it.
+// codeNaReason is internal authoring metadata and the component gate
+// forbids rendering it, so it is excluded here (doubled words in it
+// still fire above); diagram spec and code source are likewise
+// internal/code, not lesson prose.
+const TEMPLATE_METADATA_PATTERNS = [
+  [/\bquantitative work here is\b/i, 'template metadata "quantitative work here is"'],
+  [/\bcomputation is not the method\b/i, 'template metadata "computation is not the method"'],
+  [/\bidentification and interpretation unit\b/i, 'template metadata unit-type label'],
+  [/\bdiagrams carry\b/i, 'template metadata "diagrams carry"'],
+  [/\bis carried in practice\b/i, 'template metadata "is carried in practice"'],
+  [/\bworked by hand in the practice problem\b/i, 'template metadata practice wording'],
+]
+
+export function residueClassErrors(units) {
+  const errors = []
+  for (const u of units) {
+    const walk = (value, path) => {
+      if (typeof value === 'string') {
+        // Doubled word: same word twice separated by whitespace.
+        // Hyphen compounds ("real-time time-domain", "high-mass
+        // mass-luminosity") and spelled decimals ("point four
+        // four", "zero point zero one one") are not residue.
+        for (const m of value.matchAll(
+          /(?<![A-Za-z-])([A-Za-z]{2,})\s+\1(?![A-Za-z-])/gi,
+        )) {
+          if (!NUMBER_WORDS.has(m[1].toLowerCase()))
+            errors.push(`${path}: doubled word "${m[0]}"`)
+        }
+        for (const [pattern, label] of AUTHORING_NOTE_PATTERNS)
+          if (pattern.test(value)) errors.push(`${path}: ${label}`)
+        if (!path.endsWith('.codeNaReason'))
+          for (const [pattern, label] of TEMPLATE_METADATA_PATTERNS)
+            if (pattern.test(value)) errors.push(`${path}: ${label}`)
+      } else if (Array.isArray(value))
+        value.forEach((v, i) => walk(v, `${path}[${i}]`))
+      else if (value && typeof value === 'object')
+        for (const [k, v] of Object.entries(value)) {
+          if (k === 'spec') continue
+          if (k === 'code' && path.endsWith('.code')) continue
+          walk(v, `${path}.${k}`)
+        }
+    }
+    walk(u, u.id)
+    // Bare fragment quiz option: a short noun phrase ending in
+    // "pack" with no verb ("Garnet-omphacite pack"). Finished
+    // options mentioning a snowpack/ice pack in a sentence pass.
+    for (const q of u.quiz ?? [])
+      for (const option of q.options ?? []) {
+        const words = String(option).trim().split(/\s+/)
+        if (
+          words.length <= 3 &&
+          /\bpack$/i.test(String(option).trim()) &&
+          !/\b(snowpack|gravel|ice)\b/i.test(option)
+        )
+          errors.push(
+            `${u.id}.quiz.${q.id}: fragment quiz option "${option}"`,
+          )
+      }
+  }
+  return errors
+}
+
+const PROSPECTIVE_OBSERVATION =
+  /\b(?:aims to (?:resolve|image|detect|measure)|would (?:image|resolve)|will (?:detect|image|resolve))\b/i
+
+export function datedFactStalenessErrors(units, sources) {
+  const errors = []
+  const citeById = new Map(sources.map((s) => [s.id, s.cite]))
+  const checkProspective = (where, text) => {
+    for (const sentence of String(text ?? '').split(/(?<=[.!?])\s+/)) {
+      if (!PROSPECTIVE_OBSERVATION.test(sentence)) continue
+      // Explicitly future instruments/plans are legitimately
+      // prospective; an unqualified aim/would for an observation
+      // is stale once the observation exists.
+      if (/\bfuture (?:detectors?|instruments?|surveys?|missions?)\b/i.test(sentence))
+        continue
+      if (/\b(?:planned|upcoming|proposed)\b/i.test(sentence)) continue
+      if (/\b20(?:2[7-9]|[3-9]\d)\b/.test(sentence)) continue
+      errors.push(
+        `${where}: prospective observation phrasing may be stale: "${sentence.trim().slice(0, 120)}"`,
+      )
+    }
+  }
+  for (const u of units) {
+    checkProspective(`${u.id}.entry.shortAnswer`, u.entry?.shortAnswer)
+    for (const section of u.sections ?? [])
+      for (const [i, bullet] of (section.bullets ?? []).entries())
+        checkProspective(
+          `${u.id}.sections.${section.id}.bullets[${i}]`,
+          bullet.text,
+        )
+    for (const [i, fact] of (u.datedFacts ?? []).entries()) {
+      checkProspective(`${u.id}.datedFacts[${i}]`, fact.fact)
+      // Edition-year conflict: "as of 2013 (Dingman 3rd ed.)" cited
+      // to the 2015 third edition. An event year earlier than a
+      // later source is fine; naming the edition's own year wrong
+      // is not.
+      const edition = String(fact.asOf ?? '').match(
+        /\b(19\d\d|20\d\d)\b[^.;]*\b(?:\d+(?:st|nd|rd|th)\s+ed\.|edition\b)/i,
+      )
+      if (edition) {
+        const citedYear = sourceYear(citeById.get(fact.sourceId))
+        if (citedYear !== null && Number(edition[1]) !== citedYear)
+          errors.push(
+            `${u.id}.datedFacts[${i}]: edition year ${edition[1]} in as-of "${fact.asOf}" != cited source ${fact.sourceId} year ${citedYear}`,
+          )
+      }
+    }
+  }
+  return errors
+}
+
+const HEADING_STOPWORDS = new Set([
+  'mechanism', 'mechanisms', 'evidence', 'quantitative', 'reasoning',
+  'reading', 'treatment', 'limits', 'limit', 'work', 'using', 'laws',
+  'real', 'sources', 'ideal', 'three', 'ways', 'without',
+])
+
+function headingStem(word) {
+  let w = word.toLowerCase()
+  if (w.length > 5 && w.endsWith('ies')) w = `${w.slice(0, -3)}y`
+  for (const suffix of [
+    'ization', 'isation', 'ation', 'izing', 'ising', 'ized', 'ised',
+    'izes', 'ises', 'ing', 'edly', 'ed', 'es', 's',
+  ]) {
+    if (w.length > suffix.length + 3 && w.endsWith(suffix)) {
+      w = w.slice(0, -suffix.length)
+      break
+    }
+  }
+  if (w.length > 4 && w.endsWith('e')) w = w.slice(0, -1)
+  return w
+}
+
+function headingWords(text) {
+  return new Set(
+    [...String(text ?? '').matchAll(/[A-Za-z]{4,}/g)].map((m) =>
+      headingStem(m[0]),
+    ),
+  )
+}
+
+export function headingContentErrors(units) {
+  const errors = []
+  for (const u of units) {
+    const sections = u.sections ?? []
+    const bulletWords = sections.map((section) =>
+      headingWords(
+        (section.bullets ?? []).map((b) => b.text).join(' '),
+      ),
+    )
+    sections.forEach((section, i) => {
+      const colon = String(section.title ?? '').indexOf(':')
+      if (colon < 0) return
+      const topic = new Set(
+        [...String(section.title).slice(colon + 1).matchAll(/[A-Za-z]{4,}/g)]
+          .map((m) => m[0].toLowerCase())
+          .filter((w) => !HEADING_STOPWORDS.has(w))
+          .map(headingStem),
+      )
+      if (!topic.size) return
+      const own = [...topic].filter((w) => bulletWords[i].has(w)).length
+      const otherWords = new Set()
+      bulletWords.forEach((words, j) => {
+        if (j !== i) for (const w of words) otherWords.add(w)
+      })
+      const other = [...topic].filter((w) => otherWords.has(w)).length
+      if (own === 0 && other >= 2)
+        errors.push(
+          `${u.id}.sections.${section.id}: heading "${section.title}" topic words absent from its own bullets but present in other sections (heading/content mismatch)`,
+        )
+    })
   }
   return errors
 }
@@ -1162,6 +1388,70 @@ function selfTest() {
   xrefNext[2].sections = []
   expect('cross-unit next-unit topic match passes',
     crossUnitReferenceErrors(xrefNext), 0)
+  // Loop 6 residue class: doubled word, authoring notes, template
+  // metadata in rendered text, and fragment option fire; spelled
+  // decimals, hyphen compounds, snowpack sentences, and internal
+  // codeNaReason template wording (never rendered) pass.
+  expect('residue doubled hand hand fires',
+    residueClassErrors([chronUnit({ codeNaReason: 'The quantitative work here is a hand hand calculation.' })]), 1)
+  expect('residue given these given fires',
+    residueClassErrors([chronUnit({ practice: { prompt: 'You are given these given observations.' } })]), 1)
+  expect('residue stated without fires',
+    residueClassErrors([chronUnit({ datedFacts: [{ fact: 'Ringdown consistency stated without event counts', asOf: '2017', sourceId: 'old-book' }] })]), 1)
+  expect('residue provenance as in fires',
+    residueClassErrors([chronUnit({ sources: [{ sourceId: 'ar6', note: 'Assessment; provenance as in E74.' }] })]), 1)
+  expect('residue supports post-2015 fires',
+    residueClassErrors([chronUnit({ sources: [{ sourceId: 'old-book', note: 'Treatment; supports post-2015 results cited here' }] })]), 1)
+  expect('residue template metadata in reading fires',
+    residueClassErrors([chronUnit({ sections: [{ id: 's', title: 'S', bullets: [{ text: 'Identification and interpretation unit: computation is not the method; the diagrams carry the geometry.', sourceRefs: [] }] }] })]), 1)
+  expect('residue fragment pack option fires',
+    residueClassErrors([chronUnit({ quiz: [{ id: 'q1', question: 'Eclogite is:', options: ['Garnet-omphacite pack', 'Garnet and omphacite from basalt at high pressure'], explanation: '', sourceRefs: [] }] })]), 1)
+  expect('residue spelled decimal and hyphen compounds pass',
+    residueClassErrors([chronUnit({ sections: [{ id: 's', title: 'S', bullets: [{ text: 'Tilt is twenty-three point four four degrees; real-time time-domain data and the high-mass mass-luminosity relation follow.', sourceRefs: [] }] }] })]), 0)
+  expect('residue snowpack sentence and internal codeNa pass',
+    residueClassErrors([chronUnit({
+      codeNaReason: 'The quantitative work here is a hand calculation; the diagrams carry the geometry.',
+      quiz: [{ id: 'q1', question: 'Rain-on-snow floods are largest when:', options: ['Rain falls on a ripe snowpack', 'The pack is cold and dry'], explanation: '', sourceRefs: [] }],
+    })]), 0)
+  expect('component codeNaReason render fires',
+    componentGateErrors({ 'EarthAstronomyApp.tsx': '<section aria-label="Quantitative work"><p>{unit.codeNaReason}</p></section>' }), 1)
+  // Dated-fact staleness: prospective EHT wording and edition-year
+  // conflict fire; future detectors and the correct edition pass.
+  expect('staleness prospective imaging fires',
+    datedFactStalenessErrors([chronUnit({
+      sections: [{ id: 's', title: 'S', bullets: [{ text: 'Shadows would image the geometry. Horizon-scale radio interferometry aims to resolve ring-like emission around supermassive holes.', sourceRefs: [] }] }],
+    })], chronSources), 1)
+  expect('staleness future detectors pass',
+    datedFactStalenessErrors([chronUnit({
+      sections: [{ id: 's', title: 'S', bullets: [{ text: 'Future detectors with larger volumes will detect mergers to high redshift.', sourceRefs: [] }] }],
+    })], chronSources), 0)
+  expect('staleness edition year mismatch fires',
+    datedFactStalenessErrors([chronUnit({
+      datedFacts: [{ fact: 'Bankfull recurrence near 1.5 years', asOf: '2013 (Dingman 3rd ed.)', sourceId: 'dingman' }],
+    })], [{ id: 'dingman', cite: 'Dingman, Physical Hydrology 3rd ed. (Waveland 2015)' }]), 1)
+  expect('staleness correct edition year passes',
+    datedFactStalenessErrors([chronUnit({
+      datedFacts: [{ fact: 'Bankfull recurrence near 1.5 years', asOf: '2015 (Dingman 3rd ed.)', sourceId: 'dingman' }],
+    })], [{ id: 'dingman', cite: 'Dingman, Physical Hydrology 3rd ed. (Waveland 2015)' }]), 0)
+  // Heading/content mismatch: E42 old arrangement fires; corrected
+  // arrangement (headings over their own bullets) passes.
+  const headingUnit = (evidenceBullets, quantitativeBullets) => chronUnit({
+    sections: [
+      { id: 's0', title: 'Mechanisms: flow, stress, and entrainment', bullets: [{ text: 'Manning velocity, Shields stress and stream power set entrainment; gauges record patterns in deposits.', sourceRefs: [] }] },
+      { id: 's1', title: 'Evidence: gauges, patterns, and deposits', bullets: evidenceBullets.map((text) => ({ text, sourceRefs: [] })) },
+      { id: 's2', title: 'Quantitative reasoning: Manning, Shields, power', bullets: quantitativeBullets.map((text) => ({ text, sourceRefs: [] })) },
+    ],
+  })
+  expect('heading E42 old arrangement fires',
+    headingContentErrors([headingUnit(
+      ['Suspended load and bedload transport formulas rise with excess stress.', 'Bankfull discharge and Lane balance describe channel equilibrium.'],
+      ['Meandering channels migrate by outer-bank erosion.', 'Stream gauges record stage and velocity-area panels sum discharge.'],
+    )]), 1)
+  expect('heading E42 corrected arrangement passes',
+    headingContentErrors([headingUnit(
+      ['Meandering and braided patterns leave scroll ridges and bar deposits.', 'Stream gauges record stage; velocity-area panels sum discharge.'],
+      ['Manning velocity and Shields stress give boundary shear.', 'Unit stream power indexes transport capacity.'],
+    )]), 0)
   for (const [name, errors, min] of extra) {
     const ok = min === 0 ? errors.length === 0 : errors.length >= min
     if (!ok) { failed++; console.error(`self-test FAIL: ${name}: ${errors.join('; ') || 'no errors'}`) }
@@ -1192,6 +1482,9 @@ if (isMain) {
     ...diagramLabelErrors(units),
     ...citationChronologyErrors(units, sources),
     ...editorialResidueErrors(units),
+    ...residueClassErrors(units),
+    ...datedFactStalenessErrors(units, sources),
+    ...headingContentErrors(units),
     ...crossUnitReferenceErrors(units),
     ...(metaArg >= 0
       ? lectureAlignmentErrors(fingerprintByUnit, loadLectureMetadata(resolve(process.argv[metaArg + 1])))

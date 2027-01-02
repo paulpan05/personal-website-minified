@@ -3186,9 +3186,9 @@
      "Chemically distinct systems agreeing is the strongest confirmation of an age."
     ],
     "shouldNotClaim": [
-     "Do not date a rock with a system whose half-life mismatches its age.",
-     "Do not ignore initial daughter or open-system loss and gain.",
-     "Do not quote ages without uncertainty and decay-system identification."
+     "That a system whose half-life mismatches the age can still date the rock.",
+     "That initial daughter and open-system loss and gain can be ignored.",
+     "That an age needs no uncertainty or decay-system identification."
     ],
     "whereThisLands": "Decay constants measured in laboratories, applied to closed minerals, turn ratios into deep time."
    },
@@ -3239,7 +3239,7 @@
     },
     {
      "id": "C12",
-     "claim": "Argon-argon step heating can reveal and correct for argon loss."
+     "claim": "Argon-argon step heating can diagnose argon loss and sometimes identify retained age information in a plateau; it cannot generally reconstruct an original age from arbitrary loss."
     }
    ],
    "sections": [
@@ -3274,7 +3274,7 @@
        ]
       },
       {
-       "text": "Carbon-14 is produced in the atmosphere, incorporated by living tissue at a known ratio, and decays with a 5,730-year half-life after death stops exchange. It dates wood, bone, and shells to about fifty thousand years, beyond which contamination by modern carbon dominates. Calibration curves from tree rings correct for past atmospheric production variations.",
+       "text": "Carbon-14 is produced in the atmosphere and incorporated by living tissue; the initial activity is not a fixed known ratio but must be estimated for the time and reservoir the sample drew carbon from, because atmospheric production varies and marine and freshwater reservoirs hold older, carbon-14-depleted carbon. After death stops exchange it decays with a 5,730-year half-life. It dates wood, bone, and shells to about fifty thousand years, beyond which contamination by modern carbon dominates. Calibration curves from tree rings and other dated archives correct for past atmospheric production variations, and shells need a marine or freshwater reservoir correction with the appropriate calibration curve before a calendar age is quoted.",
        "claimIds": [
         "C03"
        ],
@@ -3341,7 +3341,7 @@
        ]
       },
       {
-       "text": "Argon-argon dating irradiates a sample to convert potassium-39 to argon-39 as a proxy, then releases gas in heating steps. Undisturbed crystals give a flat age spectrum across steps; argon loss from rims yields young early steps rising to a plateau. The spectrum thus audits its own closed-system assumption.",
+       "text": "Argon-argon dating irradiates a sample to convert potassium-39 to argon-39 as a proxy, then releases gas in heating steps. Undisturbed crystals give a flat age spectrum across steps; argon loss from rims yields young early steps rising toward a plateau. A plateau from the least-disturbed domains can retain reliable age information, but step heating diagnoses disturbance rather than generally correcting for arbitrary argon loss: if loss affected all domains, no step recovers the original age. The spectrum thus audits its own closed-system assumption.",
        "claimIds": [
         "C12",
         "C08"
@@ -3367,7 +3367,7 @@
        "sourceRefs": [
         {
          "sourceId": "iugs-timescale",
-         "locator": "International Chronostratigraphic Chart, current version"
+         "locator": "International Chronostratigraphic Chart v2024/12"
         },
         {
          "sourceId": "renne-2013-kpg",
@@ -3376,7 +3376,7 @@
        ]
       },
       {
-       "text": "Earth's age comes from meteorites, because Earth's oldest rocks have been recycled. Lead-lead dating compares lead isotope ratios across meteorites: troilite in the Canyon Diablo iron meteorite, nearly free of uranium, preserves the primitive lead composition the Solar System started with, and other meteorites plus terrestrial lead fall on the isochron defined from that starting point, giving about 4.54 billion years for Earth and the meteorites as one system. That is younger than the earliest dated Solar System solids, calcium-aluminium-rich inclusions in primitive meteorites at about 4.567 billion years: That offset does not by itself date the end of accretion: Earth grew over an extended interval, the 4.54-billion-year lead-isotope model age carries substantial uncertainty, and accretion and core-formation duration are constrained separately by chronometers such as hafnium-tungsten. Oldest terrestrial zircons near 4.4 billion years and lunar rocks near 4.5 billion years corroborate the scale.",
+       "text": "Earth's age comes from meteorites, because Earth's oldest rocks have been recycled. Lead-lead dating compares lead isotope ratios across meteorites: troilite in the Canyon Diablo iron meteorite, nearly free of uranium, preserves the primitive lead composition the Solar System started with, and other meteorites plus terrestrial lead fall on the isochron defined from that starting point, giving about 4.54 billion years for Earth and the meteorites as one system. That is younger than the earliest dated Solar System solids, calcium-aluminium-rich inclusions in primitive meteorites at about 4.567 billion years. That offset does not by itself date the end of accretion: Earth grew over an extended interval, the 4.54-billion-year lead-isotope model age carries substantial uncertainty, and accretion and core-formation duration are constrained separately by chronometers such as hafnium-tungsten. Oldest terrestrial zircons near 4.4 billion years and lunar rocks near 4.5 billion years corroborate the scale.",
        "claimIds": [
         "C11"
        ],
@@ -3487,7 +3487,7 @@
      "labels": {
       "x": "Time (half-lives)",
       "y": "Parent fraction remaining (log scale)",
-      "series": "All three systems on one normalized curve (half-lives 5,730 years, 1.25 and 4.47 billion years); measurable window shaded"
+      "series": "Carbon-14, potassium-40 and uranium-238; measurable window shaded"
      }
     },
     {
@@ -3515,17 +3515,17 @@
     "prompt": "A zircon has lead-206/uranium-238 ratio 0.50, no initial lead, closed system. Uranium-238 half-life is 4.47 Gyr. Compute the age in Gyr and state one check you would run.",
     "checker": {
      "type": "numeric",
-     "expected": 2.62,
+     "expected": 2.61,
      "tolerance": 0.05,
      "unit": "Gyr"
     },
     "rubric": [
      "Uses t = ln(1 + D/P)/lambda with lambda = ln2/4.47 Gyr.",
-     "Computes ln(1.5)/0.155 ≈ 2.62 Gyr.",
+     "Computes ln(1.5)/0.15507 ≈ 2.61 Gyr, keeping precision through the division (0.4055/0.15507 = 2.6148).",
      "Names a concordance or isochron check.",
      "Notes closed-system and initial-lead assumptions."
     ],
-    "solution": "lambda = 0.693/4.47 = 0.155 per Gyr. t = ln(1.50)/0.155 = 0.405/0.155 ≈ 2.62 Gyr. Check uranium-235/lead-207 concordance in the same crystal to test closed-system behaviour."
+    "solution": "lambda = ln2/4.47 = 0.15507 per Gyr. t = ln(1.50)/0.15507 = 0.40547/0.15507 ≈ 2.61 Gyr (2.6148 before rounding). Check uranium-235/lead-207 concordance in the same crystal to test closed-system behaviour."
    },
    "cards": [
     {
@@ -3965,8 +3965,8 @@
    ],
    "datedFacts": [
     {
-     "fact": "Boundary ages quoted are those of the current IUGS International Chronostratigraphic Chart and are revised as dating improves; the Cretaceous-Paleogene age 66.043 ± 0.043 Ma and its uncertainty come from the cited argon-argon study (Renne et al. 2013), not from a universal chart uncertainty",
-     "asOf": "2026",
+     "fact": "Boundary names and displayed ages follow the IUGS International Chronostratigraphic Chart v2024/12, whose numerical ages are revised as dating improves; the chart displays the Cretaceous-Paleogene boundary at 66.00 Ma, while the more precise 66.043 ± 0.043 Ma estimate and its uncertainty come from the cited argon-argon study (Renne et al. 2013), not from the chart",
+     "asOf": "Chart v2024/12; Renne et al. 2013",
      "sourceId": "iugs-timescale"
     }
    ]
@@ -5708,7 +5708,7 @@
        "sourceRefs": [
         {
          "sourceId": "iugs-timescale",
-         "locator": "International Chronostratigraphic Chart, current version"
+         "locator": "International Chronostratigraphic Chart v2024/12"
         }
        ]
       },

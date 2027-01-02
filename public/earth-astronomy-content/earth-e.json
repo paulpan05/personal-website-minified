@@ -2328,9 +2328,9 @@
      "Supply versus transport capacity predicts aggradation or incision."
     ],
     "shouldNotClaim": [
-     "Do not judge erosive power from discharge without slope and depth.",
-     "Do not treat a rating curve as permanent when the bed changes.",
-     "Do not assume the largest flood always does the most total work."
+     "That discharge alone, without slope and depth, judges erosive power.",
+     "That a rating curve stays permanent when the bed changes.",
+     "That the largest flood always does the most cumulative work."
     ],
     "whereThisLands": "A river is a conveyor whose capacity is set by stress and power; channel form records the long-run balance between that capacity and sediment supply."
    },
@@ -2345,7 +2345,7 @@
     },
     {
      "id": "C03",
-     "claim": "Boundary shear stress equals fluid density times gravity times depth times slope."
+     "claim": "Boundary shear stress equals fluid density times gravity times depth times slope in the wide-channel uniform-flow limit (hydraulic radius more generally)."
     },
     {
      "id": "C04",
@@ -2406,7 +2406,7 @@
        ]
       },
       {
-       "text": "Boundary shear stress, the drag per unit bed area, equals water density times gravity times flow depth times energy slope. Two metres deep on a slope of 0.001 gives about 20 pascals, enough to move sand and fine gravel but not large cobbles.",
+       "text": "Boundary shear stress, the drag per unit bed area, equals water density times gravity times flow depth times energy slope in the wide-channel, approximately uniform-flow limit; more generally mean boundary stress uses hydraulic radius in place of depth, and grain entrainment depends on the portion of stress acting on grains rather than on bedforms and banks. Two metres deep on a slope of 0.001 gives about 20 pascals, enough to move sand and fine gravel but not large cobbles.",
        "claimIds": [
         "C03"
        ],
@@ -2434,60 +2434,6 @@
     {
      "id": "evidence",
      "title": "Evidence: gauges, patterns, and deposits",
-     "bullets": [
-      {
-       "text": "Suspended load of silt and clay stays aloft by turbulence and can dominate total sediment mass, while bedload sand and gravel rolls, slides, and saltates near the bed. Dissolved load from weathering often rivals suspended load in low-relief, humid basins.",
-       "claimIds": [
-        "C05"
-       ],
-       "sourceRefs": [
-        {
-         "sourceId": "earle-physical-geology-2e",
-         "locator": "streams and sediment load"
-        }
-       ]
-      },
-      {
-       "text": "Bedload transport formulas rise as excess Shields stress to roughly the three-halves power. Because stress rises with depth, doubling discharge can multiply transport many times, so channel form is shaped disproportionately by bankfull and larger floods.",
-       "claimIds": [
-        "C06"
-       ],
-       "sourceRefs": [
-        {
-         "sourceId": "dingman-hydrology-3e",
-         "locator": "sediment transport and floods"
-        }
-       ]
-      },
-      {
-       "text": "Bankfull discharge, filling the channel to floodplain level, recurs roughly every one to two years in many alluvial rivers and does much of the shaping work. The very largest floods are powerful but rare, so total work peaks at moderate, frequent events.",
-       "claimIds": [
-        "C06"
-       ],
-       "sourceRefs": [
-        {
-         "sourceId": "dingman-hydrology-3e",
-         "locator": "sediment transport and floods"
-        }
-       ]
-      },
-      {
-       "text": "Lane's balance states the equilibrium qualitatively: sediment load and grain size on one side, discharge and slope on the other. Raise supply and the channel aggrades or steepens; cut supply below a dam and clear water incises and armors the bed downstream.",
-       "claimIds": [
-        "C07"
-       ],
-       "sourceRefs": [
-        {
-         "sourceId": "marshak-earth-7e",
-         "locator": "rivers and landscapes"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "quantitative",
-     "title": "Quantitative reasoning: Manning, Shields, power",
      "bullets": [
       {
        "text": "Meandering channels migrate by outer-bank erosion and inner-bank point-bar deposition, building scroll ridges and oxbow lakes. Cohesive, vegetated banks and moderate slope favour single-thread meanders that lengthen the path and reduce energy slope.",
@@ -2540,11 +2486,59 @@
      ]
     },
     {
-     "id": "limits",
-     "title": "Limits: equilibrium, floods, and human change",
+     "id": "quantitative",
+     "title": "Quantitative reasoning: Manning, Shields, power",
      "bullets": [
       {
-       "text": "Unit stream power, density times gravity times discharge times slope divided by width, in watts per square metre, indexes capacity to erode and transport. Values below roughly 10 watts per square metre favour deposition, while hundreds can mobilize coarse gravel.",
+       "text": "Suspended load of silt and clay stays aloft by turbulence and can dominate total sediment mass, while bedload sand and gravel rolls, slides, and saltates near the bed. Dissolved load from weathering often rivals suspended load in low-relief, humid basins.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "streams and sediment load"
+        }
+       ]
+      },
+      {
+       "text": "Bedload transport formulas rise as excess Shields stress to roughly the three-halves power. Because stress rises with depth, doubling discharge can multiply transport many times, so channel form is shaped disproportionately by bankfull and larger floods.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dingman-hydrology-3e",
+         "locator": "sediment transport and floods"
+        }
+       ]
+      },
+      {
+       "text": "Bankfull discharge, filling the channel to floodplain level, corresponds to roughly a one-to-two-year recurrence interval on the annual flood series in many alluvial rivers and does much of the shaping work; that interval is a statistical tenet, not a schedule, and reported values scatter widely by site and climate. The very largest floods do the most work per event but are rare, so cumulative work over time peaks at moderate, frequent events.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dingman-hydrology-3e",
+         "locator": "sediment transport and floods"
+        }
+       ]
+      },
+      {
+       "text": "Lane's balance states the equilibrium qualitatively: sediment load and grain size on one side, discharge and slope on the other. Raise supply and the channel aggrades or steepens; cut supply below a dam and clear water incises and armors the bed downstream.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "rivers and landscapes"
+        }
+       ]
+      },
+      {
+       "text": "Unit stream power, density times gravity times discharge times slope divided by width, in watts per square metre, indexes capacity to erode and transport. Values below roughly 10 watts per square metre often favour deposition and hundreds can mobilize coarse gravel, but the thresholds shift with sediment supply and bed-material size, so power alone does not decide erosion versus deposition.",
        "claimIds": [
         "C10"
        ],
@@ -2554,7 +2548,13 @@
          "locator": "stream power and sediment transport"
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits: equilibrium, floods, and human change",
+     "bullets": [
       {
        "text": "Grain size downstream generally fines as slope declines and abrasion and selective transport remove coarse fractions, though tributary inputs and bedrock reaches interrupt the trend. The largest clasts in a deposit therefore estimate past competence, the maximum size moved.",
        "claimIds": [
@@ -2568,7 +2568,7 @@
        ]
       },
       {
-       "text": "Dams trap sediment and release clearer water, causing downstream incision, bank erosion, and delta starvation, while upstream deltas grow into reservoirs. Land-use change that raises runoff peaks or sediment supply pushes channels the opposite way, toward widening and aggradation.",
+       "text": "Dams trap sediment and release clearer water, causing downstream incision, bank erosion, and delta starvation, while upstream deltas grow into reservoirs. Land-use change must be separated by which side of the balance it moves: raising runoff peaks at unchanged sediment supply raises transport capacity and can promote incision, while raising sediment supply relative to capacity favours widening and aggradation. The same land-use change can do both, and the net response follows supply relative to capacity, as in Lane balance.",
        "claimIds": [
         "C07"
        ],
@@ -2810,7 +2810,7 @@
      "id": "q2",
      "question": "Grains begin moving when Shields stress exceeds roughly:",
      "options": [
-      "3 to 6 for typical gravel beds always",
+      "0.3 to 0.6 for typical gravel beds",
       "0.0003 in every river regardless of size",
       "Exactly 1.0 for sand, gravel, and boulders",
       "0.03 to 0.06 for typical gravel beds"
@@ -3062,15 +3062,15 @@
    ],
    "datedFacts": [
     {
-     "fact": "Bankfull discharge recurs roughly every one to two years in many alluvial rivers",
-     "asOf": "2013 (Dingman 3rd ed.)",
+     "fact": "Bankfull discharge corresponds to roughly a one-to-two-year recurrence interval on the annual flood series in many alluvial rivers (a statistical tenet with wide site-to-site scatter, not a promise that bankfull flow occurs that often)",
+     "asOf": "2015 (Dingman 3rd ed.)",
      "sourceId": "dingman-hydrology-3e"
     }
    ],
    "code": {
     "language": "python",
     "title": "Manning velocity and Shields stress",
-    "code": "import math\nn=0.035; R=2.0; S=0.001\nv=(1/n)*R**(2/3)*S**0.5\ntau=1000*9.81*2.0*S\nfor d_mm in [1,10,50,100]:\n    d=d_mm/1000\n    shields=tau/((2650-1000)*9.81*d)\n    print(d_mm, round(shields,4))\nprint('velocity m/s', round(v,2), 'tau Pa', round(tau,1))",
+    "code": "import math\nn=0.04; R=1.6; S=0.002\nv=(1/n)*R**(2/3)*S**0.5\ntau=1000*9.81*1.6*S\nfor d_mm in [1,10,25,80]:\n    d=d_mm/1000\n    shields=tau/((2650-1000)*9.81*d)\n    print(d_mm, round(shields,4))\nprint('velocity m/s', round(v,2), 'tau Pa', round(tau,1))",
     "explanation": "Computes Manning velocity, bed shear stress, and Shields number across grain sizes."
    }
   },
@@ -5462,7 +5462,7 @@
    "sections": [
     {
      "id": "mechanism",
-     "title": "Mechanisms: erosion, transport, deposition",
+     "title": "Mechanisms: abrasion, plucking, carving, till deposition",
      "bullets": [
       {
        "text": "Abrasion occurs where rock debris embedded in basal ice grinds bedrock, producing striations, grooves, and polished surfaces aligned with flow. Abrasion rate depends on debris supply, ice velocity, and effective pressure at the bed, and it generates fine rock flour.",
@@ -5570,7 +5570,7 @@
     },
     {
      "id": "quantitative",
-     "title": "Quantitative reasoning: extent, sea level, chronology",
+     "title": "Meltwater deposits and the Quaternary record",
      "bullets": [
       {
        "text": "Eskers are sinuous ridges of sand and gravel deposited in subglacial or englacial meltwater tunnels, preserved when ice melts away. They can run uphill over topography because pressurized water flow follows hydraulic potential, not simply surface slope.",

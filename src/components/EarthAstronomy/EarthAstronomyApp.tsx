@@ -362,11 +362,6 @@ export async function EarthAstronomyUnitPage({
               <RichText text={unit.code.explanation} />
             </p>
           </section>
-        ) : unit.codeNaReason ? (
-          <section className="ea-card" aria-label="Quantitative work">
-            <p className="ea-eyebrow">Quantitative work</p>
-            <p>{unit.codeNaReason}</p>
-          </section>
         ) : null}
 
         <section className="ea-card" aria-label="Sources">

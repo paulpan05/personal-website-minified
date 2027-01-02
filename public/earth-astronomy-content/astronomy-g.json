@@ -1575,7 +1575,7 @@
      "Kennicutt-Schmidt: Σ_SFR rises with Σ_gas, roughly power 1.4 for total gas.",
      "Molecular depletion time ~2 Gyr in normal disks, far shorter in starbursts.",
      "HI saturates near a representative 10 M☉/pc² in typical disks; above that column, shielding converts additional gas to molecular form, with the threshold shifting with metallicity, dust abundance and radiation field.",
-     "Inflow, outflow and recycling maintain or drain the reservoir."
+     "Inflow, net outflow, fountain reaccretion and stellar return maintain or drain the reservoir."
     ],
     "shouldNotClaim": [
      "That the total-gas relation is a fundamental law rather than molecular fraction plus depletion time.",
@@ -1632,7 +1632,7 @@
      "title": "The star-formation law",
      "bullets": [
       {
-       "text": "Averaged over kiloparsec scales, star-formation rate surface density follows gas surface density as a power law with index near 1.4 over about four orders of magnitude in gas surface density (six in star-formation surface density), from normal disk outskirts to merger-driven starbursts. The relation is empirical and scale-dependent: below a few hundred parsecs it dissolves into an evolutionary sequence as regions cycle between gas-rich and star-rich phases, so averaging scale belongs in any quoted law.",
+       "text": "The classic galaxy-averaged relation, and averages over kiloparsec scales within galaxies, give star-formation rate surface density following gas surface density as a power law with index near 1.4; resolved measurements differ with averaging scale and gas tracer, over about four orders of magnitude in gas surface density (six in star-formation surface density), from normal disk outskirts to merger-driven starbursts. The relation is empirical and scale-dependent: below a few hundred parsecs it dissolves into an evolutionary sequence as regions cycle between gas-rich and star-rich phases, so averaging scale belongs in any quoted law.",
        "claimIds": [
         "C01"
        ],
@@ -1686,7 +1686,7 @@
      "title": "The baryon cycle",
      "bullets": [
       {
-       "text": "A galaxy's gas reservoir obeys bookkeeping: change equals accretion from the circumgalactic medium, minus star formation, minus outflow, plus returned gas from stellar evolution and fountains. In steady state the equilibrium star-formation rate is accretion rate divided by one plus mass loading minus recycling fraction, where the recycling fraction counts gas returned by stellar evolution and fountain inflow per unit star formation; the equilibrium gas reservoir is that rate times the depletion time. This regulator model explains main-sequence scatter as supply variation.",
+       "text": "A galaxy's gas reservoir obeys bookkeeping: change equals accretion from the circumgalactic medium, minus star formation, minus outflow, plus gas returned by stellar evolution, with fountain reaccretion netted against outflow rather than counted twice. Keep two returns distinct. The stellar return fraction R is gas returned by stellar evolution per unit star formation. Fountain reaccretion is expelled gas falling back; it has not necessarily passed through stars, and counting it inside R as well as in the outflow term would double-count it, so the bookkeeping here treats outflow net of fountain return. In steady state the equilibrium star-formation rate is accretion rate divided by one plus net mass loading minus R; the equilibrium gas reservoir is that rate times the depletion time. This regulator model explains main-sequence scatter as supply variation.",
        "claimIds": [
         "C05"
        ],
@@ -1752,7 +1752,7 @@
        ]
       },
       {
-       "text": "Cosmic star-formation rate density peaked near redshift two, about ten times the present value, then declined as gas reservoirs depleted and accretion slowed in an accelerating universe. That history, integrated and multiplied by the surviving stellar-mass fraction — the share not returned to the gas by stellar evolution, consistently with the recycling fraction above — must reproduce present stellar mass density, a consistency check linking resolved galaxy surveys across redshift with the local mass function of AS69.",
+       "text": "Cosmic star-formation rate density peaked near redshift two, about ten times the present value, then declined as gas reservoirs depleted and accretion slowed in an accelerating universe. That history, integrated and multiplied by the surviving stellar-mass fraction, one minus the stellar return fraction R defined above (fountain reaccretion plays no part here, since that gas never became stars), must reproduce present stellar mass density, a consistency check linking resolved galaxy surveys across redshift with the local mass function of AS69.",
        "claimIds": [
         "C06"
        ],
@@ -1764,14 +1764,14 @@
        ]
       },
       {
-       "text": "Depletion arithmetic makes supply needs concrete: a galaxy with five billion solar masses of molecular gas forming two solar masses per year, Milky-Way-like values, depletes in two and a half billion years without inflow, shorter than its age by a factor of several. Either accretion replenishes it, star formation declines, or both, and measured atomic reservoirs plus fountain return extend but do not remove that conclusion.",
+       "text": "Depletion arithmetic makes supply needs concrete. The Milky Way holds about one billion solar masses of molecular gas and forms roughly two solar masses of stars per year, a molecular depletion time near half a billion years without replenishment, far shorter than its age; five billion solar masses is closer to a total neutral-gas figure than to the molecular reservoir. Either accretion replenishes the molecular gas, conversion from the atomic reservoir refills it, star formation declines, or some combination, and fountain return extends but does not remove that conclusion.",
        "claimIds": [
         "C02"
        ],
        "sourceRefs": [
         {
-         "sourceId": "carroll-ostlie-2e",
-         "locator": "ch. on Milky Way gas and star formation"
+         "sourceId": "heyer-dame-2015",
+         "locator": "total Galactic molecular mass about (1.0 ± 0.3) x 10^9 solar masses"
         }
        ]
       },
@@ -1830,7 +1830,7 @@
        ]
       },
       {
-       "text": "Finally, the circumgalactic medium, where inflow, outflow and recycling actually happen, is observed mainly in absorption against background quasars, sampling pencil beams through halos. Its mass budget, comparable to the galaxy's stellar mass in some estimates, and its cooling and mixing physics remain the least closed part of the cycle, and the target of current ultraviolet and X-ray surveys.",
+       "text": "Finally, the circumgalactic medium, where inflow, outflow and recycling actually happen, is observed mainly in absorption against background quasars, sampling pencil beams through halos. Its mass budget, comparable to the galaxy's stellar mass in some estimates, and its cooling and mixing physics remain the least closed part of the cycle, and a target of ultraviolet and X-ray absorption surveys.",
        "claimIds": [
         "C05"
        ],
@@ -1862,14 +1862,14 @@
      "id": "d2",
      "title": "Baryon cycle regulator",
      "kind": "budget",
-     "spec": "Box diagram: circumgalactic medium -> accretion -> gas reservoir -> star formation -> stars; outflow arrow with mass loading eta to halo, fountain return arrow; annotate depletion time and recycling fraction.",
+     "spec": "Box diagram: circumgalactic medium -> accretion -> gas reservoir -> star formation -> stars; outflow arrow with mass loading eta to halo, fountain return arrow; annotate depletion time, stellar return fraction R, and net mass loading after fountain return.",
      "caption": "Reservoir balance among accretion, consumption, outflow and return sets SFR.",
      "alt": "Schematic budget figure — Baryon cycle regulator: Reservoir balance among accretion, consumption, outflow and return sets SFR.",
      "labels": {
       "parts": [
        "Circumgalactic medium",
        "Accretion into the gas reservoir",
-       "Star formation into stars",
+       "Stars formed from gas",
        "Outflow to the halo and fountain return"
       ]
      }
@@ -1878,7 +1878,7 @@
    "code": {
     "language": "python",
     "title": "Depletion time and regulator steady state",
-    "code": "Mgas=5e9; SFR=2.0  # Msun, Msun/yr\nprint(f'depletion time = {Mgas/SFR/1e9:.2f} Gyr')\n# steady state: SFR = accretion/(1+eta-R), R=0.4 return fraction;\n# equilibrium gas mass = SFR x depletion time (2 Gyr here)\nfor eta in [0.5,1.0,3.0,10.0]:\n    acc=3.0\n    print(f'eta={eta}: SFR={acc/(1+eta-0.4):.2f} Msun/yr for accretion {acc}')",
+    "code": "Mgas=1e9; SFR=2.0  # Msun, Msun/yr, Milky-Way-like molecular values\nprint(f'depletion time = {Mgas/SFR/1e9:.2f} Gyr')\n# steady state: SFR = accretion/(1+eta-R), R=0.4 stellar return fraction;\n# eta is net mass loading after fountain return;\n# equilibrium gas mass = equilibrium SFR x depletion time (0.5 Gyr here)\nfor eta in [0.5,1.0,3.0,10.0]:\n    acc=3.0\n    sfr_eq = acc/(1+eta-0.4)\n    print(f'eta={eta}: SFR={sfr_eq:.2f} Msun/yr, equilibrium gas={sfr_eq*0.5:.2f} x 10^9 Msun for accretion {acc}')",
     "explanation": "Depletion arithmetic plus regulator model showing mass loading suppressing SFR at fixed accretion."
    },
    "practice": {
@@ -1893,16 +1893,16 @@
     "rubric": [
      "Depletion time = M_gas/SFR",
      "Result 3.0 Gyr",
-     "Inflow/recycling needed for 10 Gyr",
+     "Replenishment needed for 10 Gyr (accretion, atomic-to-molecular conversion, or recycling)",
      "Units stated"
     ],
-    "solution": "t_dep = 7.2×10⁹/2.4 = 3.0×10⁹ yr = 3.0 Gyr, well under 10 Gyr, so accretion and/or recycling must replenish the reservoir."
+    "solution": "t_dep = 7.2×10⁹/2.4 = 3.0×10⁹ yr = 3.0 Gyr, well under 10 Gyr, so the reservoir must be replenished — by external accretion, conversion of existing atomic gas, or recycling — to sustain that rate."
    },
    "cards": [
     {
      "id": "k1",
      "front": "Kennicutt-Schmidt index for total gas?",
-     "back": "Σ_SFR ∝ Σ_gas^~1.4 over four dex in Σ_gas, scale-dependent below ~100 pc.",
+     "back": "Σ_SFR ∝ Σ_gas^~1.4 over four dex in Σ_gas, scale-dependent below a few hundred parsecs (approximate, environment-dependent).",
      "claimIds": [
       "C01"
      ],
@@ -1958,7 +1958,7 @@
     {
      "id": "k5",
      "front": "Regulator model steady state?",
-     "back": "Equilibrium SFR = accretion/(1+mass loading−recycling); equilibrium gas mass = that SFR times depletion time; scatter reflects supply variation.",
+     "back": "Equilibrium SFR = accretion/(1+net mass loading−R), R the stellar return fraction, fountain return netted in loading; equilibrium gas mass = that SFR times depletion time; scatter reflects supply variation.",
      "claimIds": [
       "C05"
      ],
@@ -2153,7 +2153,7 @@
       "Two, about tenfold higher",
       "Zero, the present day",
       "Ten, in first galaxies",
-      "Five, before the peak epoch"
+      "Five, in the first galaxies"
      ],
      "answerIndex": 0,
      "explanation": "Peak at z~2, declining since.",
@@ -2314,6 +2314,10 @@
     {
      "sourceId": "carroll-ostlie-2e",
      "note": "Milky Way gas budget"
+    },
+    {
+     "sourceId": "heyer-dame-2015",
+     "note": "Milky Way total molecular mass near 1 x 10^9 solar masses."
     }
    ],
    "datedFacts": [
