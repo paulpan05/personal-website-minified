@@ -5,7 +5,7 @@
   "order": 6,
   "block": "Foundations & techniques",
   "wave": "B",
-  "description": "Research design and mixed methods; fieldwork observation, transects, GPS and photo methods with safety and ethics; interviews, focus groups, and participatory mapping under specific consent; qualitative analysis through coding, thick description, and audit trails; ethics, positionality, and Indigenous data sovereignty as core; and a capstone designing, executing, and defending a small geographic study under a deterministic rubric. Global cases are core throughout, from Dhaka flood settlements and Nairobi water points to Tanzanian grazing transects, Peruvian markets, and Māori, First Nations, Aboriginal, Amazonian, and Sámi data governance."
+  "description": "Research design and mixed methods; fieldwork observation, transects, GPS and photo methods with safety and ethics; interviews, focus groups, and participatory mapping under specific consent; qualitative analysis through coding, thick description, and audit trails; ethics, positionality, and Indigenous data sovereignty as core; and a capstone designing, executing, and defending a small geographic study under a deterministic rubric. Global cases are core throughout, from Dhaka flood settlements and Nairobi water points to Tanzanian grazing transects, Peruvian markets, and Māori, First Nations, Aboriginal and Torres Strait Islander, and Sámi data governance."
  },
  "units": [
   {
@@ -16,7 +16,7 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "Good geographic research starts before anyone opens a map or knocks on a door. It starts with a question sharp enough that evidence could disappoint you. Why do some flood-prone neighbourhoods in Dhaka recover faster than others after the same monsoon? Why did a new bus corridor change market access in one part of Accra but barely register in another? A research design is the plan that links that question to cases, evidence, and a fair way of deciding between rival explanations. This unit shows how to turn a topic into a question, choose cases on purpose rather than by convenience, compare without pretending places are identical, and combine counting with listening when neither alone can carry the argument. The habits here, explicit questions, deliberate cases, planned comparison, and sequenced methods, carry through fieldwork, interviewing, analysis, and the capstone that closes this section.",
+   "entry": "Good geographic research starts before anyone opens a map or knocks on a door. It starts with a question sharp enough that evidence could disappoint you. Why do some flood-prone neighbourhoods in Dhaka recover faster than others after the same monsoon? Why might a new bus corridor change market access in one part of Accra but barely register in another? A research design is the plan that links that question to cases, evidence, and a fair way of deciding between rival explanations. You will turn a topic into a question and choose cases that test it. You will compare places while accounting for differences and combine counting with listening when one method leaves gaps. The habits here, explicit questions, deliberate cases, planned comparison, and sequenced methods, carry through fieldwork, interviewing, analysis, and the capstone that closes this section.",
    "entrySourceRefs": [
     "clifford-2016",
     "gerring-2004"
@@ -84,7 +84,7 @@
    "concepts": [
     {
      "term": "Research question",
-     "definition": "A stated relationship, place, and period that evidence can support or undermine, as distinct from a broad topic.",
+     "definition": "A question specific enough for evidence to bear on it; in the explanatory comparison taught here it states a relationship, place, and period.",
      "sourceRefs": [
       "clifford-2016"
      ]
@@ -112,7 +112,7 @@
     },
     {
      "term": "Most-similar comparison",
-     "definition": "Comparing cases alike on many dimensions so that a differing outcome points toward the dimensions that differ.",
+     "definition": "Comparing cases alike on many dimensions so that a differing outcome suggests, but does not prove, which remaining difference matters.",
      "sourceRefs": [
       "flyvbjerg-2006",
       "clifford-2016"
@@ -145,18 +145,17 @@
    "maps": [
     {
      "id": "design-cases-locator",
-     "title": "Illustrative locator countries for research design (locator)",
+     "title": "Example countries for research design: Mozambique, Peru (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Illustrative locator only: highlighted countries locate settings named in the text; no additional case, deployment, or values are claimed for them. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "claim": "The locator shows Mozambique and Peru for the examples in the text.",
      "highlightRegions": [
       "Mozambique",
-      "Ghana",
       "Peru"
      ],
      "sourceRef": "natural-earth",
@@ -165,7 +164,7 @@
       "natural-earth",
       "clifford-2016"
      ],
-     "altText": "Illustrative locator countries for research design (locator). Highlighted: Mozambique, Ghana, Peru. Illustrative locator only: highlighted countries locate settings named in the text; no additional case, deployment, or values are claimed for them. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "altText": "Example countries for research design: Mozambique, Peru (locator). Highlighted: Mozambique, Peru. The locator shows Mozambique and Peru for the examples in the text.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -203,14 +202,14 @@
       "johnson-onwuegbuzie-2004",
       "creswell-plano-clark-2018"
      ],
-     "altText": "Three mixed-methods sequences compared. Exploratory sequential: qualitative first, then quantitative. Explanatory sequential: quantitative first, then qualitative. Convergent: both strands in the same phase, then merged. The diagram encodes order and timing only. Chart values: Exploratory: listen, then count: 2 stages; Explanatory: count, then listen: 2 stages; Convergent: both together: 1 stages.",
+     "altText": "Three mixed-methods sequences compared. Exploratory sequential: qualitative first, then quantitative. Explanatory sequential: quantitative first, then qualitative. Convergent: both strands in the same phase, then merged. The diagram encodes order and timing only. Chart values: Exploratory: listen, then count: 2 stages; Explanatory: count, then listen: 2 stages; Convergent: both together: 1 stage.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
    "cards": [
     {
      "front": "What separates a research question from a topic?",
-     "back": "A question states a relationship, place, and period that evidence could support or undermine; a topic only names a territory.",
+     "back": "A research question is specific enough for evidence to support or undermine an answer; a topic names a territory.",
      "sourceRefs": [
       "clifford-2016"
      ]
@@ -231,7 +230,7 @@
     },
     {
      "front": "Most-similar versus most-different pairs?",
-     "back": "Most-similar pairs hold much constant to isolate a difference; most-different pairs test whether a mechanism survives unlike settings.",
+     "back": "Most-similar pairs hold much constant to examine a difference; most-different pairs test whether a mechanism survives unlike settings.",
      "sourceRefs": [
       "flyvbjerg-2006"
      ]
@@ -283,12 +282,12 @@
    ],
    "quiz": [
     {
-     "question": "Which question specifies an outcome, a matched comparison, a place, and an event period, so evidence could disappoint it?",
+     "question": "Which question compares a specified outcome after one event in two places matched on exposure?",
      "options": [
-      "How do flood-prone households in coastal Bangladesh describe livelihood recovery?",
-      "Which market towns gained most from the new Andean road corridor?",
-      "Why did two similarly exposed Dhaka settlements differ in income recovery after one flood?",
-      "How do informal transit operators in West African cities set their fares?"
+      "How do coastal households in Bangladesh describe recovery after last year’s flood?",
+      "Which outcomes did two equally exposed Dhaka settlements report after flooding?",
+      "Why did two equally exposed Dhaka settlements differ in income recovery after one flood?",
+      "How did income recovery vary with flood exposure across settlements in Dhaka?"
      ],
      "answerIndex": 2,
      "explanation": "Only the Dhaka question names the outcome (income recovery), the comparison (two exposed settlements), the place, and the period (after one flood); the others are genuine questions but lack that matched-comparison specification.",
@@ -328,12 +327,12 @@
      ]
     },
     {
-     "question": "Traders' own meanings of access are unknown, so interviews precede a survey measuring how widely each meaning is shared. This is:",
+     "question": "A team interviews traders to define access, then surveys how widely those definitions are shared. Which mixed-methods design is this?",
      "options": [
-      "A decorative use of quotations beside a finished map",
-      "A convergent sequence in a mixed-methods design",
-      "An explanatory sequence in a mixed-methods design",
-      "An exploratory sequence in a mixed-methods design"
+      "An embedded trial",
+      "A convergent study",
+      "An explanatory sequence",
+      "An exploratory sequence"
      ],
      "answerIndex": 3,
      "explanation": "Listening first to learn categories, then counting their spread, is the exploratory sequence.",
@@ -360,12 +359,12 @@
      ]
     },
     {
-     "question": "Which addition best designs against the researcher's own hopes?",
+     "question": "A researcher expects a programme to help. Which sampling choice most directly tests that expectation?",
      "options": [
-      "Interviewing programme leavers and visiting a site where it failed",
-      "Choosing cases where the mechanism is already documented",
-      "Writing the recommendation section before collecting any evidence",
-      "Adding more quotations from participants who praise the programme"
+      "Seek out leavers and sites reporting failure",
+      "Recruit participants through programme staff",
+      "Compare two sites reporting high satisfaction",
+      "Sample current participants by age group"
      ],
      "answerIndex": 0,
      "explanation": "Exit and failure cases create a planned encounter with disconfirming evidence.",
@@ -375,12 +374,12 @@
      ]
     },
     {
-     "question": "In Gerring's account, intensive study of one case is partly aimed at which of these, rather than at estimating prevalence?",
+     "question": "In Gerring’s account, what broader aim guides the intensive study of a single case?",
      "options": [
-      "Estimating how common a pattern is across a wider population",
-      "Replacing wider comparison with a single detailed description",
-      "Describing the case with no reference beyond its own boundaries",
-      "Learning about a wider class of cases to which it belongs"
+      "Estimating how common an outcome is",
+      "Measuring variation across a population",
+      "Selecting a statistically typical sample",
+      "Learning about a wider class of cases"
      ],
      "answerIndex": 3,
      "explanation": "A case is studied in depth partly to learn about the wider class it instances, which is why selection reasons matter; estimating prevalence needs a different design.",
@@ -493,7 +492,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -547,7 +546,7 @@
       {
        "heading": "Key concepts",
        "bullets": [
-        "Research question: A stated relationship, place, and period that evidence can support or undermine, as distinct from a broad topic.",
+        "Research question: A question specific enough for evidence to bear on it; in the explanatory comparison taught here it states a relationship, place, and period.",
         "Case: A bounded instance of the phenomenon under study, chosen for stated reasons and studied in its context.",
         "Case selection: The explicit rule by which cases are chosen, such as typical, deviant, most-similar, or most-different.",
         "Mechanism: The process proposed to connect a cause to an outcome, stated so that its presence or absence can be observed."
@@ -581,8 +580,7 @@
         "A case is a bounded instance of the thing your question is about: a settlement, a watershed, a market, a household network.",
         "Case selection is an argument, not a travel itinerary.",
         "Gerring's account of case-study research stresses that a case is studied intensively partly to learn about a wider class, which makes the reason for choosing it part of the findings."
-       ],
-       "mapRef": "design-sequence-diagram"
+       ]
       },
       {
        "heading": "Comparison without pretending places are identical",
@@ -598,7 +596,8 @@
         "Mixed methods means combining approaches, usually counting and listening, so that each covers the other's blind spot.",
         "Johnson and Onwuegbuzie define it by that pragmatic logic: the question chooses the tools, not the researcher's training.",
         "Three sequences cover most geographic work."
-       ]
+       ],
+       "mapRef": "design-sequence-diagram"
       },
       {
        "heading": "Designing against your own hopes",
@@ -627,11 +626,11 @@
       {
        "heading": "Key concepts",
        "bullets": [
-        "Research question: A stated relationship, place, and period that evidence can support or undermine, as distinct from a broad topic.",
+        "Research question: A question specific enough for evidence to bear on it; in the explanatory comparison taught here it states a relationship, place, and period.",
         "Case: A bounded instance of the phenomenon under study, chosen for stated reasons and studied in its context.",
         "Case selection: The explicit rule by which cases are chosen, such as typical, deviant, most-similar, or most-different.",
         "Mechanism: The process proposed to connect a cause to an outcome, stated so that its presence or absence can be observed.",
-        "Most-similar comparison: Comparing cases alike on many dimensions so that a differing outcome points toward the dimensions that differ.",
+        "Most-similar comparison: Comparing cases alike on many dimensions so that a differing outcome suggests, but does not prove, which remaining difference matters.",
         "Mixed methods: Combining counting and listening approaches in a planned sequence so each covers the other's blind spot.",
         "Exploratory sequence: Interviews or observation first to learn local categories, then measurement of how widely they are shared.",
         "Design memo: A dated pre-fieldwork record of question, cases, evidence, and what would change the explanation."
@@ -668,7 +667,7 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "Fieldwork is where geographic claims meet mud, heat, locked gates, and people who did not ask to be studied. Done well, it records how places actually work: who queues where for water in Nairobi before dawn, how a transect across a Nepalese hillside crosses terraces, paths, and a landslide scar in one walk, what a photograph of a market edge in Accra shows and what it hides. Done badly, it collects vivid impressions that cannot be checked and exposes participants and researchers to avoidable risk. This unit covers structured observation, transects, GPS and photo methods, field notes that survive memory, and the safety and ethics planning that must precede the first site visit. Protocols, transect discipline, location care, durable notes, and risk planning are treated as one craft, because weakness in any one of them undermines the evidence gathered by all the others.",
+   "entry": "Fieldwork is where geographic claims meet mud, heat, locked gates, and people who did not ask to be studied. Who queues for water in Nairobi before dawn? What happens when a walking route crosses terraces, paths and a landslide scar in Nepal? What does a photograph of a market edge in Accra leave out? Done badly, it collects vivid impressions that cannot be checked and exposes participants and researchers to avoidable risk. This unit covers structured observation, transects, GPS and photo methods, field notes that survive memory, and the safety and ethics planning that must precede the first site visit. Protocols, transect discipline, location care, durable notes, and risk planning are treated as one craft, because weakness in any one of them undermines the evidence gathered by all the others.",
    "entrySourceRefs": [
     "clifford-2016",
     "kusenbach-2003"
@@ -712,7 +711,7 @@
     },
     {
      "heading": "Piloting and revising in the first days",
-     "body": "The first days in the field are for testing the protocol against reality. Categories that looked clear at a desk collapse at a Nairobi water point when containers, payment, and queue order interact; a transect interval suited to open farmland in Tanzania misses the rapid change at a settlement edge; GPS tracks drift where lanes narrow between buildings in Dhaka. Piloting records these failures deliberately, revises definitions, intervals, and recording rules, and dates each version so early and later observations are never silently pooled. Piloting also tests consent wording, interpreter arrangements, timing against heat, prayer, market, and school rhythms, and the safety plan's check-in schedule. A protocol that survives piloting unchanged must be judged from the pilot record: it may mean the pilot was too vague to fail, or an evidenced decision that no revision was needed. Documented revision is evidence of care, and assessors should read a clean, unrevised protocol from a complex site with more suspicion than a messy, well-logged one.",
+     "body": "The first days in the field are for testing the protocol against reality. Categories that looked clear at a desk collapse at a Nairobi water point when containers, payment, and queue order interact; a transect interval suited to open farmland in Tanzania misses the rapid change at a settlement edge; GPS tracks drift where lanes narrow between buildings in Dhaka. Piloting records these failures deliberately, revises definitions, intervals, and recording rules, and dates each version so early and later observations are never silently pooled. Piloting also tests consent wording, interpreter arrangements, timing against heat, prayer, market, and school rhythms, and the safety plan's check-in schedule. A protocol that survives piloting unchanged must be judged from the pilot record: it may mean the pilot was too vague to fail, or an evidenced decision that no revision was needed. Documented revision is evidence of care, and assessors should ask what the pilot tested when a protocol from a complex site shows no revision.",
      "sourceRefs": [
       "clifford-2016",
       "kusenbach-2003"
@@ -779,7 +778,7 @@
     },
     {
      "term": "Generalisation of locations",
-     "definition": "Deliberately coarsening coordinates so vulnerable people or places cannot be identified from published data.",
+     "definition": "Deliberately coarsening coordinates to reduce the chance that vulnerable people or places are identified from published data.",
      "sourceRefs": [
       "clifford-2016"
      ]
@@ -788,21 +787,20 @@
    "maps": [
     {
      "id": "fieldwork-cases-locator",
-     "title": "Illustrative locator countries for fieldwork methods (locator)",
+     "title": "Example countries for fieldwork: Nepal, Tanzania, Indonesia, Kiribati (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; field sites and transects are not plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries. The course supplies an approximate point for Kiribati.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance. Kiribati point compiled for this course.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Illustrative locator only: highlighted countries locate settings named in the text; no fieldwork deployment or values in them are claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "classBreaks": "One locator class for the highlighted polygons and a point for Kiribati.",
+     "claim": "Nepal, Tanzania and Indonesia are highlighted. A point marks Kiribati. These are settings for fieldwork examples.",
      "highlightRegions": [
       "Nepal",
       "Tanzania",
       "Indonesia",
-      "Kiribati",
-      "Ghana"
+      "Kiribati"
      ],
      "sourceRef": "natural-earth",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -810,8 +808,11 @@
       "natural-earth",
       "clifford-2016"
      ],
-     "altText": "Illustrative locator countries for fieldwork methods (locator). Highlighted: Nepal, Tanzania, Indonesia, Kiribati, Ghana. Illustrative locator only: highlighted countries locate settings named in the text; no fieldwork deployment or values in them are claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated. Kiribati is shown with a point marker at approximately 1.4° N, 173.0° E (Tarawa) and an inset, and named in the caption, because its land polygons may not be visible at world scale."
+     "altText": "Fieldwork examples. Nepal, Tanzania and Indonesia are highlighted. A point marks Kiribati. These are settings for fieldwork examples.",
+     "accessibility": "Nepal, Tanzania and Indonesia are highlighted. An approximate point marks Kiribati. The caption identifies the places by name.",
+     "pointMarkers": [
+      "Kiribati"
+     ]
     },
     {
      "id": "fieldwork-protocol-diagram",
@@ -925,7 +926,7 @@
     },
     {
      "front": "Why generalise some locations?",
-     "back": "Precise coordinates can identify vulnerable people or places; coarsening protects them even when precision would be analytically useful.",
+     "back": "Precise coordinates can identify vulnerable people or places; coarsening reduces that risk even when precision would be analytically useful.",
      "sourceRefs": [
       "clifford-2016"
      ]
@@ -940,27 +941,27 @@
    ],
    "quiz": [
     {
-     "question": "Counting water collectors by hour and container size on matched weekdays is stronger than open-ended wandering mainly because:",
+     "question": "Two teams count water collectors on matched weekdays. What does a shared schedule and coding guide improve most directly?",
      "options": [
-      "Open-ended wandering captures meanings and routines that a fixed counting protocol would miss",
-      "The protocol makes records comparable across days, observers, and matched weekdays",
-      "Container size is a direct measure of household water access and collection burden",
-      "Written description captures context, sequence, and meaning that counts leave out"
+      "Coverage of households that collect at night",
+      "Comparability across observers and days",
+      "Accuracy of household income estimates",
+      "Recall of reasons for visiting a water point"
      ],
      "answerIndex": 1,
-     "explanation": "A pre-set protocol yields comparable records across days and observers; wandering and description capture meaning and context, but their records cannot be checked against each other in the same way.",
+     "explanation": "Shared definitions and times reduce differences in how observers record the same activity.",
      "claimRef": "fieldwork-observation-transects-gps-photo:observation-with-a-protocol-not-just-eyes",
      "sourceRefs": [
       "clifford-2016"
      ]
     },
     {
-     "question": "Kusenbach's go-along method is designed to surface:",
+     "question": "What does a go-along interview help a researcher explore as participants follow a familiar route?",
      "options": [
-      "Household income and expenditure without asking any direct questions of participants",
-      "Vegetation change along a fixed transect line across a hillside or grazing area",
-      "The exact boundaries of administrative districts as residents walk and describe them",
-      "How place is experienced while moving through daily routines and journeys"
+      "Typical travel times across the district",
+      "The route with the lowest travel cost",
+      "The legal status of each property passed",
+      "How participants experience places en route"
      ],
      "answerIndex": 3,
      "explanation": "Walking with participants reveals place as experienced in motion, which static observation misses.",
@@ -970,12 +971,12 @@
      ]
     },
     {
-     "question": "A transect runs along a main road. Which geometric feature directly prevents it from measuring how services decline with distance away from that road?",
+     "question": "A transect follows the main road. Why is it poorly suited to testing how service access varies with distance from that road?",
      "options": [
-      "Roads concentrate services, so roadside sites are over-represented in any sample",
-      "The line holds distance from the road near zero instead of crossing that gradient",
-      "Transects in settlements need shorter sampling intervals than rural transects do",
-      "Services along roads change faster over time than services located elsewhere"
+      "Service types may vary along the road",
+      "Distance from the road barely varies",
+      "The road crosses several neighbourhoods",
+      "Travel times change through the day"
      ],
      "answerIndex": 1,
      "explanation": "Distance from the road barely varies along the line, so decline with that distance cannot be estimated from it; oversampling roadside services is a consequence, not the geometric blocker.",
@@ -985,15 +986,15 @@
      ]
     },
     {
-     "question": "A GPS track through dense settlement lanes shows coordinates to seven decimal places. The correct reading is:",
+     "question": "A GPS receiver displays seven decimal places in a narrow lane. What do those digits establish?",
      "options": [
-      "The track is accurate enough to publish at full recorded precision for households",
-      "Decimal places indicate a professionally surveyed device with centimetre accuracy",
-      "Accuracy improves steadily as more decimal places are recorded by the receiver",
-      "Display precision is high, but true accuracy may still be poor"
+      "The positional error along the track",
+      "The calibration of the receiver",
+      "The quality of the satellite fix",
+      "The precision of the coordinates shown"
      ],
      "answerIndex": 3,
-     "explanation": "Precision of display is not accuracy; canopy and buildings degrade consumer GPS regardless of decimals.",
+     "explanation": "The display gives a fine numerical resolution. Estimating positional error requires a check against a known location.",
      "claimRef": "fieldwork-observation-transects-gps-photo:gps-and-photographs-as-evidence-with-limits",
      "sourceRefs": [
       "clifford-2016"
@@ -1015,42 +1016,42 @@
      ]
     },
     {
-     "question": "In field notes, may reconstructed speech from memory be written inside quotation marks as exact wording?",
+     "question": "A researcher reconstructs a remark from memory that evening. How should it appear in the field note?",
      "options": [
-      "Yes, if it is labelled as paraphrase in a note beside the quotation",
-      "Yes, if it is kept separate from inference in the same field note",
-      "No: quotation is reserved for recorded or contemporaneously noted speech",
-      "No: reconstructed speech must be omitted from field notes entirely"
+      "As a verbatim quotation with a time stamp",
+      "As an observation of the speaker’s motives",
+      "As a paraphrase marked as reconstructed",
+      "As a quotation checked against a recording"
      ],
      "answerIndex": 2,
-     "explanation": "Quotation marks claim exact wording, which memory reconstruction cannot supply, however carefully it is labelled or separated; it belongs in notes as marked paraphrase, not omission.",
+     "explanation": "The note must distinguish remembered meaning from exact words recorded at the time.",
      "claimRef": "fieldwork-observation-transects-gps-photo:field-notes-that-survive-memory",
      "sourceRefs": [
       "clifford-2016"
      ]
     },
     {
-     "question": "A study of informal livelihoods could mark participants out after the researcher leaves. The design response is to:",
+     "question": "Which publication choice reduces the risk of identifying participants in a study of informal livelihoods?",
      "options": [
-      "Rely on participants to manage consequences themselves",
-      "Rely on participants to manage any consequences themselves after publication",
-      "Anonymise, store securely, and limit fine-scale mapping of people",
-      "Visit only at times when nobody observes the research happening there"
+      "Replace names but keep exact addresses",
+      "Delay release of the household map",
+      "Group locations and suppress rare roles",
+      "Publish coordinates under study codes"
      ],
      "answerIndex": 2,
-     "explanation": "Risk transferred to participants is an ethical design input, controlled by anonymisation and mapping care.",
+     "explanation": "Rare roles and detailed locations can identify people even after names are removed. Check the combined risk before release.",
      "claimRef": "fieldwork-observation-transects-gps-photo:safety-and-ethics-are-design-inputs",
      "sourceRefs": [
       "clifford-2016"
      ]
     },
     {
-     "question": "Recording only the busiest market hour and the most welcoming household illustrates which error?",
+     "question": "A team records the busiest market hour and visits the most welcoming household. What bias does this invite?",
      "options": [
-      "Sampling the photogenic and accessible instead of the ordinary",
-      "Using a protocol that is too detailed for field conditions and staffing",
-      "Writing notes on the same day rather than from later memory of events",
-      "Generalising locations that could identify vulnerable people in reports"
+      "Selection for visibility and convenience",
+      "Inconsistent coding between observers",
+      "Overconfidence in location accuracy",
+      "Mixing observation with interpretation"
      ],
      "answerIndex": 0,
      "explanation": "Protocols force attention to empty hours and closed gates, not only vivid and accessible scenes.",
@@ -1071,7 +1072,7 @@
      ]
     },
     {
-     "prompt": "In Python, compute the length of a transect from its waypoint coordinates in metres using the haversine formula, and state why the result still carries GPS accuracy limits.",
+     "prompt": "In Python, compute the length of a transect in metres from ordered latitude–longitude pairs in decimal degrees using the haversine formula, and state why the result still carries GPS accuracy limits.",
      "kind": "deterministic",
      "rubric": "Full credit: haversine implemented correctly, length within tolerance, and a sentence separating computed length from positional accuracy.",
      "modelAnswer": "The teaching waypoints give a transect of about 222 metres; the computed length inherits the accuracy limits of the recorded coordinates.",
@@ -1125,7 +1126,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -1137,14 +1138,15 @@
        "heading": "Fieldwork: observation, transects, GPS/photo methods, safety and ethics",
        "bullets": [
         "Fieldwork is where geographic claims meet mud, heat, locked gates, and people who did not ask to be studied.",
-        "Done well, it records how places actually work: who queues where for water in Nairobi before dawn, how a transect across a Nepalese hillside crosses terraces, paths, and a landslide scar in one walk, what a photograph of a market edge in Accra shows and what it hides."
+        "Who queues for water in Nairobi before dawn? What happens when a walking route crosses terraces, paths and a landslide scar in Nepal? What does a photograph of a market edge in Accra leave out?"
        ]
       },
       {
        "heading": "Observation with a protocol, not just eyes",
        "bullets": [
         "Observation becomes evidence when a protocol decides in advance what will be recorded, where, when, and in what units.",
-        "Counting who collects water at a Nairobi kiosk by hour, age group, and container size, on matched weekdays, yields comparable records; wandering and noting whatever strikes you yields a diary."
+        "Counting who collects water at a Nairobi kiosk by hour, age group, and container size, on matched weekdays, yields comparable records; wandering and noting whatever strikes you yields a diary.",
+        "Use the locator to place the fieldwork settings. Kiribati is shown by a point."
        ],
        "mapRef": "fieldwork-cases-locator"
       },
@@ -1194,7 +1196,7 @@
        "heading": "Fieldwork: observation, transects, GPS/photo methods, safety and ethics",
        "bullets": [
         "Fieldwork is where geographic claims meet mud, heat, locked gates, and people who did not ask to be studied.",
-        "Done well, it records how places actually work: who queues where for water in Nairobi before dawn, how a transect across a Nepalese hillside crosses terraces, paths, and a landslide scar in one walk, what a photograph of a market edge in Accra shows and what it hides.",
+        "Who queues for water in Nairobi before dawn? What happens when a walking route crosses terraces, paths and a landslide scar in Nepal? What does a photograph of a market edge in Accra leave out?",
         "Done badly, it collects vivid impressions that cannot be checked and exposes participants and researchers to avoidable risk."
        ]
       },
@@ -1205,16 +1207,17 @@
         "Counting who collects water at a Nairobi kiosk by hour, age group, and container size, on matched weekdays, yields comparable records; wandering and noting whatever strikes you yields a diary.",
         "Protocols specify sampling of times and places, categories defined tightly enough that two observers mostly agree, and a rule for recording the unexpected without abandoning the schedule."
        ],
-       "mapRef": "fieldwork-cases-locator"
+       "mapRef": "fieldwork-protocol-diagram"
       },
       {
        "heading": "Transects: walking a line through a landscape",
        "bullets": [
         "A transect is a deliberate line across a landscape along which observations are recorded at set intervals or at every change.",
         "Across a hillside in Nepal, one line can cross irrigated terraces, a footpath junction, grazing land, and a fresh landslide, tying land use to slope, water, and access in a single profile.",
-        "Across a settlement edge in Tanzania, a transect records how housing materials, plot sizes, and services change with distance from a road."
+        "Across a settlement edge in Tanzania, a transect records how housing materials, plot sizes, and services change with distance from a road.",
+        "Use the locator to place the fieldwork settings. Kiribati is shown by a point."
        ],
-       "mapRef": "fieldwork-protocol-diagram"
+       "mapRef": "fieldwork-cases-locator"
       },
       {
        "heading": "GPS and photographs as evidence, with limits",
@@ -1266,14 +1269,14 @@
         "Positional accuracy: How close a recorded coordinate is to the true location, distinct from the number of decimal places displayed.",
         "Field note: A same-day record separating observation, reported speech, and inference, with date, place, and protocol version.",
         "Risk assessment: Pre-fieldwork identification of harms to researcher, participants, and bystanders, with controls and stop rules.",
-        "Generalisation of locations: Deliberately coarsening coordinates so vulnerable people or places cannot be identified from published data."
+        "Generalisation of locations: Deliberately coarsening coordinates to reduce the chance that vulnerable people or places are identified from published data."
        ]
       },
       {
        "heading": "Practice and defence of claims",
        "bullets": [
         "Design a one-day observation protocol for a water point, market edge, or transport stop: sampling times, categories, recording rule for the unexpected, consent and location care, and one safety control with a stop rule.",
-        "In Python, compute the length of a transect from its waypoint coordinates in metres using the haversine formula, and state why the result still carries GPS accuracy limits."
+        "In Python, compute the length of a transect in metres from ordered latitude–longitude pairs in decimal degrees using the haversine formula, and state why the result still carries GPS accuracy limits."
        ]
       }
      ]
@@ -1304,10 +1307,11 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "Asking people about place sounds simple and is not. An interview about flooding in a Dhaka settlement, a focus group with women traders in Accra, or a participatory mapping session with farmers in Tanzania each creates a social situation that shapes what can be said, by whom, and at what risk. Wording, order, who else is in the room, who holds the pen on the map, and what consent actually covers all change the evidence. This unit treats interviews, focus groups, and participatory mapping as designed encounters with protocols: how to sample voices rather than collect the loudest, ask without leading, record disagreement, and make maps with communities without extracting their knowledge into someone else's property. The same care applies whether the encounter is a doorstep conversation, a moderated group discussion, or a community mapping session, because each produces evidence under social conditions that must be designed and recorded.",
+   "entry": "Asking people about place sounds simple and is not. Consider a flood interview in Dhaka, a focus group with traders in Accra or a mapping session with farmers in Tanzania. In each setting, who feels safe to speak? Wording, order, who else is in the room, who holds the pen on the map, and what consent actually covers all change the evidence. You will design interviews, focus groups and participatory mapping sessions. Practise selecting a range of voices, asking neutral questions, recording disagreement and letting communities decide how to share their maps. Even a short doorstep conversation has a setting and an audience. Record those conditions so that another reader can judge how they shaped the evidence. Seek permission separately for recording, quotation and location sharing.",
    "entrySourceRefs": [
     "clifford-2016",
-    "dunn-2007"
+    "dunn-2007",
+    "elwood-2006"
    ],
    "study": [
     {
@@ -1349,7 +1353,7 @@
     },
     {
      "heading": "Language, interpreters, and who asks",
-     "body": "Who asks, in what language, changes what is answered. An interpreter is a research partner whose choices about key terms, politeness, and probing shape the record, so interpreters are briefed on the protocol, debriefed after sessions, and credited in methods reporting rather than treated as transparent equipment. Gender, age, ethnicity, and institutional affiliation of the interviewer affect openness about land, income, violence, or authority in settings from Karachi households to Tanzanian grazing meetings, and matching or deliberately varying interviewer position is a design decision to state. Key terms are checked in both directions: what a word for tenure, flood, obligation, or belonging includes and excludes locally. Transcripts preserve original terms with glosses where translation would flatten meaning. Reporting these arrangements lets readers judge the encounter that produced the evidence instead of imagining questions asked by nobody, nowhere.",
+     "body": "Who asks, in what language, changes what is answered. An interpreter is a research partner whose choices about key terms, politeness, and probing shape the record, so interpreters are briefed on the protocol, debriefed after sessions, and, where they agree and it is safe, credited in methods reporting rather than treated as transparent equipment. Gender, age, ethnicity, and institutional affiliation of the interviewer affect openness about land, income, violence, or authority in settings from Karachi households to Tanzanian grazing meetings, and matching or deliberately varying interviewer position is a design decision to state. Key terms are checked in both directions: what a word for tenure, flood, obligation, or belonging includes and excludes locally. Transcripts preserve original terms with glosses where translation would flatten meaning. Reporting these arrangements lets readers judge the encounter that produced the evidence instead of imagining questions asked by nobody, nowhere.",
      "sourceRefs": [
       "clifford-2016",
       "elwood-2006"
@@ -1426,20 +1430,18 @@
    "maps": [
     {
      "id": "interviews-cases-locator",
-     "title": "Illustrative locator countries for interviews and mapping (locator)",
+     "title": "Example countries for interviews: Bangladesh, Tanzania (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Illustrative locator only: highlighted countries locate settings named in the text; no interview deployment or values in them are claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "claim": "The locator shows Bangladesh and Tanzania for the examples in the text.",
      "highlightRegions": [
-      "Ghana",
-      "Tanzania",
-      "Pakistan",
-      "Peru"
+      "Bangladesh",
+      "Tanzania"
      ],
      "sourceRef": "natural-earth",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -1447,7 +1449,7 @@
       "natural-earth",
       "clifford-2016"
      ],
-     "altText": "Illustrative locator countries for interviews and mapping (locator). Highlighted: Ghana, Tanzania, Pakistan, Peru. Illustrative locator only: highlighted countries locate settings named in the text; no interview deployment or values in them are claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "altText": "Example countries for interviews: Bangladesh, Tanzania (locator). Highlighted: Bangladesh, Tanzania. The locator shows Bangladesh and Tanzania for the examples in the text.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -1572,12 +1574,12 @@
    ],
    "quiz": [
     {
-     "question": "Choosing landlords, tenants, recent arrivals, and long-established households deliberately is an example of:",
+     "question": "A researcher deliberately recruits landlords, tenants, newcomers and long-term residents to cover different housing positions. Which method is this?",
      "options": [
-      "Purposive sampling to cover positions the question spans",
-      "Saturation sampling after themes stop appearing",
-      "Random sampling from a complete population register of traders",
-      "Snowball sampling through a single referral chain"
+      "Purposive selection across groups",
+      "Stopping when themes recur",
+      "Random selection from a register",
+      "Recruitment by referral chains"
      ],
      "answerIndex": 0,
      "explanation": "Participants are selected to span relevant positions, which is purposive sampling.",
@@ -1587,57 +1589,57 @@
      ]
     },
     {
-     "question": "Recruiting only through one community leader's referrals risks:",
+     "question": "What selection problem is especially likely when a single community leader supplies the referrals?",
      "options": [
-      "Reproducing that leader's network and missing dissenting voices",
-      "Producing a sample that mirrors the settlement's composition and views",
-      "Reaching hidden groups that other methods would miss",
-      "Reaching saturation with fewer interviews than planned"
+      "Overrepresentation of that leader’s network",
+      "Excess weight for peripheral neighbourhoods",
+      "Equal representation of opposing factions",
+      "Oversampling of households new to the area"
      ],
      "answerIndex": 0,
-     "explanation": "Snowball chains reproduce their starting network unless several independent starts are used; reaching hidden groups is the method's strength, not the risk named here.",
+     "explanation": "Referrals tend to follow social ties. Independent starting points can broaden coverage, though some voices may still be missed.",
      "claimRef": "interviews-focus-groups-participatory-mapping:sampling-voices-not-just-finding-talkers",
      "sourceRefs": [
       "clifford-2016"
      ]
     },
     {
-     "question": "Which opening question best avoids leading the participant?",
+     "question": "Which opening question invites a description without assuming a supply problem?",
      "options": [
       "Why has the council failed to fix your water supply?",
       "Is the water supply here unfair to poorer households?",
-      "Do you agree that shortages are getting worse every year?",
-      "Describe how water supply has worked here in a recent week."
+      "Do you agree that shortages are getting worse each year?",
+      "How would you describe your water supply last week?"
      ],
      "answerIndex": 3,
-     "explanation": "The key asks for a recent-week description without presupposing failure, unfairness, worsening, or an interruption; interruptions can then be probed if mentioned.",
+     "explanation": "This question asks for a recent description without presupposing failure, unfairness, or worsening. Interruptions can be probed if they are mentioned.",
      "claimRef": "interviews-focus-groups-participatory-mapping:interview-protocols-that-do-not-lead",
      "sourceRefs": [
       "clifford-2016"
      ]
     },
     {
-     "question": "Women traders fall silent when market officials join the focus group. The correct interpretation is:",
+     "question": "Women traders fall silent when officials join a focus group. Which possibility about the group setting should the facilitator investigate first?",
      "options": [
-      "Silence signals agreement with what officials proposed",
-      "Group composition is shaping what can safely be said aloud",
-      "Officials' presence improves the accuracy of traders' accounts",
-      "The traders' views are better gathered in a larger group"
+      "Agreement on the price of goods",
+      "Pressure from the officials’ presence",
+      "A change in the traders’ working hours",
+      "An error in selecting the sample size"
      ],
      "answerIndex": 1,
-     "explanation": "Interaction under status differences is itself evidence; silence is not consent or absence of views.",
+     "explanation": "The timing suggests a question about power and safety. Ask privately if appropriate and safe. Silence by itself does not establish a cause.",
      "claimRef": "interviews-focus-groups-participatory-mapping:focus-groups-interaction-is-the-data",
      "sourceRefs": [
       "clifford-2016"
      ]
     },
     {
-     "question": "A participatory map is digitised into files only the research team can access or correct. Dunn and Elwood would identify the problem as:",
+     "question": "Residents help draw a map, but the researchers keep the digital files and decide corrections. Which issue does this raise for participation?",
      "options": [
-      "Participatory mapping needs standard legends and symbols",
-      "Custody and categories decide whose knowledge the map serves",
-      "Ground-drawn maps lose detail when they are digitised",
-      "Communities benefit most when researchers hold the files"
+      "Accuracy of the survey control points",
+      "Control over the resulting knowledge",
+      "Choice of scale for the printed map",
+      "Consistency of symbols across layers"
      ],
      "answerIndex": 1,
      "explanation": "Who controls categories, files, and circulation decides whether mapping shares or extracts knowledge.",
@@ -1651,8 +1653,8 @@
      "question": "A participant consents to an interview. Publishing her named quotation and home location additionally requires:",
      "options": [
       "Separate agreement for named quotation and for location",
-      "Permission only from the leader who introduced her",
-      "Nothing, because one signature covers every later use",
+      "Permission from the leader who introduced her",
+      "No further step, since the interview consent covers it",
       "A second interview conducted in a public place"
      ],
      "answerIndex": 0,
@@ -1663,12 +1665,12 @@
      ]
     },
     {
-     "question": "Claiming saturation after interviewing only people available at a market entrance is flawed because:",
+     "question": "Why is a claim of saturation weak if interviews cover people available at one market entrance?",
      "options": [
-      "Themes should be counted and ranked before interviews begin",
-      "Availability sampling may miss the positions that matter",
-      "Saturation requires interviewing every resident once",
-      "Saturation is judged against a preset interview quota"
+      "A fixed interview quota sets saturation",
+      "The sample leaves other positions untested",
+      "Saturation requires a population census",
+      "Frequency counts establish saturation"
      ],
      "answerIndex": 1,
      "explanation": "Saturation is a documented judgement across relevant positions, not exhaustion of whoever was nearby; a market-entrance sample may never reach the positions that matter.",
@@ -1678,12 +1680,12 @@
      ]
     },
     {
-     "question": "Leaving a sacred site off a participatory map at community request is best understood as:",
+     "question": "A community asks that a sacred site be left off a public map. How should a researcher interpret the resulting blank?",
      "options": [
-      "A reason to abandon participatory mapping altogether",
-      "A data-quality failure that researchers should quietly repair",
-      "A deliberate protection decision that is part of the method",
-      "Evidence that the site does not matter to the community"
+      "As an area outside the study boundary",
+      "As a gap in the GPS survey coverage",
+      "As a deliberate limit on disclosure",
+      "As an absence of local land use"
      ],
      "answerIndex": 2,
      "explanation": "What is left unmapped for safety or cultural reasons is a design decision, not missing data to fill in.",
@@ -1760,7 +1762,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -1772,7 +1774,7 @@
        "heading": "Interviews, focus groups, and participatory mapping: protocols and consent",
        "bullets": [
         "Asking people about place sounds simple and is not.",
-        "An interview about flooding in a Dhaka settlement, a focus group with women traders in Accra, or a participatory mapping session with farmers in Tanzania each creates a social situation that shapes what can be said, by whom, and at what risk."
+        "Consider a flood interview in Dhaka, a focus group with traders in Accra or a mapping session with farmers in Tanzania. In each setting, who feels safe to speak?"
        ]
       },
       {
@@ -1829,7 +1831,7 @@
        "heading": "Interviews, focus groups, and participatory mapping: protocols and consent",
        "bullets": [
         "Asking people about place sounds simple and is not.",
-        "An interview about flooding in a Dhaka settlement, a focus group with women traders in Accra, or a participatory mapping session with farmers in Tanzania each creates a social situation that shapes what can be said, by whom, and at what risk.",
+        "Consider a flood interview in Dhaka, a focus group with traders in Accra or a mapping session with farmers in Tanzania. In each setting, who feels safe to speak?",
         "Wording, order, who else is in the room, who holds the pen on the map, and what consent actually covers all change the evidence."
        ]
       },
@@ -1848,8 +1850,7 @@
         "A semi-structured protocol lists themes and open questions, with probes, while leaving order flexible enough to follow a participant's account.",
         "Questions ask about concrete episodes before general opinions: 'Describe how water supply has worked here in a recent week, including any interruptions' yields evidence; 'Is water supply unfair?' yields a verdict the question supplied.",
         "Leading wording, double questions, and technical vocabulary all contaminate answers, as does translating a protocol word-for-word without checking what key terms mean locally."
-       ],
-       "mapRef": "consent-uses-diagram"
+       ]
       },
       {
        "heading": "Focus groups: interaction is the data",
@@ -1873,13 +1874,14 @@
         "Consent is informed, specific, and revisitable, not a signature harvested at the door.",
         "Participants should understand the purpose, what participation involves, how recordings and maps will be used and stored, what anonymity can and cannot promise in a small community, and that refusal or withdrawal carries no penalty.",
         "Consent for an interview is not consent for a photograph, a quotation by name, or a location on a published map; each use needs its own agreement, especially where mapping could affect land, livelihood, or safety."
-       ]
+       ],
+       "mapRef": "consent-uses-diagram"
       },
       {
        "heading": "Language, interpreters, and who asks",
        "bullets": [
         "Who asks, in what language, changes what is answered.",
-        "An interpreter is a research partner whose choices about key terms, politeness, and probing shape the record, so interpreters are briefed on the protocol, debriefed after sessions, and credited in methods reporting rather than treated as transparent equipment.",
+        "An interpreter is a research partner whose choices about key terms, politeness, and probing shape the record, so interpreters are briefed on the protocol, debriefed after sessions, and, where they agree and it is safe, credited in methods reporting rather than treated as transparent equipment.",
         "Gender, age, ethnicity, and institutional affiliation of the interviewer affect openness about land, income, violence, or authority in settings from Karachi households to Tanzanian grazing meetings, and matching or deliberately varying interviewer position is a design decision to state."
        ]
       },
@@ -1937,10 +1939,11 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "A folder of transcripts from Dhaka, field notes from a Tanzanian transect, and maps drawn with farmers in Peru do not analyse themselves. Qualitative analysis is the disciplined movement from such material to claims a reader can inspect: coding passages so patterns can be compared, describing scenes thickly enough that meaning is visible, and keeping an audit trail from every claim back to the evidence behind it. This unit teaches that movement as a checklist-assessed craft. Interpretation remains the researcher's responsibility, but its steps, code definitions, discarded alternatives, and negative cases can all be made explicit, checked, and challenged by someone who was not there. Assessment in this unit targets those visible steps, code definitions, memos, negative cases, and audit links, rather than rewarding confident interpretation that no reader can retrace or challenge.",
+   "entry": "A folder of transcripts from Dhaka, field notes from a Tanzanian transect, and maps drawn with farmers in Peru do not analyse themselves. Qualitative analysis turns such material into claims a reader can inspect. You will code passages, compare patterns and describe scenes in enough detail to explain their meaning. Keep a record connecting each claim to its evidence. This unit teaches that movement as a checklist-assessed craft. Interpretation remains the researcher's responsibility, but its steps, code definitions, discarded alternatives, and negative cases can all be made explicit, checked, and challenged by someone who was not there. Assessment in this unit targets those visible steps, code definitions, memos, negative cases, and audit links, rather than rewarding confident interpretation that no reader can retrace or challenge.",
    "entrySourceRefs": [
     "braun-clarke-2006",
-    "geertz-1973"
+    "geertz-1973",
+    "nowell-2017"
    ],
    "study": [
     {
@@ -2060,19 +2063,18 @@
    "maps": [
     {
      "id": "analysis-cases-locator",
-     "title": "Illustrative locator countries for qualitative analysis (locator)",
+     "title": "Example countries for qualitative analysis: Tanzania, Peru (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Illustrative locator only: these countries are not taught cases, and no coding, transcript, or deployment in them is claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "claim": "The locator shows Tanzania and Peru for the examples in the text.",
      "highlightRegions": [
       "Tanzania",
-      "Peru",
-      "Ghana"
+      "Peru"
      ],
      "sourceRef": "natural-earth",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -2080,7 +2082,7 @@
       "natural-earth",
       "clifford-2016"
      ],
-     "altText": "Illustrative locator countries for qualitative analysis (locator). Highlighted: Tanzania, Peru, Ghana. Illustrative locator only: these countries are not taught cases, and no coding, transcript, or deployment in them is claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "altText": "Example countries for qualitative analysis: Tanzania, Peru (locator). Highlighted: Tanzania, Peru. The locator shows Tanzania and Peru for the examples in the text.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -2220,27 +2222,27 @@
      ]
     },
     {
-     "question": "A code's definition is widened halfway through coding without any record. The main risk is:",
+     "question": "A code’s definition widens midway through analysis. What might a rise in later mentions reflect?",
      "options": [
-      "Participants will refuse consent for later interviews",
-      "Transcripts become too long to store on a single computer",
-      "Apparent trends are manufactured by the drifting definition",
-      "Themes will be impossible to name in the final report"
+      "A change in the consent procedure",
+      "An increase in interview duration",
+      "A shift in how passages were coded",
+      "A change in the sampling frame"
      ],
      "answerIndex": 2,
-     "explanation": "Unrecorded drift makes early and late coding incomparable and can invent change over time.",
+     "explanation": "A wider definition can make later material appear different. Record revisions and revisit earlier passages.",
      "claimRef": "qualitative-analysis-coding-thick-description:coding-from-passages-to-patterns",
      "sourceRefs": [
       "clifford-2016"
      ]
     },
     {
-     "question": "Officials mention a theme constantly and tenants never mention it. Sound analysis treats this as:",
+     "question": "Officials mention a theme often and tenants do not mention it. Sound analysis treats this as:",
      "options": [
       "Proof the theme is the most important finding",
-      "A distribution across positions that itself needs explanation",
+      "A difference between positions that needs explanation",
       "Evidence that tenants were interviewed less often",
-      "A coding error corrected by deleting the official accounts entirely"
+      "A coding error to be fixed by recoding the tenants"
      ],
      "answerIndex": 1,
      "explanation": "Who says what, and who does not, is part of the pattern; frequency alone is not importance.",
@@ -2255,7 +2257,7 @@
       "A longer list of container sizes observed during the morning",
       "The researcher's verdict on whether the system is fair",
       "What participants took to be happening and what was at stake",
-      "A precise GPS coordinate for every person in the queue"
+      "A precise GPS coordinate for each person in the queue"
      ],
      "answerIndex": 2,
      "explanation": "Thickness recovers meaning and stakes from context, separating observation, reported meaning, and inference.",
@@ -2265,12 +2267,12 @@
      ]
     },
     {
-     "question": "A tenure-secure settlement recovers slowly, against the emerging explanation. The disciplined response is to:",
+     "question": "A tenure-secure settlement recovers slowly, contrary to a proposed explanation. How should it enter the analysis?",
      "options": [
-      "Use it as a negative case to revise or narrow the claim",
-      "Omit the settlement because it complicates the main story",
-      "Average it away against faster-recovering settlements",
-      "Recode its transcripts until they fit the explanation"
+      "Test the claim against this negative case",
+      "Classify it as a measurement outlier",
+      "Pool it with faster settlements first",
+      "Use it to estimate regional prevalence"
      ],
      "answerIndex": 0,
      "explanation": "Negative cases revise claims, narrow scope, or identify stated conditions.",
@@ -2280,12 +2282,12 @@
      ]
     },
     {
-     "question": "An audit trail allows a sceptical reader to:",
+     "question": "What can a reader do with an audit trail linking claims, memos and coded extracts?",
      "options": [
-      "Verify that participants all agreed with the final interpretation",
-      "Confirm that coding software chose the correct themes",
-      "Retrace how a claim was reached and where it can be challenged",
-      "Replace reading the findings with checking a single score"
+      "Establish how representative the sample is",
+      "Determine which software selected a theme",
+      "Trace the evidence behind a conclusion",
+      "Verify the accuracy of a population count"
      ],
      "answerIndex": 2,
      "explanation": "The trail links claim to memos, codebook versions, and coded, traceable source evidence (identifying information only where necessary and authorised) for inspection.",
@@ -2295,27 +2297,27 @@
      ]
     },
     {
-     "question": "A leaders' participatory map and tenant interviews disagree about a boundary. This disagreement is:",
+     "question": "Tenant interviews and a leaders’ map disagree about a boundary. What is the most informative next step?",
      "options": [
-      "Evidence that tenants misunderstood the interview questions",
-      "A finding about power and perspective between the groups",
-      "A failure of triangulation requiring one source to be discarded",
-      "A reason to keep participatory maps undigitised"
+      "Give priority to the mapped boundary",
+      "Examine how each group defines the line",
+      "Count each interview as a boundary vote",
+      "Average the two reported positions"
      ],
      "answerIndex": 1,
-     "explanation": "Different evidence kinds produced in different encounters need not agree; disagreement itself informs.",
+     "explanation": "Different uses, interests or definitions could explain the disagreement. Check how each account was produced.",
      "claimRef": "qualitative-analysis-coding-thick-description:working-across-languages-and-materials",
      "sourceRefs": [
       "clifford-2016"
      ]
     },
     {
-     "question": "Presenting themes as if they simply emerged from the data is an error because it:",
+     "question": "What is hidden when a report says themes simply emerged from the data?",
      "options": [
-      "Hides the researcher's analytic decisions from inspection",
-      "Implies coding software was not used during analysis",
-      "Makes the report longer than readers usually prefer",
-      "Suggests participants wrote the findings themselves"
+      "The researcher’s interpretive choices",
+      "The software used for transcription",
+      "The number of recorded interviews",
+      "The locations of interview sessions"
      ],
      "answerIndex": 0,
      "explanation": "Themes are constructed through decisions that belong in memos and the audit trail.",
@@ -2410,7 +2412,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -2422,7 +2424,7 @@
        "heading": "Qualitative analysis: coding, thick description, and audit trails (checklist-assessed)",
        "bullets": [
         "A folder of transcripts from Dhaka, field notes from a Tanzanian transect, and maps drawn with farmers in Peru do not analyse themselves.",
-        "Qualitative analysis is the disciplined movement from such material to claims a reader can inspect: coding passages so patterns can be compared, describing scenes thickly enough that meaning is visible, and keeping an audit trail from every claim back to the evidence behind it."
+        "Qualitative analysis turns such material into claims a reader can inspect. You will code passages, compare patterns and describe scenes in enough detail to explain their meaning. Keep a record connecting each claim to its evidence."
        ]
       },
       {
@@ -2479,7 +2481,7 @@
        "heading": "Qualitative analysis: coding, thick description, and audit trails (checklist-assessed)",
        "bullets": [
         "A folder of transcripts from Dhaka, field notes from a Tanzanian transect, and maps drawn with farmers in Peru do not analyse themselves.",
-        "Qualitative analysis is the disciplined movement from such material to claims a reader can inspect: coding passages so patterns can be compared, describing scenes thickly enough that meaning is visible, and keeping an audit trail from every claim back to the evidence behind it.",
+        "Qualitative analysis turns such material into claims a reader can inspect. You will code passages, compare patterns and describe scenes in enough detail to explain their meaning. Keep a record connecting each claim to its evidence.",
         "This unit teaches that movement as a checklist-assessed craft."
        ]
       },
@@ -2498,8 +2500,7 @@
         "Geertz borrowed thick description to distinguish a wink from a twitch: the same movement, different meaning, recoverable only from context.",
         "Geographic writing needs that discipline when it describes a queue at a Nairobi water kiosk, a boundary dispute at a Tanzanian grazing edge, or a market greeting ritual in Accra.",
         "Thin description lists what happened; thick description shows what participants took to be happening, what was at stake, and how the researcher knows."
-       ],
-       "mapRef": "audit-trail-diagram"
+       ]
       },
       {
        "heading": "Building claims and hunting negative cases",
@@ -2515,7 +2516,8 @@
         "An audit trail is the chain from claim to evidence: transcript and note identifiers, codebook versions, memos, sampling and consent logs, and the decisions that connected them.",
         "Nowell and colleagues set out practical steps for thematic analysis that make such a trail inspectable, including documenting coding decisions and theme development.",
         "Trustworthiness is supported by credibility checks such as returning interpretations to participants where appropriate, dependability through consistent documented procedure, and transferability through description rich enough for readers to judge where findings might apply."
-       ]
+       ],
+       "mapRef": "audit-trail-diagram"
       },
       {
        "heading": "Working across languages and materials",
@@ -2587,7 +2589,7 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "Every geographic dataset is about someone's home, livelihood, ancestors, or movements, and collecting it creates obligations that outlast the project. This unit is the ethical core of the section. It asks who the researcher is in relation to the people studied, what harm research can do even with good intentions, and who governs data once it exists. Indigenous data sovereignty is central, not decorative: Māori, First Nations, Aboriginal and Torres Strait Islander, Sámi, and Amazonian peoples, among many others, assert rights to govern data about their peoples, lands, and knowledge. Learning to work under those rights, and under privacy and do-no-harm duties everywhere, is a condition of competent geographic practice. Privacy, consent, and open-data duties are taught inside that wider frame, so that technical compliance never substitutes for governing authority, collective benefit, or the right to refuse.",
+   "entry": "Every geographic dataset is about someone's home, livelihood, ancestors, or movements, and collecting it creates obligations that outlast the project. This unit is the ethical core of the section. It asks who the researcher is in relation to the people studied, what harm research can do even with good intentions, and who governs data once it exists. Indigenous data sovereignty is central, not decorative: Māori, First Nations, Aboriginal and Torres Strait Islander, and Sámi peoples, among many others, assert rights to govern data about their peoples, lands, and knowledge. Learning to work under those rights, and under privacy and do-no-harm duties everywhere, is a condition of competent geographic practice. Privacy, consent, and open-data duties are taught inside that wider frame, so that technical compliance never substitutes for governing authority, collective benefit, or the right to refuse.",
    "entrySourceRefs": [
     "carroll-2020",
     "smith-2012",
@@ -2612,7 +2614,7 @@
     },
     {
      "heading": "Indigenous data sovereignty and the CARE Principles",
-     "body": "Indigenous data sovereignty is the right of Indigenous peoples to govern the collection, ownership, access, and use of data about their peoples, territories, and knowledge. It is grounded in self-determination, recognised in the UN Declaration on the Rights of Indigenous Peoples, including rights to maintain and protect cultural heritage and traditional knowledge. The CARE Principles, articulated by Carroll and colleagues, state that data governance should serve Collective benefit, Authority to control, Responsibility, and Ethics, complementing technical openness principles that say nothing about rights. In practice this means Indigenous governance over whether research happens, what is asked, how data are stored and accessed, who benefits, and how findings return. Kukutai and Taylor's edited work shows these claims arising from Māori, First Nations, Native American and Aboriginal contexts, and Siri and colleagues document Sámi data governance in Sápmi; each context has its own laws and protocols that researchers must learn rather than assume.",
+     "body": "Indigenous data sovereignty is the right of Indigenous peoples to govern the collection, ownership, access, and use of data about their peoples, territories, and knowledge. It is grounded in self-determination, recognised in the UN Declaration on the Rights of Indigenous Peoples, including rights to maintain and protect cultural heritage and traditional knowledge. The CARE Principles, articulated by Carroll and colleagues, state that data governance should serve Collective benefit, Authority to control, Responsibility, and Ethics, alongside principles for finding and reusing data. In practice this means Indigenous governance over whether research happens, what is asked, how data are stored and accessed, who benefits, and how findings return. Kukutai and Taylor's edited work shows these claims arising from Māori, First Nations, Native American and Aboriginal contexts, and Siri and colleagues document Sámi data governance in Sápmi across Norway, Sweden, Finland and Russia; each context has its own laws and protocols that researchers must learn rather than assume.",
      "sourceRefs": [
       "carroll-2020",
       "kukutai-taylor-2016",
@@ -2622,10 +2624,11 @@
     },
     {
      "heading": "Decolonising method, not just adding consultation",
-     "body": "Smith's Decolonizing Methodologies documents how research has functioned as an instrument of colonisation, extracting knowledge while defining Indigenous peoples as problems, and sets out agendas in which Indigenous communities define purposes, methods, and benefit. Consultation added to an unchanged extractive design does not meet that standard. Working decolonially can mean community-defined questions, Indigenous researchers leading rather than assisting, protocols for sacred or restricted knowledge that remain unrecorded, language revitalisation as a research output, and refusal respected as a complete answer. Examples span Māori data governance in Aotearoa New Zealand, First Nations OCAP® principles of ownership, control, access, and possession in Canada (OCAP® is a registered trademark of the First Nations Information Governance Centre), and Aboriginal data governance in Australia. The specific authority and protocol differ by people and place; the constant is that governance sits with the Indigenous people concerned, not with the visiting institution.",
+     "body": "Smith's Decolonizing Methodologies documents how research has functioned as an instrument of colonisation, extracting knowledge while defining Indigenous peoples as problems, and sets out agendas in which Indigenous communities define purposes, methods, and benefit. Consultation added to an unchanged extractive design does not meet that standard. Working decolonially can mean community-defined questions, Indigenous researchers leading rather than assisting, protocols for sacred or restricted knowledge that remain unrecorded, language revitalisation as a research output, and refusal respected as a complete answer. Examples span Māori data governance in Aotearoa New Zealand, First Nations OCAP® principles of ownership, control, access, and possession in Canada (OCAP® is a registered trademark of the First Nations Information Governance Centre), and Aboriginal and Torres Strait Islander data governance in Australia. The specific authority and protocol differ by people and place; the constant is that governance sits with the Indigenous people concerned, not with the visiting institution.",
      "sourceRefs": [
       "smith-2012",
-      "kukutai-taylor-2016"
+      "kukutai-taylor-2016",
+      "fnigc-ocap"
      ]
     },
     {
@@ -2638,7 +2641,7 @@
     },
     {
      "heading": "Benefit, return, and research relationships",
-     "body": "Ethics also concerns who benefits and what returns. Benefit defined by researchers, a report in a distant repository, a workshop nobody requested, may count for little beside community priorities such as language materials, land-claim evidence under community control, training, or data infrastructure that remains. Return of findings in usable form and language, agreed at design stage, is part of the research obligation, as is honesty about what the study cannot deliver. Long-term relationships matter because data live longer than projects: archives are revisited, maps are reused, and participants meet the next research team carrying memories of the last. The Māori, First Nations, Aboriginal and Torres Strait Islander, and Sámi governance frameworks differ by people and place in how authority, benefit, and return are specified; the governing document for the people concerned, not a generic summary, decides, and following them is not generosity but compliance with governing authority. Amazonian peoples appear in this unit's locator as a governance context; because no specific Amazonian people or protocol is taught here, none should be inferred from the locator highlight. A study that extracts data and returns nothing its hosts value has failed ethically however clean its consent forms look.",
+     "body": "Ethics also concerns who benefits and what returns. Benefit defined by researchers, a report in a distant repository, a workshop nobody requested, may count for little beside community priorities such as language materials, land-claim evidence under community control, training, or data infrastructure that remains. Return of findings in usable form and language, agreed at design stage, is part of the research obligation, as is honesty about what the study cannot deliver. Long-term relationships matter because data live longer than projects: archives are revisited, maps are reused, and participants meet the next research team carrying memories of the last. Governance arrangements among Māori, First Nations, Aboriginal and Torres Strait Islander, and Sámi peoples differ in how authority, benefit, and return are specified. The governing body or document of the people concerned decides, not a generic summary. Following it is not generosity but compliance with governing authority. A study that extracts data and returns nothing its hosts value has failed ethically however clean its consent forms look.",
      "sourceRefs": [
       "carroll-2020",
       "smith-2012",
@@ -2719,21 +2722,19 @@
    "maps": [
     {
      "id": "sovereignty-cases-locator",
-     "title": "Indigenous data-governance contexts",
+     "title": "Example countries for Indigenous data governance: New Zealand, Canada, Australia, Norway, Sweden, Finland, Russia (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Māori, First Nations, Aboriginal and Torres Strait Islander, Amazonian, and Sámi governance contexts (Sápmi spans Norway, Sweden, Finland and Russia) differ in law and protocol; authority sits with each people concerned. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted. Country highlights locate governance contexts only; Indigenous territories and jurisdictions are not plotted. Brazil and Peru locate Amazonian contexts only; no specific Amazonian people or protocol is identified here.",
+     "claim": "New Zealand, Canada and Australia locate the Māori, First Nations and Australian examples. Norway, Sweden, Finland and Russia locate the discussion of Sápmi. The map shows countries without delineating Indigenous lands.",
      "highlightRegions": [
       "New Zealand",
       "Canada",
       "Australia",
-      "Brazil",
-      "Peru",
       "Norway",
       "Sweden",
       "Finland",
@@ -2744,9 +2745,10 @@
      "sourceRefs": [
       "natural-earth",
       "kukutai-taylor-2016",
-      "siri-etal-2026-sami"
+      "siri-etal-2026-sami",
+      "fnigc-ocap"
      ],
-     "altText": "Indigenous data-governance contexts. Highlighted: New Zealand, Canada, Australia, Brazil, Peru, Norway, Sweden, Finland, Russia. Māori, First Nations, Aboriginal and Torres Strait Islander, Amazonian, and Sámi governance contexts (Sápmi spans Norway, Sweden, Finland and Russia) differ in law and protocol; authority sits with each people concerned. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted. Country highlights locate governance contexts only; Indigenous territories and jurisdictions are not plotted. Brazil and Peru locate Amazonian contexts only; no specific Amazonian people or protocol is identified here.",
+     "altText": "Example countries for Indigenous data governance: New Zealand, Canada, Australia, Norway, Sweden, Finland, Russia (locator). Highlighted: New Zealand, Canada, Australia, Norway, Sweden, Finland, Russia. New Zealand, Canada and Australia locate the Māori, First Nations and Australian examples. Norway, Sweden, Finland and Russia locate the discussion of Sápmi. The map shows countries without delineating Indigenous lands.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -2866,12 +2868,12 @@
    ],
    "quiz": [
     {
-     "question": "A positionality statement earns its place in a report when it:",
+     "question": "Which detail belongs in a positionality statement about access to participants?",
      "options": [
-      "Specifies effects on access, evidence, and obligation",
-      "Lists the researcher's biography without linking it to method",
-      "Proves the researcher had no influence on the findings",
-      "Replaces consent procedures with personal revelation"
+      "How a sponsor shaped recruitment",
+      "How files were named and stored",
+      "How survey weights were calculated",
+      "How long transcripts were retained"
      ],
      "answerIndex": 0,
      "explanation": "Situated knowledge matters through its consequences for who spoke, what was seen, and what is owed.",
@@ -2881,27 +2883,27 @@
      ]
     },
     {
-     "question": "Removing names while publishing precise household coordinates and unique village roles fails because:",
+     "question": "A map omits names but shows exact homes and rare occupations. What risk remains?",
      "options": [
-      "Anonymisation also requires generalising the place names used",
-      "Deductive identification can still identify people and homes",
-      "Coordinates are too imprecise to identify households",
-      "Privacy duties are discharged by ethics approval"
+      "Loss of precision from rounding",
+      "Identification by combining clues",
+      "Errors in assigning district codes",
+      "Confusion between homes and offices"
      ],
      "answerIndex": 1,
-     "explanation": "Combined details identify people in small communities despite name removal.",
+     "explanation": "Someone familiar with the area could link a rare role and a location to a particular household.",
      "claimRef": "ethics-positionality-data-sovereignty:do-no-harm-across-the-research-life-cycle",
      "sourceRefs": [
       "clifford-2016"
      ]
     },
     {
-     "question": "The CARE Principles add to technical openness the requirement that data governance serve:",
+     "question": "What does the CARE framework ask a team to prioritise when deciding how to share Indigenous data?",
      "options": [
-      "Collective benefit under Indigenous authority to control",
-      "Standardised formats chosen by the holding institution",
-      "Release before any community review of the results",
-      "Release before any community review of results"
+      "Collective benefit and community control",
+      "Standard formats for archive deposits",
+      "Fast release for outside researchers",
+      "Open licences for secondary analysis"
      ],
      "answerIndex": 0,
      "explanation": "CARE centres collective benefit, authority to control, responsibility, and ethics.",
@@ -2913,9 +2915,9 @@
     {
      "question": "Indigenous data sovereignty is grounded primarily in:",
      "options": [
-      "National statistics law in the country of the university",
+      "National statistics law in the university's country",
       "Self-determination of Indigenous peoples over their data",
-      "Institutional ethics approval granted to the research team",
+      "Ethics approval granted to the research team",
       "The researcher's commitment to open science practices"
      ],
      "answerIndex": 1,
@@ -2927,12 +2929,12 @@
      ]
     },
     {
-     "question": "Consulting an Indigenous community only after purposes, categories, and methods are fixed fails Smith’s standard mainly because:",
+     "question": "A team consults an Indigenous community after fixing the research questions and methods. What has the team withheld under Smith’s approach?",
      "options": [
-      "Categories are technical matters outside community concern",
-      "Consultation is stronger when it is documented in writing",
-      "Written consultation records substitute for community authority",
-      "Communities should define purposes, methods, and benefit"
+      "A timetable for community review",
+      "Translation of the interview forms",
+      "A copy of the published results",
+      "A role in defining the research"
      ],
      "answerIndex": 3,
      "explanation": "The failure is governance: purposes, methods, and benefit were defined without the community, whatever the budget constraints.",
@@ -2957,12 +2959,12 @@
      ]
     },
     {
-     "question": "Open release of precise resource locations from participatory mapping, without governing consent, is best described as:",
+     "question": "A researcher proposes releasing precise resource locations without the community’s agreement. Which concern should guide the decision?",
      "options": [
-      "Required for other researchers to verify the findings",
-      "Acceptable once names of participants are removed",
-      "Extraction that converts openness into foreseeable harm",
-      "Good practice required by open-data principles"
+      "Finer detail makes replication easier",
+      "Removing names protects the resources",
+      "Disclosure risks unauthorised use of sites",
+      "Public archives favour detailed records"
      ],
      "answerIndex": 2,
      "explanation": "Openness has boundaries; ungoverned circulation can expose people, resources, and sacred places.",
@@ -2974,9 +2976,9 @@
     {
      "question": "Treating Indigenous data sovereignty as a special case of individual privacy is an error because sovereignty concerns:",
      "options": [
-      "Faster ethics approval for university research teams and partners",
-      "Individual consent forms in local languages only",
-      "Collective self-determination over peoples and knowledge",
+      "Faster ethics approval for research teams",
+      "Stronger encryption of personal records",
+      "Collective self-determination of peoples",
       "Individual consent forms in local languages"
      ],
      "answerIndex": 2,
@@ -3000,7 +3002,7 @@
      ]
     },
     {
-     "prompt": "In Python, write a identification-risk checker that flags records combining precise coordinates with a unique role, so they are generalised or withheld before publication.",
+     "prompt": "In Python, write an identification-risk checker that flags records combining precise coordinates with a unique role, so they are generalised or withheld before publication.",
      "kind": "deterministic",
      "rubric": "Full credit: checker flags exactly the records with both precise coordinates and unique role, and a sentence explains deductive identification in small communities.",
      "modelAnswer": "In the teaching records, only the record combining precise coordinates with a unique role is flagged for generalisation or withholding.",
@@ -3085,7 +3087,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     },
     {
@@ -3178,16 +3180,16 @@
         "Harm can arise at design, collection, storage, analysis, publication, and reuse.",
         "Mapping informal livelihoods, undocumented migration routes, sacred sites, or resource locations can expose people and places to eviction, enforcement, theft, or desecration long after fieldwork ends.",
         "Privacy in small communities is fragile: removing names rarely anonymises the only midwife, chief, or returned migrant in a village, and precise coordinates identify households regardless of names."
-       ],
-       "mapRef": "care-principles-diagram"
+       ]
       },
       {
        "heading": "Indigenous data sovereignty and the CARE Principles",
        "bullets": [
         "Indigenous data sovereignty is the right of Indigenous peoples to govern the collection, ownership, access, and use of data about their peoples, territories, and knowledge.",
         "It is grounded in self-determination, recognised in the UN Declaration on the Rights of Indigenous Peoples, including rights to maintain and protect cultural heritage and traditional knowledge.",
-        "The CARE Principles, articulated by Carroll and colleagues, state that data governance should serve Collective benefit, Authority to control, Responsibility, and Ethics, complementing technical openness principles that say nothing about rights."
-       ]
+        "The CARE Principles, articulated by Carroll and colleagues, state that data governance should serve Collective benefit, Authority to control, Responsibility, and Ethics, alongside principles for finding and reusing data."
+       ],
+       "mapRef": "care-principles-diagram"
       },
       {
        "heading": "Decolonising method, not just adding consultation",
@@ -3238,7 +3240,7 @@
        "heading": "Practice and defence of claims",
        "bullets": [
         "Write an ethics and governance plan for a study involving community mapping or interviews: positionality with methodological consequences, harm risks across the life cycle, data minimisation and location care, consent and governance authority, storage, publication review, and end-of-project data fate.",
-        "In Python, write a identification-risk checker that flags records combining precise coordinates with a unique role, so they are generalised or withheld before publication."
+        "In Python, write an identification-risk checker that flags records combining precise coordinates with a unique role, so they are generalised or withheld before publication."
        ]
       }
      ]
@@ -3270,10 +3272,12 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "The capstone asks you to do, at small scale and under a fixed-criteria rubric (called deterministic here), what the whole techniques block has prepared: design a geographic study, execute it honestly, and defend its claims against sceptical questions. Small is a virtue. A tight question about one market, one transect, one settlement edge, or one archive, answered with a stated design, governed consent, a reproducible map or analysis, and an audit trail, teaches more than a sprawling project with impressive scope and untraceable claims. This unit sets the deliverables, the gates each must pass, and the defence: what you claim, what evidence carries it, what would change your mind, and what your study cannot say. The rubric gates artefacts and records rather than intentions, so a modest finished study with honest limits stands ahead of an ambitious one whose claims cannot be traced. Possible settings are located on the unit map — Kenya, Tanzania, Ghana, Bangladesh and Peru — as examples of where a small study could be sited, not as case studies taught in the text.",
+   "entry": "In the capstone you will design a small geographic study, carry it out and defend your claims. The rubric uses fixed criteria, described here as deterministic. Small is a virtue. One market, transect, settlement edge or archive can support a focused question. State the design and document consent. Keep an audit trail and show how a checker could reproduce your map or analysis. This unit sets the deliverables, the gates each must pass, and the defence: what you claim, what evidence carries it, what would change your mind, and what your study cannot say. The rubric gates artefacts and records rather than intentions, so a modest finished study with honest limits stands ahead of an ambitious one whose claims cannot be traced. The locator shows five possible settings for a small study. They are Kenya, Tanzania, Ghana, Bangladesh and Peru.",
    "entrySourceRefs": [
     "clifford-2016",
-    "carroll-2020"
+    "carroll-2020",
+    "course-capstone-rubric",
+    "nas-reproducibility"
    ],
    "study": [
     {
@@ -3293,15 +3297,17 @@
     },
     {
      "heading": "Execution: protocols, logs, and reproducibility",
-     "body": "Execution follows the protocol and logs departures from it. Observation schedules, transect placement, interview settings, refusals, and consent items are recorded as they happen, because reconstruction afterwards invents smoothness. Analysis keeps the audit trail taught earlier: coded, traceable source evidence (identifying information only where necessary and authorised), codebook versions, memos, negative cases, and claim-to-evidence links. Where computation is used, a reproducible script runs from stored inputs to map or table, with data vintages and licences recorded, so a checker can rerun it and obtain the same result — the scripted-workflow and manifest practice taught in the spatial databases and reproducibility unit of this section. Reproducibility here is modest and concrete: same inputs, same script, same outputs, plus a manifest of files and versions. It does not require sharing restricted data publicly; controlled access under the governing agreements satisfies verification without violating consent or sovereignty.",
+     "body": "Execution follows the protocol and logs departures from it. Observation schedules, transect placement, interview settings, refusals, and consent items are recorded as they happen, because reconstruction afterwards invents smoothness. Analysis keeps the audit trail taught earlier: coded, traceable source evidence (identifying information only where necessary and authorised), codebook versions, memos, negative cases, and claim-to-evidence links. Where computation is used, a reproducible script runs from stored inputs to map or table, with data vintages and licences recorded, so a checker can rerun it and obtain the same result — the scripted-workflow and manifest practice taught in the spatial databases and reproducibility unit of the GIS section. Reproducibility here is modest and concrete: same inputs, same script, same outputs, plus a manifest of files and versions. It does not require sharing restricted data publicly; controlled access under the governing agreements satisfies verification without violating consent or sovereignty.",
      "sourceRefs": [
       "clifford-2016",
-      "nowell-2017"
+      "nowell-2017",
+      "nas-reproducibility",
+      "course-capstone-rubric"
      ]
     },
     {
      "heading": "Writing claims at the strength evidence allows",
-     "body": "Capstone writing separates description, explanation, and recommendation, and sizes each claim to its evidence. A one-neighbourhood study can claim a mechanism operated there, under stated conditions, and propose where else it might be tested; it cannot claim a citywide rate or a universal law. Maps carry their claim, denominator, projection, breaks, and location care on their face, so a reader need not trust the caption. Quotations are used with the consent obtained for them, thick description connects scene to claim, and negative cases appear in the argument rather than in a footnote of regrets. Limitations are stated as scope conditions, what was not observed and who was not reached, not as ritual apology. Precision about limits is what makes the defended core of the study credible.",
+     "body": "Capstone writing separates description, explanation, and recommendation, and sizes each claim to its evidence. A one-neighbourhood study can offer evidence that a mechanism operated there, if its design tested rival explanations, and propose where else to test it; it cannot claim a citywide rate or a universal law. Maps carry their claim, denominator, projection, breaks, and location care on their face, so a reader need not trust the caption. Quotations are used with the consent obtained for them, thick description connects scene to claim, and negative cases appear in the argument rather than in a footnote of regrets. Limitations are stated as scope conditions, what was not observed and who was not reached, not as an afterthought. Precision about limits is what makes the defended core of the study credible.",
      "sourceRefs": [
       "clifford-2016",
       "braun-clarke-2006"
@@ -3352,7 +3358,8 @@
      "definition": "Code that reruns from stored inputs to the same map or table, with data vintages and licences recorded. The requirement follows the reproducibility workflow taught in the spatial-databases unit; as a capstone gate it is this course's assessment definition.",
      "sourceRefs": [
       "course-capstone-rubric",
-      "clifford-2016"
+      "clifford-2016",
+      "nas-reproducibility"
      ]
     },
     {
@@ -3360,7 +3367,8 @@
      "definition": "A list of files, versions, and licences that lets a checker verify exactly what produced an output. The requirement follows the reproducibility workflow taught in the spatial-databases unit; as a capstone gate it is this course's assessment definition.",
      "sourceRefs": [
       "course-capstone-rubric",
-      "clifford-2016"
+      "clifford-2016",
+      "nas-reproducibility"
      ]
     },
     {
@@ -3395,15 +3403,15 @@
    "maps": [
     {
      "id": "capstone-examples-locator",
-     "title": "Possible capstone settings",
+     "title": "Possible capstone settings: Kenya, Tanzania, Ghana, Bangladesh, Peru (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Possible settings for a small capstone study, named as examples of where one could be sited; no question is assigned to a particular country and none is a taught case study. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Kenya, Tanzania, Ghana, Bangladesh and Peru are possible settings for a small capstone project. Students choose their own question and site.",
      "highlightRegions": [
       "Kenya",
       "Tanzania",
@@ -3417,7 +3425,7 @@
       "natural-earth",
       "clifford-2016"
      ],
-     "altText": "Possible capstone settings. Highlighted: Kenya, Tanzania, Ghana, Bangladesh, Peru. Possible settings for a small capstone study, named as examples of where one could be sited; no question is assigned to a particular country and none is a taught case study. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Possible capstone settings: Kenya, Tanzania, Ghana, Bangladesh, Peru (locator). Highlighted: Kenya, Tanzania, Ghana, Bangladesh, Peru. Kenya, Tanzania, Ghana, Bangladesh and Peru are possible settings for a small capstone project. Students choose their own question and site.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -3505,7 +3513,8 @@
      "front": "What does reproducibility require here?",
      "back": "Same stored inputs and script producing same outputs, with manifest of files, versions, vintages, and licences.",
      "sourceRefs": [
-      "clifford-2016"
+      "clifford-2016",
+      "nas-reproducibility"
      ]
     },
     {
@@ -3517,7 +3526,7 @@
     },
     {
      "front": "How are limitations stated well?",
-     "back": "As scope conditions: what was not observed and who was not reached, not as ritual apology.",
+     "back": "As scope conditions: what was not observed and who was not reached, not as an afterthought.",
      "sourceRefs": [
       "clifford-2016"
      ]
@@ -3561,19 +3570,19 @@
       "Water-point access varies too much for a citywide estimate"
      ],
      "answerIndex": 0,
-     "explanation": "Claims must be sized to evidence; one neighbourhood supports a mechanism there, not a citywide rate, whatever methods or variability are involved.",
+     "explanation": "Claims must be sized to evidence. One neighbourhood can inform a conditional account there, not a citywide rate.",
      "claimRef": "capstone-design-execute-defend:writing-claims-at-the-strength-evidence-allows",
      "sourceRefs": [
       "clifford-2016"
      ]
     },
     {
-     "question": "Which item belongs in the design package before any data collection?",
+     "question": "Which record shows that the team addressed authority to use interview data before starting fieldwork?",
      "options": [
-      "The final wording of the recommendations chapter",
-      "Quotations selected to illustrate the expected findings",
-      "The defence answers memorised for the final session",
-      "Consent and governance arrangements for data and maps"
+      "A list of planned interview topics",
+      "A map of the proposed study sites",
+      "A schedule of transcription checks",
+      "A consent and data governance plan"
      ],
      "answerIndex": 3,
      "explanation": "Consent, governance, protocol, risks, and data plan are agreed before collection begins.",
@@ -3583,27 +3592,29 @@
      ]
     },
     {
-     "question": "A checker reruns the capstone script from stored inputs and obtains the submitted map. This demonstrates:",
+     "question": "A checker reruns the submitted code on the stored inputs and obtains the same map. What does this demonstrate?",
      "options": [
-      "That the data may now be published without restriction",
-      "That the interpretation is the only possible reading",
-      "That participants endorsed the report's conclusions",
-      "Reproducibility of the product from inputs and code"
+      "Permission to publish the source files",
+      "Validity of the causal interpretation",
+      "Participant approval of the conclusions",
+      "Reproducibility of the mapped result"
      ],
      "answerIndex": 3,
      "explanation": "Same inputs, same script, same outputs is reproducibility; it settles neither interpretation nor publication rights.",
      "claimRef": "capstone-design-execute-defend:execution-protocols-logs-and-reproducibility",
      "sourceRefs": [
-      "clifford-2016"
+      "clifford-2016",
+      "course-capstone-rubric",
+      "nas-reproducibility"
      ]
     },
     {
-     "question": "Restricted interview data are verified through controlled access under governing agreements rather than public release. This is:",
+     "question": "A checker verifies restricted records under an authorised access agreement. How does the rubric treat this arrangement?",
      "options": [
-      "Consistent with consent and sovereignty while allowing checks",
-      "Acceptable only where no checker needs access at all",
-      "A failure of reproducibility that should lower the grade",
-      "A reason to delete the audit trail before submission"
+      "It permits checks within the agreed limits",
+      "It requires an additional public deposit",
+      "It waives the need for a traceable record",
+      "It transfers control to the checker"
      ],
      "answerIndex": 0,
      "explanation": "Verification does not require violating consent or Indigenous authority over data.",
@@ -3613,12 +3624,12 @@
      ]
     },
     {
-     "question": "In the defence, the question 'what would change your mind?' tests whether:",
+     "question": "A student is asked what evidence would change the conclusion. Which part of the design is being tested?",
      "options": [
-      "The student can expand the claim under pressure from examiners",
-      "The student can expand the claim under pressure",
-      "Disconfirming evidence was designed for and recognised",
-      "Limitations can be presented as ritual apology"
+      "The breadth of the literature search",
+      "The geographic reach of the sample",
+      "The criteria for revising the claim",
+      "The method for calculating precision"
      ],
      "answerIndex": 2,
      "explanation": "A defensible study states in advance the evidence that would revise its explanation.",
@@ -3628,12 +3639,12 @@
      ]
     },
     {
-     "question": "A capstone map shows raw case counts over districts with unequal populations and no stated projection. Under the rubric it:",
+     "question": "A district choropleth uses raw case counts to compare risk across unequal populations and omits its projection. How does it fare under the rubric?",
      "options": [
-      "Fails the map-integrity gate regardless of other strengths",
-      "Passes if the colour scheme is visually attractive",
-      "Passes because counts are more honest than rates",
-      "Fails where a participant complains about the map"
+      "It fails the required map integrity check",
+      "It passes with a complete colour key",
+      "It passes if the counts are accurate",
+      "It passes with a list of populations"
      ],
      "answerIndex": 0,
      "explanation": "Denominator, projection, breaks, and location care are gated map-integrity fields.",
@@ -3643,30 +3654,30 @@
      ]
     },
     {
-     "question": "Logging a protocol change with date and reason during execution serves to:",
+     "question": "Why log a protocol change with its date and reason during fieldwork?",
      "options": [
-      "Hide improvisation from the assessors of the study",
-      "Replace the need for consent records in the package",
-      "Show the original protocol needed no adjustment",
-      "Preserve the difference between design and improvisation"
+      "To establish that the pilot was inadequate",
+      "To extend consent to the new procedure",
+      "To make records automatically comparable",
+      "To trace departures from the original plan"
      ],
      "answerIndex": 3,
-     "explanation": "Departure logs keep execution auditable instead of reconstructing smoothness afterwards.",
+     "explanation": "A dated log tells a checker what changed, why, and which observations followed each procedure.",
      "claimRef": "capstone-design-execute-defend:execution-protocols-logs-and-reproducibility",
      "sourceRefs": [
       "nowell-2017"
      ]
     },
     {
-     "question": "A modest study passes every gate with honest limits, while an ambitious one lacks consent records. Under this rubric:",
+     "question": "Study A meets each required criterion. Study B covers more sites but lacks required consent records. Which result follows from the capstone rubric?",
      "options": [
-      "Both pass because effort matters more than artefacts",
-      "The modest study passes and the ungoverned one does not",
-      "Neither passes until interpretive elegance is judged",
-      "Ambition compensates for missing governance records"
+      "Both pass on the strength of coverage",
+      "Study A passes and study B fails",
+      "Both await a ranking of their scope",
+      "Study B passes and study A fails"
      ],
      "answerIndex": 1,
-     "explanation": "Gates are not traded against strengths; ungoverned data fails however ambitious the interpretation.",
+     "explanation": "The rubric requires each gate to be met. Wider coverage cannot compensate for missing consent records.",
      "claimRef": "capstone-design-execute-defend:the-defence-and-the-deterministic-rubric",
      "sourceRefs": [
       "course-capstone-rubric"
@@ -3692,7 +3703,8 @@
      "modelAnswer": "For the teaching manifest in the code, the checker reports the missing artefact and confirms the hash match for the submitted content.",
      "sourceRefs": [
       "clifford-2016",
-      "nowell-2017"
+      "nowell-2017",
+      "nas-reproducibility"
      ],
      "checkerSpec": {
       "language": "Python",
@@ -3752,13 +3764,18 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     },
     {
      "id": "course-capstone-rubric",
      "citation": "Course assessment definition: the fixed rubric gates for the capstone.",
      "locator": "The rubric and gate definitions stated in this unit; methods background after Clifford et al. (2016)."
+    },
+    {
+     "id": "nas-reproducibility",
+     "citation": "National Academies of Sciences, Engineering, and Medicine (2019). Reproducibility and Replicability in Science. National Academies Press. https://www.nationalacademies.org/read/25303/chapter/6",
+     "locator": "Chapter 3, Conclusion 3-1. Computational reproducibility with the same data, code, methods and conditions."
     }
    ],
    "lecture": {
@@ -3768,7 +3785,7 @@
       {
        "heading": "Capstone: design, execute, and defend a small geographic study (deterministic rubric)",
        "bullets": [
-        "The capstone asks you to do, at small scale and under a fixed-criteria rubric (called deterministic here), what the whole techniques block has prepared: design a geographic study, execute it honestly, and defend its claims against sceptical questions.",
+        "In the capstone you will design a small geographic study, carry it out and defend your claims. The rubric uses fixed criteria, described here as deterministic.",
         "Small is a virtue."
        ]
       },
@@ -3798,7 +3815,7 @@
        "heading": "Writing claims at the strength evidence allows",
        "bullets": [
         "Capstone writing separates description, explanation, and recommendation, and sizes each claim to its evidence.",
-        "A one-neighbourhood study can claim a mechanism operated there, under stated conditions, and propose where else it might be tested; it cannot claim a citywide rate or a universal law."
+        "A one-neighbourhood study can offer evidence that a mechanism operated there, if its design tested rival explanations, and propose where else to test it; it cannot claim a citywide rate or a universal law."
        ]
       },
       {
@@ -3825,9 +3842,9 @@
       {
        "heading": "Capstone: design, execute, and defend a small geographic study (deterministic rubric)",
        "bullets": [
-        "The capstone asks you to do, at small scale and under a fixed-criteria rubric (called deterministic here), what the whole techniques block has prepared: design a geographic study, execute it honestly, and defend its claims against sceptical questions.",
+        "In the capstone you will design a small geographic study, carry it out and defend your claims. The rubric uses fixed criteria, described here as deterministic.",
         "Small is a virtue.",
-        "A tight question about one market, one transect, one settlement edge, or one archive, answered with a stated design, governed consent, a reproducible map or analysis, and an audit trail, teaches more than a sprawling project with impressive scope and untraceable claims."
+        "One market, transect, settlement edge or archive can support a focused question. State the design and document consent. Keep an audit trail and show how a checker could reproduce your map or analysis."
        ]
       },
       {
@@ -3845,8 +3862,7 @@
         "Before collection, the capstone requires a design package: question and mechanism, case or site selection rule, methods sequence, sampling or observation protocol, consent and governance arrangements, risk assessment, data management plan, and the evidence that would change the explanation.",
         "Where Indigenous peoples, lands, or knowledge are involved, governance authority and CARE-aligned arrangements are agreed before design is finalised, not appended afterwards.",
         "The package also states the map or analysis product and its integrity requirements: projection, denominator, class breaks, location generalisation, and attribution."
-       ],
-       "mapRef": "capstone-rubric-diagram"
+       ]
       },
       {
        "heading": "Execution: protocols, logs, and reproducibility",
@@ -3860,7 +3876,7 @@
        "heading": "Writing claims at the strength evidence allows",
        "bullets": [
         "Capstone writing separates description, explanation, and recommendation, and sizes each claim to its evidence.",
-        "A one-neighbourhood study can claim a mechanism operated there, under stated conditions, and propose where else it might be tested; it cannot claim a citywide rate or a universal law.",
+        "A one-neighbourhood study can offer evidence that a mechanism operated there, if its design tested rival explanations, and propose where else to test it; it cannot claim a citywide rate or a universal law.",
         "Maps carry their claim, denominator, projection, breaks, and location care on their face, so a reader need not trust the caption."
        ]
       },
@@ -3870,7 +3886,8 @@
         "The defence answers four questions: what do you claim, what evidence carries it, what would change your mind, and what can the study not say.",
         "Assessment uses this course's own fixed-criteria rubric — deterministic only in the limited sense that the gates are fixed in advance, and the rubric is the course's assessment definition, not a finding from the methods literature: criteria checked against artefacts (the submitted records and products), such as design package completeness, protocol and consent records, audit-trail links, map-integrity fields, script rerun, negative-case treatment, and claim sizing (matching claim strength to the evidence behind it). A gate is a criterion that must pass for the study to pass.",
         "Presence of a gated artefact can be checked consistently, but adequacy judgements can still differ between assessors; fixed criteria support consistency, they do not guarantee identical judgements, so calibration, moderation, or an inter-rater check is still needed for borderline items."
-       ]
+       ],
+       "mapRef": "capstone-rubric-diagram"
       },
       {
        "heading": "Planning time, access, and failure",
