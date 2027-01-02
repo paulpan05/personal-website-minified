@@ -35,6 +35,7 @@ import {
   isStudyHost,
   isTravelHost,
   isWritingHost,
+  isUnregisteredSubdomainHost,
   notLiveSurfaceForHost,
 } from '@/lib/study/hosts'
 import { NAV_ENTRIES } from '@/lib/study/sections'
@@ -221,11 +222,12 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function Home() {
   const requestHeaders = await headers()
   const host = requestHeaders.get('host') ?? ''
-  // Not-live surface hosts (chemistry/philosophy/language/
-  // practical-life) must not fall through to the apex homepage:
-  // honest 404, never an apex-200 mask. Middleware answers first;
-  // this guard holds if its host matcher is ever dropped.
-  if (notLiveSurfaceForHost(host)) notFound()
+  // Not-live surface hosts and unregistered subdomains must not
+  // fall through to the apex homepage: honest 404, never an
+  // apex-200 mask. Middleware answers first; this guard holds if
+  // its host check is ever dropped.
+  if (notLiveSurfaceForHost(host) || isUnregisteredSubdomainHost(host))
+    notFound()
   if (isTravelHost(host)) {
     const identity = await getIdentity(requestHeaders)
     const { TravelBlocked, TravelHome, TravelUnavailable } =

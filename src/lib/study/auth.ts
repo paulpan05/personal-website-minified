@@ -7,7 +7,7 @@ import {
   googleCredentialsForHost,
   type GoogleCredentialsEnv,
 } from './google-credentials'
-import { parentSiteForHost, surfaceForHost } from './hosts'
+import registry from '@/lib/surface-registry.json'
 
 /**
  * Better Auth, self-hosted on the same D1 database as study progress
@@ -17,114 +17,52 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  * `send_email` binding (EMAIL). No direct D1 adapter exists in Better
  * Auth — Kysely with the D1 dialect is the documented SQLite path.
  *
- * Auth gates only persistence (progress sync, drafts, history on
- * study hosts; recipe writes on cooking hosts, owner-only — see
- * src/lib/cooking/recipes-server.ts). Content, lectures, library
- * media, and recipes are public on their hosts. The same account
- * works on both apps; sessions are host-scoped cookies, so signing
- * in on study does not sign you in on cooking.
+ * Auth gates only persistence (progress sync and drafts on auth
+ * surfaces; recipe writes on cooking hosts, owner-only — see
+ * src/lib/cooking/recipes-server.ts). Content and lectures are
+ * public on their hosts. The same account works across auth
+ * surfaces; sessions are host-scoped cookies, so signing in on
+ * one surface does not sign you in on another.
  *
  * Required production config (dashboard, see docs/study.md):
  * - BETTER_AUTH_SECRET Worker secret (long random string).
- * - Email Sending domains onboarded for auth.paulpan.net and
- *   auth.panpaul.com (from address is
- *   no-reply@auth.<parent domain of the request host>, so
- *   cooking.panpaul.com mail comes from no-reply@auth.panpaul.com;
- *   auth subdomain keeps apex DMARC p=none monitoring untouched).
+ * - Email Sending domains onboarded for auth.<mainHost> for each
+ *   registry mainHost (from address is
+ *   no-reply@auth.<parent domain of the request host>; the auth
+ *   subdomain keeps apex DMARC p=none monitoring untouched).
  * - Optional TURNSTILE_SECRET_KEY + TURNSTILE_SITE_KEY enable the
  *   captcha plugin on sign-up/sign-in/password-reset.
- * - Optional per-surface Google SSO. Each surface has its OWN
- *   Google Cloud project (owner decision Dec 24, 2026) so the
- *   consent screen shows that surface's name — Study Hub, Cooking,
- *   Etch, Apologetics — instead of one shared project. Naming must match scope:
- *   each project, consent screen, and OAuth client is named for
- *   its surface only and serves only that surface's hosts (the
- *   Cooking project is cooking hosts only — never add another
- *   surface's redirect URIs to it); if a project's scope ever
+ * - Optional per-surface Google SSO, derived from the surface
+ *   registry (src/lib/surface-registry.json): every live surface
+ *   with a non-null authEnvPrefix has its OWN Google Cloud
+ *   project (owner decision Dec 24, 2026) so the consent screen
+ *   shows that surface's registry label instead of one shared
+ *   project. Naming must match scope: each project, consent
+ *   screen, and OAuth client is named for its surface only and
+ *   serves only that surface's hosts — never add another
+ *   surface's redirect URIs to it; if a project's scope ever
  *   expands beyond its named surface, rename it to match.
- *   Credentials are selected
- *   by request host (src/lib/study/google-credentials.ts) and never
- *   shared across surfaces:
- *     study hosts   GOOGLE_CLIENT_ID + GOOGLE_CLIENT_SECRET
- *     cooking hosts COOKING_GOOGLE_CLIENT_ID + COOKING_GOOGLE_CLIENT_SECRET
- *     etch hosts    ETCH_GOOGLE_CLIENT_ID + ETCH_GOOGLE_CLIENT_SECRET
- *     apologetics   APOLOGETICS_GOOGLE_CLIENT_ID +
- *                   APOLOGETICS_GOOGLE_CLIENT_SECRET
- *     biology       BIOLOGY_GOOGLE_CLIENT_ID +
- *                   BIOLOGY_GOOGLE_CLIENT_SECRET (own project;
- *                   redirect URIs biology.paulpan.net and
- *                   biology.panpaul.com /api/auth/callback/google;
- *     art           ART_GOOGLE_CLIENT_ID + ART_GOOGLE_CLIENT_SECRET
- *                   (own Art project; redirect URIs
- *                   https://art.paulpan.net/api/auth/callback/google
- *                   and https://art.panpaul.com/api/auth/callback/google;
- *                   inert until that console setup exists)
- *     faithtech     FAITHTECH_GOOGLE_CLIENT_ID +
- *                   FAITHTECH_GOOGLE_CLIENT_SECRET (own project;
- *                   redirect URIs on both faithtech hosts under /api/auth/callback/google;
- *                   inert until console setup)
- *     earth-astronomy EARTH_ASTRONOMY_GOOGLE_CLIENT_ID +
- *                   EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET
- *     physics       PHYSICS_GOOGLE_CLIENT_ID +
- *                   PHYSICS_GOOGLE_CLIENT_SECRET (own project;
- *                   redirect URIs https://physics.paulpan.net/api/auth/callback/google
- *                   and https://physics.panpaul.com/api/auth/callback/google,
- *                   never another surface's client; inert until
- *                   that console setup exists)
- *     economics     ECON_GOOGLE_CLIENT_ID + ECON_GOOGLE_CLIENT_SECRET
- *                   (own Google Cloud project named for Economics &
- *                   Finance; redirect URIs
- *                   https://economics.paulpan.net/api/auth/callback/google
- *                   and https://economics.panpaul.com/api/auth/callback/google;
- *                   inert until the owner creates the project and
- *                   sets both values — email/password meanwhile)
- *     life          LIFE_GOOGLE_CLIENT_ID + LIFE_GOOGLE_CLIENT_SECRET
- *                   (own project; redirect URIs
- *                   https://life.paulpan.net/api/auth/callback/google
- *                   and https://life.panpaul.com/api/auth/callback/google;
- *                   inert until console setup)
- *   (dev-serving hosts — localhost, Workers previews — use the
- *   study GOOGLE_* pair, as before.) Until BOTH of a surface's
- *   secrets are set, that surface's provider and button stay off
- *   (email/password only), so deploys are safe before a surface's
- *   OAuth client exists; setting one surface's secrets never
- *   enables another. Client IDs are not secret: plain Worker vars,
- *   set in the dashboard or in wrangler.jsonc `vars` (keep_vars is
- *   on so dashboard vars survive deploys). Client secrets are
- *   dashboard-only Worker secrets, never committed.
- *   Each project's OAuth client (Web application)
- *   must allow exactly its own surface's redirect URIs (baseURL is
- *   host-derived, basePath /api/auth):
- *     Study Hub project:
- *       https://study.paulpan.net/api/auth/callback/google
- *       https://study.panpaul.com/api/auth/callback/google
- *     Cooking project:
- *       https://cooking.paulpan.net/api/auth/callback/google
- *       https://cooking.panpaul.com/api/auth/callback/google
- *     Etch project:
- *       https://etch.paulpan.net/api/auth/callback/google
- *       https://etch.panpaul.com/api/auth/callback/google
- *     https://study.paulpan.net/api/auth/callback/google
- *     https://study.panpaul.com/api/auth/callback/google
- *   Cooking and Etch hosts deliberately get NO Google provider
- *   (and no button): their redirect URIs are not registered, so
- *   Google would reject the flow. Email/password only there until
- *   https://cooking.paulpan.net/api/auth/callback/google,
- *   https://cooking.panpaul.com/api/auth/callback/google,
- *   https://etch.paulpan.net/api/auth/callback/google, and
- *   https://etch.panpaul.com/api/auth/callback/google are added
- *   in Google Cloud Console and the host gate below is removed.
- *   Apologetics hosts likewise get NO Google provider until
- *   https://apologetics.paulpan.net/api/auth/callback/google and
- *   https://apologetics.panpaul.com/api/auth/callback/google are
- *   registered (Phase 0, Dec 24, 2026). Owner decision (Dec 24,
- *   2026): separate Google Cloud project per surface, so each
- *   consent screen shows its own name — apologetics uses its own
- *   client via APOLOGETICS_GOOGLE_CLIENT_ID/SECRET below, never
- *   the Study Hub client, and its redirect URIs are never added
- *   to the Study client. Inert until that console setup exists;
- *   email/password works meanwhile.
- *   Study Google SSO is unaffected.
+ *   Credentials are selected by request host
+ *   (src/lib/study/google-credentials.ts) and never shared across
+ *   surfaces. The env pair for a surface is
+ *   [<authEnvPrefix>_ ]GOOGLE_CLIENT_ID +
+ *   [<authEnvPrefix>_ ]GOOGLE_CLIENT_SECRET (empty prefix =
+ *   the unprefixed pair); exactly that canonical pair is read —
+ *   no duplicate aliases. Each project's OAuth client (Web
+ *   application) must allow exactly its own surface's redirect
+ *   URIs, https://<subdomain>.<mainHost>/api/auth/callback/google
+ *   for each registry mainHost (baseURL is host-derived,
+ *   basePath /api/auth). Surfaces with a null authEnvPrefix have
+ *   no Google project and no provider. Dev-serving hosts
+ *   (localhost, Workers previews) use the study pair. Until BOTH
+ *   of a surface's values are set, that surface's provider and
+ *   button stay off (email/password only), so deploys are safe
+ *   before a surface's OAuth client exists; setting one
+ *   surface's values never enables another. Client IDs are not
+ *   secret: plain Worker vars, set in the dashboard or in
+ *   wrangler.jsonc `vars` (keep_vars is on so dashboard vars
+ *   survive deploys). Client secrets are dashboard-only Worker
+ *   secrets, never committed.
  *   Account linking: a Google sign-in whose email Google reports
  *   verified links to the existing account with that email (and so
  *   claims the same study_users row via identity.ts). Google is
@@ -155,236 +93,114 @@ export function getAuthEnv(): AuthEnv {
   // trailing newline/space would otherwise fail Google's token
   // exchange as invalid_client, surfaced only as ?error=invalid_code.
   const clean = (v: string | undefined) => v?.trim() || undefined
-  const fromProcess: AuthEnv = {
+  // Per-surface Google pairs derive from the registry
+  // authEnvPrefix (empty prefix = unprefixed GOOGLE_* pair; null =
+  // no Google project). Only the canonical pair per surface is
+  // read, from process.env and, when present, the Cloudflare env.
+  const googleKeys = registry.surfaces.flatMap((surface) =>
+    surface.status !== 'live' || surface.authEnvPrefix === null
+      ? []
+      : [
+          `${surface.authEnvPrefix ? `${surface.authEnvPrefix}_` : ''}GOOGLE_CLIENT_ID`,
+          `${surface.authEnvPrefix ? `${surface.authEnvPrefix}_` : ''}GOOGLE_CLIENT_SECRET`,
+        ],
+  )
+  const fromProcess = {
     BETTER_AUTH_SECRET: process.env.BETTER_AUTH_SECRET,
     TURNSTILE_SECRET_KEY: process.env.TURNSTILE_SECRET_KEY,
     TURNSTILE_SITE_KEY: process.env.TURNSTILE_SITE_KEY,
-    GOOGLE_CLIENT_ID: clean(process.env.GOOGLE_CLIENT_ID),
-    GOOGLE_CLIENT_SECRET: clean(process.env.GOOGLE_CLIENT_SECRET),
-    COOKING_GOOGLE_CLIENT_ID: clean(process.env.COOKING_GOOGLE_CLIENT_ID),
-    COOKING_GOOGLE_CLIENT_SECRET: clean(
-      process.env.COOKING_GOOGLE_CLIENT_SECRET,
+    ...Object.fromEntries(
+      googleKeys.map((key) => [key, clean(process.env[key])]),
     ),
-    ETCH_GOOGLE_CLIENT_ID: clean(process.env.ETCH_GOOGLE_CLIENT_ID),
-    ETCH_GOOGLE_CLIENT_SECRET: clean(process.env.ETCH_GOOGLE_CLIENT_SECRET),
-    APOLOGETICS_GOOGLE_CLIENT_ID: clean(
-      process.env.APOLOGETICS_GOOGLE_CLIENT_ID,
-    ),
-    APOLOGETICS_GOOGLE_CLIENT_SECRET: clean(
-      process.env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
-    ),
-    GEOGRAPHY_GOOGLE_CLIENT_ID: clean(process.env.GEOGRAPHY_GOOGLE_CLIENT_ID),
-    GEOGRAPHY_GOOGLE_CLIENT_SECRET: clean(
-      process.env.GEOGRAPHY_GOOGLE_CLIENT_SECRET,
-    ),
-    HISTORY_GOOGLE_CLIENT_ID: clean(process.env.HISTORY_GOOGLE_CLIENT_ID),
-    HISTORY_GOOGLE_CLIENT_SECRET: clean(
-      process.env.HISTORY_GOOGLE_CLIENT_SECRET,
-    ),
-    MATH_GOOGLE_CLIENT_ID: clean(process.env.MATH_GOOGLE_CLIENT_ID),
-    MATH_GOOGLE_CLIENT_SECRET: clean(process.env.MATH_GOOGLE_CLIENT_SECRET),
-    BIOLOGY_GOOGLE_CLIENT_ID: clean(process.env.BIOLOGY_GOOGLE_CLIENT_ID),
-    BIOLOGY_GOOGLE_CLIENT_SECRET: clean(
-      process.env.BIOLOGY_GOOGLE_CLIENT_SECRET,
-    ),
-    LITERATURE_GOOGLE_CLIENT_ID: clean(process.env.LITERATURE_GOOGLE_CLIENT_ID),
-    LITERATURE_GOOGLE_CLIENT_SECRET: clean(
-      process.env.LITERATURE_GOOGLE_CLIENT_SECRET,
-    ),
-    ART_GOOGLE_CLIENT_ID: clean(process.env.ART_GOOGLE_CLIENT_ID),
-    ART_GOOGLE_CLIENT_SECRET: clean(process.env.ART_GOOGLE_CLIENT_SECRET),
-    FAITHTECH_GOOGLE_CLIENT_ID: clean(process.env.FAITHTECH_GOOGLE_CLIENT_ID),
-    FAITHTECH_GOOGLE_CLIENT_SECRET: clean(
-      process.env.FAITHTECH_GOOGLE_CLIENT_SECRET,
-    ),
-    EARTH_ASTRONOMY_GOOGLE_CLIENT_ID: clean(
-      process.env.EARTH_ASTRONOMY_GOOGLE_CLIENT_ID,
-    ),
-    EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET: clean(
-      process.env.EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET,
-    ),
-    PHYSICS_GOOGLE_CLIENT_ID: clean(process.env.PHYSICS_GOOGLE_CLIENT_ID),
-    PHYSICS_GOOGLE_CLIENT_SECRET: clean(
-      process.env.PHYSICS_GOOGLE_CLIENT_SECRET,
-    ),
-    ECON_GOOGLE_CLIENT_ID: clean(process.env.ECON_GOOGLE_CLIENT_ID),
-    ECON_GOOGLE_CLIENT_SECRET: clean(process.env.ECON_GOOGLE_CLIENT_SECRET),
-    LIFE_GOOGLE_CLIENT_ID: clean(process.env.LIFE_GOOGLE_CLIENT_ID),
-    LIFE_GOOGLE_CLIENT_SECRET: clean(process.env.LIFE_GOOGLE_CLIENT_SECRET),
-  }
+  } as AuthEnv
   try {
     const { env } = getCloudflareContext()
-    const cf = env as unknown as AuthEnv
+    const cf = env as unknown as Record<string, unknown>
+    const fromCf = Object.fromEntries(
+      googleKeys.map((key) => [
+        key,
+        clean(cf[key] as string | undefined) ??
+          (fromProcess as Record<string, unknown>)[key],
+      ]),
+    )
     return {
-      DB: cf.DB,
-      EMAIL: cf.EMAIL,
-      BETTER_AUTH_SECRET: cf.BETTER_AUTH_SECRET ?? fromProcess.BETTER_AUTH_SECRET,
+      ...fromProcess,
+      ...fromCf,
+      DB: cf.DB as AuthEnv['DB'],
+      EMAIL: cf.EMAIL as AuthEnv['EMAIL'],
+      BETTER_AUTH_SECRET:
+        (cf.BETTER_AUTH_SECRET as string | undefined) ??
+        fromProcess.BETTER_AUTH_SECRET,
       TURNSTILE_SECRET_KEY:
-        cf.TURNSTILE_SECRET_KEY ?? fromProcess.TURNSTILE_SECRET_KEY,
-      TURNSTILE_SITE_KEY: cf.TURNSTILE_SITE_KEY ?? fromProcess.TURNSTILE_SITE_KEY,
-      GOOGLE_CLIENT_ID: clean(cf.GOOGLE_CLIENT_ID) ?? fromProcess.GOOGLE_CLIENT_ID,
-      GOOGLE_CLIENT_SECRET:
-        clean(cf.GOOGLE_CLIENT_SECRET) ?? fromProcess.GOOGLE_CLIENT_SECRET,
-      COOKING_GOOGLE_CLIENT_ID:
-        clean(cf.COOKING_GOOGLE_CLIENT_ID) ??
-        fromProcess.COOKING_GOOGLE_CLIENT_ID,
-      COOKING_GOOGLE_CLIENT_SECRET:
-        clean(cf.COOKING_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.COOKING_GOOGLE_CLIENT_SECRET,
-      ETCH_GOOGLE_CLIENT_ID:
-        clean(cf.ETCH_GOOGLE_CLIENT_ID) ?? fromProcess.ETCH_GOOGLE_CLIENT_ID,
-      ETCH_GOOGLE_CLIENT_SECRET:
-        clean(cf.ETCH_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.ETCH_GOOGLE_CLIENT_SECRET,
-      APOLOGETICS_GOOGLE_CLIENT_ID:
-        clean(cf.APOLOGETICS_GOOGLE_CLIENT_ID) ??
-        fromProcess.APOLOGETICS_GOOGLE_CLIENT_ID,
-      APOLOGETICS_GOOGLE_CLIENT_SECRET:
-        clean(cf.APOLOGETICS_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.APOLOGETICS_GOOGLE_CLIENT_SECRET,
-      GEOGRAPHY_GOOGLE_CLIENT_ID:
-        clean(cf.GEOGRAPHY_GOOGLE_CLIENT_ID) ??
-        fromProcess.GEOGRAPHY_GOOGLE_CLIENT_ID,
-      GEOGRAPHY_GOOGLE_CLIENT_SECRET:
-        clean(cf.GEOGRAPHY_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.GEOGRAPHY_GOOGLE_CLIENT_SECRET,
-      HISTORY_GOOGLE_CLIENT_ID:
-        clean(cf.HISTORY_GOOGLE_CLIENT_ID) ??
-        fromProcess.HISTORY_GOOGLE_CLIENT_ID,
-      HISTORY_GOOGLE_CLIENT_SECRET:
-        clean(cf.HISTORY_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.HISTORY_GOOGLE_CLIENT_SECRET,
-      MATH_GOOGLE_CLIENT_ID:
-        clean(cf.MATH_GOOGLE_CLIENT_ID) ?? fromProcess.MATH_GOOGLE_CLIENT_ID,
-      MATH_GOOGLE_CLIENT_SECRET:
-        clean(cf.MATH_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.MATH_GOOGLE_CLIENT_SECRET,
-      BIOLOGY_GOOGLE_CLIENT_ID:
-        clean(cf.BIOLOGY_GOOGLE_CLIENT_ID) ??
-        fromProcess.BIOLOGY_GOOGLE_CLIENT_ID,
-      BIOLOGY_GOOGLE_CLIENT_SECRET:
-        clean(cf.BIOLOGY_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.BIOLOGY_GOOGLE_CLIENT_SECRET,
-      LITERATURE_GOOGLE_CLIENT_ID:
-        clean(cf.LITERATURE_GOOGLE_CLIENT_ID) ??
-        fromProcess.LITERATURE_GOOGLE_CLIENT_ID,
-      LITERATURE_GOOGLE_CLIENT_SECRET:
-        clean(cf.LITERATURE_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.LITERATURE_GOOGLE_CLIENT_SECRET,
-      ART_GOOGLE_CLIENT_ID:
-        clean(cf.ART_GOOGLE_CLIENT_ID) ?? fromProcess.ART_GOOGLE_CLIENT_ID,
-      ART_GOOGLE_CLIENT_SECRET:
-        clean(cf.ART_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.ART_GOOGLE_CLIENT_SECRET,
-      FAITHTECH_GOOGLE_CLIENT_ID:
-        clean(cf.FAITHTECH_GOOGLE_CLIENT_ID) ??
-        fromProcess.FAITHTECH_GOOGLE_CLIENT_ID,
-      FAITHTECH_GOOGLE_CLIENT_SECRET:
-        clean(cf.FAITHTECH_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.FAITHTECH_GOOGLE_CLIENT_SECRET,
-      EARTH_ASTRONOMY_GOOGLE_CLIENT_ID:
-        clean(cf.EARTH_ASTRONOMY_GOOGLE_CLIENT_ID) ??
-        fromProcess.EARTH_ASTRONOMY_GOOGLE_CLIENT_ID,
-      EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET:
-        clean(cf.EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.EARTH_ASTRONOMY_GOOGLE_CLIENT_SECRET,
-      PHYSICS_GOOGLE_CLIENT_ID:
-        clean(cf.PHYSICS_GOOGLE_CLIENT_ID) ??
-        fromProcess.PHYSICS_GOOGLE_CLIENT_ID,
-      PHYSICS_GOOGLE_CLIENT_SECRET:
-        clean(cf.PHYSICS_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.PHYSICS_GOOGLE_CLIENT_SECRET,
-      ECON_GOOGLE_CLIENT_ID:
-        clean(cf.ECON_GOOGLE_CLIENT_ID) ?? fromProcess.ECON_GOOGLE_CLIENT_ID,
-      ECON_GOOGLE_CLIENT_SECRET:
-        clean(cf.ECON_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.ECON_GOOGLE_CLIENT_SECRET,
-      LIFE_GOOGLE_CLIENT_ID:
-        clean(cf.LIFE_GOOGLE_CLIENT_ID) ?? fromProcess.LIFE_GOOGLE_CLIENT_ID,
-      LIFE_GOOGLE_CLIENT_SECRET:
-        clean(cf.LIFE_GOOGLE_CLIENT_SECRET) ??
-        fromProcess.LIFE_GOOGLE_CLIENT_SECRET,
+        (cf.TURNSTILE_SECRET_KEY as string | undefined) ??
+        fromProcess.TURNSTILE_SECRET_KEY,
+      TURNSTILE_SITE_KEY:
+        (cf.TURNSTILE_SITE_KEY as string | undefined) ??
+        fromProcess.TURNSTILE_SITE_KEY,
     }
   } catch {
     return fromProcess
   }
 }
 
+/** Live registry surfaces that serve auth (own Google project). */
+const AUTH_SURFACES = registry.surfaces.filter(
+  (surface) => surface.status === 'live' && surface.authEnvPrefix !== null,
+)
+
+function bareHost(host: string): string {
+  return host.toLowerCase().split(':')[0]
+}
+
+function isDevHost(host: string): boolean {
+  const h = bareHost(host)
+  return h === 'localhost' || h === '127.0.0.1' || h.endsWith('.workers.dev')
+}
+
+/** The auth surface serving this host, or undefined. */
+function authSurfaceForHost(host: string) {
+  const h = bareHost(host)
+  return AUTH_SURFACES.find((surface) =>
+    registry.mainHosts.some((m) => h === `${surface.subdomain}.${m}`),
+  )
+}
+
 function appNameForHost(host: string): string {
-  const surface = surfaceForHost(host)
-  return surface === 'cooking'
-    ? 'Cooking'
-    : surface === 'etch'
-      ? 'Etch'
-      : surface === 'apologetics'
-        ? 'Apologetics'
-        : surface === 'geography'
-          ? 'Geography'
-        : surface === 'history'
-          ? 'History'
-        : surface === 'math'
-          ? 'Math'
-        : surface === 'biology'
-          ? 'Biology'
-        : surface === 'literature'
-          ? 'Literature'
-        : surface === 'art'
-          ? 'Art'
-          : surface === 'faithtech'
-            ? 'Faith Tech'
-            : surface === 'earth-astronomy'
-              ? 'Earth & Astronomy'
-            : surface === 'physics'
-              ? 'Physics'
-            : surface === 'economics'
-              ? 'Economics & Finance'
-            : surface === 'life'
-              ? 'Practical Life'
-              : 'Study Hub'
+  // Registry label of the serving auth surface; dev/preview hosts
+  // (and any non-auth host, which host guards keep from reaching
+  // auth) keep the historical Study Hub name.
+  return authSurfaceForHost(host)?.label ?? 'Study Hub'
 }
 
 function originForHost(host: string): string {
-  const h = host.toLowerCase().split(':')[0]
-  if (
-    h === 'study.paulpan.net' ||
-    h === 'study.panpaul.com' ||
-    h === 'cooking.paulpan.net' ||
-    h === 'cooking.panpaul.com' ||
-    h === 'etch.paulpan.net' ||
-    h === 'etch.panpaul.com' ||
-    h === 'apologetics.paulpan.net' ||
-    h === 'apologetics.panpaul.com' ||
-    h === 'geography.paulpan.net' ||
-    h === 'geography.panpaul.com' ||
-    h === 'history.paulpan.net' ||
-    h === 'history.panpaul.com' ||
-    h === 'math.paulpan.net' ||
-    h === 'math.panpaul.com' ||
-    h === 'biology.paulpan.net' ||
-    h === 'biology.panpaul.com' ||
-    h === 'literature.paulpan.net' ||
-    h === 'literature.panpaul.com' ||
-    h === 'art.paulpan.net' ||
-    h === 'art.panpaul.com' ||
-    h === 'faithtech.paulpan.net' ||
-    h === 'faithtech.panpaul.com' ||
-    h === 'earth-astronomy.paulpan.net' ||
-    h === 'earth-astronomy.panpaul.com' ||
-    h === 'physics.paulpan.net' ||
-    h === 'physics.panpaul.com' ||
-    h === 'economics.paulpan.net' ||
-    h === 'economics.panpaul.com' ||
-    h === 'life.paulpan.net' ||
-    h === 'life.panpaul.com'
-  ) {
-    return `https://${h}`
-  }
+  const h = bareHost(host)
+  if (authSurfaceForHost(host)) return `https://${h}`
   if (h === 'localhost' || h === '127.0.0.1') {
     return `http://${host.toLowerCase()}`
   }
-  // Workers previews and anything else: canonical study origin for
-  // links in email; trustedOrigins below still covers both domains.
-  return 'https://study.paulpan.net'
+  if (h.endsWith('.workers.dev')) {
+    // Workers previews: canonical study origin (first main host)
+    // for links in email.
+    const study = AUTH_SURFACES.find((surface) => surface.id === 'study')
+    return `https://${study?.subdomain ?? 'study'}.${registry.mainHosts[0]}`
+  }
+  // Unknown/not-live host: its own origin, never an apex or
+  // surface fallthrough. It is not in trustedOrigins below, and
+  // googleCredentialsForHost returns null there.
+  return `https://${h}`
+}
+
+/**
+ * Trusted origins derive from the registry: both main-host
+ * origins of every live auth surface, plus the dev origin on
+ * dev/preview hosts. Unknown/not-live hosts add nothing.
+ */
+function trustedOriginsForHost(host: string): string[] {
+  const origins = AUTH_SURFACES.flatMap((surface) =>
+    registry.mainHosts.map((m) => `https://${surface.subdomain}.${m}`),
+  )
+  if (isDevHost(host)) origins.push(originForHost(host))
+  return [...new Set(origins)]
 }
 
 async function sendAuthEmail(
@@ -395,7 +211,11 @@ async function sendAuthEmail(
   actionLabel: string,
   url: string,
 ): Promise<void> {
-  const from = `no-reply@auth.${parentSiteForHost(host).label}`
+  const parent =
+    registry.mainHosts.find(
+      (m) => bareHost(host) === m || bareHost(host).endsWith(`.${m}`),
+    ) ?? registry.mainHosts[0]
+  const from = `no-reply@auth.${parent}`
   if (!env.EMAIL) {
     if (process.env.NODE_ENV !== 'production') {
       // Local dev has no send_email binding; surface the link in the
@@ -441,7 +261,9 @@ export function createAuth(requestHeaders: Headers) {
       ? 'dev-only-insecure-secret-change-me'
       : undefined)
   if (!secret) return null
-  const host = requestHeaders.get('host') ?? 'study.paulpan.net'
+  const host =
+    requestHeaders.get('host') ??
+    `study.${registry.mainHosts[0]}`
   const db = new Kysely<Record<string, never>>({
     dialect: new D1Dialect({ database: env.DB }),
   })
@@ -462,39 +284,7 @@ export function createAuth(requestHeaders: Headers) {
     baseURL: originForHost(host),
     basePath: '/api/auth',
     secret,
-    trustedOrigins: [
-      'https://study.paulpan.net',
-      'https://study.panpaul.com',
-      'https://cooking.paulpan.net',
-      'https://cooking.panpaul.com',
-      'https://etch.paulpan.net',
-      'https://etch.panpaul.com',
-      'https://apologetics.paulpan.net',
-      'https://apologetics.panpaul.com',
-      'https://geography.paulpan.net',
-      'https://geography.panpaul.com',
-      'https://history.paulpan.net',
-      'https://history.panpaul.com',
-      'https://math.paulpan.net',
-      'https://math.panpaul.com',
-      'https://biology.paulpan.net',
-      'https://biology.panpaul.com',
-      'https://literature.paulpan.net',
-      'https://literature.panpaul.com',
-      'https://art.paulpan.net',
-      'https://art.panpaul.com',
-      'https://faithtech.paulpan.net',
-      'https://faithtech.panpaul.com',
-      'https://earth-astronomy.paulpan.net',
-      'https://earth-astronomy.panpaul.com',
-      'https://physics.paulpan.net',
-      'https://physics.panpaul.com',
-      'https://economics.paulpan.net',
-      'https://economics.panpaul.com',
-      'https://life.paulpan.net',
-      'https://life.panpaul.com',
-      originForHost(host),
-    ],
+    trustedOrigins: trustedOriginsForHost(host),
     database: { db, type: 'sqlite' },
     socialProviders: google
       ? {

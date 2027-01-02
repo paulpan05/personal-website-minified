@@ -1,0 +1,304 @@
+{
+	"mainHosts": [
+		"paulpan.net",
+		"panpaul.com"
+	],
+	"sitesHubRoute": "/sites",
+	"surfaces": [
+		{
+			"id": "apex",
+			"label": "Main site",
+			"subdomain": null,
+			"status": "live",
+			"indexable": true,
+			"hub": null,
+			"authEnvPrefix": null,
+			"contentDir": null,
+			"previewRoute": null
+		},
+		{
+			"id": "study",
+			"label": "Study",
+			"subdomain": "study",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 1,
+				"blurb": "Vetted-source study sections — System Design, DSA, Leadership, AI Engineering, GPU, Mobile, Reliability, and the Language Library — with plans, flashcards, quiz, and lectures.",
+				"audience": "For engineers studying for depth and interviews."
+			},
+			"authEnvPrefix": "",
+			"contentDir": "public/study-content",
+			"previewRoute": null
+		},
+		{
+			"id": "cooking",
+			"label": "Cooking",
+			"subdomain": "cooking",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 2,
+				"blurb": "Public recipes, browsable signed-out.",
+				"audience": "For anyone cooking from the recipes."
+			},
+			"authEnvPrefix": "COOKING",
+			"contentDir": null,
+			"previewRoute": null
+		},
+		{
+			"id": "etch",
+			"label": "Etch",
+			"subdomain": "etch",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 3,
+				"blurb": "Visual microlearning: short card lessons and a daily quiz across finance, philosophy, psychology, history, science, and internet & computing.",
+				"audience": "For two-minute daily learning."
+			},
+			"authEnvPrefix": "ETCH",
+			"contentDir": "public/etch-content",
+			"previewRoute": "/etch"
+		},
+		{
+			"id": "writing",
+			"label": "Writing",
+			"subdomain": "writing",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 4,
+				"blurb": "How I work with a personal AI agent — commissioning, gates, and postmortems, with deep-dives on the failures.",
+				"audience": "For people building with AI agents."
+			},
+			"authEnvPrefix": null,
+			"contentDir": "public/writing-content",
+			"previewRoute": "/writing"
+		},
+		{
+			"id": "geography",
+			"label": "Geography",
+			"subdomain": "geography",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 5,
+				"blurb": "College geography — physical, human, and regional geography plus GIS, cartography, and methods — with maps, plans, flashcards, quiz, practice, and lectures.",
+				"audience": "For self-learners studying place, space, and human-environment systems."
+			},
+			"authEnvPrefix": "GEOGRAPHY",
+			"contentDir": "public/geography-content",
+			"previewRoute": "/geography"
+		},
+		{
+			"id": "history",
+			"label": "History",
+			"subdomain": "history",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 6,
+				"blurb": "College-level world history, c. 15,000 BCE to 2000: every region, cited study layers, maps, timelines, flashcards, quiz, and source-criticism practice.",
+				"audience": "For anyone studying history itself, in depth."
+			},
+			"authEnvPrefix": "HISTORY",
+			"contentDir": "public/history-content",
+			"previewRoute": "/history"
+		},
+		{
+			"id": "math",
+			"label": "Math",
+			"subdomain": "math",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 7,
+				"blurb": "University mathematics from proof foundations through calculus, linear algebra, discrete mathematics, and probability — plans, flashcards, quiz, and practice from vetted textbooks.",
+				"audience": "For self-learners and engineers building real fluency."
+			},
+			"authEnvPrefix": "MATH",
+			"contentDir": "public/math-content",
+			"previewRoute": "/math"
+		},
+		{
+			"id": "biology",
+			"label": "Biology",
+			"subdomain": "biology",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 8,
+				"blurb": "College biology from molecules to ecosystems: mechanism-first units with diagrams, flashcards, quiz, practice, and lectures.",
+				"audience": "For self-learners studying biology at college depth."
+			},
+			"authEnvPrefix": "BIOLOGY",
+			"contentDir": "public/biology-content",
+			"previewRoute": "/biology"
+		},
+		{
+			"id": "literature",
+			"label": "Literature",
+			"subdomain": "literature",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 9,
+				"blurb": "College-level literature across the world's traditions — close reading, form, theory, and criticism in named editions and translations, with plans, flashcards, quiz, practice, and lectures.",
+				"audience": "For readers studying literature in depth."
+			},
+			"authEnvPrefix": "LITERATURE",
+			"contentDir": "public/literature-content",
+			"previewRoute": "/literature"
+		},
+		{
+			"id": "art",
+			"label": "Art",
+			"subdomain": "art",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 10,
+				"blurb": "Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums — with cited study layers, cards, quiz, and lectures.",
+				"audience": "For self-learners who want to see, make, and judge art."
+			},
+			"authEnvPrefix": "ART",
+			"contentDir": "public/art-content",
+			"previewRoute": "/art"
+		},
+		{
+			"id": "faithtech",
+			"label": "Faith Tech",
+			"subdomain": "faithtech",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 11,
+				"blurb": "Technology in service of the church: theology of technology, Bible software, AI ethics, church media, missions, discipleship, privacy, and tentmaking.",
+				"audience": "For Christians building and governing church and mission technology."
+			},
+			"authEnvPrefix": "FAITHTECH",
+			"contentDir": "public/faithtech-content",
+			"previewRoute": "/faithtech"
+		},
+		{
+			"id": "earth-astronomy",
+			"label": "Earth & Astronomy",
+			"subdomain": "earth-astronomy",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 12,
+				"blurb": "College-depth Earth-system science and astronomy/astrophysics: cited units with diagrams, practice, flashcards, quiz, and short/deep lectures.",
+				"audience": "For self-learners studying the planet and the cosmos."
+			},
+			"authEnvPrefix": "EARTH_ASTRONOMY",
+			"contentDir": "public/earth-astronomy-content",
+			"previewRoute": "/earth-astronomy"
+		},
+		{
+			"id": "physics",
+			"label": "Physics",
+			"subdomain": "physics",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 13,
+				"blurb": "College physics from foundations to advanced theory: entry explanations, derivations, computed diagrams, flashcards, quiz, and practice.",
+				"audience": "For self-learners and engineers studying physics in depth."
+			},
+			"authEnvPrefix": "PHYSICS",
+			"contentDir": "public/physics-content",
+			"previewRoute": "/physics"
+		},
+		{
+			"id": "economics",
+			"label": "Economics & Finance",
+			"subdomain": "economics",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 14,
+				"blurb": "Economics and finance from first principles — micro and macro theory, money and banking, personal finance — with plain-language entries, cited study layers, flashcards, quiz, and practice.",
+				"audience": "For anyone learning how economies and finance actually work."
+			},
+			"authEnvPrefix": "ECON",
+			"contentDir": "public/economics-content",
+			"previewRoute": "/economics"
+		},
+		{
+			"id": "life",
+			"label": "Practical Life",
+			"subdomain": "life",
+			"status": "live",
+			"indexable": true,
+			"hub": {
+				"order": 15,
+				"blurb": "The practical competence of adult life — health, money, home, work, law and safety, relationships, digital life, and life administration — with cited reading, diagrams, cards, quiz, practice, and lectures.",
+				"audience": "For adults who want everyday competence taught in depth."
+			},
+			"authEnvPrefix": "LIFE",
+			"contentDir": "public/life-data",
+			"previewRoute": "/life"
+		},
+		{
+			"id": "apologetics",
+			"label": "Apologetics",
+			"subdomain": "apologetics",
+			"status": "live",
+			"indexable": false,
+			"hub": {
+				"order": 16,
+				"blurb": "Apologetics training for Christians: argument-shaped units with cards, quiz, and practice.",
+				"audience": "For Christians learning to defend the faith."
+			},
+			"authEnvPrefix": "APOLOGETICS",
+			"contentDir": "public/apologetics-content",
+			"previewRoute": "/apologetics"
+		},
+		{
+			"id": "travel",
+			"label": "Travel",
+			"subdomain": "travel",
+			"status": "owner-only",
+			"indexable": false,
+			"hub": null,
+			"authEnvPrefix": null,
+			"contentDir": null,
+			"previewRoute": null
+		},
+		{
+			"id": "chemistry",
+			"label": "Chemistry",
+			"subdomain": "chemistry",
+			"status": "not-live",
+			"indexable": false,
+			"hub": null,
+			"authEnvPrefix": "CHEMISTRY",
+			"contentDir": null,
+			"previewRoute": null
+		},
+		{
+			"id": "philosophy",
+			"label": "Philosophy",
+			"subdomain": "philosophy",
+			"status": "not-live",
+			"indexable": false,
+			"hub": null,
+			"authEnvPrefix": "PHILOSOPHY",
+			"contentDir": null,
+			"previewRoute": null
+		},
+		{
+			"id": "language",
+			"label": "Language",
+			"subdomain": "language",
+			"status": "not-live",
+			"indexable": false,
+			"hub": null,
+			"authEnvPrefix": "LANGUAGE",
+			"contentDir": null,
+			"previewRoute": null
+		}
+	]
+}
