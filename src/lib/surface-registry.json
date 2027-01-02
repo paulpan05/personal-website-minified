@@ -1,0 +1,188 @@
+{
+  "mainHosts": [
+    "paulpan.net",
+    "panpaul.com"
+  ],
+  "surfaces": [
+    {
+      "authEnvPrefix": "",
+      "contentDir": "src/lib/study",
+      "id": "study",
+      "indexable": false,
+      "label": "Study Hub",
+      "status": "live",
+      "subdomain": "study"
+    },
+    {
+      "authEnvPrefix": "COOKING",
+      "contentDir": "src/lib/cooking",
+      "id": "cooking",
+      "indexable": false,
+      "label": "Cooking",
+      "status": "live",
+      "subdomain": "cooking"
+    },
+    {
+      "authEnvPrefix": "ETCH",
+      "contentDir": "src/lib/big-ideas",
+      "id": "etch",
+      "indexable": false,
+      "label": "Etch",
+      "status": "live",
+      "subdomain": "etch"
+    },
+    {
+      "authEnvPrefix": null,
+      "contentDir": "src/lib/writing",
+      "id": "writing",
+      "indexable": false,
+      "label": "Writing",
+      "status": "live",
+      "subdomain": "writing"
+    },
+    {
+      "authEnvPrefix": "GEOGRAPHY",
+      "contentDir": "src/lib/geography",
+      "id": "geography",
+      "indexable": false,
+      "label": "Geography",
+      "status": "live",
+      "subdomain": "geography"
+    },
+    {
+      "authEnvPrefix": "HISTORY",
+      "contentDir": "src/lib/history",
+      "id": "history",
+      "indexable": false,
+      "label": "History",
+      "status": "live",
+      "subdomain": "history"
+    },
+    {
+      "authEnvPrefix": "MATH",
+      "contentDir": "src/lib/math",
+      "id": "math",
+      "indexable": false,
+      "label": "Math",
+      "status": "live",
+      "subdomain": "math"
+    },
+    {
+      "authEnvPrefix": "BIOLOGY",
+      "contentDir": "src/lib/biology",
+      "id": "biology",
+      "indexable": false,
+      "label": "Biology",
+      "status": "live",
+      "subdomain": "biology"
+    },
+    {
+      "authEnvPrefix": "LITERATURE",
+      "contentDir": "src/lib/literature",
+      "id": "literature",
+      "indexable": false,
+      "label": "Literature",
+      "status": "live",
+      "subdomain": "literature"
+    },
+    {
+      "authEnvPrefix": "ART",
+      "contentDir": "src/lib/art",
+      "id": "art",
+      "indexable": false,
+      "label": "Art",
+      "status": "live",
+      "subdomain": "art"
+    },
+    {
+      "authEnvPrefix": "FAITHTECH",
+      "contentDir": "src/lib/faithtech",
+      "id": "faithtech",
+      "indexable": false,
+      "label": "Faith Tech",
+      "status": "live",
+      "subdomain": "faithtech"
+    },
+    {
+      "authEnvPrefix": "EARTH_ASTRONOMY",
+      "contentDir": "src/lib/earth-astronomy",
+      "id": "earth-astronomy",
+      "indexable": false,
+      "label": "Earth & Astronomy",
+      "status": "live",
+      "subdomain": "earth-astronomy"
+    },
+    {
+      "authEnvPrefix": "PHYSICS",
+      "contentDir": "src/lib/physics",
+      "id": "physics",
+      "indexable": false,
+      "label": "Physics",
+      "status": "live",
+      "subdomain": "physics"
+    },
+    {
+      "authEnvPrefix": "ECON",
+      "contentDir": "src/lib/economics",
+      "id": "economics",
+      "indexable": false,
+      "label": "Economics & Finance",
+      "status": "live",
+      "subdomain": "economics"
+    },
+    {
+      "authEnvPrefix": "LIFE",
+      "contentDir": "src/lib/life",
+      "id": "life",
+      "indexable": true,
+      "label": "Practical Life",
+      "status": "live",
+      "subdomain": "life"
+    },
+    {
+      "authEnvPrefix": "APOLOGETICS",
+      "contentDir": "src/lib/apologetics",
+      "id": "apologetics",
+      "indexable": false,
+      "label": "Apologetics",
+      "status": "live",
+      "subdomain": "apologetics"
+    },
+    {
+      "authEnvPrefix": null,
+      "contentDir": "src/lib/travel",
+      "id": "travel",
+      "indexable": false,
+      "label": "Travel",
+      "status": "owner-only",
+      "subdomain": "travel"
+    },
+    {
+      "authEnvPrefix": "CHEMISTRY",
+      "contentDir": null,
+      "id": "chemistry",
+      "indexable": false,
+      "label": "Chemistry",
+      "status": "not-live",
+      "subdomain": "chemistry"
+    },
+    {
+      "authEnvPrefix": "PHILOSOPHY",
+      "contentDir": null,
+      "id": "philosophy",
+      "indexable": false,
+      "label": "Philosophy",
+      "status": "not-live",
+      "subdomain": "philosophy"
+    },
+    {
+      "authEnvPrefix": "LANGUAGE",
+      "contentDir": null,
+      "id": "language",
+      "indexable": false,
+      "label": "Language",
+      "status": "not-live",
+      "subdomain": "language"
+    }
+  ]
+}
