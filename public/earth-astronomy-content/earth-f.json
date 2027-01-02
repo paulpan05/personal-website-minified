@@ -5511,7 +5511,7 @@
     {
      "fact": "Centre timing (discharge-weighted centroid date) of runoff has shifted earlier by days to weeks in many snow-dominated regions, and by one to four weeks in parts of western North America on that centroid statistic",
      "asOf": "Stewart et al. (2005) gauge analysis; assessed in IPCC AR6 WG1 (2021), ch. 9",
-     "sourceId": "stewart-streamflow-2005"
+     "sourceId": "ipcc-ar6"
     }
    ]
   },
@@ -5610,7 +5610,7 @@
        ]
       },
       {
-       "text": "Glen's flow law relates strain rate to stress raised to a power near three, with a temperature-dependent rate factor: warm ice near melting deforms orders of magnitude faster than ice at minus twenty degrees. The cubic dependence means modest thickening strongly increases deformation. Integrating shear through the column gives surface deformation velocity scaling with thickness to the fourth power at fixed slope.",
+       "text": "Glen's flow law relates strain rate to stress raised to a power near three, with a temperature-dependent rate factor: at equal stress, ice near melting deforms roughly twenty to thirty times faster than ice at minus twenty degrees, the exact factor depending on the rate-factor parameterization. The cubic dependence means modest thickening strongly increases deformation. Integrating shear through the column gives surface deformation velocity scaling with thickness to the fourth power at fixed slope.",
        "claimIds": [
         "C02"
        ],
@@ -5676,7 +5676,7 @@
        ]
       },
       {
-       "text": "Seasonal velocity cycles reveal the water connection: many glaciers speed up in early melt season when surface meltwater first reaches the bed through crevasses and moulins, pressurizing a distributed drainage system, then slow as efficient channels form and pressure falls. Rain events cause short speed-ups. The pattern proves basal water pressure, not ice softness, modulates sliding on weekly timescales.",
+       "text": "Seasonal velocity cycles reveal the water connection: many glaciers speed up in early melt season when surface meltwater first reaches the bed through crevasses and moulins, pressurizing a distributed drainage system, then slow as efficient channels form and pressure falls. Rain events cause short speed-ups. Together with borehole water-pressure and drainage observations, the pattern supports basal water pressure, not ice softness, as the modulator of sliding on weekly timescales; velocity alone would not prove it.",
        "claimIds": [
         "C10"
        ],
@@ -5688,7 +5688,7 @@
        ]
       },
       {
-       "text": "Satellite feature tracking and radar interferometry now produce velocity maps for nearly all glaciers, resolving flow from metres to kilometres per year and detecting surges and accelerations. Repeat altimetry gives thickness change; together they close the mass budget dynamically. These observations, archived by NASA and partner agencies, replaced sparse stake networks as the global evidence base.",
+       "text": "Satellite feature tracking and radar interferometry now produce velocity maps for nearly all glaciers, resolving flow from metres to kilometres per year and detecting surges and accelerations. Repeat altimetry gives surface elevation change; turning that into thickness or mass change also needs bed elevation, density and firn-compaction corrections, and flotation state where ice is afloat. Closing the dynamical mass budget further requires ice thickness, depth-integrated flux through gates, and surface mass-balance terms, so velocity and altimetry together constrain rather than by themselves close it. These observations, archived by NASA and partner agencies, replaced sparse stake networks as the global evidence base.",
        "claimIds": [
         "C11"
        ],
@@ -5696,6 +5696,14 @@
         {
          "sourceId": "nasa-earthdata",
          "locator": "ITS_LIVE glacier velocity data"
+        },
+        {
+         "sourceId": "cuffey-paterson-glaciers-4e",
+         "locator": "ch. on mass balance, altimetry and flux gates"
+        },
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "WG1 ch. 9: ice-sheet mass budget methods"
         }
        ]
       }
@@ -5760,7 +5768,7 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Surging glaciers cycle between quiescence, when ice thickens in a reservoir area at normal speeds, and active phases of ten to one hundred times faster flow lasting months to a few years, transferring mass downglacier. Proposed mechanisms centre on basal water storage and till failure thresholds. Predicting surge onset for a specific glacier remains unreliable despite the cycle being well documented.",
+       "text": "Surging glaciers cycle between quiescence, when ice thickens in a reservoir area at normal speeds, and active phases of ten to one hundred times faster flow lasting months to a few years, transferring mass downglacier. One proposed mechanism centres on basal water storage and till failure thresholds; thermal and hydrological variants are also proposed, and the operative mechanism can differ between glaciers. Predicting surge onset for a specific glacier remains unreliable despite the cycle being well documented.",
        "claimIds": [
         "C08"
        ],

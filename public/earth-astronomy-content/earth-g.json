@@ -786,8 +786,8 @@
    ],
    "datedFacts": [
     {
-     "fact": "Deep-sea mining of manganese nodules remains at exploration stage with ecosystem-scale disturbance unquantified, so governance questions are open",
-     "asOf": "state of knowledge to 2026; physical setting in Talley et al. (2011)",
+     "fact": "Manganese nodules accumulate on abyssal plains over millions of years, so any future deep-sea mining would disturb ecosystems whose recovery timescales are set by that slow accumulation; the physical setting is as described in Talley et al. (2011)",
+     "asOf": "2011",
      "sourceId": "talley-oceanography-6e"
     }
    ],

@@ -19,8 +19,8 @@
    "summary": "Climate sensitivity measures equilibrium warming per doubling of carbon dioxide. The Planck response damps warming, water vapour and ice-albedo feedbacks amplify it, clouds add the largest uncertainty, and the IPCC Sixth Assessment Report assesses likely equilibrium sensitivity of 2.5 to 4 degrees Celsius.",
    "entry": {
     "invitation": "Doubling carbon dioxide directly warms Earth by only about one degree; everything beyond that is feedbacks responding to the initial warming.",
-    "whyItMatters": "Sensitivity converts emissions into eventual temperature change, so it anchors every projection. Its uncertainty range, narrowed by multiple evidence lines, is physical science with direct consequences for how much warming a given carbon budget implies.",
-    "shortAnswer": "Adding greenhouse gases reduces outgoing infrared radiation, creating an effective radiative forcing of about 3.9 watts per square metre for doubled carbon dioxide in the IPCC Sixth Assessment Report. Warming itself increases infrared emission, the Planck feedback, which alone would limit warming to roughly 1.2 degrees Celsius. But warmer air holds about 7 percent more water vapour per kelvin, and water vapour is a greenhouse gas, amplifying warming; changes in lapse rate partly offset this. Melting snow and sea ice expose darker surfaces that absorb more sunlight, another amplification, strongest in the Arctic. Clouds both reflect sunlight and trap infrared, and how their amount, height, and type change remains the largest feedback uncertainty. Combining instrumental records, process understanding, and paleoclimate evidence, the IPCC Sixth Assessment Report, an assessment of peer-reviewed literature whose summaries are government-approved, assesses equilibrium climate sensitivity likely between 2.5 and 4 degrees Celsius per doubling, with a best estimate near 3 degrees. Transient warming while oceans still take up heat is smaller.",
+    "whyItMatters": "Equilibrium climate sensitivity converts a doubling of atmospheric carbon dioxide concentration into eventual equilibrium warming; converting emissions into warming additionally requires the carbon cycle that sets concentration and the forcing calculation, summarised for cumulative emissions by the transient climate response to cumulative carbon emissions. Its uncertainty range, narrowed by multiple evidence lines, is physical science with direct consequences for how much warming a given carbon budget implies.",
+    "shortAnswer": "Adding greenhouse gases reduces outgoing infrared radiation, creating an effective radiative forcing of about 3.9 watts per square metre for doubled carbon dioxide in the IPCC Sixth Assessment Report. Warming itself increases infrared emission, the Planck feedback, which alone would limit warming to roughly 1.2 degrees Celsius. But warmer air holds about 7 percent more water vapour per kelvin, and water vapour is a greenhouse gas, amplifying warming; changes in lapse rate partly offset this. Melting snow and sea ice expose darker surfaces that absorb more sunlight, another amplification, strongest in the Arctic. Clouds both reflect sunlight and trap infrared, and how their amount, height, and type change remains the largest feedback uncertainty. Combining instrumental records, process understanding, and paleoclimate evidence, the IPCC Sixth Assessment Report, an assessment of the published literature whose Summary for Policymakers is government-approved, assesses equilibrium climate sensitivity likely between 2.5 and 4 degrees Celsius per doubling, with a best estimate near 3 degrees. Transient warming while oceans still take up heat is smaller.",
     "canSay": [
      "Doubled carbon dioxide effective forcing is about 3.9 W/m2 in IPCC AR6 (older adjusted estimate 3.7).",
      "Planck feedback alone gives roughly 1.2 °C warming; other feedbacks amplify it.",
@@ -155,7 +155,7 @@
        ]
       },
       {
-       "text": "Arctic amplification, assessed in IPCC AR6 as warming at more than twice the global rate in recent decades (some post-AR6 analyses find higher ratios over shorter periods), evidences surface albedo and lapse-rate feedbacks at high latitudes. Sea-ice loss exposes dark ocean in summer, delaying freeze-up and releasing stored heat in autumn, a seasonal fingerprint models reproduce qualitatively.",
+       "text": "Arctic amplification, assessed in IPCC AR6 as warming at more than twice the global rate in recent decades, evidences surface albedo and lapse-rate feedbacks at high latitudes. Sea-ice loss exposes dark ocean in summer, delaying freeze-up and releasing stored heat in autumn, a seasonal fingerprint models reproduce qualitatively.",
        "claimIds": [
         "C05"
        ],
@@ -180,7 +180,7 @@
        ]
       },
       {
-       "text": "The IPCC Sixth Assessment Report synthesises instrumental, process, emergent-constraint, and paleoclimate lines, assessing equilibrium sensitivity likely 2.5 to 4 degrees Celsius, very likely 2 to 5, best estimate 3. The IPCC assesses peer-reviewed literature; its summaries are government-approved, while chapters carry the evidence.",
+       "text": "The IPCC Sixth Assessment Report synthesises instrumental, process, emergent-constraint, and paleoclimate lines, assessing equilibrium sensitivity likely 2.5 to 4 degrees Celsius, very likely 2 to 5, best estimate 3. The IPCC assesses published literature, mainly peer-reviewed with qualifying non-peer-reviewed material admitted under its rules; Summaries for Policymakers undergo government approval, while chapters carry the evidence under different review and acceptance procedures.",
        "claimIds": [
         "C07",
         "C11"
@@ -199,7 +199,7 @@
      "title": "Quantitative treatment: feedback parameter arithmetic",
      "bullets": [
       {
-       "text": "Write net feedback parameter as Planck damping minus amplifying feedbacks. With forcing 3.9 watts per square metre and net parameter near 1.2 watts per square metre per kelvin, equilibrium warming is about 3.3 degrees; parameter 0.9 gives 4.3 degrees, showing sensitivity to small feedback differences.",
+       "text": "Write net feedback parameter as Planck damping minus amplifying feedbacks. With forcing 3.9 watts per square metre and net parameter near 1.2 watts per square metre per kelvin, equilibrium warming is 3.25 degrees; parameter 0.9 gives about 4.3 degrees, showing sensitivity to small feedback differences.",
        "claimIds": [
         "C01",
         "C07"
@@ -339,25 +339,25 @@
    "code": {
     "language": "python",
     "title": "Sensitivity from feedback parameter",
-    "code": "F=3.9  # W/m2 AR6 effective forcing for doubled CO2\nfor lam in [3.2,1.5,1.2,0.9]:  # net feedback W/m2/K\n    print(f'lambda={lam}: ECS={F/lam:.1f} C')",
+    "code": "F=3.9  # W/m2 AR6 effective forcing for doubled CO2\nfor lam in [3.2,1.5,1.2,0.9]:  # net feedback W/m2/K\n    print(f'lambda={lam}: ECS={F/lam:.2f} C')",
     "explanation": "Equilibrium warming equals forcing divided by net feedback parameter; Planck-only lambda gives about 1.2 °C, feedbacks reduce lambda and raise sensitivity."
    },
    "practice": {
     "title": "Feedback arithmetic",
-    "prompt": "Given: effective forcing for doubled carbon dioxide is 3.9 W/m2. Planck damping is 3.2 W/m2/K and amplifying feedbacks total 2.0 W/m2/K. Compute net feedback parameter and equilibrium warming in °C.",
+    "prompt": "Given: effective forcing for doubled carbon dioxide is 3.9 W/m2. Planck damping is 3.2 W/m2/K and amplifying feedbacks total 1.7 W/m2/K. Compute net feedback parameter and equilibrium warming in °C.",
     "checker": {
      "type": "numeric",
-     "expected": 3.25,
+     "expected": 2.6,
      "tolerance": 0.1,
      "unit": "degC"
     },
     "rubric": [
      "Subtracts amplifying feedbacks from Planck damping",
-     "Gets net parameter 1.2 W/m2/K",
+     "Gets net parameter 1.5 W/m2/K",
      "Divides forcing by net parameter",
-     "Reports about 3.25 °C equilibrium warming"
+     "Reports about 2.6 °C equilibrium warming"
     ],
-    "solution": "Net lambda = 3.2 - 2.0 = 1.2 W/m2/K. Equilibrium warming = 3.9/1.2 = 3.25 °C per doubling."
+    "solution": "Net lambda = 3.2 - 1.7 = 1.5 W/m2/K. Equilibrium warming = 3.9/1.5 = 2.6 °C per doubling."
    },
    "cards": [
     {
@@ -2361,9 +2361,9 @@
    ],
    "datedFacts": [
     {
-     "fact": "Antarctic ice-core records span about 800,000 years; modern CO2 about 425 ppm (2024 annual mean)",
-     "asOf": "2024",
-     "sourceId": "bradley-paleoclimatology-3e"
+     "fact": "Antarctic ice-core records span about 800,000 years; modern carbon dioxide was about 410 ppm in 2019 as assessed in IPCC AR6",
+     "asOf": "2021 (IPCC AR6 WG1)",
+     "sourceId": "ipcc-ar6"
     }
    ]
   },
@@ -3955,7 +3955,7 @@
     {
      "fact": "Warm-water coral reefs face a further 70–90 percent decline at 1.5 °C of warming",
      "asOf": "IPCC AR6 Synthesis Report (2023)",
-     "sourceId": "ipcc-ar6"
+     "sourceId": "ipcc-ar6-synthesis"
     },
     {
      "fact": "Permafrost carbon release proceeds gradually over centuries as thaw deepens, rather than as one abrupt pulse",

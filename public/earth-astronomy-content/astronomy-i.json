@@ -4786,7 +4786,7 @@
      "sourceId": "esa-gaia-dr3"
     },
     {
-     "fact": "NASA Exoplanet Archive is a living database; composite-table parameters mix inconsistent fits, so snapshots must be dated",
+     "fact": "NASA Exoplanet Archive is a living database; composite-table parameters mix inconsistent fits, so a snapshot date is part of any count quoted from it",
      "asOf": "mid-2020s archive documentation",
      "sourceId": "nasa-exoplanet-archive"
     }

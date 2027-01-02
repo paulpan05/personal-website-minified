@@ -3227,12 +3227,12 @@
    ],
    "accelerated": true,
    "hours": 4.0,
-   "question": "How does starlight filtering through, or disappearing behind, a planet reveal atmospheric composition and temperature?",
+   "question": "How does starlight filtering through a planet atmosphere in transit, and the planet disappearing behind its star in secondary eclipse, reveal atmospheric composition and temperature?",
    "summary": "Transmission spectroscopy measures wavelength-dependent transit radius through the terminator atmosphere; emission spectroscopy measures dayside thermal light in secondary eclipse. Scale height, clouds, stellar contamination, and retrieval degeneracy set what can be claimed.",
    "entry": {
     "invitation": "During transit a sliver of starlight grazes the planet's atmosphere, and molecules leave fingerprints in how much light disappears at each wavelength.",
     "whyItMatters": "Atmosphere spectra are the only direct composition measurements for most exoplanets and the path to any biosignature discussion. Their signals are parts per million to hundreds of parts per million, so mechanism and systematics must be understood together.",
-    "shortAnswer": "In transmission, the planet blocks starlight plus an annulus of atmosphere whose effective height depends on opacity at each wavelength. Where molecules absorb strongly, the planet looks larger; where the atmosphere is transparent, it looks smaller. The signal size scales with atmospheric scale height, temperature over mean molecular weight and gravity, times planet radius over stellar radius squared. Hot Jupiters with hydrogen atmospheres and scale heights of hundreds of kilometres give features of hundreds of parts per million, while temperate rocky planets give parts per million or less. Clouds and hazes truncate features by hiding deeper layers, and unocculted starspots imprint false slopes. In emission, secondary eclipse removes the planet's own thermal glow; the eclipse depth versus wavelength gives dayside brightness temperature and molecular bands in emission or absorption depending on the temperature profile. Retrievals fit composition and temperature structure to these spectra, but degeneracies between abundance, clouds, and reference pressure mean posteriors, not single values, are the honest output.",
+    "shortAnswer": "In transmission, the planet blocks starlight plus an annulus of atmosphere whose effective height depends on opacity at each wavelength. Where molecules absorb strongly, the planet looks larger; where the atmosphere is transparent, it looks smaller. The signal size scales with atmospheric scale height, temperature over mean molecular weight and gravity, times planet radius over stellar radius squared. Hot Jupiters with hydrogen atmospheres and scale heights of hundreds of kilometres give features of hundreds of parts per million, while a temperate rocky planet around a Sun-like star gives parts per million or less per scale height; around a small M dwarf the same planet and scale height give far more, because the signal scales inversely with stellar radius squared — an Earth-radius planet with an 8-kilometre scale height gives about 0.2 parts per million around the Sun but about 21 parts per million around a star of 0.1 solar radii. Clouds and hazes truncate features by hiding deeper layers, and unocculted starspots imprint false slopes. In emission, secondary eclipse removes the planet's own thermal glow; the eclipse depth versus wavelength gives dayside brightness temperature and molecular bands in emission or absorption depending on the temperature profile. Retrievals fit composition and temperature structure to these spectra, but degeneracies between abundance, clouds, and reference pressure mean posteriors, not single values, are the honest output.",
     "canSay": [
      "Transmission feature size scales with scale height and radius ratio geometry.",
      "Clouds and hazes mute transmission features by raising the opaque level.",
@@ -3289,7 +3289,7 @@
     },
     {
      "id": "C11",
-     "claim": "Temperate rocky-planet atmosphere signals are parts per million, demanding many transits and systematics control."
+     "claim": "Temperate rocky-planet atmosphere signals are parts per million or less around Sun-like stars and tens of parts per million around small M dwarfs at fixed planet radius and scale height, demanding many transits and systematics control either way."
     }
    ],
    "sections": [
@@ -3310,7 +3310,7 @@
        ]
       },
       {
-       "text": "Feature amplitude is approximately twice scale height times planet radius over stellar radius squared. For a hot Jupiter with scale height 200 to 500 kilometres and radius ratio 0.1, one scale height of feature contrast is roughly 60 to 140 parts per million, and strong bands spanning several scale heights reach several hundred; for an Earth analogue with scale height 8 kilometres, one scale height is about 0.2 parts per million.",
+       "text": "Feature amplitude is approximately twice scale height times planet radius over stellar radius squared. For a hot Jupiter with scale height 200 to 500 kilometres and radius ratio 0.1, one scale height of feature contrast is roughly 60 to 140 parts per million, and strong bands spanning several scale heights reach several hundred; for an Earth analogue with scale height 8 kilometres around a Sun-like star, one scale height is about 0.2 parts per million; the same planet around a 0.1-solar-radius M dwarf gives about 21 parts per million per scale height, since amplitude scales with inverse stellar radius squared.",
        "claimIds": [
         "C02",
         "C11",
@@ -3433,7 +3433,7 @@
        ]
       },
       {
-       "text": "Retrieval degeneracy is structural: raising molecular abundance, lowering cloud top, and shifting reference pressure trade against each other at fixed spectrum. Honest outputs are posterior distributions with priors stated; a best-fit abundance without credible interval and model-comparison evidence overstates what photons measured.",
+       "text": "Retrieval degeneracy is structural: raising molecular abundance, moving the cloud top to lower pressure (higher altitude), and shifting reference pressure trade against each other at fixed spectrum. Honest outputs are posterior distributions with priors stated; a best-fit abundance without credible interval and model-comparison evidence overstates what photons measured.",
        "claimIds": [
         "C09"
        ],
@@ -3521,12 +3521,12 @@
      "title": "Transmission spectrum, clear versus cloudy",
      "kind": "spectrum",
      "spec": "Axes: x wavelength 0.6 to 5 micrometres, log scale; y transit depth offset in parts per million relative to continuum. Schematic Gaussian bands in log wavelength, offset = sum over bands of A exp[-(ln(lambda/lambda0))^2/(2×0.08^2)] with lambda0 = 1.4, 1.9, 2.7 micrometres (water), A = 250 ppm clear and A = 60 ppm with a cloud deck at 1 millibar; flat line at 0 for high mean molecular weight. Error bars 30 ppm per bin. Band positions and amplitudes are schematic, not a retrieved spectrum.",
-     "caption": "Clouds truncate molecular features; flat spectra remain ambiguous between clouds and compact air. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic spectrum figure — Transmission spectrum, clear versus cloudy: Clouds truncate molecular features; flat spectra remain ambiguous between clouds and compact air.",
+     "caption": "Clouds truncate molecular features; flat spectra remain ambiguous between clouds and a compact, high-mean-molecular-weight atmosphere. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic spectrum figure — Transmission spectrum, clear versus cloudy: Clouds truncate molecular features; flat spectra remain ambiguous between clouds and a compact, high-mean-molecular-weight atmosphere.",
      "labels": {
       "x": "Wavelength (micrometres, log scale)",
       "y": "Transit-depth offset (parts per million)",
-      "series": "Clear atmosphere, cloudy atmosphere and compact high-mass air; water bands marked"
+      "series": "Clear atmosphere, cloudy atmosphere and compact high-mean-molecular-weight atmosphere; water bands marked"
      }
     },
     {
@@ -3534,8 +3534,8 @@
      "title": "Signal size versus scale height",
      "kind": "plot",
      "spec": "Axes: x scale height 5 to 1000 kilometres, log scale; y transmission feature amplitude parts per million, log scale. Computed lines amplitude per scale height = 2 (H/R_p) (R_p/R_star)^2 in ppm: Earth-Sun (R_p = 6371 km, ratio 0.0092, slope 0.027 ppm per km of H), sub-Neptune around K dwarf (R_p = 16000 km, ratio 0.04, slope 0.20), hot Jupiter around Sun (R_p = 70000 km, ratio 0.1, slope 0.29). Mark systematics floors at 10 and 50 ppm.",
-     "caption": "Puffy hydrogen atmospheres are loud; temperate rocky atmospheres whisper below systematics floors.",
-     "alt": "Schematic plot figure — Signal size versus scale height: Puffy hydrogen atmospheres are loud; temperate rocky atmospheres whisper below systematics floors.",
+     "caption": "Puffy hydrogen atmospheres are loud; temperate rocky atmospheres around Sun-like stars whisper below systematics floors, while small host stars amplify the same planet signal.",
+     "alt": "Schematic plot figure — Signal size versus scale height: Puffy hydrogen atmospheres are loud; temperate rocky atmospheres around Sun-like stars whisper below systematics floors, while small host stars amplify the same planet signal.",
      "labels": {
       "x": "Atmospheric scale height (km, log scale)",
       "y": "Transmission feature amplitude (parts per million, log scale)",
@@ -3612,7 +3612,7 @@
     {
      "id": "k4",
      "front": "How large are hot-Jupiter transmission features?",
-     "back": "Hundreds of parts per million, versus parts per million or less for temperate rocky planets.",
+     "back": "Hundreds of parts per million, versus parts per million or less per scale height for temperate rocky planets around Sun-like stars, and tens of parts per million around small M dwarfs.",
      "claimIds": [
       "C04",
       "C11"
@@ -3860,15 +3860,15 @@
     },
     {
      "id": "q8",
-     "question": "Temperate rocky-planet features are hard chiefly because they are:",
+     "question": "Temperate rocky-planet features around Sun-like stars are hard chiefly because they are:",
      "options": [
-      "parts per million or smaller",
+      "parts per million or smaller per scale height",
       "only visible at radio wavelengths",
       "independent of stellar brightness",
       "larger than the stellar disc"
      ],
      "answerIndex": 0,
-     "explanation": "Small scale height and radius ratio shrink features below systematics floors.",
+     "explanation": "Small scale height and radius ratio shrink features below systematics floors around Sun-like stars; around small M dwarfs the same planet gives tens of parts per million per scale height.",
      "claimIds": [
       "C11"
      ],
@@ -4002,7 +4002,7 @@
      "sourceId": "openstax-astronomy-2e"
     },
     {
-     "fact": "Hot-Jupiter transmission features of hundreds of parts per million in strong bands versus parts per million or less for temperate rocky planets",
+     "fact": "Hot-Jupiter transmission features of hundreds of parts per million in strong bands versus parts per million or less per scale height for temperate rocky planets around Sun-like stars, rising to tens of parts per million around small M dwarfs at fixed planet radius and scale height",
      "asOf": "2017",
      "sourceId": "heng-exoplanet-atmospheres"
     }
@@ -5831,7 +5831,7 @@
        ]
       },
       {
-       "text": "Chemical fingerprints, atmospheric carbon-to-oxygen ratio, sulphur and nitrogen abundances, and isotopic ratios, may trace where solids and gas were accreted relative to snow lines. Retrieval degeneracy and disc chemistry evolution limited this test in work summarised through 2017, but it is the path from demographics to individual formation histories.",
+       "text": "Chemical fingerprints, atmospheric carbon-to-oxygen ratio, sulphur and nitrogen abundances, and isotopic ratios, may trace where solids and gas were accreted relative to snow lines. Retrieval degeneracy and disc chemistry evolution limited this test in the work summarised in Seager (2011), but it is the path from demographics to individual formation histories.",
        "claimIds": [
         "C11"
        ],

@@ -20,14 +20,14 @@
     "whyItMatters": "Weathering sets soil fertility, slope strength, sediment supply, and the silicate-weathering sink for atmospheric carbon dioxide. Quantifying its kinetics connects mineral chemistry to landscape and climate timescales.",
     "shortAnswer": "Chemical weathering attacks minerals that formed at high temperature and pressure and are unstable in cool, wet, oxidizing surface conditions. Olivine and calcium plagioclase alter rapidly, feldspars hydrolyse to clays releasing cations and dissolved silica, iron oxidizes to rusty oxides, and quartz dissolves extremely slowly, which is why quartz dominates sands. Rates rise with temperature following an Arrhenius dependence, with acidity from carbon dioxide and organic acids, and with reactive surface area, so fractured, fine-grained, warm, wet rock weathers fastest. Physical weathering by frost wedging, thermal stress, salt growth, root growth, and unloading fractures rock without changing mineral identity, multiplying surface area for chemical attack. Field weathering profiles, often metres to tens of metres thick in the humid tropics, record the balance between advance of the weathering front and erosion stripping material from the top. Laboratory dissolution rates measured on fresh powders commonly exceed field rates by orders of magnitude because natural grains are coated, water contact is intermittent, and solutions approach saturation. Carbonate dissolution is fast and reversible, while silicate weathering consumes carbon dioxide on geologic timescales and helps stabilize climate.",
     "canSay": [
-     "Rank common minerals by surface stability and explain the ranking.",
-     "Write hydrolysis and carbonate dissolution in words with products.",
-     "Explain why laboratory rates exceed field rates."
+     "Common minerals rank by surface stability in roughly reverse crystallisation order.",
+     "Hydrolysis and carbonate dissolution convert silicates and carbonates to clays, ions, and bicarbonate.",
+     "Laboratory weathering rates exceed field rates because fresh surfaces, fluids, and transport differ."
     ],
     "shouldNotClaim": [
-     "Treat physical and chemical weathering as independent in real profiles.",
-     "Apply a powder dissolution rate directly to a hillslope.",
-     "Claim carbonate weathering is a permanent carbon sink like silicate weathering."
+     "Do not treat physical and chemical weathering as independent in real profiles.",
+     "Do not apply a powder dissolution rate directly to a hillslope.",
+     "Do not claim carbonate weathering is a permanent carbon sink like silicate weathering."
     ],
     "whereThisLands": "Weathering is surface chemistry paced by water, temperature, and fracture-created area; its products become soil, sediment, and dissolved river load."
    },
@@ -791,14 +791,14 @@
     "whyItMatters": "Soils store carbon and water, feed ecosystems and agriculture, record past climates, and fail or hold slopes. Their profiles integrate weathering, hydrology, biology, and landscape history in a form that can be read in the field.",
     "shortAnswer": "Soil forms where weathering, organic matter input, mixing by organisms, leaching, and deposition reorganize parent material into horizons: typically an organic-rich topsoil, a leached or transitional layer, a subsoil where clay, iron, or carbonate accumulates, and weathered parent material below. Five factors govern development: climate sets water and temperature regimes, organisms supply acids and mixing, relief controls drainage and erosion, parent material sets starting chemistry and texture, and time allows horizons to differentiate. Landscape position matters because ridges shed water and erode, footslopes receive sediment and moisture, and depressions collect fines and may become waterlogged and gleyed (grey from iron reduced under oxygen-poor water). In humid climates leaching removes bases (base cations such as calcium, magnesium, and potassium); under intense humid-tropical leaching silica is also lost, leaving acidic, clay- and oxide-rich profiles. In dry climates infrequent wetting carries dissolved carbonate partway down, precipitating calcic horizons where wetting fronts usually stall. Texture, the proportions of sand, silt, and clay, controls water holding and permeability, while structure, the aggregation of particles, controls pores and roots. A soil name without horizon evidence is a label; the assessable skill is inferring process and drainage from profile properties.",
     "canSay": [
-     "Describe O, A, E, B, C, and R horizons and what each records.",
-     "Predict drainage and accumulation from landscape position.",
-     "Link texture and structure to water behaviour."
+     "O, A, E, B, C, and R horizons each record a different soil-forming process.",
+     "Landscape position predicts drainage and where material accumulates.",
+     "Texture and structure together set how water moves and is held in soil."
     ],
     "shouldNotClaim": [
-     "Infer soil age from thickness alone without erosion and parent material.",
-     "Treat colour alone as a complete soil classification.",
-     "Assume fertile-looking dark soil is always well drained."
+     "Do not infer soil age from thickness alone without erosion and parent material.",
+     "Do not treat colour alone as a complete soil classification.",
+     "Do not assume fertile-looking dark soil is always well drained."
     ],
     "whereThisLands": "A soil profile is a process record: horizons show where water carried material, where organisms mixed it, and how long the surface has been stable."
    },
@@ -1554,14 +1554,14 @@
     "whyItMatters": "Landslides kill people, dam rivers, and deliver sediment pulses to channels. The mechanics are quantifiable: shear strength, pore pressure, and slope geometry predict susceptibility, while deposit evidence reconstructs past events beyond written records.",
     "shortAnswer": "Gravity pulls hillslope material downslope with a shear stress that grows with slope angle, material thickness, and density. Resistance comes from friction between grains and cohesion from clay, roots, and cementation, expressed by the Mohr-Coulomb relation: shear strength equals cohesion plus effective normal stress times the tangent of the friction angle. The key variable is effective stress, total stress minus pore-water pressure. Rain infiltrating a soil mantle raises pore pressure, lowers effective stress and friction, adds weight, and can push the factor of safety, resisting divided by driving forces, below one. Slow creep moves millimetres to centimetres per year by freeze-thaw, wetting-drying, and bioturbation. Shallow translational slides strip soil along a planar surface, rotational slumps move on curved surfaces, debris flows fluidize sediment and water into fast channelized surges, and rockfalls drop blocks from cliffs. Earthquakes add inertial forces and can liquefy saturated sediment. Hazard assessment combines slope, material, water, and trigger history, because angle alone does not determine stability.",
     "canSay": [
-     "Use effective stress to explain rainfall-triggered failure.",
-     "Classify creep, slides, flows, and falls by mechanism and rate.",
-     "Compute a factor of safety for an infinite slope."
+     "Rainfall raises pore pressure, lowers effective stress, and can trigger slope failure.",
+     "Creep, slides, flows, and falls differ in mechanism and rate.",
+     "The factor of safety for an infinite slope compares resisting with driving stress."
     ],
     "shouldNotClaim": [
-     "Call every steep slope unstable or every gentle slope safe.",
-     "Ignore pore pressure and judge stability from angle alone.",
-     "Assume vegetation always stabilizes every slope type."
+     "Do not call every steep slope unstable or every gentle slope safe.",
+     "Do not ignore pore pressure and judge stability from angle alone.",
+     "Do not assume vegetation always stabilizes every slope type."
     ],
     "whereThisLands": "Slope stability is a stress balance that water can tip: strength depends on effective stress, so triggers act by changing forces, not by changing the hill."
    },
@@ -2323,14 +2323,14 @@
     "whyItMatters": "Rivers supply water, move most continental sediment to oceans, build floodplains, and create flood hazard. Channel response to dams, land use, and climate is predictable only through the transport mechanics, not from discharge alone.",
     "shortAnswer": "Discharge, the volume of water passing a section per second, equals cross-sectional area times mean velocity. Velocity is resisted by bed and bank friction, summarized by the Manning equation relating velocity to hydraulic radius, slope, and roughness. The force water exerts on the bed is boundary shear stress, density times gravity times depth times slope; grains move when the dimensionless Shields stress exceeds a threshold near 0.03 to 0.06 for gravel. Fine sediment travels in suspension, sand and gravel as bedload rolling and saltating, and dissolved load moves invisibly. Transport capacity rises steeply with discharge, so rare floods do disproportionate geomorphic work. A channel tends toward equilibrium where capacity matches sediment supplied from upstream: excess supply causes aggradation and braiding, deficit causes incision and armoring. Meandering, braided, and straight patterns reflect slope, sediment calibre, bank strength, and vegetation. Gauges measure stage continuously and convert to discharge through a rating curve that shifts when the bed scours or fills.",
     "canSay": [
-     "Compute discharge, Manning velocity, and boundary shear stress with units.",
-     "Use Shields threshold to judge whether grains of a size move.",
-     "Predict aggradation or incision from supply versus capacity."
+     "Discharge, Manning velocity, and boundary shear stress follow from channel geometry, slope, and roughness.",
+     "The Shields threshold judges whether grains of a given size move.",
+     "Supply versus transport capacity predicts aggradation or incision."
     ],
     "shouldNotClaim": [
-     "Judge erosive power from discharge without slope and depth.",
-     "Treat a rating curve as permanent when the bed changes.",
-     "Assume the largest flood always does the most total work."
+     "Do not judge erosive power from discharge without slope and depth.",
+     "Do not treat a rating curve as permanent when the bed changes.",
+     "Do not assume the largest flood always does the most total work."
     ],
     "whereThisLands": "A river is a conveyor whose capacity is set by stress and power; channel form records the long-run balance between that capacity and sediment supply."
    },
@@ -3094,14 +3094,14 @@
     "whyItMatters": "Floodplains and deltas host farms, cities, wetlands, and hydrocarbon and groundwater reservoirs. Reading their architecture predicts where sand bodies connect, where flooding goes, and how shorelines respond to sediment starvation and sea-level rise.",
     "shortAnswer": "Floodplains form by lateral channel migration sweeping point bars across a valley floor and by vertical accretion when overbank floods drop suspended sediment, coarsest near the channel as natural levees and crevasse splays, finest as distal mud. Occasionally a channel avulses, abandoning its course for a steeper path, leaving an oxbow or filled channel belt encased in floodplain deposits. Repeated avulsion stacks ribbon-like channel sandstones within mudstone, the alluvial architecture seen in outcrop and subsurface. At a coast or lake, river flow decelerates, depositing a mouth bar that splits flow into distributaries and progrades the shoreline if supply outpaces subsidence and sea-level rise. Wave-dominated deltas smooth sediment into beaches and strandplains, tide-dominated deltas funnel channels and mud flats, and river-dominated deltas build lobate bird-foot forms. Delta lobes switch by avulsion on centuries to millennia, abandoning lobes that compact and subside. Relative sea-level rise creates accommodation space; if sediment fills it, deposits prograde, if not, the shoreline retreats and marine mud blankets older delta deposits.",
     "canSay": [
-     "Distinguish lateral accretion from vertical accretion deposits.",
-     "Explain avulsion and its effect on channel-belt stacking.",
-     "Classify delta shape by river, wave, and tide dominance."
+     "Lateral accretion and vertical accretion leave different deposits.",
+     "Avulsion shifts the channel and stacks channel belts across the floodplain.",
+     "Delta shape records the balance of river, wave, and tide dominance."
     ],
     "shouldNotClaim": [
-     "Assume floodplains form only by overbank flooding.",
-     "Predict delta growth from river discharge without subsidence and sea level.",
-     "Treat channel sandstones as continuous sheets in alluvial strata."
+     "Do not assume floodplains form only by overbank flooding.",
+     "Do not predict delta growth from river discharge without subsidence and sea level.",
+     "Do not treat channel sandstones as continuous sheets in alluvial strata."
     ],
     "whereThisLands": "Alluvial architecture is the stacked record of migration, flooding, and avulsion; delta form records the contest between sediment supply and coastal reworking."
    },
@@ -3855,14 +3855,14 @@
     "whyItMatters": "Deserts cover about a fifth of land, dust links continents to ocean productivity and climate, and ancient dune cross-bedding records vanished wind systems. Wind is also the main sediment transporter where water is scarce or vegetation sparse.",
     "shortAnswer": "Wind entrains grains when aerodynamic drag and lift overcome weight and cohesion. The threshold friction velocity is lowest for sand near 0.1 millimetres; finer silt and clay are harder to lift directly because cohesion binds them, but saltating sand impacts eject dust into suspension. Sand moves mainly by saltation, bouncing along the surface, plus surface creep of larger grains, while dust finer than about 20 micrometres can travel thousands of kilometres. Deposition builds ripples and dunes whose shape reflects wind direction variability and sand supply: crescentic barchans under unidirectional wind and limited sand, transverse ridges where sand is abundant, linear dunes under bidirectional winds, and star dunes under multidirectional regimes. Dunes migrate as sand erodes from the windward slope and avalanches down the lee slip face at the angle of repose near 34 degrees, preserving large cross-beds. Desert surfaces also form pavements, by deflation concentrating a stone lag and/or by dust accumulating beneath surface clasts and lifting them, plus ventifacts and yardangs sculpted by wind abrasion and erosion. Loess, wind-deposited silt, blankets downwind regions and records glacial-age dustiness. Dust supplies iron to oceans, phosphorus to old soils, and nuclei for clouds, while absorbing and scattering sunlight.",
     "canSay": [
-     "Explain why threshold velocity is minimum near fine sand size.",
-     "Predict dune type from wind regime and sand supply.",
+     "Threshold velocity is minimum near fine sand size because cohesion binds finer grains and weight resists coarser ones.",
+     "Wind regime and sand supply predict dune type.",
      "Trace dust from source to ocean, soil, and ice-core archive."
     ],
     "shouldNotClaim": [
-     "Assume finer grains are always easier for wind to lift.",
-     "Read a single dune shape as proof of one wind direction forever.",
-     "Treat deserts as lifeless surfaces with no sediment export."
+     "Do not assume finer grains are always easier for wind to lift.",
+     "Do not read a single dune shape as proof of one wind direction forever.",
+     "Do not treat deserts as lifeless surfaces with no sediment export."
     ],
     "whereThisLands": "Wind is a selective conveyor: sand builds migrating dunes locally, dust couples deserts to global climate and ocean chemistry."
    },
@@ -4631,14 +4631,14 @@
     "whyItMatters": "Karst aquifers supply water to hundreds of millions of people and transmit contaminants rapidly with little filtration. Speleothems provide precisely dated climate records, and sinkhole collapse threatens infrastructure built over dissolving rock.",
     "shortAnswer": "Rainwater absorbs carbon dioxide from air and especially from soil, where root and microbial respiration can raise carbon dioxide ten to a hundred times atmospheric levels, forming weak carbonic acid. That water dissolves calcite, producing calcium and bicarbonate ions, most aggressively where flow concentrates along joints, bedding planes, and faults. Whether water dissolves or deposits calcite depends on its saturation index: undersaturated water corrodes, supersaturated water precipitates. Underground, mixing of waters, degassing of carbon dioxide into cave air, and evaporation drive speleothem growth, stalactites and stalagmites whose layers can be dated by uranium-series methods and analysed for isotopes recording past rainfall and temperature. Surface karst shows sinkholes, disappearing streams, springs, and thin soils over pinnacled bedrock. Collapse sinkholes form when cave roofs fail or soil ravels into voids. Karst groundwater moves through conduits at metres per day to kilometres per day, far faster than porous aquifers, so wells and springs respond quickly to storms and contamination. Dolomite, gypsum, and salt also karstify, at different rates and with different hazards.",
     "canSay": [
-     "Write the calcite dissolution equilibrium in words and ions.",
-     "Use saturation index sign to predict dissolution or precipitation.",
-     "Explain rapid karst groundwater flow and contamination risk."
+     "Calcite dissolution equilibrium links carbon dioxide, water, calcium, and bicarbonate ions.",
+     "Saturation-index sign predicts dissolution or precipitation.",
+     "Karst conduits carry groundwater rapidly, with little filtration, so contamination travels fast."
     ],
     "shouldNotClaim": [
-     "Assume cave water always dissolves rather than deposits calcite.",
-     "Treat karst aquifers as slow porous-media systems.",
-     "Date climate from speleothem layers without growth-rate and hiatus checks."
+     "Do not assume cave water always dissolves rather than deposits calcite.",
+     "Do not treat karst aquifers as slow porous-media systems.",
+     "Do not date climate from speleothem layers without growth-rate and hiatus checks."
     ],
     "whereThisLands": "Karst is dissolution organized by fractures and flow: saturation chemistry decides carving versus decorating, and conduits decide how fast water and pollutants move."
    },
@@ -5406,14 +5406,14 @@
     "whyItMatters": "Ice sheets covered much of northern continents repeatedly, shaping soils, lakes, coasts, and groundwater aquifers. Their deposits date landscape evolution and calibrate how ice responds to climate change recorded in the Quaternary.",
     "shortAnswer": "Glaciers erode bedrock by abrasion, where debris-laden ice grinds and striates surfaces, and by plucking, where freeze-on and pressure changes quarry jointed blocks. Erosional forms include cirques, aretes, horns, U-shaped valleys, hanging valleys, and fjords. Deposition produces till, unsorted sediment from clay to boulders dropped directly by ice, and stratified drift sorted by meltwater into outwash plains, eskers, and kames. Moraines mark former ice margins, terminal at maximum extent and recessional during pauses in retreat, while drumlins and striations record flow direction. Erratics, boulders of foreign lithology, trace transport paths from source outcrops. Proglacial lakes deposit varves, annual couplets of summer silt and winter clay, and dropstones from icebergs. The Quaternary Period, the last 2.58 million years, saw repeated glacial-interglacial cycles, with ice sheets reaching mid-latitudes and sea level falling to about 134 metres below present in the Lambeck et al. (2014) reconstruction near the last glacial maximum around 21,000 years ago (broad teaching estimates often quote about 120 metres). Dating by radiocarbon, luminescence, and cosmogenic nuclides ties landforms to that chronology.",
     "canSay": [
-     "Distinguish till from stratified drift by sorting and structure.",
-     "Use moraines, drumlins, striations, and erratics to reconstruct ice flow and extent.",
-     "Explain varves and dropstones as proglacial lake evidence."
+     "Sorting and structure distinguish till from stratified drift.",
+     "Moraines, drumlins, striations, and erratics reconstruct ice flow and extent.",
+     "Varves and dropstones are proglacial-lake evidence."
     ],
     "shouldNotClaim": [
-     "Call every unsorted deposit glacial till without context.",
-     "Assume one moraine means one glaciation.",
-     "Date a landform by freshness of appearance alone."
+     "Do not call every unsorted deposit glacial till without context.",
+     "Do not assume one moraine means one glaciation.",
+     "Do not date a landform by freshness of appearance alone."
     ],
     "whereThisLands": "Glacial deposits are a map and archive: form gives flow and margin position, sediment gives process, and dating gives retreat chronology."
    },
@@ -6213,14 +6213,14 @@
     "whyItMatters": "Coastal populations and infrastructure face erosion, flooding, and sea-level rise. Predicting shoreline change requires sediment budgets and relative sea level at the specific coast, not a global average applied blindly.",
     "shortAnswer": "Waves refract, shoal, and break, driving longshore currents that move sand alongshore and cross-shore exchange that builds berms in calm seasons and cuts scarps in storms. Where sediment supply exceeds losses, beaches prograde and spits and barrier islands grow; where supply is cut by dams or cliff protection, or relative sea level rises, shorelines retreat and barriers migrate landward by overwash and inlet processes. Rocky coasts erode by wave quarrying, abrasion, and weathering into cliffs, platforms, and stacks. Relative sea level is ocean surface height relative to local land: global ocean volume change from thermal expansion and ice melt plus regional ocean dynamics, minus or plus vertical land motion from glacial rebound, subsidence, compaction, and tectonics. Tide gauges measure relative sea level at coasts over decades to centuries; satellite altimetry measures geocentric ocean height since the early 1990s; dated corals, marsh sediments, and beach ridges extend records over millennia. Rates must state period, datum, and land-motion correction.",
     "canSay": [
-     "Construct a coastal sediment budget and predict shoreline trend.",
-     "Separate global sea-level change from vertical land motion.",
-     "Compare tide-gauge, altimetry, and geologic sea-level records."
+     "A coastal sediment budget predicts shoreline trend from supply and losses.",
+     "Relative sea level separates into global ocean change and vertical land motion.",
+     "Tide-gauge, altimetry, and geologic records measure sea level over different spans against different datums."
     ],
     "shouldNotClaim": [
-     "Apply a global mean sea-level rate as the local relative rate.",
-     "Judge long-term trend from one storm or one season.",
-     "Assume hard defences create sediment rather than redistribute erosion."
+     "Do not apply a global mean sea-level rate as the local relative rate.",
+     "Do not judge long-term trend from one storm or one season.",
+     "Do not assume hard defences create sediment rather than redistribute erosion."
     ],
     "whereThisLands": "Shoreline change is a budget outcome: sediment supply and energy set form, relative sea level sets the moving baseline against which budgets play out."
    },
@@ -6326,7 +6326,7 @@
      "title": "Evidence: gauges, altimetry, dated shorelines",
      "bullets": [
       {
-       "text": "Estuaries drown river valleys as sea level rises, trapping sediment where river and tidal flows meet. Salt marshes accrete vertically by trapping mud and growing peat; if accretion keeps pace with relative sea-level rise they persist, otherwise they drown or migrate inland.",
+       "text": "Rising relative sea level floods river valleys, forming drowned-valley estuaries that trap sediment where river and tidal flows meet; other estuary types, such as bar-built and tectonic estuaries, have different origins. Salt marshes accrete vertically by trapping mud and growing peat; if accretion keeps pace with relative sea-level rise they persist, otherwise they drown or migrate inland.",
        "claimIds": [
         "C02"
        ],
@@ -6363,7 +6363,7 @@
        ]
       },
       {
-       "text": "Tide gauges record sea level relative to a land benchmark, hourly to monthly, some for over a century, after removing tides and seasonal cycles. Their trends include land motion, which is exactly what coastal planning needs but not a pure ocean signal.",
+       "text": "Tide gauges record sea level relative to a land benchmark, hourly to monthly, some for over a century, tidal and seasonal signals included; analysts model and remove those signals when producing trend estimates from the records. Their trends include land motion, which is exactly what coastal planning needs but not a pure ocean signal.",
        "claimIds": [
         "C06"
        ],
@@ -6989,14 +6989,14 @@
     "whyItMatters": "Tectonic geomorphology reads active deformation from river profiles and terraces where instruments are sparse, and erosion rates govern sediment delivery, carbon cycling, and hazard. Distinguishing steady state from transient response is central to interpreting relief.",
     "shortAnswer": "Rock uplift relative to base level creates potential energy; rivers incise and hillslopes deliver sediment, lowering surface elevation. Where uplift and erosion balance over long periods, topography can reach a dynamic steady state with constant mean elevation while rock moves through it, but climate change, faulting, capture, and glaciation repeatedly perturb that balance. River incision is commonly modelled by stream power: erosion rate proportional to drainage area to a power times channel slope to a power, so larger rivers incise faster at given slope and profiles become concave. Knickpoints, steep reaches, migrate upstream recording base-level fall or uplift pulses. Hillslope soil creep acts like diffusion, smoothing ridges, while landsliding imposes threshold slopes in steep terrain. Erosion rates measured by sediment yield, cosmogenic nuclides in river sand, and dated terraces range from about 0.01 millimetres per year on stable cratons to several millimetres per year in active orogens. Relief therefore reflects uplift rate, rock resistance, climate-driven discharge and sediment supply, and time since perturbation.",
     "canSay": [
-     "Use stream-power scaling to predict profile concavity and knickpoint migration.",
-     "Compare erosion-rate methods and their averaging timescales.",
-     "Distinguish steady-state from transient landscape signals."
+     "Stream-power scaling predicts profile concavity and knickpoint migration.",
+     "Erosion-rate methods average over different timescales, so their numbers need not agree.",
+     "Steady-state and transient landscapes leave different signals in profiles and rates."
     ],
     "shouldNotClaim": [
-     "Infer uplift rate from elevation alone.",
-     "Assume high relief always means fast current uplift.",
-     "Compare erosion rates without stating averaging timescale and method."
+     "Do not infer uplift rate from elevation alone.",
+     "Do not assume high relief always means fast current uplift.",
+     "Do not compare erosion rates without stating averaging timescale and method."
     ],
     "whereThisLands": "Relief is a running balance, not a monument: uplift, climate, lithology, and history together set erosion rates and landscape form."
    },

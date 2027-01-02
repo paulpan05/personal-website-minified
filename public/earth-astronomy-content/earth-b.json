@@ -792,7 +792,7 @@
     "whyItMatters": "Reliable identification underpins every rock name, soil prediction, and ore assessment. Single properties mislead, but a combination of cheap tests, understood mechanistically, separates look-alikes such as quartz from calcite or pyrite from gold.",
     "shortAnswer": "Mineral identification uses properties that express structure and bonding. Hardness, measured against the Mohs scale, separates quartz at seven from feldspar at six and calcite at three. Cleavage, breakage along planes of weak bonding, distinguishes feldspar's two directions near ninety degrees, amphibole's two near one hundred twenty, mica's single perfect sheet, and quartz's lack of cleavage with conchoidal (shell-like, glassy) fracture. Streak, the colour of powdered mineral, is more reliable than surface colour: hematite streaks red-brown whether earthy or metallic, and pyrite's greenish-black streak separates it from gold's yellow streak. Lustre divides metallic from non-metallic, density separates barite and galena from common silicates, and dilute hydrochloric acid fizzes on calcite but not dolomite unless powdered. The rock-forming families are few: framework silicates quartz and feldspars, sheet silicates micas and clays, chain silicates pyroxenes and amphiboles, isolated-tetrahedra olivine and garnet, plus carbonates calcite and dolomite, oxides magnetite and hematite, and sulfides such as pyrite. Ferromagnesian silicates are dark, dense, and weather faster; felsic minerals are pale and resistant, a contrast that predicts rock colour, density, and durability.",
     "canSay": [
-     "Combine hardness, cleavage, streak, and density; never rely on colour alone.",
+     "Hardness, cleavage, streak, and density together identify a mineral; colour alone does not.",
      "Cleavage directions and angles fingerprint feldspar, amphibole, mica, and quartz.",
      "Streak is more diagnostic than surface colour for opaque minerals.",
      "Felsic versus ferromagnesian families predict colour, density, and weathering."
@@ -5491,7 +5491,7 @@
     "canSay": [
      "Facies record environment; stacks record environmental migration.",
      "Accommodation versus supply controls transgression and regression.",
-     "Correlate time surfaces, not merely similar rock types."
+     "Correlation follows time surfaces, not merely similar rock types."
     ],
     "shouldNotClaim": [
      "Same lithology means same age everywhere.",

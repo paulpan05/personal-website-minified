@@ -764,7 +764,7 @@
    ],
    "datedFacts": [
     {
-     "fact": "Stellar-to-halo efficiency peak near 10¹² M☉ halos, as assessed in Mo et al. (2010); refresh against later abundance matching",
+     "fact": "Stellar-to-halo efficiency peak near 10¹² M☉ halos, as assessed in Mo et al. (2010)",
      "asOf": "2010",
      "sourceId": "mo-galaxy-formation"
     }
@@ -1545,7 +1545,7 @@
    ],
    "datedFacts": [
     {
-     "fact": "Dark-matter particle and modified-dynamics status as assessed in Dodelson & Schmidt 3rd ed. (2025), superseding the 2010 assessment; laboratory detection remains unconfirmed and joint tests need periodic refresh",
+     "fact": "Dark-matter particle and modified-dynamics status as assessed in Dodelson & Schmidt 3rd ed. (2025), superseding the 2010 assessment; laboratory detection remained unconfirmed in that assessment",
      "asOf": "2025",
      "sourceId": "dodelson-schmidt-3e"
     }
@@ -1574,7 +1574,7 @@
     "canSay": [
      "Kennicutt-Schmidt: Σ_SFR rises with Σ_gas, roughly power 1.4 for total gas.",
      "Molecular depletion time ~2 Gyr in normal disks, far shorter in starbursts.",
-     "HI saturates near 10 M☉/pc²; above that gas becomes molecular.",
+     "HI saturates near a representative 10 M☉/pc² in typical disks; above that column, shielding converts additional gas to molecular form, with the threshold shifting with metallicity, dust abundance and radiation field.",
      "Inflow, outflow and recycling maintain or drain the reservoir."
     ],
     "shouldNotClaim": [
@@ -1644,7 +1644,7 @@
        ]
       },
       {
-       "text": "Splitting gas by phase sharpens physics: atomic hydrogen surface density saturates near 10 solar masses per square parsec because dust shielding and self-shielding convert additional gas to molecular form, while molecular surface density keeps rising and star formation tracks it nearly linearly. The molecular depletion time, molecular mass divided by star-formation rate, is near two billion years in normal disks with factor-of-two scatter.",
+       "text": "Splitting gas by phase sharpens physics: atomic hydrogen surface density saturates near a representative 10 solar masses per square parsec in typical disk environments because dust shielding and self-shielding convert additional gas to molecular form — the threshold shifts with metallicity, dust abundance and radiation field — while molecular surface density keeps rising and star formation tracks it nearly linearly. The molecular depletion time, molecular mass divided by star-formation rate, is near two billion years in normal disks with factor-of-two scatter.",
        "claimIds": [
         "C03"
        ],
@@ -1656,7 +1656,7 @@
        ]
       },
       {
-       "text": "Starbursts break the normal depletion time, consuming molecular gas in ten to a hundred million years, because their gas is denser, more turbulent and a larger fraction is in the dense phase traced by HCN. Efficiency per free-fall time rises correspondingly, so depletion time is an environmental outcome of density structure and feedback, not a constant of molecular gas itself.",
+       "text": "Starbursts break the normal depletion time, consuming molecular gas in ten to a hundred million years, because their gas is denser, more turbulent and a larger fraction is in the dense phase traced by HCN. A shorter depletion time can follow from shorter free-fall times at higher density even at constant efficiency per free-fall time; whether that efficiency also rises in starbursts is an empirical, model-dependent question. Depletion time is an environmental outcome of density structure and feedback, not a constant of molecular gas itself.",
        "claimIds": [
         "C02"
        ],
@@ -1686,7 +1686,7 @@
      "title": "The baryon cycle",
      "bullets": [
       {
-       "text": "A galaxy's gas reservoir obeys bookkeeping: change equals accretion from the circumgalactic medium, minus star formation, minus outflow, plus returned gas from stellar evolution and fountains. In steady state the reservoir, and hence star-formation rate through depletion time, is set by accretion rate divided by one plus mass loading minus recycling fraction, the regulator model that explains main-sequence scatter as supply variation.",
+       "text": "A galaxy's gas reservoir obeys bookkeeping: change equals accretion from the circumgalactic medium, minus star formation, minus outflow, plus returned gas from stellar evolution and fountains. In steady state the equilibrium star-formation rate is accretion rate divided by one plus mass loading minus recycling fraction, where the recycling fraction counts gas returned by stellar evolution and fountain inflow per unit star formation; the equilibrium gas reservoir is that rate times the depletion time. This regulator model explains main-sequence scatter as supply variation.",
        "claimIds": [
         "C05"
        ],
@@ -1752,7 +1752,7 @@
        ]
       },
       {
-       "text": "Cosmic star-formation rate density peaked near redshift two, about ten times the present value, then declined as gas reservoirs depleted and accretion slowed in an accelerating universe. That history, integrated, must reproduce present stellar mass density, a consistency check linking resolved galaxy surveys across redshift with the local mass function of the previous unit.",
+       "text": "Cosmic star-formation rate density peaked near redshift two, about ten times the present value, then declined as gas reservoirs depleted and accretion slowed in an accelerating universe. That history, integrated and multiplied by the surviving stellar-mass fraction — the share not returned to the gas by stellar evolution, consistently with the recycling fraction above — must reproduce present stellar mass density, a consistency check linking resolved galaxy surveys across redshift with the local mass function of AS69.",
        "claimIds": [
         "C06"
        ],
@@ -1854,7 +1854,7 @@
      "alt": "Schematic plot figure — Kennicutt-Schmidt relation by phase: Molecular gas tracks star formation; HI saturates as shielding converts it.",
      "labels": {
       "x": "Gas surface density (solar masses/pc², log scale)",
-      "y": "Star-formation-rate surface density (log scale)",
+      "y": "Star-formation-rate surface density (M☉/yr/kpc², log scale)",
       "series": "Total gas, atomic gas saturating, molecular gas linear, starbursts offset"
      }
     },
@@ -1878,25 +1878,25 @@
    "code": {
     "language": "python",
     "title": "Depletion time and regulator steady state",
-    "code": "Mgas=5e9; SFR=2.0  # Msun, Msun/yr\nprint(f'depletion time = {Mgas/SFR/1e9:.2f} Gyr')\n# steady state: SFR = accretion/(1+eta-R), R=0.4 return fraction\nfor eta in [0.5,1.0,3.0,10.0]:\n    acc=3.0\n    print(f'eta={eta}: SFR={acc/(1+eta-0.4):.2f} Msun/yr for accretion {acc}')",
+    "code": "Mgas=5e9; SFR=2.0  # Msun, Msun/yr\nprint(f'depletion time = {Mgas/SFR/1e9:.2f} Gyr')\n# steady state: SFR = accretion/(1+eta-R), R=0.4 return fraction;\n# equilibrium gas mass = SFR x depletion time (2 Gyr here)\nfor eta in [0.5,1.0,3.0,10.0]:\n    acc=3.0\n    print(f'eta={eta}: SFR={acc/(1+eta-0.4):.2f} Msun/yr for accretion {acc}')",
     "explanation": "Depletion arithmetic plus regulator model showing mass loading suppressing SFR at fixed accretion."
    },
    "practice": {
     "title": "Molecular depletion time",
-    "prompt": "A galaxy has molecular gas mass 5.0×10⁹ M☉ and star-formation rate 2.0 M☉/yr. Compute the depletion time in Gyr and state whether inflow is needed to sustain star formation for 10 Gyr.",
+    "prompt": "A galaxy has molecular gas mass 7.2×10⁹ M☉ and star-formation rate 2.4 M☉/yr. Compute the depletion time in Gyr and state whether inflow is needed to sustain star formation for 10 Gyr.",
     "checker": {
      "type": "numeric",
-     "expected": 2.5,
+     "expected": 3.0,
      "tolerance": 0.2,
      "unit": "Gyr"
     },
     "rubric": [
      "Depletion time = M_gas/SFR",
-     "Result 2.5 Gyr",
+     "Result 3.0 Gyr",
      "Inflow/recycling needed for 10 Gyr",
      "Units stated"
     ],
-    "solution": "t_dep = 5×10⁹/2 = 2.5×10⁹ yr = 2.5 Gyr, well under 10 Gyr, so accretion and/or recycling must replenish the reservoir."
+    "solution": "t_dep = 7.2×10⁹/2.4 = 3.0×10⁹ yr = 3.0 Gyr, well under 10 Gyr, so accretion and/or recycling must replenish the reservoir."
    },
    "cards": [
     {
@@ -1958,7 +1958,7 @@
     {
      "id": "k5",
      "front": "Regulator model steady state?",
-     "back": "SFR set by accretion divided by (1+mass loading−recycling); scatter reflects supply variation.",
+     "back": "Equilibrium SFR = accretion/(1+mass loading−recycling); equilibrium gas mass = that SFR times depletion time; scatter reflects supply variation.",
      "claimIds": [
       "C05"
      ],
@@ -2318,7 +2318,7 @@
    ],
    "datedFacts": [
     {
-     "fact": "Cosmic star-formation density peak near z~2 at ~10x present, as assessed in Mo et al. (2010); refresh against later surveys",
+     "fact": "Cosmic star-formation density peak near z~2 at ~10x present, as assessed in Mo et al. (2010)",
      "asOf": "2010",
      "sourceId": "mo-galaxy-formation"
     }
@@ -7484,8 +7484,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "carniani-jades-z14-2024",
-       "locator": "Nature 633, 318–322 (2024): JADES-GS-z14-0/-1 spectroscopic confirmation"
+       "sourceId": "naidu-mom-z14-2025",
+       "locator": "MoM-z14 spectroscopic confirmation at z = 14.44 (2025)"
       }
      ]
     },
@@ -7899,8 +7899,8 @@
      "sourceId": "naidu-mom-z14-2025"
     },
     {
-     "fact": "Early JWST surveys find more UV-bright z=10-12 galaxies than many pre-JWST luminosity-function extrapolations, by factors of several depending on corrections (the z about 14.4 spectroscopic record is the separate 2025 result in the preceding dated fact, Naidu et al. 2025)",
-     "asOf": "2022-2025 surveys",
+     "fact": "Early JWST surveys find more UV-bright z=10-12 galaxies than many pre-JWST luminosity-function extrapolations, by factors of several depending on corrections",
+     "asOf": "2022-2023 surveys",
      "sourceId": "harikane-jwst-lf-2023"
     }
    ],
