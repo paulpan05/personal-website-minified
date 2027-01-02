@@ -77,7 +77,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Four errors recur. First, weathering is not erosion: weathering breaks rock down in place, erosion removes and transports it, and confusing them hides the storage term that regolith represents. Second, a steep slope is not automatically an unstable one; strong, well-drained rock can stand steeply for millennia, while a gentle clay slope can fail when pore pressures rise, so angle alone is a poor hazard map. Third, landslides are not always signs of a landscape out of balance; on rapidly uplifting ranges such as Taiwan or the Himalaya, frequent failure is how slopes keep pace with uplift and river incision, and the sediment they deliver builds floodplains and deltas downstream. A related mistake is treating vegetation as a universal cure: roots help shallow soils, but they do not prevent deep failures or earthquake-triggered rock avalanches. Sound hillslope reasoning always names material, water, trigger, and what lies in the path.",
+     "body": "Four errors recur. First, weathering is not erosion: weathering breaks rock down in place, erosion removes and transports it, and confusing them hides the storage term that regolith represents. Second, a steep slope is not automatically an unstable one; strong, well-drained rock can stand steeply for millennia, while a gentle clay slope can fail when pore pressures rise, so angle alone is a poor hazard map. Third, landslides are not always signs of a landscape out of balance; on rapidly uplifting ranges such as Taiwan or the Himalaya, frequent failure is how slopes keep pace with uplift and river incision, and the sediment they deliver builds floodplains and deltas downstream. A related mistake is treating vegetation as a universal cure: roots help shallow soils, but they do little against deep failures or earthquake-triggered rock avalanches. Sound hillslope reasoning always names material, water, trigger, and what lies in the path.",
      "sourceRefs": [
       "huggett-2022",
       "earle-2019"
@@ -159,20 +159,20 @@
       "Zimbabwe",
       "Taiwan"
      ],
-     "claim": "Deep chemical weathering, monsoon-triggered failure, and creep-shaped hill country occur across the humid tropics and active mountain belts, not only in temperate textbook examples.",
+     "claim": "Ten highlighted places locate the unit's weathering, landslide, creep and terracing cases. Slopes and deposits are described in the text and not drawn.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Nepal, China, Ethiopia, Rwanda, Philippines, Malaysia, Brazil, New Zealand, Zimbabwe, Taiwan. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
+     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers show approximate locations only. Each carries its place name and encodes no boundary, extent or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: landslides — Nepal, Philippines, Taiwan, China (Sichuan) and Brazil (Rio de Janeiro); deep saprolite — Malaysia, Zimbabwe; frost and slope aspect — Ethiopia (highlands); hill country and thin mountain soils — New Zealand; terraced hills — Rwanda. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "huggett-2022"
      ],
-     "altText": "Hillslope and weathering cases: Himalaya, East Africa, Southeast Asia, Brazil, New Zealand. Deep chemical weathering, monsoon-triggered failure, and creep-shaped hill country occur across the humid tropics and active mountain belts, not only in temperate textbook examples. Highlighted: Nepal, China, Ethiopia, Rwanda, Philippines, Malaysia, Brazil, New Zealand, Zimbabwe, Taiwan. Point markers locate Rwanda, too small to read as polygons at this scale.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
+     "altText": "Hillslope and weathering cases: Himalaya, East Africa, Southeast Asia, Brazil, New Zealand. Ten highlighted places locate the unit's weathering, landslide, creep and terracing cases. Slopes and deposits are described in the text and not drawn. Locator assignment: landslides — Nepal, Philippines, Taiwan, China (Sichuan) and Brazil (Rio de Janeiro); deep saprolite — Malaysia, Zimbabwe; frost and slope aspect — Ethiopia (highlands); hill country and thin mountain soils — New Zealand; terraced hills — Rwanda. A point marker is added for Rwanda.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour. Approximate point locations are supplied for Rwanda.",
      "pointMarkers": [
       "Rwanda"
      ]
@@ -181,12 +181,12 @@
      "id": "u1-transport-slope",
      "title": "Illustrative hillslope transport rising nonlinearly with gradient",
      "kind": "diagram",
-     "claim": "Slow transport increases gently at low gradients and sharply near a critical slope, as in the Roering, Kirchner and Dietrich transport law.",
-     "dataSource": "Illustrative values computed from a nonlinear transport law of the form used by Roering, Kirchner and Dietrich (1999); labelled illustrative, not field measurements",
+     "claim": "In this teaching calculation, transport rises gently at low gradients and sharply near a critical slope, the form of law tested by Roering, Kirchner and Dietrich.",
+     "dataSource": "Teaching values computed from the stated formula, which follows the nonlinear form in Roering, Kirchner and Dietrich (1999). They are not field measurements.",
      "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Data: Illustrative values computed from a nonlinear transport law of the form used by Roering, Kirchner and Dietrich (1999); labelled illustrative, not field measurements.",
      "projection": "Not applicable (chart/diagram; no map projection)",
-     "normalization": "Relative transport normalized to the value at gradient 0.5 in the illustrative calculation; gradients are rise over run",
+     "normalization": "Relative transport = S / (1 - (S / Sc)^2), with S the gradient (rise over run) and Sc = 0.9 chosen for teaching. Values carry no physical unit and are not normalised to any one gradient.",
      "classBreaks": "No class breaks; four labelled points on a rising curve",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
@@ -208,18 +208,18 @@
       },
       {
        "label": "Gradient 0.5",
-       "value": 0.71,
+       "value": 0.72,
        "unit": "relative transport (illustrative)",
        "sourceRef": "synthesis"
       },
       {
        "label": "Gradient 0.7",
-       "value": 1.83,
+       "value": 1.77,
        "unit": "relative transport (illustrative)",
        "sourceRef": "synthesis"
       }
      ],
-     "altText": "Illustrative hillslope transport rising nonlinearly with gradient. Slow transport increases gently at low gradients and sharply near a critical slope, as in the Roering, Kirchner and Dietrich transport law. Chart values: Gradient 0.1: 0.1 relative transport (illustrative); Gradient 0.3: 0.34 relative transport (illustrative); Gradient 0.5: 0.71 relative transport (illustrative); Gradient 0.7: 1.83 relative transport (illustrative).",
+     "altText": "Illustrative hillslope transport rising nonlinearly with gradient. In this teaching calculation, transport rises gently at low gradients and sharply near a critical slope, the form of law tested by Roering, Kirchner and Dietrich. Chart values: Gradient 0.1: 0.1 relative transport (illustrative); Gradient 0.3: 0.34 relative transport (illustrative); Gradient 0.5: 0.72 relative transport (illustrative); Gradient 0.7: 1.77 relative transport (illustrative).",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -313,15 +313,15 @@
      ]
     },
     {
-     "question": "A slope fails during monsoon rain mainly because rainwater:",
+     "question": "How does monsoon rain reduce effective stress on a slope?",
      "options": [
-      "Freezes inside cracks and wedges them apart",
-      "Raises pore pressure and adds weight to soil",
-      "Dissolves all roots holding the hillside soil",
-      "Lowers gravity acting on the slope material"
+      "It makes clay grains larger and heavier",
+      "It raises pore pressure between grains",
+      "It cools the slope and freezes its joints",
+      "It lowers the gradient of the slope"
      ],
      "answerIndex": 1,
-     "explanation": "Pore pressure pushes grains apart, cutting frictional strength while water adds driving weight.",
+     "explanation": "Pore pressure reduces the contact force between grains, so frictional strength falls. The water also adds weight.",
      "claimRef": "weathering-mass-movement-hillslopes:landslides-when-slopes-fail",
      "sourceRefs": [
       "huggett-2022",
@@ -331,10 +331,10 @@
     {
      "question": "Soil creep is best described as movement that is:",
      "options": [
-      "Caused only by rivers undercutting slope bases",
-      "Fast and confined to a single failure plane",
-      "Slow, widespread, and driven by expansion cycles",
-      "Limited to cliffs above a wave-cut shoreline"
+      "Rapid sliding on one failure plane",
+      "Undercutting of a bank by a river",
+      "Slow downhill drift across a slope",
+      "Free fall of blocks from a cliff"
      ],
      "answerIndex": 2,
      "explanation": "Creep is millimetre-scale drift from wetting, freezing, roots, and burrowing across whole slopes.",
@@ -345,12 +345,12 @@
      ]
     },
     {
-     "question": "Roering, Kirchner and Dietrich found hillslope transport:",
+     "question": "How did slow hillslope transport vary with gradient in the study by Roering, Kirchner and Dietrich?",
      "options": [
-      "Depends only on the colour of surface soil",
-      "Rises sharply as gradient nears a critical value",
-      "Stays constant regardless of slope gradient or soil depth",
-      "Falls steadily as slopes become steeper"
+      "It fell as the gradient increased",
+      "It rose sharply near a critical gradient",
+      "It levelled off on steeper slopes",
+      "It rose by equal steps with gradient"
      ],
      "answerIndex": 1,
      "explanation": "Their transport law is near-linear at low gradient and rises rapidly near a critical steepness.",
@@ -361,12 +361,12 @@
      ]
     },
     {
-     "question": "Weathering differs from erosion because weathering:",
+     "question": "What does weathering do to rock?",
      "options": [
-      "Requires a river to carry material away",
-      "Breaks rock down in place before transport",
-      "Moves sediment from mountains to the ocean",
-      "Occurs only where glaciers cover the land"
+      "It carries loose material downslope",
+      "It breaks rock down where it stands",
+      "It drops sediment on a floodplain",
+      "It lifts rock to a higher elevation"
      ],
      "answerIndex": 1,
      "explanation": "Weathering is breakdown in place; erosion is removal and transport.",
@@ -379,10 +379,10 @@
     {
      "question": "A gentle clay slope can fail while a steep rock slope stands because:",
      "options": [
-      "Strength and drainage matter, not angle alone",
-      "Gentle slopes receive more rainfall each year",
-      "Steep rock slopes shed water before it infiltrates",
-      "Clay slopes fail mainly by rapid surface flow"
+      "Strength and drainage also control stability",
+      "Gentle slopes carry more weight than steep ones",
+      "Gravity acts more strongly on fine sediment",
+      "Steep slopes have higher pore pressure"
      ],
      "answerIndex": 0,
      "explanation": "Material strength and pore pressure, not gradient alone, decide stability.",
@@ -395,10 +395,10 @@
     {
      "question": "Terracing steep farmland in Ifugao mainly works by:",
      "options": [
-      "Removing all soil from the hillside surface",
-      "Shortening slopes and controlling water flow",
-      "Raising pore pressure inside the terrace fill",
-      "Increasing slope length and runoff velocity"
+      "Removing soil down to the bedrock",
+      "Shortening slopes and slowing runoff",
+      "Raising pore pressure in the fill",
+      "Lengthening slopes and speeding runoff"
      ],
      "answerIndex": 1,
      "explanation": "Terraces shorten slope length, slow runoff, and manage water, redesigning the hillslope budget.",
@@ -409,12 +409,12 @@
      ]
     },
     {
-     "question": "Frequent landslides in Taiwan and the Himalaya can indicate:",
+     "question": "In a rapidly uplifting range where rivers incise valley floors, what role do repeated landslides play?",
      "options": [
-      "Slopes keeping pace with uplift and incision",
-      "Rivers that have stopped incising their valleys",
-      "A landscape with no tectonic uplift",
-      "Weathering that has completely ceased"
+      "They let slopes adjust to incision",
+      "They flatten the regional uplift curve",
+      "They deepen the bed by chemical solution",
+      "They turn valley walls into river terraces"
      ],
      "answerIndex": 0,
      "explanation": "In rapidly uplifting ranges, failure is how slopes adjust to uplift and river downcutting.",
@@ -459,7 +459,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "import math\ndef shear_stress_kpa(density, depth_m, angle_deg): a = math.radians(angle_deg) return density * 9.81 * depth_m * math.sin(a) * math.cos(a) / 1000 for depth in (0.6, 1.2, 2.4): print(depth, round(shear_stress_kpa(1400, depth, 25), 2), 'kPa')",
+    "snippet": "import math\ndef shear_stress_kpa(density, depth_m, angle_deg):\n    a = math.radians(angle_deg)\n    return density * 9.81 * depth_m * math.sin(a) * math.cos(a) / 1000\nfor depth in (0.6, 1.2, 2.4):\n    print(depth, round(shear_stress_kpa(1400, depth, 25), 2), 'kPa')",
     "purpose": "Compute basal shear stress on a hillslope and show its linear scaling with soil depth."
    },
    "codeReason": null,
@@ -608,7 +608,7 @@
    "study": [
     {
      "heading": "Channels: pattern follows slope, discharge, and sediment",
-     "body": "Channel pattern is a visible summary of energy and sediment supply. Steep, confined headwater streams in the Himalaya or the Ethiopian highlands run straight or step-pool, cutting bedrock. Where slope eases and banks are cohesive, rivers meander: flow swings to the outer bank of each bend, eroding it, while sediment settles on the inner-bank point bar, so bends migrate across the floodplain and occasionally cut off to leave oxbow lakes, as on the lower Mekong and the Amazon's tributaries. Where sediment supply overwhelms transport capacity and banks are weak, channels braid into shifting threads around gravel bars, classic on the Brahmaputra in Assam and the outwash plains of New Zealand's Canterbury rivers. Sinuosity, width-to-depth ratio, and bar type therefore let a geographer read process from form, but only with discharge regime in mind: monsoon rivers do most of their work in a few flood weeks, while snowmelt and equatorial rivers spread work through the year. Pattern is an outcome, not a fixed identity, and it changes when dams trap sediment or land use changes supply.",
+     "body": "Channel pattern is a visible summary of energy and sediment supply. Steep, confined headwater streams in the Himalaya or the Ethiopian highlands run straight or step-pool, cutting bedrock. Where slope eases and banks are cohesive, rivers meander: flow swings to the outer bank of each bend, eroding it, while sediment settles on the inner-bank point bar, so bends migrate across the floodplain and occasionally cut off to leave oxbow lakes, as on many Amazon tributaries. Where sediment supply overwhelms transport capacity and banks are weak, channels braid into shifting threads around gravel bars, classic on the Brahmaputra in Assam and the outwash plains of New Zealand's Canterbury rivers. Sinuosity, width-to-depth ratio, and bar type therefore let a geographer read process from form, but only with discharge regime in mind: monsoon rivers do most of their work in a few flood weeks, while snowmelt and equatorial rivers spread work through the year. Pattern is an outcome, not a fixed identity, and it changes when dams trap sediment or land use changes supply.",
      "sourceRefs": [
       "huggett-2022",
       "earle-2019"
@@ -624,7 +624,7 @@
     },
     {
      "heading": "Deltas: where rivers meet standing water",
-     "body": "When a river enters a sea or lake, its flow expands and slows, dropping sediment to build a delta. Delta form reflects the contest between river, wave, and tide energy. River-dominated deltas push lobes seaward, as the Mississippi's bird-foot lobe historically did; wave-dominated deltas are smoothed into arcs, as on the São Francisco coast in Brazil; tide-dominated deltas are cut by funnel-shaped tidal channels, as in the Ganges-Brahmaputra and Irrawaddy deltas. The Niger delta in Nigeria combines distributary channels, mangrove swamps, and intense oil-era modification. Deltas grow only while sediment supply outpaces subsidence and sea-level rise. Syvitski and colleagues assessed 33 major deltas and found most were sinking relative to sea level, driven by sediment trapping behind dams, floodplain engineering, and compaction from groundwater and hydrocarbon extraction, with 85 percent having experienced severe flooding in the preceding decade. Delta land is therefore a budget outcome, not a permanent possession, and the budget is now heavily human-edited.",
+     "body": "When a river enters a sea or lake, its flow expands and slows, dropping sediment to build a delta. Delta form reflects the contest between river, wave, and tide energy. River-dominated deltas push lobes seaward, as the Mississippi's bird-foot lobe historically did; wave-dominated deltas are smoothed into arcs, as on the São Francisco coast in Brazil; tide-dominated deltas are cut by funnel-shaped tidal channels, as in the Ganges-Brahmaputra and Irrawaddy deltas. The Niger delta in Nigeria combines distributary channels, mangrove swamps, and intense oil-era modification. Deltas grow only while sediment supply outpaces subsidence and sea-level rise. In their 2009 study, Syvitski and colleagues assessed 33 major deltas and found most were sinking relative to sea level, driven by sediment trapping behind dams, floodplain engineering, and compaction from groundwater and hydrocarbon extraction, with 85 percent having experienced severe flooding in the preceding decade. Delta land is therefore a budget outcome, not a permanent possession, and the budget is now heavily human-edited.",
      "sourceRefs": [
       "syvitski-2009",
       "huggett-2022"
@@ -632,7 +632,7 @@
     },
     {
      "heading": "Sediment budgets and the human hand",
-     "body": "Every reach obeys a sediment budget: inputs from upstream, tributaries, banks, and hillslopes, minus outputs downstream, equals change in storage. Dams break the budget by trapping sediment in reservoirs; the Mekong's mainstream and tributary dams, the Nile's Aswan High Dam, and dams on the Yangtze all starve downstream channels and deltas, which then erode even as flood peaks fall. Sand mining from riverbeds in India, Vietnam, and Cambodia removes sediment directly and deepens channels. Conversely, deforestation and road building in uplands can overload rivers, as in parts of Madagascar and the Philippines, causing aggradation and worse flooding. Levees prevent overbank storage, so sediment that once built floodplains is flushed to sea or trapped behind embankments. Reading a river therefore requires asking where its sediment comes from, where it is stored, and which human works have changed each term. Discharge data alone, the numbers most often published, cannot answer those questions.",
+     "body": "Every reach obeys a sediment budget: inputs from upstream, tributaries, banks, and hillslopes, minus outputs downstream, equals change in storage. Dams break the budget by trapping sediment in reservoirs; the Mekong's mainstream and tributary dams, the Nile's Aswan High Dam, and dams on the Yangtze all starve downstream channels and deltas, which then erode even as flood peaks fall. Sand mining from riverbeds in India, Vietnam, and Cambodia removes sediment directly and deepens channels. Conversely, deforestation and road building in uplands can overload rivers, as in parts of Madagascar and the Philippines, causing aggradation and worse flooding. Levees prevent overbank storage, so sediment that once built floodplains is flushed to sea or trapped behind embankments. Reading a river therefore requires asking where its sediment comes from, where it is stored, and which human works have changed each term. Discharge data alone cannot answer those questions.",
      "sourceRefs": [
       "syvitski-2009",
       "huggett-2022"
@@ -729,51 +729,51 @@
       "Egypt",
       "China"
      ],
-     "claim": "Large deltas and floodplains cluster where great sediment-laden rivers meet low-energy coasts, across Asia, Africa, and South America as well as North America.",
+     "claim": "Ten host countries locate the deltas and floodplains named in the unit. River courses, delta extents and sediment loads are not drawn.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Bangladesh, India, Nigeria, Mali, Vietnam, Myanmar, Brazil, United States of America, Egypt, China. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: Ganges-Brahmaputra delta — Bangladesh, India; Niger delta — Nigeria; Niger inland delta — Mali; Mekong delta — Vietnam; Irrawaddy delta — Myanmar; Amazon and São Francisco — Brazil; lower Mississippi — United States of America; Nile below Aswan — Egypt; Yangtze and Yellow River — China. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "syvitski-2009"
      ],
-     "altText": "Delta and floodplain cases: Ganges-Brahmaputra, Niger, Mekong, Irrawaddy, Amazon, Mississippi. Large deltas and floodplains cluster where great sediment-laden rivers meet low-energy coasts, across Asia, Africa, and South America as well as North America. Highlighted: Bangladesh, India, Nigeria, Mali, Vietnam, Myanmar, Brazil, United States of America, Egypt, China.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Delta and floodplain cases: Ganges-Brahmaputra, Niger, Mekong, Irrawaddy, Amazon, Mississippi. Ten host countries locate the deltas and floodplains named in the unit. River courses, delta extents and sediment loads are not drawn. Locator assignment: Ganges-Brahmaputra delta — Bangladesh, India; Niger delta — Nigeria; Niger inland delta — Mali; Mekong delta — Vietnam; Irrawaddy delta — Myanmar; Amazon and São Francisco — Brazil; lower Mississippi — United States of America; Nile below Aswan — Egypt; Yangtze and Yellow River — China.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
-     "id": "u2-delta-sinking",
-     "title": "Major deltas assessed by Syvitski and colleagues (2009)",
+     "id": "u2-channel-sinuosity",
+     "title": "Sinuosity of two example river reaches",
      "kind": "diagram",
-     "claim": "Of 33 major deltas assessed by Syvitski and colleagues (2009), most were sinking relative to sea level and about 85 percent had flooded severely in the prior decade, temporarily submerging about 260,000 square kilometres.",
-     "dataSource": "Syvitski et al. (2009), Nature Geoscience 2, 681-686: assessment of 33 major deltas",
-     "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced. No redistribution licence for the original artwork is granted by this record.",
-     "attribution": "Data: Syvitski et al. (2009), Nature Geoscience 2, 681-686: assessment of 33 major deltas.",
+     "claim": "Reach A has a longer channel than reach B over the same valley distance, so it has higher sinuosity.",
+     "dataSource": "Original worked exercise in the unit code. Divide channel lengths of 84 km and 63 km by the same valley length of 60 km.",
+     "license": "Original course diagram. No external artwork or data reproduced.",
+     "attribution": "Original teaching calculation using hypothetical reaches.",
      "projection": "Not applicable (chart/diagram; no map projection)",
-     "normalization": "Counts of assessed deltas; the temporarily submerged area (about 260,000 km2 during severe flooding, not permanent land loss) is stated in the claim, not plotted on the count axis",
-     "classBreaks": "No class breaks; two labelled counts on one axis",
+     "normalization": "Channel length divided by valley length, a dimensionless ratio.",
+     "classBreaks": "Two directly labelled ratios on one scale.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
-      "syvitski-2009"
+      "synthesis"
      ],
      "chartData": [
       {
-       "label": "Major deltas assessed",
-       "value": 33,
-       "unit": "deltas",
-       "sourceRef": "syvitski-2009"
+       "label": "Reach A",
+       "value": 1.4,
+       "unit": "ratio",
+       "sourceRef": "synthesis"
       },
       {
-       "label": "Severely flooded in prior decade (approx.)",
-       "value": 28,
-       "unit": "deltas (about 85% of those assessed)",
-       "sourceRef": "syvitski-2009"
+       "label": "Reach B",
+       "value": 1.05,
+       "unit": "ratio",
+       "sourceRef": "synthesis"
       }
      ],
-     "altText": "Major deltas assessed by Syvitski and colleagues (2009). Of 33 major deltas assessed by Syvitski and colleagues (2009), most were sinking relative to sea level and about 85 percent had flooded severely in the prior decade, temporarily submerging about 260,000 square kilometres. Chart values: Major deltas assessed: 33 deltas; Severely flooded in prior decade (approx.): 28 deltas (about 85% of those assessed).",
+     "altText": "Sinuosity in the worked exercise. Reach A has a ratio of 1.4 and reach B has a ratio of 1.05.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -835,15 +835,15 @@
      ]
     },
     {
-     "front": "Why does the Brahmaputra braid in Assam while the lower Mekong meanders?",
-     "back": "High sediment supply and weak banks overwhelm transport capacity in Assam; cohesive banks and lower slope favour single-thread meandering on the Mekong.",
+     "front": "Why does the Brahmaputra braid in Assam while many Amazon tributaries meander?",
+     "back": "High sediment supply and weak banks overwhelm transport capacity in Assam; cohesive banks and gentle slopes favour single-thread meanders on those tributaries.",
      "sourceRefs": [
       "huggett-2022"
      ]
     },
     {
-     "front": "What did Syvitski and colleagues find across 33 major deltas?",
-     "back": "Most were sinking relative to sea level from sediment trapping, engineering, and compaction; 85 percent had flooded severely in the prior decade.",
+     "front": "What flooding did Syvitski and colleagues report for 33 major deltas in their 2009 study?",
+     "back": "About 85 percent of the deltas assessed had experienced severe flooding in the preceding decade.",
      "sourceRefs": [
       "syvitski-2009"
      ]
@@ -853,10 +853,10 @@
     {
      "question": "Tide-dominated delta form is most expected at:",
      "options": [
-      "The outwash plain of a Canterbury river",
-      "The bird-foot lobe of the Mississippi River",
-      "A steep bedrock gorge in the middle Yangtze",
-      "The Ganges-Brahmaputra delta in Bangladesh"
+      "The Canterbury outwash plain",
+      "The Mississippi bird-foot lobe",
+      "The São Francisco river mouth",
+      "The Ganges-Brahmaputra delta"
      ],
      "answerIndex": 3,
      "explanation": "Strong tides cut funnel-shaped channels into the Ganges-Brahmaputra delta.",
@@ -867,12 +867,12 @@
      ]
     },
     {
-     "question": "A river braids rather than meanders mainly when:",
+     "question": "Which conditions most favour a braided channel?",
      "options": [
-      "The valley floor is cut into solid bedrock",
-      "Sediment supply overwhelms transport capacity",
-      "Discharge stays constant through every season",
-      "Banks are cohesive and slope is very gentle"
+      "Cohesive banks and a low sediment supply",
+      "Weak banks and a high sediment supply",
+      "A bedrock channel with little loose sand",
+      "A gentle slope with clay-rich banks"
      ],
      "answerIndex": 1,
      "explanation": "Excess sediment and weak banks split flow around shifting bars.",
@@ -883,16 +883,16 @@
      ]
     },
     {
-     "question": "Natural levees form because overbank floodwater:",
+     "question": "How does overbank flow build a natural levee beside a river?",
      "options": [
-      "Freezes and wedges bank material apart",
-      "Carries sediment uphill away from banks under these conditions",
-      "Speeds up as it leaves the main channel in this landscape setting",
-      "Slows and drops coarser sediment near channel"
+      "It freezes and lifts sediment from the bed",
+      "It carries its sand to the valley edge",
+      "It speeds up and scours the floodplain",
+      "It slows and drops coarse sediment first"
      ],
      "answerIndex": 3,
      "explanation": "Flow expansion over the bank drops the coarsest load first, building levees.",
-     "claimRef": "fluvial-landforms-channels-floodplains-deltas:channels-pattern-follows-slope-discharge-and-sediment",
+     "claimRef": "fluvial-landforms-channels-floodplains-deltas:floodplains-built-by-the-floods-people-fear",
      "sourceRefs": [
       "huggett-2022",
       "earle-2019"
@@ -901,10 +901,10 @@
     {
      "question": "After a large dam traps sediment, the downstream channel often:",
      "options": [
-      "Stops flowing during the monsoon season",
-      "Widens its floodplain by overbank deposition",
-      "Erodes its bed and banks with clearer water",
-      "Aggrades rapidly with reservoir sediment"
+      "Builds its bed up with reservoir silt",
+      "Widens its floodplain by deposition",
+      "Erodes its bed and banks",
+      "Carries more sediment than before"
      ],
      "answerIndex": 2,
      "explanation": "Sediment-starved water has spare capacity and erodes downstream.",
@@ -917,13 +917,13 @@
     {
      "question": "Syvitski and colleagues attributed delta sinking mainly to:",
      "options": [
-      "Glaciers advancing across delta lowlands",
-      "Sediment trapping, engineering, and compaction",
-      "A worldwide fall in ocean water volume from ice growth",
-      "Rivers reversing flow away from the coast"
+      "Advancing glaciers and crustal rebound",
+      "Trapped sediment and compaction",
+      "Falling sea level and river incision",
+      "Stronger tides and growing mangroves"
      ],
      "answerIndex": 1,
-     "explanation": "Dams, floodplain engineering, and fluid extraction compact and starve deltas.",
+     "explanation": "Dams and floodplain works cut sediment supply, while fluid extraction speeds compaction.",
      "claimRef": "fluvial-landforms-channels-floodplains-deltas:deltas-where-rivers-meet-standing-water",
      "sourceRefs": [
       "syvitski-2009",
@@ -933,13 +933,13 @@
     {
      "question": "Paired river terraces at matching heights suggest:",
      "options": [
-      "Regional incision abandoning a floodplain",
-      "Tidal flooding reaching far up the valley",
-      "Wind deposition building the valley floor",
-      "The river has never changed its course"
+      "Regional incision into an old floodplain",
+      "Tidal flooding far up the valley",
+      "Wind deposition on both valley sides",
+      "Lateral migration during slow downcutting"
      ],
      "answerIndex": 0,
-     "explanation": "Matching benches record a former floodplain left behind by downcutting.",
+     "explanation": "Matching heights on both banks suggest the river cut down across the whole former floodplain. Unpaired terraces suggest lateral migration during downcutting.",
      "claimRef": "fluvial-landforms-channels-floodplains-deltas:terraces-incision-and-river-history",
      "sourceRefs": [
       "huggett-2022"
@@ -948,10 +948,10 @@
     {
      "question": "Raising levees along one reach typically:",
      "options": [
-      "Transfers and concentrates flood risk elsewhere",
-      "Lowers flood levels both up and downstream",
-      "Removes floodwater from the whole basin",
-      "Increases sediment deposition on the floodplain"
+      "Shifts flood risk to other reaches",
+      "Lowers water levels along the reach",
+      "Adds silt to the protected floodplain",
+      "Reduces the total volume of floodwater"
      ],
      "answerIndex": 0,
      "explanation": "Levees confine water, raising levels and shifting risk to other reaches.",
@@ -964,10 +964,10 @@
     {
      "question": "An oxbow lake forms when a meander bend:",
      "options": [
-      "Fills with wind-blown sand from a desert",
-      "Is dammed by a landslide from the hillside",
-      "Is cut off as the channel takes a shortcut",
-      "Freezes solid during a cold winter season"
+      "Is filled with sand by desert winds",
+      "Is blocked by debris from a landslide",
+      "Is cut off when the channel shortens",
+      "Is deepened by a retreating glacier"
      ],
      "answerIndex": 2,
      "explanation": "Neck cutoff abandons the bend as an oxbow lake.",
@@ -1012,7 +1012,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def sinuosity(channel_km, valley_km): return channel_km / valley_km for name, ch, va in [('Reach A', 84, 60), ('Reach B', 63, 60)]: print(name, round(sinuosity(ch, va), 2))",
+    "snippet": "def sinuosity(channel_km, valley_km):\n    return channel_km / valley_km\nfor name, ch, va in [('Reach A', 84, 60), ('Reach B', 63, 60)]:\n    print(name, round(sinuosity(ch, va), 2))",
     "purpose": "Compute channel sinuosity from channel and valley lengths."
    },
    "codeReason": null,
@@ -1057,14 +1057,14 @@
        "bullets": [
         "Meandering, braiding, and incision record the balance of slope, discharge, and sediment supply."
        ],
-       "mapRef": "u2-delta-cases"
+       "mapRef": "u2-channel-sinuosity"
       },
       {
        "heading": "Floodplains: built by the floods people fear",
        "bullets": [
         "Floodplains are built by overbank deposition; fertility and flood hazard come from the same process."
        ],
-       "mapRef": "u2-delta-sinking"
+       "mapRef": "u2-delta-cases"
       },
       {
        "heading": "Deltas: where rivers meet standing water",
@@ -1088,7 +1088,7 @@
        "bullets": [
         "Meandering, braiding, and incision record the balance of slope, discharge, and sediment supply."
        ],
-       "mapRef": "u2-delta-cases"
+       "mapRef": "u2-channel-sinuosity"
       },
       {
        "heading": "Floodplains: built by the floods people fear",
@@ -1107,7 +1107,7 @@
        "bullets": [
         "Dams, mining, levees, and land use rewrite sediment budgets; discharge alone cannot describe a river."
        ],
-       "mapRef": "u2-delta-sinking"
+       "mapRef": "u2-delta-cases"
       },
       {
        "heading": "Terraces, incision, and river history",
@@ -1170,7 +1170,7 @@
     },
     {
      "heading": "How wind moves sediment: creep, saltation, suspension",
-     "body": "Wind moves grains in three modes. Surface creep rolls coarse grains along the ground. Saltation bounces sand-sized grains in short hops; each impact ejects other grains, so saltation is the main engine of dune building. Suspension carries silt and clay high into the atmosphere as dust, which can travel thousands of kilometres: Saharan dust reaches the Amazon and the Caribbean, Australian dust reaches New Zealand and the Southern Ocean, and Central Asian dust reaches the North Pacific. Entrainment needs dry, loose, unvegetated surface and wind above a threshold that rises with grain size, moisture, and crusting. That is why the great dust sources are not dune fields but dry lake beds, floodplains, and disturbed soils: the Bodélé Depression in Chad, the Makgadikgadi pans in Botswana, and dry lake beds in interior Australia. Bullard and Livingstone emphasised that aeolian and fluvial systems in drylands exchange sediment constantly: rivers deliver silt to floodplains and lakes, wind removes it, and dunes dam or divert ephemeral channels. Treating wind and water as separate desert agents misses the system.",
+     "body": "Wind moves grains in three modes. Surface creep rolls coarse grains along the ground. Saltation bounces sand-sized grains in short hops; each impact ejects other grains, so saltation is the main engine of dune building. Suspension carries silt and clay high into the atmosphere as dust, which can travel thousands of kilometres: Saharan dust reaches the Amazon and the Caribbean, Australian dust reaches New Zealand and the Southern Ocean, and Central Asian dust reaches the North Pacific. Entrainment needs dry, loose, unvegetated surface and wind above a threshold that rises with grain size, moisture, and crusting. That is why the great dust sources are not dune fields but dry lake beds, floodplains, and disturbed soils: the Bodélé Depression in Chad, the Makgadikgadi pans in Botswana, dry lake beds in interior Australia, and drylands in Central Asia and Patagonia. Bullard and Livingstone emphasised that aeolian and fluvial systems in drylands exchange sediment constantly: rivers deliver silt to floodplains and lakes, wind removes it, and dunes dam or divert ephemeral channels. Treating wind and water as separate desert agents misses the system.",
      "sourceRefs": [
       "bullard-livingstone-2002",
       "huggett-2022"
@@ -1185,7 +1185,7 @@
     },
     {
      "heading": "Desert surfaces beyond dunes: pavements, playas, wadis, yardangs",
-     "body": "Most desert ground is not sand. Reg, or desert pavement, is a surface armour of closely packed stones left after wind and sheetwash remove fines, covering large parts of the Sahara and Australian gibber plains; it protects underlying sediment and records long surface stability. Playas and salt flats fill closed basins where ephemeral water evaporates, leaving salt and mud crusts such as the Salar de Atacama and the Etosha Pan; their dry beds are prime dust sources when crusts break. Wadis are dry or ephemeral channels cut by rare floods, which do much of the erosional work in deserts despite their rarity: a single storm in Oman or the Negev can move more sediment than years of wind. Yardangs are streamlined ridges carved by wind abrasion in soft rock, spectacular in the Lut Desert of Iran and the Tibesti region of Chad. Inselbergs and pediments, isolated hills and gentle rock slopes, record long weathering and stripping in places such as Namibia and central Australia. A desert traverse crosses all of these; the sand sea, or erg, is only one element.",
+     "body": "Most desert ground is not sand. Reg, or desert pavement, is a surface armour of closely packed stones left after wind and sheetwash remove fines, covering large parts of the Sahara and Australian gibber plains; it protects underlying sediment and records long surface stability. Playas and salt flats fill closed basins where ephemeral water evaporates, leaving salt and mud crusts such as the Salar de Atacama and the Etosha Pan; their dry beds are prime dust sources when crusts break. Wadis are dry or ephemeral channels cut by rare floods, which do much of the erosional work in deserts despite their rarity: one large flood can move much of the sediment a wadi carries over many years. Yardangs are streamlined ridges carved by wind abrasion in soft rock, spectacular in the Lut Desert of Iran and the Tibesti region of Chad. Inselbergs and pediments, isolated hills and gentle rock slopes, record long weathering and stripping in places such as Namibia and central Australia. A desert traverse crosses all of these; the sand sea, or erg, is only one element.",
      "sourceRefs": [
       "bullard-livingstone-2002",
       "huggett-2022"
@@ -1284,24 +1284,24 @@
       "China",
       "Mongolia"
      ],
-     "claim": "Hot deserts align with subtropical high pressure, cold currents, and continental interiors across Africa, Arabia, Australia, South America, and Central Asia.",
+     "claim": "Host countries locate deserts formed by subtropical descent, cold currents or continental interiors. Desert outlines are not drawn.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Algeria, Libya, Egypt, Chad, Saudi Arabia, Oman, Australia, Chile, Peru, Namibia, Botswana, China, Mongolia. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: Sahara — Algeria, Libya, Egypt, Chad; Arabian deserts — Saudi Arabia, Oman; Simpson and Strzelecki deserts — Australia; Atacama — Chile, with its coastal continuation in Peru; Namib — Namibia; Makgadikgadi pans and Kalahari — Botswana; Taklamakan, Badain Jaran and Gobi — China, Mongolia. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "huggett-2022"
      ],
-     "altText": "Desert systems: Sahara, Arabian, Australian, Atacama, Namib, Taklamakan. Hot deserts align with subtropical high pressure, cold currents, and continental interiors across Africa, Arabia, Australia, South America, and Central Asia. Highlighted: Algeria, Libya, Egypt, Chad, Saudi Arabia, Oman, Australia, Chile, Peru, Namibia, Botswana, China, Mongolia.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Desert systems: Sahara, Arabian, Australian, Atacama, Namib, Taklamakan. Host countries locate deserts formed by subtropical descent, cold currents or continental interiors. Desert outlines are not drawn. Locator assignment: Sahara — Algeria, Libya, Egypt, Chad; Arabian deserts — Saudi Arabia, Oman; Simpson and Strzelecki deserts — Australia; Atacama — Chile, with its coastal continuation in Peru; Namib — Namibia; Makgadikgadi pans and Kalahari — Botswana; Taklamakan, Badain Jaran and Gobi — China, Mongolia.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
      "id": "u3-dust-sources",
-     "title": "Dust source regions: Bodélé, Makgadikgadi, interior Australia, Central Asia",
+     "title": "Dust source regions: Bodélé, Makgadikgadi, interior Australia, Central Asia, Patagonia",
      "kind": "locator",
      "highlightRegions": [
       "Chad",
@@ -1312,20 +1312,20 @@
       "Kazakhstan",
       "Argentina"
      ],
-     "claim": "Major dust sources are dry lake beds, pans, and floodplains in Chad, Botswana, Australia, and Central Asia rather than dune fields.",
+     "claim": "Host countries locate dust-source regions, many of them dry lake beds, pans and floodplains. Source areas and dust amounts are not drawn.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Chad, Botswana, Australia, China, Mongolia, Kazakhstan, Argentina. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: Bodélé Depression — Chad; Makgadikgadi pans — Botswana; dry lake beds of the interior — Australia; Gobi and Taklamakan margins — China, Mongolia; Central Asian drylands — Kazakhstan; Patagonian drylands — Argentina. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "bullard-livingstone-2002"
      ],
-     "altText": "Dust source regions: Bodélé, Makgadikgadi, interior Australia, Central Asia. Major dust sources are dry lake beds, pans, and floodplains in Chad, Botswana, Australia, and Central Asia rather than dune fields. Highlighted: Chad, Botswana, Australia, China, Mongolia, Kazakhstan, Argentina.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Dust source regions: Bodélé, Makgadikgadi, interior Australia, Central Asia, Patagonia. Host countries locate dust-source regions, many of them dry lake beds, pans and floodplains. Source areas and dust amounts are not drawn. Locator assignment: Bodélé Depression — Chad; Makgadikgadi pans — Botswana; dry lake beds of the interior — Australia; Gobi and Taklamakan margins — China, Mongolia; Central Asian drylands — Kazakhstan; Patagonian drylands — Argentina.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
    ],
    "cards": [
@@ -1393,8 +1393,8 @@
      ]
     },
     {
-     "front": "Where does most Saharan dust reaching the Amazon originate?",
-     "back": "Dry lake beds and floodplain sediments such as the Bodélé Depression in Chad, lifted in suspension.",
+     "front": "What kind of surface supplies much Saharan dust?",
+     "back": "Dry lake beds and floodplain sediments, such as the Bodélé Depression in Chad.",
      "sourceRefs": [
       "bullard-livingstone-2002"
      ]
@@ -1404,10 +1404,10 @@
     {
      "question": "The Atacama and Namib share which desert-making mechanism?",
      "options": [
-      "Volcanic ash burying the coastal plain",
-      "Cold ocean currents stabilising coastal air",
-      "Monsoon rainfall blocked by tropical forest",
-      "Glacial meltwater flooding the coastline"
+      "Cold air sinking from polar ice sheets",
+      "Cold currents that stabilise coastal air",
+      "Isolation deep inside a continent",
+      "Summer monsoon winds that blow offshore"
      ],
      "answerIndex": 1,
      "explanation": "Cold currents chill and stabilise coastal air beside both deserts.",
@@ -1417,12 +1417,12 @@
      ]
     },
     {
-     "question": "Saltation is the transport mode that mainly:",
+     "question": "Which description fits saltation?",
      "options": [
-      "Dissolves limestone beneath the surface",
-      "Carries clay across whole ocean basins",
-      "Rolls boulders along a river bed",
-      "Builds dunes by bouncing sand grains"
+      "Coarse grains roll along the ground",
+      "Fine dust stays aloft for many days",
+      "Salts dissolve and move in solution",
+      "Sand grains hop and eject other grains"
      ],
      "answerIndex": 3,
      "explanation": "Saltating sand impacts eject more grains and build dunes.",
@@ -1435,10 +1435,10 @@
     {
      "question": "Barchan dunes indicate a setting with:",
      "options": [
-      "Permanent rivers crossing the dune field",
+      "Abundant sand and winds from many directions",
       "Limited sand and one main wind direction",
-      "Vegetation anchoring the dune horns in place",
-      "Abundant sand and winds from several directions"
+      "Dense vegetation that holds the dune arms",
+      "Two converging winds of similar strength"
      ],
      "answerIndex": 1,
      "explanation": "Limited supply and unidirectional wind produce crescent barchans.",
@@ -1450,10 +1450,10 @@
     {
      "question": "Linear dunes of the Simpson Desert record:",
      "options": [
-      "Glaciers flowing along the dune axes",
-      "Rivers depositing sand in straight channels",
-      "Two converging wind directions over time",
-      "Daily tidal flooding of the dune field"
+      "One steady wind with limited sand",
+      "Winds shifting around the compass",
+      "Two converging wind directions",
+      "Floods that lay sand in channels"
      ],
      "answerIndex": 2,
      "explanation": "Converging winds elongate dunes parallel to the resultant direction.",
@@ -1463,12 +1463,12 @@
      ]
     },
     {
-     "question": "The largest dust sources are typically:",
+     "question": "Where is wind most likely to find loose fine sediment for dust storms?",
      "options": [
-      "Dry lake beds, pans, and floodplains",
-      "Rock pavements armoured with stones",
-      "Steep slipfaces on migrating barchans",
-      "Crests of the tallest star dunes"
+      "Dry lake beds and floodplains",
+      "Stone-covered desert pavements",
+      "Crests of large star dunes",
+      "Bare bedrock ridges and yardangs"
      ],
      "answerIndex": 0,
      "explanation": "Fine lake-bed and floodplain sediment is easily suspended once dry.",
@@ -1479,15 +1479,15 @@
      ]
     },
     {
-     "question": "A wadi demonstrates that in deserts:",
+     "question": "What does a deeply scoured wadi carrying water briefly after storms indicate?",
      "options": [
-      "Rare floods can do major erosional work",
-      "Wind deflation alone excavates wadi channels",
-      "Groundwater flow keeps wadi floors wet year-round",
-      "Permanent streams maintain wadi channels between floods"
+      "Episodic floods cut deep channels",
+      "Wind carves the main valleys",
+      "Steady streams keep channels open",
+      "Groundwater seepage cuts most channels"
      ],
      "answerIndex": 0,
-     "explanation": "Wadis record episodic fluvial work in drylands; the key is the flood magnitude, not a claim that wind or groundwater do nothing.",
+     "explanation": "Wadis are dry for long periods and are cut mainly during infrequent floods.",
      "claimRef": "aeolian-landforms-deserts:desert-surfaces-beyond-dunes-pavements-playas-wadis-yardangs",
      "sourceRefs": [
       "bullard-livingstone-2002",
@@ -1497,10 +1497,10 @@
     {
      "question": "Desert pavement protects underlying sediment because:",
      "options": [
-      "Groundwater rises and cements the surface",
-      "Salt crusts dissolve during every storm",
-      "Stones armour the surface against removal",
-      "Sand dunes bury it under moving crests"
+      "Salt binds the grains into solid rock",
+      "Plant roots hold the loose sediment",
+      "Packed stones shield finer sediment",
+      "Moving dunes cover it with sand"
      ],
      "answerIndex": 2,
      "explanation": "Packed stones shield fines beneath from wind and sheetwash.",
@@ -1513,10 +1513,10 @@
     {
      "question": "Calling Antarctica a desert is correct because deserts are defined by:",
      "options": [
-      "Extensive dune fields covering the surface",
-      "Absence of any human settlement nearby",
-      "High temperature through the whole year",
-      "Very low precipitation and water shortage"
+      "Large areas of moving sand dunes",
+      "Very low numbers of people",
+      "Persistently high temperatures",
+      "Very low precipitation"
      ],
      "answerIndex": 3,
      "explanation": "Desert means water shortage, not heat or sand.",
@@ -1560,7 +1560,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def migration_speed(height_m, ref_height=8, ref_speed=24): return ref_speed * ref_height / height_m for h in (4, 8, 16, 24): print(h, migration_speed(h), 'm/yr')",
+    "snippet": "def migration_speed(height_m, ref_height=8, ref_speed=24):\n    return ref_speed * ref_height / height_m\nfor h in (4, 8, 16, 24):\n    print(h, migration_speed(h), 'm/yr')",
     "purpose": "Estimate dune migration speed from the inverse height rule."
    },
    "codeReason": null,
@@ -1724,7 +1724,7 @@
     },
     {
      "heading": "Depositional landforms: moraines, till, outwash, loess",
-     "body": "Glaciers deposit unsorted debris called till as lateral, medial, and terminal moraines marking former ice margins, and as ground moraine sheets across lowlands. The great ice sheets left drumlin fields, streamlined hills of till in Ireland, Finland, and North America, and eskers, winding ridges of sorted sediment from subglacial streams. Meltwater beyond the margin builds outwash plains of braided gravel, as in Canterbury, New Zealand, and Iceland's sandur. Wind then lifts silt from outwash and floodplains to deposit loess, the fertile but erodible blanket of China's Loess Plateau, the Argentine Pampas, and Central Asia. Erratics, boulders carried far from their source rock, let geologists trace former ice flow across Siberia and Canada. These deposits are practical geography: till and loess parent materials shape soils and farming, moraine-dammed lakes in the Himalaya and Andes pose outburst flood hazards as glaciers retreat, and aggregate extraction targets outwash gravels. Deposition maps the maximum reach and retreat stages of past ice as surely as erosion maps its power.",
+     "body": "Glaciers deposit unsorted debris called till as lateral, medial, and terminal moraines marking former ice margins, and as ground moraine sheets across lowlands. The great ice sheets left drumlin fields, streamlined hills of till in Ireland, Finland, and North America, and eskers, winding ridges of sorted sediment from subglacial streams. Meltwater beyond the margin builds outwash plains of braided gravel, as in Canterbury, New Zealand, and Iceland's sandur. Wind can lift silt from outwash and floodplains and deposit it as loess. Not all loess is glacial: much of the silt on China's Loess Plateau came from deserts and dry mountain basins. Erratics, boulders carried far from their source rock, let geologists trace former ice flow across Siberia and Canada. These deposits are practical geography: till and loess parent materials shape soils and farming, moraine-dammed lakes in the Himalaya and Andes pose outburst flood hazards as glaciers retreat, and aggregate extraction targets outwash gravels. Deposition maps the maximum reach and retreat stages of past ice as surely as erosion maps its power.",
      "sourceRefs": [
       "huggett-2022"
      ]
@@ -1746,7 +1746,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Four errors recur. First, a retreating terminus does not by itself prove negative mass balance for a whole glacier, and an advancing terminus does not refute regional loss; surging and snowfall variability move termini independently. Second, U-shaped valleys are not automatically glacial in every detail; rivers modify glacial troughs after deglaciation, and some troughs follow structural weaknesses. Third, periglacial does not mean beside a glacier; it means freeze-thaw dominated, and it operates across Siberia and high mountains far from ice. Fourth, meltwater is not a permanent new water supply: as glaciers shrink, dry-season flow first rises then falls after peak water passes, a sequence facing Andean and Himalayan basins. A related error treats loess as river deposit; it is wind-laid silt, often glacially sourced. Sound glacial reasoning states mass balance, thermal regime, timescale, and whether form is inherited or active.",
+     "body": "Four errors recur. First, a retreating terminus does not by itself prove negative mass balance for a whole glacier, and an advancing terminus does not refute regional loss; surging and snowfall variability move termini independently. Second, U-shaped valleys are not automatically glacial in every detail; rivers modify glacial troughs after deglaciation, and some troughs follow structural weaknesses. Third, periglacial does not mean beside a glacier; it means freeze-thaw dominated, and it operates across Siberia and high mountains far from ice. Fourth, meltwater is not a permanent new water supply: as glaciers shrink, glacier-derived runoff can rise before it falls after peak water. Basin-wide dry-season flow also depends on rain, storage and withdrawals. A related error treats loess as river deposit; it is wind-laid silt, from glacial, desert or floodplain sources. Sound glacial reasoning states mass balance, thermal regime, timescale, and whether form is inherited or active.",
      "sourceRefs": [
       "hugonnet-2021",
       "huggett-2022"
@@ -1829,52 +1829,53 @@
       "United States of America",
       "Greenland"
      ],
-     "claim": "Glaciers occupy high mountains on every continent except mainland Australia (with glaciers elsewhere in Oceania, in New Zealand, and in New Guinea, where small tropical glaciers have retreated severely and their present persistence is uncertain), plus the Greenland and Antarctic ice sheets, from tropical Kilimanjaro to the high Arctic. Antarctica is named in the text and is not among the highlighted countries.",
+     "claim": "Host countries locate glacier regions discussed in the unit, from tropical summits to the Greenland ice sheet. Glacier outlines are not drawn, and Antarctica is named in the text only.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Nepal, Pakistan, Chile, Argentina, Peru, Switzerland, New Zealand, Tanzania, Kenya, United States of America, Greenland. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: Himalaya and Karakoram — Nepal, Pakistan; Andes and Patagonia — Chile, Argentina, Peru; Alps — Switzerland; Southern Alps — New Zealand; Kilimanjaro and Mount Kenya — Tanzania, Kenya; Alaska — United States of America; Greenland ice sheet — Greenland. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "hugonnet-2021"
      ],
-     "altText": "Glacier regions: Himalaya, Andes, Alps, Southern Alps, East Africa, Alaska, Greenland. Glaciers occupy high mountains on every continent except mainland Australia (with glaciers elsewhere in Oceania, in New Zealand, and in New Guinea, where small tropical glaciers have retreated severely and their present persistence is uncertain), plus the Greenland and Antarctic ice sheets, from tropical Kilimanjaro to the high Arctic. Antarctica is named in the text and is not among the highlighted countries. Highlighted: Nepal, Pakistan, Chile, Argentina, Peru, Switzerland, New Zealand, Tanzania, Kenya, United States of America, Greenland.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Glacier regions: Himalaya, Andes, Alps, Southern Alps, East Africa, Alaska, Greenland. Host countries locate glacier regions discussed in the unit, from tropical summits to the Greenland ice sheet. Glacier outlines are not drawn, and Antarctica is named in the text only. Locator assignment: Himalaya and Karakoram — Nepal, Pakistan; Andes and Patagonia — Chile, Argentina, Peru; Alps — Switzerland; Southern Alps — New Zealand; Kilimanjaro and Mount Kenya — Tanzania, Kenya; Alaska — United States of America; Greenland ice sheet — Greenland.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
      "id": "u4-mass-loss",
-     "title": "Global glacier mass loss, 2000-2019 (Hugonnet and colleagues, 2021)",
+     "title": "Global glacier mass loss over two five-year periods",
      "kind": "diagram",
-     "claim": "Glaciers worldwide lost about 267 gigatonnes per year in 2000-2019, with loss accelerating by about 48 gigatonnes per year per decade and contributing about 21 percent of observed sea-level rise over the period (Hugonnet et al. 2021).",
-     "dataSource": "Hugonnet et al. (2021), Nature 592, 726-731: satellite elevation change for nearly all glaciers, 2000-2019",
+     "claim": "Hugonnet and colleagues estimated a higher annual loss of glacier ice worldwide in the later period.",
+     "dataSource": "Hugonnet et al. (2021), global glacier mass changes. Five-year estimates reported by the University of Zurich.",
      "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced. No redistribution licence for the original artwork is granted by this record.",
-     "attribution": "Data: Hugonnet et al. (2021), Nature 592, 726-731: satellite elevation change for nearly all glaciers, 2000-2019.",
+     "attribution": "Hugonnet et al. (2021) and University of Zurich, Department of Geography (2021). Original chart.",
      "projection": "Not applicable (chart/diagram; no map projection)",
-     "normalization": "Published global mean mass-loss rate with uncertainty; acceleration and sea-level share are stated in the claim, not plotted on the rate axis. Regional values vary strongly around the global mean",
-     "classBreaks": "No class breaks; two labelled panels with different units — mass-loss rate and its acceleration — bar lengths not comparable across panels",
+     "normalization": "Global total glacier mass lost per year, averaged over each five-year period. Loss is shown as a positive amount.",
+     "classBreaks": "Direct labels on one quantitative scale. No class breaks.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
-      "hugonnet-2021"
+      "hugonnet-2021",
+      "uzh-glaciers-2021"
      ],
      "chartData": [
       {
-       "label": "Global glacier mass loss, 2000-2019",
-       "value": 267,
-       "unit": "gigatonnes per year (plus or minus 16)",
-       "sourceRef": "hugonnet-2021"
+       "label": "2000–2004",
+       "value": 227,
+       "unit": "gigatonnes per year",
+       "sourceRef": "uzh-glaciers-2021"
       },
       {
-       "label": "Acceleration of mass loss",
-       "value": 48,
-       "unit": "gigatonnes per year per decade, separate panel (different unit from the rate)",
-       "sourceRef": "hugonnet-2021"
+       "label": "2015–2019",
+       "value": 298,
+       "unit": "gigatonnes per year",
+       "sourceRef": "uzh-glaciers-2021"
       }
      ],
-     "altText": "Global glacier mass loss, 2000-2019 (Hugonnet and colleagues, 2021). Glaciers worldwide lost about 267 gigatonnes per year in 2000-2019, with loss accelerating by about 48 gigatonnes per year per decade and contributing about 21 percent of observed sea-level rise over the period (Hugonnet et al. 2021). Chart values: Global glacier mass loss, 2000-2019: 267 gigatonnes per year (plus or minus 16). Global glacier mass loss, 2000-2019: 267 gigatonnes per year (plus or minus 16); Acceleration of mass loss: 48 gigatonnes per year per decade, separate panel.",
-     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
+     "altText": "Glaciers worldwide lost an estimated 227 gigatonnes per year in 2000–2004 and 298 gigatonnes per year in 2015–2019.",
+     "accessibility": "Alt text lists the values and their unit. Labels distinguish the bars independently of colour."
     }
    ],
    "cards": [
@@ -1954,8 +1955,8 @@
      "question": "The equilibrium line altitude is typically highest in which setting?",
      "options": [
       "Low islands of the Canadian Arctic",
-      "Maritime Southern Alps of New Zealand",
-      "Dry high Andes and the Tibetan Plateau",
+      "Wet western slopes of the Southern Alps",
+      "Dry high Andes and Tibetan Plateau",
       "Coastal ranges of southern Alaska"
      ],
      "answerIndex": 2,
@@ -1969,10 +1970,10 @@
     {
      "question": "Hugonnet and colleagues estimated 2000-2019 glacier mass loss at 267 ± 16 gigatonnes per year. The ±16 is best read as:",
      "options": [
-      "A precise rate applying equally to every glacier region",
-      "Uncertainty on the global total, not a range of regional rates",
-      "A lower bound, because small glaciers were excluded from the survey",
-      "A rate that will continue unchanged in coming decades"
+      "A range of loss rates across glacier regions",
+      "The uncertainty of the global total",
+      "The yearly increase in the loss rate",
+      "The share of glaciers left unmeasured"
      ],
      "answerIndex": 1,
      "explanation": "The ±16 gigatonnes per year is uncertainty on the estimated global total. Regional loss rates vary strongly, but that heterogeneity is a separate result, not what the ± term measures.",
@@ -1985,10 +1986,10 @@
     {
      "question": "A fjord is best described as:",
      "options": [
-      "A moraine ridge across a valley floor",
-      "A glacial valley drowned by sea-level rise",
-      "A lake formed inside a volcanic crater",
-      "A wind-carved ridge in desert rock"
+      "A moraine ridge that crosses a valley",
+      "A glacial valley flooded by the sea",
+      "A lake that fills a volcanic crater",
+      "A river valley cut below sea level"
      ],
      "answerIndex": 1,
      "explanation": "Drowned glacial troughs form fjords in Norway, Chile, and New Zealand.",
@@ -1998,15 +1999,15 @@
      ]
     },
     {
-     "question": "Loess on China's Loess Plateau is sediment that was:",
+     "question": "How was the silt of China's Loess Plateau laid down?",
      "options": [
-      "Deposited directly by glacier ice as till",
-      "Dropped by tides along a former coastline",
-      "Precipitated from evaporating lake water",
-      "Carried by wind as silt from dry surfaces"
+      "By glacier ice as unsorted till",
+      "By tides along a former coast",
+      "By evaporating lakes as salt",
+      "By wind from drier source areas"
      ],
      "answerIndex": 3,
-     "explanation": "Loess is wind-laid silt, commonly sourced from glacial outwash and floodplains.",
+     "explanation": "Loess is wind-laid silt. On the Loess Plateau much of it came from deserts and dry basins, not mainly from glacial outwash.",
      "claimRef": "glacial-periglacial-landforms:depositional-landforms-moraines-till-outwash-loess",
      "sourceRefs": [
       "huggett-2022"
@@ -2015,10 +2016,10 @@
     {
      "question": "Patterned ground and ice-wedge polygons indicate:",
      "options": [
-      "Freeze-thaw processes over permafrost",
-      "Wave erosion along a rocky coastline",
-      "River meandering across a floodplain",
-      "Tropical chemical weathering of granite"
+      "Repeated freezing and thawing of the ground",
+      "Wave erosion along a former shoreline",
+      "Migration of a river across its floodplain",
+      "Deep chemical weathering of the bedrock"
      ],
      "answerIndex": 0,
      "explanation": "Frost sorting and ice wedges pattern periglacial lowlands.",
@@ -2030,10 +2031,10 @@
     {
      "question": "Warm-based glaciers erode faster than cold-based ones mainly because they:",
      "options": [
-      "Freeze solid to bedrock along their beds and margins",
-      "Contain no rock debris within the ice",
-      "Flow faster where ice is frozen to the bed",
-      "Slide on meltwater at the ice-bed interface"
+      "Hold more snow at the surface",
+      "Carry less debris at the bed",
+      "Stay frozen to their beds",
+      "Slide over meltwater at the bed"
      ],
      "answerIndex": 3,
      "explanation": "Basal meltwater lets warm-based ice slide and abrade bedrock.",
@@ -2043,15 +2044,15 @@
      ]
     },
     {
-     "question": "After peak water passes in a shrinking glacier basin, dry-season flow:",
+     "question": "A glacier-fed river passes peak water and rainfall is unchanged. What happens to the glacier-derived part of its flow?",
      "options": [
-      "Declines as the ice store is depleted",
-      "Stays fixed by the moraine dam height",
-      "Rises for decades as ice area declines",
-      "Depends mainly on ocean evaporation rates"
+      "It declines as the ice store shrinks",
+      "It stays equal to its peak value",
+      "It keeps rising as ice area falls",
+      "It is replaced by groundwater flow"
      ],
      "answerIndex": 0,
-     "explanation": "Flow first rises with melt, then falls once the ice store shrinks.",
+     "explanation": "Peak water refers to runoff from the glacier. Total river flow also depends on rain, snow and groundwater.",
      "claimRef": "glacial-periglacial-landforms:common-errors",
      "sourceRefs": [
       "hugonnet-2021",
@@ -2059,15 +2060,15 @@
      ]
     },
     {
-     "question": "Drumlins and eskers together help geographers reconstruct:",
+     "question": "What can drumlins and eskers together help reconstruct?",
      "options": [
-      "Original courses of meandering lowland rivers",
-      "Ancient wind directions over desert surfaces and dunes",
-      "Former ice flow direction and subglacial drainage",
-      "Past positions of tropical cyclone tracks"
+      "Glacier thickness and annual snowfall",
+      "Sea level and tides during the ice age",
+      "Ice flow and meltwater routes",
+      "Permafrost depth and ground temperature"
      ],
      "answerIndex": 2,
-     "explanation": "Drumlin alignment and esker paths record ice flow and meltwater routes.",
+     "explanation": "Drumlin long axes follow former ice flow. Eskers trace channels that carried meltwater beneath the ice.",
      "claimRef": "glacial-periglacial-landforms:depositional-landforms-moraines-till-outwash-loess",
      "sourceRefs": [
       "huggett-2022"
@@ -2089,7 +2090,7 @@
      "prompt": "A town below a retreating glacier plans water supply assuming today's high meltwater flow continues for fifty years. Explain the peak-water problem and two pieces of evidence you would gather before approving the plan.",
      "kind": "rubric",
      "rubric": "Credit: flow rises then falls as ice store depletes; evidence such as mass-balance records, glacier area and volume change, seasonal flow gauging, and lake hazard assessment.",
-     "modelAnswer": "Meltwater flow rises while warming melts a still-large glacier, then declines after peak water as the ice store shrinks, so today's flow overstates future dry-season supply. Gather multi-year mass-balance and area-change records and seasonal discharge gauging, and assess moraine-dammed lake growth, before committing the town to that supply.",
+     "modelAnswer": "Glacier runoff rises while warming melts a still-large glacier, then declines after peak water as the ice store shrinks, so today's flow overstates future dry-season supply. Gather multi-year mass-balance and area-change records and seasonal discharge gauging, and assess moraine-dammed lake growth, before committing the town to that supply.",
      "sourceRefs": [
       "hugonnet-2021",
       "huggett-2022"
@@ -2108,7 +2109,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def mass_balance(accum_m, accum_frac, ablat_m): return accum_frac * accum_m - (1 - accum_frac) * ablat_m print(round(mass_balance(1.8, 0.6, 2.7), 2), 'm w.e.')\nprint(round(mass_balance(1.5, 0.55, 3.0), 2), 'm w.e.')",
+    "snippet": "def mass_balance(accum_m, accum_frac, ablat_m):\n    return accum_frac * accum_m - (1 - accum_frac) * ablat_m\nprint(round(mass_balance(1.8, 0.6, 2.7), 2), 'm w.e.')\nprint(round(mass_balance(1.5, 0.55, 3.0), 2), 'm w.e.')",
     "purpose": "Compute area-weighted glacier mass balance from accumulation and ablation zones."
    },
    "codeReason": null,
@@ -2136,6 +2137,12 @@
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
      "locator": "Constructed material in this unit: exercises; figures are illustrative teaching data, not measured values.",
      "vintage": "Constructed for this unit; no external dataset vintage"
+    },
+    {
+     "id": "uzh-glaciers-2021",
+     "citation": "University of Zurich, Department of Geography (2021). Global glacier retreat has accelerated.",
+     "locator": "Reporting on Hugonnet et al. (2021). Global mass loss in the first and last five years. https://www.geo.uzh.ch/de/news/publikationen/2021/2021-04-global-glacial-retreat.html",
+     "vintage": "2000–2004 and 2015–2019"
     }
    ],
    "lecture": {
@@ -2147,14 +2154,14 @@
        "bullets": [
         "The equilibrium line divides gain from loss; global glacier mass loss is measured, accelerating, and regionally varied."
        ],
-       "mapRef": "u4-glacier-regions"
+       "mapRef": "u4-mass-loss"
       },
       {
        "heading": "Erosional landforms: cirques, arêtes, U-shaped valleys, fjords",
        "bullets": [
         "Abrasion and quarrying carve cirques, arêtes, U-shaped valleys, and fjords; warm-based ice erodes fastest."
        ],
-       "mapRef": "u4-mass-loss"
+       "mapRef": "u4-glacier-regions"
       },
       {
        "heading": "Depositional landforms: moraines, till, outwash, loess",
@@ -2178,7 +2185,7 @@
        "bullets": [
         "The equilibrium line divides gain from loss; global glacier mass loss is measured, accelerating, and regionally varied."
        ],
-       "mapRef": "u4-glacier-regions"
+       "mapRef": "u4-mass-loss"
       },
       {
        "heading": "Erosional landforms: cirques, arêtes, U-shaped valleys, fjords",
@@ -2197,7 +2204,7 @@
        "bullets": [
         "Permafrost, frost heave, patterned ground, and solifluction define periglacial landscapes; thaw is a growing hazard."
        ],
-       "mapRef": "u4-mass-loss"
+       "mapRef": "u4-glacier-regions"
       },
       {
        "heading": "Ice-age inheritance and present change",
@@ -2244,7 +2251,7 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "In some landscapes, rain does not run off in streams; it disappears underground. Where soluble rock such as limestone lies at the surface, water enlarges cracks into caves, sinkholes, and underground rivers, producing karst terrain. South China's tower karst around Guilin, the cenotes of Mexico's Yucatán, and the poljes of the Dinaric Alps are famous examples, but karst underlies large parts of Southeast Asia, the Mediterranean, the Caribbean, and Australia. Karst matters far beyond scenery: it supplies drinking water to hundreds of millions of people, transmits pollution with little filtration, collapses under buildings and roads, and preserves cave records of past climates. Understanding karst means thinking of drainage in three dimensions, where the map of surface streams is a poor guide to where water actually goes.",
+   "entry": "In some landscapes, rain does not run off in streams; it disappears underground. Where soluble rock such as limestone lies at the surface, water enlarges cracks into caves, sinkholes, and underground rivers, producing karst terrain. South China's tower karst around Guilin, the cenotes of Mexico's Yucatán, and the poljes of the Dinaric Alps are famous examples, but karst underlies large parts of Southeast Asia, the Mediterranean, the Caribbean, and Australia. Karst matters far beyond scenery: it supplies drinking water in many regions, transmits pollution with little filtration, collapses under buildings and roads, and preserves cave records of past climates. Understanding karst means thinking of drainage in three dimensions, where the map of surface streams is a poor guide to where water actually goes.",
    "entrySourceRefs": [
     "ford-williams-2007",
     "huggett-2022"
@@ -2268,7 +2275,7 @@
     },
     {
      "heading": "Underground drainage and aquifers",
-     "body": "Karst aquifers store and transmit water through a dual system: slow seepage through rock matrix and fractures, and rapid flow through conduits and caves. Springs can be enormous and can respond to storms within hours, turning turbid as surface water arrives almost unfiltered. The Yucatán's cenotes are windows into a vast flooded cave network in a limestone platform with almost no surface rivers; Maya settlement and modern tourism both organise around them. In South China, underground rivers emerge as springs that supply towns, while surface streams vanish into sinkholes. Dye tracing, where harmless tracer is injected at a sinkhole and detected at springs, often reveals flow paths crossing surface watershed boundaries, so groundwater catchments do not match topographic catchments. That mismatch has legal and practical consequences: protecting a spring requires protecting recharge areas that may lie in another surface basin, under another jurisdiction. Karst groundwater is thus both generous and vulnerable, and its map must be drawn from tracing and geology, not surface drainage alone.",
+     "body": "Karst aquifers store and transmit water through a dual system: slow seepage through rock matrix and fractures, and rapid flow through conduits and caves. Springs can be enormous and can respond to storms within hours, turning turbid as surface water arrives almost unfiltered. The Yucatán's cenotes are windows into a vast flooded cave network in a limestone platform with almost no surface rivers; Maya settlement and modern tourism both organise around them. In South China, underground rivers emerge as springs that supply towns, while surface streams vanish into sinkholes. Dye tracing, where harmless tracer is injected at a sinkhole and detected at springs, often reveals flow paths crossing surface watershed boundaries, so groundwater catchments may not match topographic catchments. Any mismatch has legal and practical consequences: protecting a spring requires protecting recharge areas that may lie in another surface basin, under another jurisdiction. Karst groundwater is thus both generous and vulnerable, and its map must be drawn from tracing and geology, not surface drainage alone.",
      "sourceRefs": [
       "ford-williams-2007",
       "huggett-2022"
@@ -2292,7 +2299,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Four errors recur. First, karst is not only caves; the surface forms, springs, and drainage behaviour are equally diagnostic, and many karst areas have few enterable caves. Second, absence of surface streams does not mean absence of water or flood risk; conduits flood from below and springs respond rapidly to storms. Third, groundwater divides can differ substantially from surface divides in karst and must be verified hydrologically, not read off topography, so catchment protection drawn from topography alone fails. Fourth, limestone does not guarantee dramatic towers; climate, uplift, fracture patterns, and time decide whether towers, pavements, cockpits, or subdued plains develop. A related error treats sinkhole collapse as random bad luck rather than a process linked to voids, soil cover, water-level change, and loading. Sound karst reasoning traces water underground, states recharge and discharge points, and asks what lies beneath any proposed building, road, or reservoir.",
+     "body": "Four errors recur. First, karst is not only caves; the surface forms, springs, and drainage behaviour are equally diagnostic, and many karst areas have few enterable caves. Second, absence of surface streams does not mean absence of water or flood risk; conduits flood from below and springs respond rapidly to storms. Third, groundwater divides can differ substantially from surface divides in karst and must be verified hydrologically, not read off topography, so protection zones drawn from topography alone can miss recharge areas. Fourth, limestone does not guarantee dramatic towers; climate, uplift, fracture patterns, and time decide whether towers, pavements, cockpits, or subdued plains develop. A related error treats sinkhole collapse as random bad luck rather than a process linked to voids, soil cover, water-level change, and loading. Sound karst reasoning traces water underground, states recharge and discharge points, and asks what lies beneath any proposed building, road, or reservoir.",
      "sourceRefs": [
       "ford-williams-2007",
       "huggett-2022"
@@ -2374,20 +2381,20 @@
       "Malaysia",
       "Jamaica"
      ],
-     "claim": "Major karst landscapes span humid tropical Asia and the Caribbean, the Mediterranean Dinaric belt, and arid Australia.",
+     "claim": "Host countries locate karst landscapes from humid tropical towers to the arid Nullarbor. Karst areas are not drawn.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: China, Vietnam, Mexico, Slovenia, Croatia, Bosnia and Herzegovina, Madagascar, Australia, Malaysia, Jamaica. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
+     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers show approximate locations only. Each carries its place name and encodes no boundary, extent or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: tower karst — China (Guilin, Guizhou), Vietnam (Ha Long Bay); cave and pilgrimage karst — Malaysia; cenotes — Mexico (Yucatán); Dinaric poljes — Slovenia, Croatia, Bosnia and Herzegovina; tsingy — Madagascar; Nullarbor — Australia; cockpit karst — Jamaica. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "ford-williams-2007"
      ],
-     "altText": "Karst regions: South China, Yucatán, Dinaric Alps, Ha Long Bay, Madagascar, Nullarbor. Major karst landscapes span humid tropical Asia and the Caribbean, the Mediterranean Dinaric belt, and arid Australia. Highlighted: China, Vietnam, Mexico, Slovenia, Croatia, Bosnia and Herzegovina, Madagascar, Australia, Malaysia, Jamaica. A point marker locates Slovenia, too small to read as polygons at this scale.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
+     "altText": "Karst regions: South China, Yucatán, Dinaric Alps, Ha Long Bay, Madagascar, Nullarbor. Host countries locate karst landscapes from humid tropical towers to the arid Nullarbor. Karst areas are not drawn. Locator assignment: tower karst — China (Guilin, Guizhou), Vietnam (Ha Long Bay); cave and pilgrimage karst — Malaysia; cenotes — Mexico (Yucatán); Dinaric poljes — Slovenia, Croatia, Bosnia and Herzegovina; tsingy — Madagascar; Nullarbor — Australia; cockpit karst — Jamaica. Point markers are added for Slovenia and Jamaica.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour. Approximate point locations are supplied for Slovenia, Jamaica.",
      "pointMarkers": [
       "Slovenia",
       "Jamaica"
@@ -2405,20 +2412,20 @@
       "Mexico",
       "Palestine"
      ],
-     "claim": "Collapse and rapid pollution transmission affect karst settlements from Florida and the Dead Sea shore (including its West Bank shore) to Guizhou and the Yucatán. Point markers locate the named countries; the Dead Sea shore itself is described in the text and is not pinpointed by a country marker.",
+     "claim": "Host countries locate karst hazard and water cases: collapse in Florida and on the Dead Sea shore, soil loss in Guizhou and groundwater use in the Yucatán. The Dead Sea shore itself is not pinpointed.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: United States of America (Florida), Jordan and Israel (Dead Sea shore), China (Guizhou), Mexico (Yucatán), Palestine (West Bank shore of the Dead Sea, directly selected: highlight fill under retained dashed outline and hatching, with a point marker locating the shore feature; no highlight is inherited from any other country). Highlights and the marker locate cases only; they do not encode magnitude, extent or a ranking. Point markers locate the named countries; the Dead Sea shore itself is described in the text and is not pinpointed by a country marker.",
+     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers show approximate locations only. Each carries its place name and encodes no boundary, extent or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: Florida — United States of America; Dead Sea shore — Jordan, Israel and Palestine (West Bank shore); Guizhou — China; Yucatán — Mexico. Palestine is directly selected, with its dashed outline and hatching retained; no highlight is inherited. Markers label the named places and do not mark the shoreline.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "ford-williams-2007"
      ],
-     "altText": "Karst hazard and water settings: Florida, Dead Sea shore, including its West Bank shore, Guizhou, Yucatán. Collapse and rapid pollution transmission affect karst settlements from Florida and the Dead Sea shore, including its West Bank shore to Guizhou and the Yucatán. Highlighted: United States of America, Jordan, Israel, China, Mexico, Palestine. Palestine is directly selected for the West Bank shore case, with contested-status hatching retained and a point marker locating the shore. Point markers locate the named countries; the Dead Sea shore itself is described in the text and is not pinpointed by a country marker.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
+     "altText": "Karst hazard and water settings: Florida, Dead Sea shore, Guizhou, Yucatán. Host countries locate karst hazard and water cases: collapse in Florida and on the Dead Sea shore, soil loss in Guizhou and groundwater use in the Yucatán. The Dead Sea shore itself is not pinpointed. Locator assignment: Florida, United States of America; Dead Sea shore, Jordan, Israel and Palestine (West Bank shore); Guizhou, China; Yucatán, Mexico. Palestine keeps its dashed outline and hatching. Point markers are added for Palestine and Israel and do not mark the shoreline.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour. Approximate point locations are supplied for Palestine, Israel.",
      "pointMarkers": [
       "Palestine",
       "Israel"
@@ -2501,10 +2508,10 @@
     {
      "question": "Tower karst is most developed in which setting?",
      "options": [
-      "Cold limestone uplands in northern Siberia",
-      "Young lava plains on the island of Iceland",
-      "Arid limestone pavement in the Nullarbor",
-      "Humid tropical limestone in South China"
+      "Cold limestone uplands in Siberia",
+      "Young basalt plains in Iceland",
+      "Dry limestone plains of the Nullarbor",
+      "Humid limestone lowlands of South China"
      ],
      "answerIndex": 3,
      "explanation": "Abundant water and soil carbon dioxide drive rapid dissolution and tower formation in South China.",
@@ -2517,10 +2524,10 @@
     {
      "question": "Karst groundwater is especially vulnerable to pollution because:",
      "options": [
-      "Limestone chemically concentrates dissolved pollutants",
-      "Caves seal pollutants away from supply wells",
-      "Conduit flow moves water rapidly with little filtration",
-      "Springs flow mainly during the dry season"
+      "It takes up metals from pure limestone",
+      "It stays in pores for thousands of years",
+      "It flows through conduits with little filtering",
+      "It evaporates and leaves pollutants behind"
      ],
      "answerIndex": 2,
      "explanation": "Open conduits transmit water and contaminants rapidly with little filtration, so surface pollution can reach springs and wells quickly.",
@@ -2533,10 +2540,10 @@
     {
      "question": "A polje in the Dinaric Alps is best described as:",
      "options": [
-      "A glacier trough drowned by the sea",
-      "A dune field migrating across farmland",
-      "A large flat basin flooding seasonally",
-      "A volcanic crater filled with a lake"
+      "A glacial trough flooded by the sea",
+      "A river plain built above sea level",
+      "A large flat-floored karst basin",
+      "A crater that holds a shallow lake"
      ],
      "answerIndex": 2,
      "explanation": "Poljes are fault-guided karst basins whose underground drainage floods seasonally.",
@@ -2547,12 +2554,12 @@
      ]
     },
     {
-     "question": "Groundwater catchments in karst often differ from surface catchments because:",
+     "question": "A tracer injected into a sinkhole appears at a spring across a surface divide. What explains this result?",
      "options": [
-      "Springs flow uphill toward surface divides",
-      "Conduits carry water beneath surface divides",
-      "Conduits follow the surface drainage divide exactly",
-      "Springs always emerge inside the same surface catchment"
+      "Spring water flows up the ridge surface",
+      "A conduit passes beneath the divide",
+      "The ridge blocks subsurface drainage",
+      "Rainwater dilutes dye in the sinkhole"
      ],
      "answerIndex": 1,
      "explanation": "Underground conduits cross topographic divides, as dye tracing shows.",
@@ -2563,12 +2570,12 @@
      ]
     },
     {
-     "question": "Stalagmites are valuable climate archives because they:",
+     "question": "Which feature makes a stalagmite useful for reconstructing the timing of past climate changes?",
      "options": [
-      "Form only where caves flood every year",
-      "Grow in datable layers recording rainfall chemistry",
-      "Incorporate seawater spray blown inland from the coast",
-      "Dissolve completely with each seasonal water-table cycle"
+      "Sediment trapped on the cave floor",
+      "Successive dateable mineral layers",
+      "A link to the present water table",
+      "A record of the cave entrance width"
      ],
      "answerIndex": 1,
      "explanation": "Layered speleothem chemistry records past rainfall and temperature.",
@@ -2581,10 +2588,10 @@
     {
      "question": "Rocky desertification in Guizhou follows deforestation because:",
      "options": [
-      "Limestone soils are thin and form very slowly",
-      "Tree roots prevent dissolution of the limestone below",
-      "Rainfall declines sharply once forest cover is removed",
-      "Karst springs reverse flow under farmland"
+      "Limestone soils are thin and form slowly",
+      "Limestone stops dissolving without trees",
+      "Cleared slopes receive much less rainfall",
+      "Cleared slopes gain soil from the valleys"
      ],
      "answerIndex": 0,
      "explanation": "Thin soils on limestone erode rapidly once vegetation is cleared and recover slowly.",
@@ -2597,13 +2604,13 @@
     {
      "question": "Collapse sinkholes become more likely when pumping:",
      "options": [
-      "Raises the water table above cave roofs",
-      "Freezes groundwater inside limestone cracks",
-      "Seals conduits with precipitated calcite",
-      "Removes buoyant support and draws soil into voids"
+      "Raises water pressure in the soil cover",
+      "Cools the limestone around each well",
+      "Fills the voids with fresh calcite",
+      "Removes water that supported the roof"
      ],
      "answerIndex": 3,
-     "explanation": "Drawdown removes support and washes soil cover into underground voids.",
+     "explanation": "Lower water levels remove buoyant support from cave roofs and soil cover, and soil can then wash into the voids.",
      "claimRef": "karst-groundwater-landscapes:hazards-and-water-quality-in-karst",
      "sourceRefs": [
       "ford-williams-2007",
@@ -2611,15 +2618,15 @@
      ]
     },
     {
-     "question": "On humid limestone terrain with sinkholes, absence of surface streams most likely means:",
+     "question": "A humid limestone area has many sinkholes but no surface streams. Where does most of its runoff go?",
      "options": [
-      "Drainage has been captured underground into conduits",
-      "Rainfall is stored mainly in surface depressions",
-      "Groundwater is absent beneath the limestone terrain",
-      "Streams flow on the surface in the wettest months"
+      "Into underground conduits",
+      "Into lakes on the ridges",
+      "Into frozen ground",
+      "Into the sea as surface flow"
      ],
      "answerIndex": 0,
-     "explanation": "Streams sink into conduits; water and flood risk remain underground, and closed depressions and rapid infiltration are part of the same karst drainage.",
+     "explanation": "Water sinks into conduits through the closed depressions. Springs show where it returns to the surface.",
      "claimRef": "karst-groundwater-landscapes:common-errors",
      "sourceRefs": [
       "ford-williams-2007",
@@ -2660,7 +2667,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def recharge(rain_mm, et_mm, area_km2): depth_mm = rain_mm - et_mm volume_m3 = depth_mm / 1000 * area_km2 * 1e6 return depth_mm, volume_m3 print(recharge(1600, 900, 50))",
+    "snippet": "def recharge(rain_mm, et_mm, area_km2):\n    depth_mm = rain_mm - et_mm\n    volume_m3 = depth_mm / 1000 * area_km2 * 1e6\n    return depth_mm, volume_m3\nprint(recharge(1600, 900, 50))",
     "purpose": "Compute karst recharge depth and volume from a simple water balance."
    },
    "codeReason": null,
@@ -2834,10 +2841,10 @@
     },
     {
      "heading": "Volcanic soils, resources, and why people stay",
-     "body": "Volcanic landscapes attract settlement. Weathered ash and lava produce fertile soils that support dense farming on Java, in the Ethiopian highlands, around Mount Kilimanjaro, and in Central America's volcanic belt, despite eruption risk. Geothermal energy heats homes and generates power in Iceland, Kenya's Olkaria field, Indonesia, and the Philippines. Rift and arc settings concentrate mineral deposits, hot springs, and lake fisheries. Tourism monetises scenery from Iceland's waterfalls to Indonesia's volcano viewpoints. People therefore do not simply live in hazardous places from ignorance; they trade risk against soil, water, energy, and livelihood, often with detailed local knowledge of eruption behaviour and evacuation routes. The geographic question is how that trade is distributed: who gains the fertile land and geothermal revenue, who lives in lahar paths, and whose warnings and evacuation options are weakest. Merapi's densely farmed flanks and the settlements around Lake Kivu, with its gas-charged waters, show benefit and hazard occupying the same ground.",
+     "body": "Volcanic landscapes attract settlement. Weathered ash and lava produce fertile soils that support dense farming on Java, in the Ethiopian highlands, around Mount Kilimanjaro, and in Central America's volcanic belt, despite eruption risk. Geothermal energy heats homes and generates power in Iceland, Kenya's Olkaria field, Indonesia, and the Philippines. Rift and arc settings concentrate mineral deposits, hot springs, and lake fisheries. Tourism monetises scenery from Iceland's waterfalls to Indonesia's volcano viewpoints. Soil, water, energy and livelihood can all give people reasons to live near a volcano. How residents weigh those benefits against risk has to be learned from local studies. The geographic question is how that trade is distributed: who gains the fertile land and geothermal revenue, who lives in lahar paths, and whose warnings and evacuation options are weakest. Merapi's farmed flanks show benefit and hazard on the same ground.",
      "sourceRefs": [
-      "gvp-2026",
-      "huggett-2022"
+      "huggett-2022",
+      "earle-2019"
      ]
     },
     {
@@ -2850,7 +2857,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Four errors recur. First, a volcano that has not erupted in living memory is not extinct; many Holocene volcanoes in the Global Volcanism Program catalogue erupt at intervals of centuries, longer than settlement memory. Second, shield volcanoes are not safe volcanoes; their lava, gas, and flank-collapse hazards differ from stratovolcanoes but remain serious, as Hawaii and Iceland show. Third, tectonic landscapes are not finished; rifts widen, faults accumulate strain, and coasts rise or sink between earthquakes, so maps need dates and rates. Fourth, people on volcanic flanks are not simply reckless; fertile soils, water, and energy are real benefits, and risk reduction must work with livelihoods rather than demand abandonment. A related error treats every mountain belt as volcanic; the Himalaya and Zagros are collision ranges with few or no volcanoes. Sound reasoning names plate setting, landform evidence, hazard type, and who benefits and who is exposed.",
+     "body": "Four errors recur. First, a volcano that has not erupted in living memory is not extinct; many Holocene volcanoes in the Global Volcanism Program catalogue erupt at intervals of centuries, longer than settlement memory. Second, shield volcanoes are not safe volcanoes; their lava, gas, and flank-collapse hazards differ from stratovolcanoes but remain serious, as Hawaii and Iceland show. Third, tectonic landscapes are not finished; rifts widen, faults accumulate strain, and coasts rise or sink between earthquakes, so maps need dates and rates. Fourth, living on a volcano's flank is not proof of recklessness; fertile soil, water and energy are real benefits that risk reduction should take into account. A related error treats every mountain belt as volcanic; the Himalaya and Zagros are collision ranges with few or no volcanoes. Sound reasoning names plate setting, landform evidence, hazard type, and who benefits and who is exposed.",
      "sourceRefs": [
       "huggett-2022",
       "gvp-2026"
@@ -2934,24 +2941,24 @@
       "Japan",
       "New Zealand"
      ],
-     "claim": "Rifts, subduction arcs, and collision belts place volcanic and tectonic landscapes across Africa, Asia, the Pacific, and South America.",
+     "claim": "Host countries locate rift, subduction, spreading, collision and strike-slip settings. Plate boundaries are not drawn.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Ethiopia, Kenya, Tanzania, Indonesia, Philippines, Iceland, Chile, Peru, Ecuador, Nepal, Japan, New Zealand. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: East African Rift — Ethiopia, Kenya, Tanzania; subduction arcs — Indonesia, Philippines, Japan; spreading ridge — Iceland; Andean subduction — Chile, Peru, Ecuador; continental collision — Nepal; Alpine Fault and volcanic zone — New Zealand. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "gvp-2026"
      ],
-     "altText": "Tectonic landscape settings: East African Rift, Indonesia, Iceland, Andes, Himalaya, Japan. Rifts, subduction arcs, and collision belts place volcanic and tectonic landscapes across Africa, Asia, the Pacific, and South America. Highlighted: Ethiopia, Kenya, Tanzania, Indonesia, Philippines, Iceland, Chile, Peru, Ecuador, Nepal, Japan, New Zealand.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Tectonic landscape settings: East African Rift, Indonesia, Iceland, Andes, Himalaya, Japan. Host countries locate rift, subduction, spreading, collision and strike-slip settings. Plate boundaries are not drawn. Locator assignment: East African Rift — Ethiopia, Kenya, Tanzania; subduction arcs — Indonesia, Philippines, Japan; spreading ridge — Iceland; Andean subduction — Chile, Peru, Ecuador; continental collision — Nepal; Alpine Fault and volcanic zone — New Zealand.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
      "id": "u6-volcanic-places",
-     "title": "Volcanic places: Java, Kilimanjaro, Olkaria, Merapi, Toba, Taupo, Reykjanes",
+     "title": "Volcanic places: Java, Merapi, Toba, Kilimanjaro, Olkaria, Taupo, Reykjanes, Pinatubo, Lake Nyos",
      "kind": "locator",
      "highlightRegions": [
       "Indonesia",
@@ -2962,20 +2969,20 @@
       "Philippines",
       "Cameroon"
      ],
-     "claim": "Fertile soils, geothermal fields, caldera lakes, and hazard zones coincide at inhabited volcanic places on several continents.",
+     "claim": "Host countries locate volcanic places that the unit links to soils, geothermal energy, calderas or hazards. Each place shows one or more of these, not all of them.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Indonesia, Tanzania, Kenya, New Zealand, Iceland, Philippines, Cameroon. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: Java soils, Merapi and Toba — Indonesia; Kilimanjaro — Tanzania; Olkaria geothermal field — Kenya; Taupo caldera — New Zealand; Reykjanes eruptions — Iceland; Pinatubo lahars — Philippines; Lake Nyos gas release — Cameroon. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "gvp-2026"
      ],
-     "altText": "Volcanic places: Java, Kilimanjaro, Olkaria, Merapi, Toba, Taupo, Reykjanes. Fertile soils, geothermal fields, caldera lakes, and hazard zones coincide at inhabited volcanic places on several continents. Highlighted: Indonesia, Tanzania, Kenya, New Zealand, Iceland, Philippines, Cameroon.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Volcanic places: Java, Merapi, Toba, Kilimanjaro, Olkaria, Taupo, Reykjanes, Pinatubo, Lake Nyos. Host countries locate volcanic places that the unit links to soils, geothermal energy, calderas or hazards. Each place shows one or more of these, not all of them. Locator assignment: Java soils, Merapi and Toba — Indonesia; Kilimanjaro — Tanzania; Olkaria geothermal field — Kenya; Taupo caldera — New Zealand; Reykjanes eruptions — Iceland; Pinatubo lahars — Philippines; Lake Nyos gas release — Cameroon.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
    ],
    "cards": [
@@ -3054,10 +3061,10 @@
     {
      "question": "The East African Rift is an example of:",
      "options": [
-      "Two continents colliding to thicken crust",
-      "Crust stretching apart at a divergent boundary",
-      "Oceanic crust subducting beneath a continent",
-      "Plates sliding sideways along a transform fault"
+      "Two continents colliding",
+      "Crust stretching and pulling apart",
+      "An ocean plate sinking below a continent",
+      "Two plates sliding past each other"
      ],
      "answerIndex": 1,
      "explanation": "Extension drops rift floors between faulted shoulders in East Africa.",
@@ -3068,12 +3075,12 @@
      ]
     },
     {
-     "question": "A broad shield volcano with gentle slopes indicates magma that is:",
+     "question": "A broad volcano with gentle slopes is built mainly from what?",
      "options": [
-      "Viscous and rich in dissolved gas",
-      "Frozen beneath a thick continental ice sheet",
-      "Solid rock uplifted without any eruption",
-      "Fluid basaltic lava flowing far from vents"
+      "Thick, gas-rich lava that piles up",
+      "Ash that falls close to the vent",
+      "Blocks lifted along a reverse fault",
+      "Fluid basalt that flows far from vents"
      ],
      "answerIndex": 3,
      "explanation": "Fluid basalt travels far, building wide, gentle shields.",
@@ -3086,10 +3093,10 @@
     {
      "question": "Lake Toba and Taupo occupy calderas formed by:",
      "options": [
-      "River erosion cutting through a lava plateau",
-      "Summit collapse after explosive magma evacuation",
-      "Glaciers quarrying a mountain summit hollow",
-      "Fault blocks dropping along a rift valley floor"
+      "River erosion through a lava plateau",
+      "Collapse after magma was erupted",
+      "Glacial erosion of a summit hollow",
+      "Faulting along a rift valley floor"
      ],
      "answerIndex": 1,
      "explanation": "Calderas collapse when magma chambers empty in large eruptions.",
@@ -3102,10 +3109,10 @@
     {
      "question": "Offset streams and shutter ridges along a fault indicate:",
      "options": [
-      "Subsidence from groundwater pumping alone",
-      "Normal faulting dropping a graben floor",
-      "Thrust faulting stacking crustal slices",
-      "Strike-slip movement shifting crust sideways"
+      "Sinking caused by groundwater pumping",
+      "Normal faulting along a rift margin",
+      "Thrust faulting in a fold belt",
+      "Strike-slip movement along the fault"
      ],
      "answerIndex": 3,
      "explanation": "Lateral offset of drainage is the signature of strike-slip faults.",
@@ -3116,15 +3123,15 @@
      ]
     },
     {
-     "question": "Lahars are especially dangerous because they:",
+     "question": "Why can lahars endanger towns far from a volcano, even years after an eruption?",
      "options": [
-      "Move slowly enough for evacuation on foot downstream",
-      "Stop at the first bridge or channel constriction",
-      "Travel far down valleys, sometimes years later",
-      "Affect mainly the summit crater area of the volcano"
+      "Lava keeps flowing slowly below the soil",
+      "Gas collects in distant river valleys",
+      "Rain remobilises ash in river valleys",
+      "Ash clouds return when the wind changes"
      ],
      "answerIndex": 2,
-     "explanation": "Lahars are fast, valley-confined flows that travel far downstream, bury settlements, and can recur years after an eruption when rain remobilises deposits. They do not stop at the first constriction and are not confined to the crater area; evacuation must leave the valley, not outrun the flow downstream.",
+     "explanation": "Heavy rain can remobilise loose deposits. The flow follows river valleys and can travel far beyond the volcano's flanks.",
      "claimRef": "volcanic-tectonic-landscapes:hazards-written-into-the-landscape",
      "sourceRefs": [
       "gvp-2026",
@@ -3134,29 +3141,29 @@
     {
      "question": "Geothermal power at Olkaria and in Iceland exploits:",
      "options": [
-      "Heat from young volcanic systems near the surface",
-      "Wind funnelled through fault scarps",
-      "Tidal currents along rift valley lakes",
-      "Solar heating of dark lava-field surfaces"
+      "Heat from shallow volcanic systems",
+      "Wind speeded up by fault scarps",
+      "Water falling from rift shoulders",
+      "Sunlight absorbed by dark lava"
      ],
      "answerIndex": 0,
      "explanation": "Shallow volcanic heat drives geothermal fields in rift settings.",
      "claimRef": "volcanic-tectonic-landscapes:volcanic-soils-resources-and-why-people-stay",
      "sourceRefs": [
-      "gvp-2026",
-      "huggett-2022"
+      "huggett-2022",
+      "earle-2019"
      ]
     },
     {
-     "question": "A volcano quiet for three centuries should be treated as:",
+     "question": "A volcano last erupted three centuries ago. Which evidence would best test whether that quiet interval is typical?",
      "options": [
-      "Potentially active if it erupted in the Holocene",
-      "Inactive wherever farms cover its flanks",
-      "Dangerous only if it is a shield volcano",
-      "Extinct and safe for dense development"
+      "A dated sequence of eruptive deposits",
+      "A map of cultivated land on its slopes",
+      "A survey of recent erosion at the vent",
+      "A profile of the present cone gradient"
      ],
      "answerIndex": 0,
-     "explanation": "Many Holocene volcanoes erupt at multi-century intervals.",
+     "explanation": "Successive eruption ages reveal past intervals of repose. Three centuries of quiet alone cannot establish extinction.",
      "claimRef": "volcanic-tectonic-landscapes:common-errors",
      "sourceRefs": [
       "huggett-2022",
@@ -3164,15 +3171,15 @@
      ]
     },
     {
-     "question": "The Himalaya differ from the Andes because the Himalaya are mainly:",
+     "question": "What is the main tectonic difference between the Himalaya and the Andes?",
      "options": [
-      "A transform boundary offsetting drainage",
-      "A collision range with few volcanoes",
-      "A hotspot chain far from plate boundaries",
-      "A divergent rift splitting a continent"
+      "The Himalaya lie on a transform fault",
+      "The Himalaya formed by continental collision",
+      "The Himalaya lie above an oceanic hotspot",
+      "The Himalaya formed by continental rifting"
      ],
      "answerIndex": 1,
-     "explanation": "Continental collision thickens crust with little volcanism, unlike Andean subduction.",
+     "explanation": "Two continents collide in the Himalaya and volcanoes are few. An oceanic plate sinks below South America in the Andes, where volcanoes are common.",
      "claimRef": "volcanic-tectonic-landscapes:plate-settings-and-the-landscapes-they-build",
      "sourceRefs": [
       "gvp-2026",
@@ -3214,7 +3221,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def slip_rate_mm_yr(offset_m, age_yr): return offset_m * 1000 / age_yr for offset, age in [(12, 6000), (12, 2000)]: print(offset, age, slip_rate_mm_yr(offset, age), 'mm/yr')",
+    "snippet": "def slip_rate_mm_yr(offset_m, age_yr):\n    return offset_m * 1000 / age_yr\nfor offset, age in [(12, 6000), (12, 2000)]:\n    print(offset, age, slip_rate_mm_yr(offset, age), 'mm/yr')",
     "purpose": "Compute average fault slip rate from offset and surface age."
    },
    "codeReason": null,
@@ -3357,7 +3364,7 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "The coast is where land, sea, and atmosphere exchange energy and sediment, and it is among the most inhabited and most changeable landscapes on Earth. Waves cut cliffs in one place and build beaches and spits in another; tides flood and drain estuaries and mangrove forests; rivers deliver sediment that deltas and beaches depend on. Shorelines move, sometimes metres in a single storm, sometimes steadily over decades as sea level rises and sediment supply changes. This unit treats coasts as landforms, complementing the oceans section: how erosion and deposition work, how sediment budgets link cliffs, rivers, beaches, and dunes, and why defending one stretch of coast so often damages the next. Cases range from the Niger and Mekong deltas to Pacific atolls, the Senegalese coast, and the cliffed shores of Australia and Brazil.",
+   "entry": "The coast is where land, sea, and atmosphere exchange energy and sediment, and it is among the most inhabited and most changeable landscapes on Earth. Waves cut cliffs in one place and build beaches and spits in another; tides flood and drain estuaries and mangrove forests; rivers deliver sediment that deltas and beaches depend on. Shorelines move, sometimes metres in a single storm, sometimes steadily over decades as sea level rises and sediment supply changes. This unit treats coasts as landforms, complementing the oceans section: how erosion and deposition work, how sediment budgets link cliffs, rivers, beaches, and dunes, and why defending one stretch of coast so often damages the next. Cases range from the Niger and Mekong deltas to Pacific atolls, the Senegalese coast, Australia's cliffs, and Brazil's barrier coast.",
    "entrySourceRefs": [
     "luijendijk-2018",
     "huggett-2022"
@@ -3388,10 +3395,11 @@
     },
     {
      "heading": "Shoreline change measured: what satellites show",
-     "body": "Shoreline position is now measured globally from satellite imagery. Luijendijk and colleagues classified the world's ice-free shoreline from Landsat images and found 31 percent of it sandy; over 1984 to 2016, 24 percent of sandy beaches eroded faster than 0.5 metres per year, 28 percent accreted, and 48 percent were stable, with erosion dominating in many marine protected areas. Africa had the highest share of sandy shoreline and Europe the lowest in their assessment. Such numbers discipline local argument: erosion is widespread but not universal, accretion is real where sediment supply is strong, and trends depend on the period, the shoreline indicator chosen, and storm sequencing. Delta coasts such as the Mekong and Niger, starved by upstream dams and sand mining, erode even where regional beaches are stable. Pacific atolls such as Kiribati and Tuvalu face the compound problem of sea-level rise, wave overwash, and freshwater lens salinisation, while also gaining sediment in places from reef production. Measurement must state indicator, period, and uncertainty before any claim of advance or retreat.",
+     "body": "Shoreline position is now measured globally from satellite imagery. Luijendijk and colleagues classified the world's ice-free shoreline from Landsat images and found 31 percent of it sandy; over 1984 to 2016, 24 percent of sandy beaches eroded faster than 0.5 metres per year, 28 percent accreted, and 48 percent were stable, with erosion dominating in many marine protected areas. Africa had the highest share of sandy shoreline and Europe the lowest in their assessment. Such numbers discipline local argument: erosion is widespread but not universal, accretion is real where sediment supply is strong, and trends depend on the period, the shoreline indicator chosen, and storm sequencing. Delta coasts such as the Mekong can erode when upstream dams and sand mining cut their sediment, even where nearby beaches are stable. Pacific atolls such as Kiribati and Tuvalu face the compound problem of sea-level rise, wave overwash, and freshwater lens salinisation, while also gaining sediment in places from reef production. Measurement must state indicator, period, and uncertainty before any claim of advance or retreat.",
      "sourceRefs": [
       "luijendijk-2018",
-      "landsat-sentinel"
+      "landsat-sentinel",
+      "huggett-2022"
      ]
     },
     {
@@ -3471,7 +3479,7 @@
    "maps": [
     {
      "id": "u7-coast-cases",
-     "title": "Coastal cases: Niger and Mekong deltas, Sundarbans, Senegal, Pacific atolls, Australia, Brazil",
+     "title": "Coastal cases: Niger and Mekong deltas, Sundarbans, Senegal, Pacific atolls, Australia, Brazil, Mozambique, Netherlands",
      "kind": "locator",
      "highlightRegions": [
       "Nigeria",
@@ -3486,20 +3494,20 @@
       "Mozambique",
       "Netherlands"
      ],
-     "claim": "Erosional and depositional coasts, delta starvation, mangrove buffers, and atoll exposure span Africa, Asia, Oceania, and South America.",
+     "claim": "Host countries locate coastal cases in the unit: deltas, mangroves, a sand spit, atolls, cliffs, barriers and nourished beaches. Shoreline change is not drawn.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Nigeria, Vietnam, Bangladesh, India, Senegal, Kiribati, Tuvalu, Australia, Brazil, Mozambique, Netherlands. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
+     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers show approximate locations only. Each carries its place name and encodes no boundary, extent or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: Niger delta — Nigeria; Mekong delta — Vietnam; Sundarbans — Bangladesh, India; Langue de Barbarie — Senegal; atolls — Kiribati, Tuvalu; cliffs and beach ridges — Australia; barrier coasts — Brazil, Mozambique; beach nourishment — Netherlands. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "luijendijk-2018"
      ],
-     "altText": "Coastal cases: Niger and Mekong deltas, Sundarbans, Senegal, Pacific atolls, Australia, Brazil. Erosional and depositional coasts, delta starvation, mangrove buffers, and atoll exposure span Africa, Asia, Oceania, and South America. Highlighted: Nigeria, Vietnam, Bangladesh, India, Senegal, Kiribati, Tuvalu, Australia, Brazil, Mozambique, Netherlands. Point markers locate Kiribati, Tuvalu, too small to read as polygons at this scale.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
+     "altText": "Coastal cases: Niger and Mekong deltas, Sundarbans, Senegal, Pacific atolls, Australia, Brazil, Mozambique, Netherlands. Host countries locate coastal cases in the unit: deltas, mangroves, a sand spit, atolls, cliffs, barriers and nourished beaches. Shoreline change is not drawn. Locator assignment: Niger delta — Nigeria; Mekong delta — Vietnam; Sundarbans — Bangladesh, India; Langue de Barbarie — Senegal; atolls — Kiribati, Tuvalu; cliffs and beach ridges — Australia; barrier coasts — Brazil, Mozambique; beach nourishment — Netherlands. Point markers are added for Kiribati and Tuvalu.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour. Approximate point locations are supplied for Kiribati, Tuvalu.",
      "pointMarkers": [
       "Kiribati",
       "Tuvalu"
@@ -3507,26 +3515,20 @@
     },
     {
      "id": "u7-beaches-measured",
-     "title": "World sandy beaches, 1984-2016 (Luijendijk and colleagues, 2018)",
+     "title": "Change along sandy beaches worldwide, 1984–2016",
      "kind": "diagram",
-     "claim": "About a quarter of sandy beaches eroded faster than 0.5 metres per year, while more accreted or were stable. The sandy share of all ice-free shoreline is context with a different denominator and is not part of that split.",
+     "claim": "Stable shoreline was the largest of the three categories in the Landsat assessment.",
      "dataSource": "Luijendijk et al. (2018), Scientific Reports 8, 6641: Landsat shoreline classification and change, 1984-2016",
      "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Data: Luijendijk et al. (2018), Scientific Reports 8, 6641: Landsat shoreline classification and change, 1984-2016.",
      "projection": "Not applicable (chart/diagram; no map projection)",
-     "normalization": "Percentages as published; change classes use the 0.5 metres per year threshold over 1984-2016. Each bar states its own denominator in its unit label; shares with different denominators are not parts of one whole and must not be summed. The context bar is assigned to a separate panel.",
-     "classBreaks": "No class breaks. Eroding, accreting and stable shares have sandy beaches as their denominator and sum to 100 percent; the sandy share of ice-free shoreline has all ice-free shoreline as its denominator and must not be compared with them as if it were a fourth category. The context value is drawn in a separate panel from the three sandy-beach change shares.",
+     "normalization": "Percent of the sandy shoreline assessed worldwide, classified by annual shoreline change over 1984–2016.",
+     "classBreaks": "Retreat greater than 0.5 m per year, advance greater than 0.5 m per year, or change within that band.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "luijendijk-2018"
      ],
      "chartData": [
-      {
-       "label": "Context, different denominator: sandy share of ice-free shoreline",
-       "value": 31,
-       "unit": "percent of ice-free shoreline that is sandy (denominator: all ice-free shoreline)",
-       "sourceRef": "luijendijk-2018"
-      },
       {
        "label": "Eroding faster than 0.5 m per year",
        "value": 24,
@@ -3546,7 +3548,7 @@
        "sourceRef": "luijendijk-2018"
       }
      ],
-     "altText": "World sandy beaches, 1984-2016 (Luijendijk and colleagues, 2018). About a quarter of sandy beaches eroded faster than 0.5 metres per year, while more accreted or were stable. Chart values (note differing denominators): Context with a different denominator, sandy share of ice-free shoreline: 31 percent of ice-free shoreline; Eroding faster than 0.5 m per year: 24 percent of sandy beaches; Accreting: 28 percent of sandy beaches; Stable: 48 percent of sandy beaches.",
+     "altText": "Sandy beaches worldwide, 1984–2016. Eroding 24 percent, accreting 28 percent and stable 48 percent. The threshold was 0.5 metres per year in either direction.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -3624,12 +3626,12 @@
    ],
    "quiz": [
     {
-     "question": "Mangrove buffering is most characteristic of:",
+     "question": "Where would you expect mangroves to buffer waves?",
      "options": [
-      "The Sundarbans and Niger delta coasts",
-      "Cliffed headlands of southern Australia",
-      "Ice-scoured shores of the Canadian Arctic",
-      "Raised beaches on the Chilean coast"
+      "On the muddy Sundarbans coast",
+      "On ice-scoured Arctic shores",
+      "Below cliffs in southern Australia",
+      "On raised beaches in Chile"
      ],
      "answerIndex": 0,
      "explanation": "Tropical deltas such as the Sundarbans and Niger carry extensive mangrove forests.",
@@ -3639,12 +3641,12 @@
      ]
     },
     {
-     "question": "Wave refraction concentrates erosion on headlands because wave crests:",
+     "question": "Why does wave refraction increase erosion on a headland?",
      "options": [
-      "Refract away from headlands toward embayments",
-      "Shoal first over the shallowest nearshore bars",
-      "Bend and converge energy on promontories",
-      "Arrive parallel to the shore at headlands"
+      "Waves lose energy before they reach it",
+      "Waves deposit sand around its base",
+      "Wave energy converges on it",
+      "Waves steepen the offshore tide"
      ],
      "answerIndex": 2,
      "explanation": "Refraction focuses wave energy on headlands and disperses it in bays.",
@@ -3657,10 +3659,10 @@
     {
      "question": "Longshore drift moves sediment along a beach mainly through:",
      "options": [
-      "Tidal currents flowing through estuary mouths",
-      "Zigzag swash and backwash from oblique waves",
-      "Rivers depositing sediment at their mouths",
-      "Wind lifting dry sand from the dune crest"
+      "Tides that fill and drain an estuary",
+      "Waves that arrive at an angle",
+      "Rivers that build out their mouths",
+      "Winds that move sand off dunes"
      ],
      "answerIndex": 1,
      "explanation": "Oblique waves drive zigzag transport along the shore.",
@@ -3671,28 +3673,29 @@
      ]
     },
     {
-     "question": "Luijendijk and colleagues found 48 percent of sandy beaches stable in 1984-2016, 28 percent accreting and 24 percent eroding faster than 0.5 m per year. The defensible reading is:",
+     "question": "From 1984 to 2016, 24 percent of sandy beaches eroded faster than 0.5 m per year, 28 percent accreted and 48 percent were stable. Which reading is correct?",
      "options": [
-      "Sandy coasts overall are gaining area in most regions",
-      "Stable beaches face little erosion risk under sea-level rise",
-      "The 31 percent sandy share can be added to the three change shares",
-      "Fast erosion affected a minority of sandy beaches, with accretion ahead of it"
+      "Most sandy beaches eroded at that rate",
+      "More beaches eroded than accreted",
+      "Accreting beaches outnumbered stable ones",
+      "Slightly more beaches accreted than eroded"
      ],
      "answerIndex": 3,
-     "explanation": "Shares are of sandy beaches; the 31 percent sandy share of all ice-free shoreline has a different denominator and must not be summed with them.",
+     "explanation": "The three shares use sandy beaches as their denominator: 28 percent accreted and 24 percent eroded faster than the threshold.",
      "claimRef": "coasts-as-landforms:shoreline-change-measured-what-satellites-show",
      "sourceRefs": [
       "luijendijk-2018",
       "landsat-sentinel"
-     ]
+     ],
+     "mapRef": "u7-beaches-measured"
     },
     {
      "question": "Groynes built to hold one resort beach commonly cause:",
      "options": [
-      "Sediment starvation and erosion downdrift",
-      "Cliff retreat to stop along the entire cell",
-      "Mangrove growth on the open sandy shore",
-      "Wider beaches along the whole coastline"
+      "Erosion farther along the drift path",
+      "Wider beaches on both sides",
+      "New mangroves on the open shore",
+      "Less wave energy in the whole bay"
      ],
      "answerIndex": 0,
      "explanation": "Groynes trap drift locally and starve downdrift beaches.",
@@ -3702,12 +3705,12 @@
      ]
     },
     {
-     "question": "Removing mangroves for shrimp ponds typically:",
+     "question": "How does removing a coastal mangrove belt for shrimp ponds affect the shore?",
      "options": [
-      "Stops longshore drift along the whole cell",
-      "Raises freshwater lenses under atolls",
-      "Builds land faster than mangroves ever did",
-      "Exposes coasts to erosion and flooding"
+      "It raises the land above storm level",
+      "It adds fine sediment to the shore",
+      "It lowers the height of storm waves",
+      "It leaves the shore more exposed to erosion"
      ],
      "answerIndex": 3,
      "explanation": "Mangroves trap sediment and dissipate waves; removal exposes the shore.",
@@ -3717,15 +3720,15 @@
      ]
     },
     {
-     "question": "A single beach survey after a storm cannot prove permanent erosion because:",
+     "question": "Why compare a post-storm beach survey with surveys from other seasons before inferring long-term erosion?",
      "options": [
-      "Storms deposit sediment that fair weather then removes",
-      "Beaches are stores varying seasonally and with storms",
-      "Post-storm surveys systematically overstate beach width",
-      "Nourishment usually follows storm erosion within weeks"
+      "Storm waves change the survey datum",
+      "Beach width varies through the year",
+      "Seasonal sampling removes tidal effects",
+      "Sand supply peaks just after storms"
      ],
      "answerIndex": 1,
-     "explanation": "Beach volume varies seasonally and with storms, so one post-storm survey cannot separate event response from permanent erosion; tide timing and nourishment must also be controlled.",
+     "explanation": "A beach may recover after a storm. Repeated surveys at comparable tides are needed to show a lasting trend.",
      "claimRef": "coasts-as-landforms:common-errors",
      "sourceRefs": [
       "luijendijk-2018",
@@ -3733,15 +3736,15 @@
      ]
     },
     {
-     "question": "Which pair of processes directly reduces sediment delivery to, and removes sediment from, the Mekong delta?",
+     "question": "Which change directly lowers the supply of sediment to the Mekong delta?",
      "options": [
-      "Subsidence from groundwater pumping in the delta plain",
-      "Tidal amplification as channels deepen and widen",
-      "Upstream dam trapping and in-channel sand mining",
-      "Sea-level rise outpacing vertical accretion locally"
+      "Land subsidence in the delta plain",
+      "Sea-level rise along the delta coast",
+      "Sediment trapping behind upstream dams",
+      "Stronger tides in deepened channels"
      ],
      "answerIndex": 2,
-     "explanation": "Dam trapping reduces sediment delivery and sand mining removes sediment directly. Subsidence, tidal change and sea-level rise affect relative elevation and flooding, but they are not sediment-supply terms, and no largest-term ranking follows without a dated sediment budget.",
+     "explanation": "Trapping reduces the sediment that arrives. The other changes affect elevation or flooding but are not supply terms.",
      "claimRef": "coasts-as-landforms:shoreline-change-measured-what-satellites-show",
      "sourceRefs": [
       "huggett-2022",
@@ -3782,7 +3785,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def retreat_rate(metres, years): return metres / years rate = retreat_rate(18, 30)\nprint(rate, 'm/yr; nourishment life', 30 / rate, 'years')",
+    "snippet": "def retreat_rate(metres, years):\n    return metres / years\nrate = retreat_rate(18, 30)\nprint(rate, 'm/yr; nourishment life', 30 / rate, 'years')",
     "purpose": "Compute shoreline retreat rate and nourishment lifetime."
    },
    "codeReason": null,
@@ -3948,7 +3951,8 @@
      "body": "Drainage pattern diagnoses structure and history. Dendritic patterns, branching like a tree, develop on uniform rock or gentle slopes, as across much of the Amazon basin and West African shield. Trellis patterns, with parallel main streams joined by short tributaries, follow folded sedimentary ridges in the Appalachians and the Zagros foothills. Radial drainage flows outward from volcanic cones and domes such as Kilimanjaro and Mount Kenya. Rectangular patterns follow joint and fault grids, as in parts of the Canadian Shield and Arabia. Parallel drainage marks steep uniform slopes, and deranged drainage, with lakes and irregular channels, marks recently glaciated terrain in Finland and Canada. Anomalies matter most: a river cutting through a ridge in a water gap, barbed tributaries joining against flow direction, or an elbow of capture all suggest drainage rearrangement. Willett and colleagues showed that a transformed river-profile metric, chi, maps disequilibrium across divides: where chi differs across a divide, the contrast can indicate disequilibrium and possible divide migration, under stated assumptions about base level, uplift, erodibility and drainage process; it is not by itself proof of present migration. Basins do reorganise, as demonstrated in China, Taiwan, and the southeastern United States. Pattern is thus quantitative evidence, not just description.",
      "sourceRefs": [
       "willett-2014",
-      "copernicus-dem"
+      "copernicus-dem",
+      "huggett-2022"
      ]
     },
     {
@@ -3961,9 +3965,9 @@
     },
     {
      "heading": "Palaeolandscapes: reading past climates and surfaces",
-     "body": "Old land surfaces preserve past conditions. Laterite and bauxite profiles in West Africa, India, and Australia record long tropical weathering under former climates and stable surfaces. Palaeodrainage in the Sahara, visible in satellite imagery as buried river channels beneath sand, records former surface drainage under a wetter regime; assigning those channels to a specific epoch such as the early Holocene requires independent dating from lake sediments, speleothems or other archives, because channel form alone does not establish age. Raised beaches, marine terraces, and submerged forests record sea-level and crustal movement around Japan, Chile, and the North Sea. Loess, dune fields now stabilised by vegetation in the Kalahari and Australia, and glacial deposits far beyond present ice all mark former process regimes. Cave sediments and speleothems, lake cores, and offshore sediment records date and quantify these changes. Reading palaeolandscapes requires separating inheritance from active process: a stabilised dune is evidence about past wind and vegetation, not present migration, and a dry valley in limestone records capture underground, not present surface flow. Much of the inhabited world farms, builds, and travels on inherited surfaces whose origins explain their soils, water, and hazards.",
+     "body": "Old land surfaces preserve past conditions. Laterite and bauxite profiles in West Africa, India, and Australia record long tropical weathering under former climates and stable surfaces. Palaeodrainage in the eastern Sahara, seen by spaceborne radar as valleys beneath thin sand, records former surface drainage under a wetter regime; assigning those channels to a specific epoch such as the early Holocene requires independent dating from lake sediments, speleothems or other archives, because channel form alone does not establish age. Raised beaches, marine terraces, and submerged forests record sea-level and crustal movement around Japan, Chile, and the North Sea. Loess, dune fields now stabilised by vegetation in the Kalahari and Australia, and glacial deposits far beyond present ice all mark former process regimes. Cave sediments and speleothems, lake cores, and offshore sediment records date and quantify these changes. Reading palaeolandscapes requires separating inheritance from active process: a stabilised dune is evidence about past wind and vegetation, not present migration, and a dry valley in limestone records capture underground, not present surface flow. Much of the inhabited world farms, builds, and travels on inherited surfaces whose origins explain their soils, water, and hazards.",
      "sourceRefs": [
-      "landsat-sentinel",
+      "mccauley-1982",
       "huggett-2022"
      ]
     },
@@ -3976,7 +3980,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Four errors recur. First, form alone does not prove process or age: similar slopes and valleys arise by different routes, a problem called equifinality, so independent dating and sediment evidence are required. Second, old does not mean low or simple; ancient surfaces can be uplifted to high elevation, as on parts of the Tibetan and Ethiopian plateaus, and young landscapes can be low where deposition dominates. Third, equilibrium is not the default; most landscapes carry transient responses to uplift, capture, and climate change, and assuming adjustment hides the history. Fourth, DEM-derived numbers without stated resolution, projection, and vertical datum are not comparable between studies. A related error reads human modification as a thin veneer; terraces, dams, mining, and urbanisation now move sediment at rates rivalling rivers in many basins, so people belong inside the landscape system. Sound reading states scale, separates inheritance from activity, and names the evidence that would change the interpretation.",
+     "body": "Four errors recur. First, form alone does not prove process or age: similar slopes and valleys arise by different routes, a problem called equifinality, so independent dating and sediment evidence are required. Second, old does not mean low or simple; ancient surfaces can be uplifted to high elevation, as on parts of the Tibetan and Ethiopian plateaus, and young landscapes can be low where deposition dominates. Third, equilibrium is not the default; most landscapes carry transient responses to uplift, capture, and climate change, and assuming adjustment hides the history. Fourth, DEM-derived numbers without stated resolution, projection, and vertical datum are not comparable between studies. A related error reads human modification as a thin veneer; terraces, dams, mining, and urbanisation now move large amounts of sediment in many basins, so people belong inside the landscape system. Sound reading states scale, separates inheritance from activity, and names the evidence that would change the interpretation.",
      "sourceRefs": [
       "huggett-2022",
       "willett-2014"
@@ -4044,7 +4048,7 @@
    "maps": [
     {
      "id": "u8-landscape-readings",
-     "title": "Landscape readings: Tibetan margin, Australian craton, East African highlands, Sahara palaeodrainage",
+     "title": "Landscape readings: Tibetan margin, Australian craton, East African highlands, Sahara, Brazil, South Africa",
      "kind": "locator",
      "highlightRegions": [
       "China",
@@ -4059,24 +4063,24 @@
       "Brazil",
       "South Africa"
      ],
-     "claim": "Contrasting landscape histories, from collision margins to ancient cratons and rift highlands, span Asia, Australia, Africa, and South America.",
+     "claim": "Host countries locate the landscape readings in the unit. Relief, drainage and landform ages are not drawn.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: China, Nepal, Australia, Ethiopia, Kenya, Tanzania, Algeria, Libya, Chad, Brazil, South Africa. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: Tibetan Plateau margin — China, Nepal; craton — Australia; rift highlands — Ethiopia, Kenya, Tanzania; Sahara palaeodrainage — Algeria, Libya, Chad; chapadas — Brazil; Cape Fold Belt — South Africa. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "willett-2014"
      ],
-     "altText": "Landscape readings: Tibetan margin, Australian craton, East African highlands, Sahara palaeodrainage. Contrasting landscape histories, from collision margins to ancient cratons and rift highlands, span Asia, Australia, Africa, and South America. Highlighted: China, Nepal, Australia, Ethiopia, Kenya, Tanzania, Algeria, Libya, Chad, Brazil, South Africa.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Landscape readings: Tibetan margin, Australian craton, East African highlands, Sahara, Brazil, South Africa. Host countries locate the landscape readings in the unit. Relief, drainage and landform ages are not drawn. Locator assignment: Tibetan Plateau margin — China, Nepal; craton — Australia; rift highlands — Ethiopia, Kenya, Tanzania; Sahara palaeodrainage — Algeria, Libya, Chad; chapadas — Brazil; Cape Fold Belt — South Africa.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
      "id": "u8-drainage-patterns",
-     "title": "Drainage pattern settings: Amazon, Zagros, Kilimanjaro, Canadian Shield, Finland",
+     "title": "Drainage pattern settings: Amazon, Zagros, Appalachians, Kilimanjaro, Canadian Shield, Finland",
      "kind": "locator",
      "highlightRegions": [
       "Brazil",
@@ -4087,20 +4091,20 @@
       "Finland",
       "United States of America"
      ],
-     "claim": "Dendritic, trellis, radial, rectangular, and deranged drainage each mark a structural or glacial setting.",
+     "claim": "Host countries locate examples of dendritic, trellis, radial, rectangular and deranged drainage. The patterns themselves are not drawn.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); country highlights are locators for the named cases, whose extents are described in the text. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Brazil, Peru, Iran, Tanzania, Canada, Finland, United States of America. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: dendritic — Brazil and Peru (Amazon basin); trellis — Iran (Zagros foothills), United States of America (Appalachians); radial — Tanzania (Kilimanjaro); rectangular — Canada (parts of the Shield); deranged — Finland, Canada. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "huggett-2022"
      ],
-     "altText": "Drainage pattern settings: Amazon, Zagros, Kilimanjaro, Canadian Shield, Finland. Dendritic, trellis, radial, rectangular, and deranged drainage each mark a structural or glacial setting. Highlighted: Brazil, Peru, Iran, Tanzania, Canada, Finland, United States of America.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Drainage pattern settings: Amazon, Zagros, Appalachians, Kilimanjaro, Canadian Shield, Finland. Host countries locate examples of dendritic, trellis, radial, rectangular and deranged drainage. The patterns themselves are not drawn. Locator assignment: dendritic — Brazil and Peru (Amazon basin); trellis — Iran (Zagros foothills), United States of America (Appalachians); radial — Tanzania (Kilimanjaro); rectangular — Canada (parts of the Shield); deranged — Finland, Canada.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
    ],
    "cards": [
@@ -4161,8 +4165,8 @@
      ]
     },
     {
-     "front": "What does chi contrast across a drainage divide predict?",
-     "back": "Divide migration and basin reorganisation toward geometric equilibrium, as Willett and colleagues demonstrated.",
+     "front": "What can a chi contrast across a drainage divide indicate?",
+     "back": "Possible divide migration, if uplift, climate and rock erodibility are comparable on both sides. It is not proof of movement now.",
      "sourceRefs": [
       "willett-2014",
       "copernicus-dem"
@@ -4178,28 +4182,28 @@
    ],
    "quiz": [
     {
-     "question": "Buried river channels under Saharan sand, without independent dating, indicate:",
+     "question": "Radar shows river-like channels beneath Saharan sand, but they have not been dated. What do they indicate?",
      "options": [
-      "Tidal channels cut by a former ocean",
-      "Present-day rivers flowing beneath the dunes",
-      "Former surface drainage under a wetter regime",
-      "Volcanic fissures splitting the desert surface"
+      "Tidal flow from a former sea",
+      "Rivers that flow there today",
+      "Surface rivers in a wetter past",
+      "Cracks made by volcanic activity"
      ],
      "answerIndex": 2,
      "explanation": "Channel form records former drainage; assigning it to a specific epoch such as the early Holocene needs independent dating, because form alone does not establish age.",
      "claimRef": "reading-landscapes-landscape-evolution:palaeolandscapes-reading-past-climates-and-surfaces",
      "sourceRefs": [
-      "landsat-sentinel",
+      "mccauley-1982",
       "huggett-2022"
      ]
     },
     {
      "question": "Trellis drainage most likely indicates terrain of:",
      "options": [
-      "A volcanic cone with radial streams",
-      "Recently glaciated deranged lowland",
-      "Uniform granite under a gentle slope",
-      "Folded sedimentary ridges and valleys"
+      "A volcanic cone",
+      "Recently glaciated lowland",
+      "Uniform granite",
+      "Folded ridges and valleys"
      ],
      "answerIndex": 3,
      "explanation": "Parallel streams follow folded ridge-and-valley structure.",
@@ -4209,12 +4213,12 @@
      ]
     },
     {
-     "question": "Willett and colleagues used chi contrast to identify:",
+     "question": "Across a divide with comparable uplift, climate and erodibility, what do contrasting chi values help identify?",
      "options": [
-      "Drainage divides likely to migrate",
-      "Dune fields likely to stabilise",
-      "Coasts likely to accrete sediment",
-      "Caves likely to collapse underground"
+      "A divide prone to migration",
+      "A reach with rising sediment supply",
+      "A basin with declining rainfall",
+      "A valley affected by glacial scour"
      ],
      "answerIndex": 0,
      "explanation": "Chi disequilibrium across a divide indicates likely migration and capture where uplift, climate and erodibility are comparable; it is not by itself proof of present migration.",
@@ -4227,10 +4231,10 @@
     {
      "question": "Equifinality warns landscape readers that:",
      "options": [
-      "Similar forms can arise by different histories",
-      "Old surfaces are typically low and simple",
-      "Landscapes converge on a common final form",
-      "Dating evidence replaces mapping of landform relations"
+      "Different histories produce similar forms",
+      "Similar forms require identical climates",
+      "Relief declines at a uniform rate",
+      "Drainage density determines surface age"
      ],
      "answerIndex": 0,
      "explanation": "Form alone cannot prove process or age.",
@@ -4243,10 +4247,10 @@
     {
      "question": "Radial drainage around Kilimanjaro reflects:",
      "options": [
-      "Folded ridges guiding parallel streams along valleys",
-      "Fault grids imposing rectangular channels",
-      "Ice sheets deranging lowland drainage",
-      "Streams flowing outward from a volcanic cone"
+      "Parallel folds in sedimentary rock",
+      "Crossing faults in hard bedrock",
+      "Lakes left by a melted ice sheet",
+      "Slopes that fall away from a cone"
      ],
      "answerIndex": 3,
      "explanation": "Volcanic cones shed drainage outward in all directions.",
@@ -4256,15 +4260,15 @@
      ]
     },
     {
-     "question": "An ancient weathering surface found at high elevation suggests:",
+     "question": "An old weathering surface formed near sea level. It now lies high above sea level with little change in global sea level. What follows?",
      "options": [
-      "Weathering rates increase with elevation in humid climates",
-      "Relief production outpaces denudation in young orogens",
-      "Old surfaces can be uplifted after formation",
-      "Surface age increases systematically toward drainage divides"
+      "The weathering front migrated downwards",
+      "The surface formed after uplift",
+      "The land rose after weathering",
+      "The climate cooled before uplift"
      ],
      "answerIndex": 2,
-     "explanation": "Uplift can raise old, deeply weathered surfaces to plateau heights.",
+     "explanation": "Deep weathering can develop on a stable, lower surface that is raised later. Dating is needed to confirm the order.",
      "claimRef": "reading-landscapes-landscape-evolution:common-errors",
      "sourceRefs": [
       "huggett-2022"
@@ -4273,10 +4277,10 @@
     {
      "question": "Deranged drainage with many lakes in Finland indicates:",
      "options": [
-      "Aeolian deposition filling river valleys",
-      "Recent glaciation disrupting drainage",
-      "Tropical tower karst dissolution",
-      "Subduction building a volcanic arc"
+      "Wind-blown sand filling the valleys",
+      "Ice sheets disrupting earlier drainage",
+      "Limestone dissolving into tall towers",
+      "Volcanoes blocking the main rivers"
      ],
      "answerIndex": 1,
      "explanation": "Ice-sheet retreat left irregular, lake-filled drainage.",
@@ -4286,15 +4290,15 @@
      ]
     },
     {
-     "question": "A transient landscape is one that:",
+     "question": "Uplift ended long ago, but knickpoints are still moving up a river network. Which term describes this landscape?",
      "options": [
-      "Has adjusted its form to present-day process rates",
-      "Still carries responses to past perturbations",
-      "Adjusts mainly during rare, high-magnitude events",
-      "Has form set entirely by present-day processes"
+      "Dynamic equilibrium",
+      "Transient",
+      "Peneplain",
+      "Stable craton"
      ],
      "answerIndex": 1,
-     "explanation": "A transient landscape still carries responses to past perturbations; inherited forms are one expression of that, not the definition.",
+     "explanation": "A transient landscape is still adjusting to a past change. Migrating knickpoints are one sign of that adjustment.",
      "claimRef": "reading-landscapes-landscape-evolution:landscape-evolution-models-cycles-equilibrium-transience",
      "sourceRefs": [
       "willett-2014",
@@ -4376,6 +4380,12 @@
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
      "locator": "Constructed material in this unit: exercises; figures are illustrative teaching data, not measured values.",
      "vintage": "Constructed for this unit; no external dataset vintage"
+    },
+    {
+     "id": "mccauley-1982",
+     "citation": "McCauley, J. F. et al. (1982) Subsurface valleys and geoarcheology of the Eastern Sahara revealed by shuttle radar. Science 218, 1004-1020. doi:10.1126/science.218.4576.1004.",
+     "locator": "pp. 1004-1020; SIR-A radar images of sand-covered valleys in the eastern Sahara",
+     "vintage": "1982; radar data from 1981"
     }
    ],
    "lecture": {

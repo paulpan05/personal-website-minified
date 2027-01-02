@@ -33,7 +33,7 @@
    "study": [
     {
      "heading": "Four terms that must not be merged",
-     "body": "A hazard is a process with potential to cause harm: ground shaking, storm surge, river flood, drought, wildfire smoke, or a heatwave. Exposure counts people, homes, crops, roads, hospitals, and ecosystems located where that process can reach. Vulnerability describes susceptibility to harm and difficulty recovering: a well-built, insured house on high ground and an informal dwelling of scrap materials beside a drain may share exposure to the same flood yet face different outcomes. Risk is the expected consequence over a stated period, combining hazard probability and intensity with exposure and vulnerability. Capacity, the resources people can mobilise to prepare, respond, and recover, is often treated as the counterpart of vulnerability. Keeping the terms separate matters because each points to a different intervention: hazards are rarely removed, but exposure can be planned, buildings strengthened, warnings improved, and livelihoods protected. A disaster is therefore not the hazard alone; it is harm realised when hazard meets exposed, vulnerable people and systems.",
+     "body": "A hazard is a process with potential to cause harm: ground shaking, storm surge, river flood, drought, wildfire smoke, or a heatwave. Exposure counts people, homes, crops, roads, hospitals, and ecosystems located where that process can reach. Vulnerability describes susceptibility to harm and difficulty recovering: a well-built, insured house on high ground and an informal dwelling of scrap materials beside a drain may share exposure to the same flood yet face different outcomes. Risk is the potential for loss over a stated period, combining hazard probability and intensity with exposure and vulnerability. Expected annual loss is one way to summarise it. Capacity, the resources people can mobilise to prepare, respond, and recover, is often treated as the counterpart of vulnerability. Keeping the terms separate matters because each points to a different intervention: hazards are rarely removed, but exposure can be planned, buildings strengthened, warnings improved, and livelihoods protected. A disaster is therefore not the hazard alone; it is harm realised when hazard meets exposed, vulnerable people and systems.",
      "sourceRefs": [
       "undrr-gar2022",
       "smith-2023"
@@ -41,8 +41,9 @@
     },
     {
      "heading": "Why unequal hazards produce unequal disasters",
-     "body": "Compare the 2010 Haiti and Chile earthquakes, which were not similar in size: Haiti's was magnitude 7.0 on 12 January 2010, while Chile's, weeks later on 27 February, was magnitude 8.8 — on the usual magnitude-energy scaling, several hundred times the energy release. Yet deaths were catastrophic in Haiti and far fewer in Chile. Haiti's capital region combined dense, fragile housing, weak enforcement of building standards, limited emergency capacity, and deep poverty; Chile, wealthier and with stronger codes and institutions, suffered serious damage but far fewer deaths despite the far larger earthquake. The comparison is not a controlled experiment, and depth, distance, and local soils differed, yet it exposes the central geographic lesson: mortality is patterned by social and built conditions as much as by geophysics. The same pattern recurs in floods in Pakistan and Mozambique, heat in informal settlements in Karachi and Delhi, and storms striking low-lying delta communities in Bangladesh. Vulnerability is produced over time by land markets that push poor households onto risky plots, by exclusion from services, by insecure tenure, and by livelihoods with no buffer. Wisner and colleagues called this progression from root causes through dynamic pressures to unsafe conditions the Pressure and Release model.",
+     "body": "The US Geological Survey reports a magnitude 7.0 earthquake near Léogâne, Haiti, on 12 January 2010 and a magnitude 8.8 earthquake in the Maule region of Chile on 27 February 2010. What would you need to compare mortality in the affected settlements? First establish the shaking experienced at each site, allowing for depth, distance and local soils. Then identify who was present, which buildings they occupied and how those buildings performed. Emergency access and treatment capacity also matter. Magnitudes alone cannot separate these effects.\n\nAsk similar questions about floods in Pakistan and Mozambique, heat in informal settlements in Karachi and Delhi, and storms striking low-lying delta communities in Bangladesh. Vulnerability is produced over time by land markets that push poor households onto risky plots, by exclusion from services, by insecure tenure, and by livelihoods with no buffer. Wisner and colleagues called this progression from root causes through dynamic pressures to unsafe conditions the Pressure and Release model.",
      "sourceRefs": [
+      "usgs-2010-events",
       "smith-2023",
       "wisner-2004"
      ]
@@ -143,20 +144,20 @@
    "maps": [
     {
      "id": "u1-unequal-outcomes",
-     "title": "Unequal outcomes after major hazards: case locations",
+     "title": "Locations for studying disaster risk",
      "kind": "locator",
      "dataSource": "Natural Earth 110m countries; categorical case locations from cited sources",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Case selection and labels are original to this unit.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Haiti, Chile, Pakistan, Mozambique, Bangladesh. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
-     "claim": "Case locations for unequal disaster outcomes discussed in the text, including Haiti (magnitude 7.0, 2010) and Chile (magnitude 8.8, 2010), where the far larger earthquake caused far fewer deaths, with flood and storm cases in Pakistan, Mozambique and Bangladesh.",
+     "classBreaks": "One locator highlight. Earthquakes in Haiti and Chile, floods in Pakistan and Mozambique, and coastal storms in Bangladesh.",
+     "claim": "Country highlights locate cases without showing local intensity or losses.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
-      "wisner-2004",
-      "undrr-gar2022"
+      "usgs-2010-events",
+      "wisner-2004"
      ],
      "highlightRegions": [
       "Haiti",
@@ -165,20 +166,20 @@
       "Mozambique",
       "Bangladesh"
      ],
-     "altText": "Unequal outcomes after major hazards: case locations. Case locations for unequal disaster outcomes discussed in the text, including Haiti (magnitude 7.0, 2010) and Chile (magnitude 8.8, 2010), where the far larger earthquake caused far fewer deaths, with flood and storm cases in Pakistan, Mozambique and Bangladesh. Highlighted: Haiti, Chile, Pakistan, Mozambique, Bangladesh.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Locations for studying disaster risk. Earthquakes in Haiti and Chile, floods in Pakistan and Mozambique, and coastal storms in Bangladesh. Country highlights locate cases without showing local intensity or losses.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
      "id": "u1-risk-components",
-     "title": "Risk needs four ingredients",
+     "title": "One hazard, four outcomes: teaching index",
      "kind": "diagram",
      "dataSource": "Illustrative index, labelled as such; not measured data",
      "license": "Original diagram; illustrative values, no third-party data. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Original diagram from the values stated in the chart; no basemap and no third-party data reproduced.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Index values are illustrative and unitless; they must not be read as observed losses",
-     "classBreaks": "No class breaks; four labelled illustrative bars (hazard, exposure, vulnerability and capacity varied)",
-     "claim": "Disaster consequence needs hazard, exposure and vulnerability together, and strong capacity reduces it: removing exposure or vulnerability can prevent disaster even when the hazard itself cannot be removed.",
+     "classBreaks": "No class breaks; four labelled bars. Exposure, vulnerability and capacity vary while the hazard is held constant.",
+     "claim": "The hazard is the same in all four cases. The teaching index is 0 with nobody exposed, 25 with low vulnerability, 100 with high vulnerability, and 40 when strong capacity offsets high vulnerability.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "smith-2023",
@@ -210,7 +211,7 @@
        "sourceRef": "synthesis"
       }
      ],
-     "altText": "Risk needs four ingredients. Disaster consequence needs hazard, exposure and vulnerability together, and strong capacity reduces it: removing exposure or vulnerability can prevent disaster even when the hazard itself cannot be removed. Chart values: Hazard present, nobody exposed: 0 illustrative disaster consequence index; Hazard, exposed, low vulnerability: 25 illustrative disaster consequence index; Hazard, exposed, high vulnerability: 100 illustrative disaster consequence index; Hazard, exposed, high vulnerability, strong capacity: 40 illustrative disaster consequence index.",
+     "altText": "The hazard is the same in all four cases. The teaching index is 0 with nobody exposed, 25 with low vulnerability, 100 with high vulnerability, and 40 when strong capacity offsets high vulnerability.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -275,6 +276,7 @@
      "front": "Haiti 2010 versus Chile 2010 teaches what, with what caution?",
      "back": "Building quality, poverty, and institutions pattern mortality; depth, distance, and soils also differed, so it is not a controlled experiment.",
      "sourceRefs": [
+      "usgs-2010-events",
       "smith-2023"
      ]
     },
@@ -288,15 +290,15 @@
    ],
    "quiz": [
     {
-     "question": "A flood map colours only water depth across a city. What is missing before it can be called a risk map?",
+     "question": "A flood scenario has a known annual probability and mapped depths. Which pair of additional layers would let an analyst estimate direct building damage?",
      "options": [
-      "A map of where people and assets are exposed",
-      "A darker blue for the deepest floodwater zones",
-      "The names of every river entering the city boundary",
-      "Exposure and vulnerability of people and assets"
+      "Channel slope and rainfall intensity",
+      "Road width and distance to a shelter",
+      "Catchment area and upstream storage",
+      "Building values and depth–damage curves"
      ],
      "answerIndex": 3,
-     "explanation": "Depth is hazard; a risk map also needs who and what is exposed and how vulnerable they are. Exposure alone is not enough.",
+     "explanation": "Located building values measure exposure. Depth–damage curves estimate the fraction lost at each depth for each building type.",
      "claimRef": "hazard-exposure-vulnerability-risk-framework:four-terms-that-must-not-be-merged",
      "sourceRefs": [
       "undrr-gar2022",
@@ -304,12 +306,12 @@
      ]
     },
     {
-     "question": "Two districts with the same population face identical shaking. District A has fragile informal housing; B has enforced codes. Expected deaths are:",
+     "question": "Two districts have equal populations, occupancy and shaking. A has fragile homes and B has earthquake-resistant ones. Other conditions match. Where is expected mortality higher?",
      "options": [
-      "Unknowable, because housing never affects outcomes",
-      "Equal, because magnitude alone determines mortality",
-      "Higher in A, because vulnerability differs sharply",
-      "Higher in B, because enforced codes attract investment"
+      "In B due to greater exposure",
+      "Equal due to equal shaking",
+      "In A due to building fragility",
+      "In B due to greater hazard"
      ],
      "answerIndex": 2,
      "explanation": "Building fragility and related social conditions pattern earthquake mortality.",
@@ -320,15 +322,15 @@
      ]
     },
     {
-     "question": "Ranking disasters by monetary loss alone tends to:",
+     "question": "Which locations receive more weight in a ranking by absolute asset loss if the same fraction of assets is destroyed?",
      "options": [
-      "Favour poor places where mortality is often highest",
-      "Equalise losses across rich and poor countries",
-      "Favour wealthy places where assets are worth more",
-      "Remove the need to count deaths and displacement"
+      "Places with more tenants",
+      "Places with older residents",
+      "Places with costlier assets",
+      "Places with larger land areas"
      ],
      "answerIndex": 2,
-     "explanation": "Money measures asset value, not human harm, so rich coasts dominate loss tables.",
+     "explanation": "The same fraction of a larger asset value gives a larger monetary loss.",
      "claimRef": "hazard-exposure-vulnerability-risk-framework:reading-risk-numbers-and-disaster-databases-honestly",
      "sourceRefs": [
       "em-dat",
@@ -336,12 +338,12 @@
      ]
     },
     {
-     "question": "A rising count of recorded disasters over decades, without any increase in underlying hazard frequency, may reflect:",
+     "question": "Recorded disasters increase although the hazard frequency is unchanged. Which explanation is possible?",
      "options": [
-      "Improved building codes across exposed regions",
-      "Small events becoming more frequent in every region",
-      "A shift of settlement away from hazardous places",
-      "Better reporting and growing exposure as well"
+      "Stronger buildings in exposed areas",
+      "Fewer people in dangerous places",
+      "Stricter thresholds for recording events",
+      "Better reporting and greater exposure"
      ],
      "answerIndex": 3,
      "explanation": "Rising recorded counts can reflect better reporting and growing exposure even if hazard frequency is unchanged; improved recording of small events is part of the reporting effect.",
@@ -354,10 +356,10 @@
     {
      "question": "In the Pressure and Release model, unsafe conditions arise from:",
      "options": [
-      "Root causes and pressures such as exclusion",
-      "Chance events with little social patterning",
-      "Hazard intensity acting largely on its own",
-      "Excess capacity in poor neighbourhoods"
+      "Root causes and social pressures",
+      "The strength of the hazard alone",
+      "Random events without social causes",
+      "High capacity in poor districts"
      ],
      "answerIndex": 0,
      "explanation": "Wisner and colleagues trace unsafe conditions to root causes and dynamic pressures.",
@@ -368,12 +370,12 @@
      ]
     },
     {
-     "question": "A levee protects a port but pushes floodwater toward villages. This illustrates:",
+     "question": "A levee lowers flood depths at a port but raises them at nearby villages. What has happened?",
      "options": [
-      "Exposure falling equally for every resident everywhere",
-      "Risk being transferred between places and groups",
-      "Risk being abolished by engineering works",
-      "Vulnerability becoming purely physical"
+      "Exposure has shifted into the port",
+      "Risk has shifted toward the villages",
+      "Regional rainfall intensity has risen",
+      "Village building standards have fallen"
      ],
      "answerIndex": 1,
      "explanation": "Protection for one place can redistribute residual risk to another.",
@@ -384,12 +386,12 @@
      ]
     },
     {
-     "question": "A social vulnerability index exported unchanged from US counties to Lagos is suspect because:",
+     "question": "A US county index gives weight to variables unrelated to local tenure in Lagos. What is the main problem in applying it there?",
      "options": [
-      "Its variables measure hazard intensity rather than social vulnerability",
-      "Hazard exposure in Lagos is dominated by flooding and heat",
-      "Indicators and weights are place-specific judgements",
-      "Its weights rank income above every other variable"
+      "Excess precision in the rainfall model",
+      "Missing values for hazard frequency",
+      "Poor local validity of the indicators",
+      "Inconsistent units for economic losses"
      ],
      "answerIndex": 2,
      "explanation": "Variables such as tenure, language, and livelihood structure differ by place, so imported indicators and weights embed judgements that may not hold in Lagos.",
@@ -400,15 +402,15 @@
      ]
     },
     {
-     "question": "Expected annual loss is most misleading when:",
+     "question": "One town has small losses each year. Another has the same mean annual loss from rare disasters. What distinguishes the second town?",
      "options": [
-      "A rare catastrophe overwhelms services in one year",
-      "Uncertainty ranges accompany the estimate",
-      "Losses are averaged over a stated long period of record",
-      "Budget planners compare average yearly burdens"
+      "Greater variation in annual loss",
+      "Higher mean annual damage",
+      "Lower cost per damaging event",
+      "More frequent damaging events"
      ],
      "answerIndex": 0,
-     "explanation": "Averages hide the extreme year that breaks hospitals, budgets, and livelihoods.",
+     "explanation": "The second town alternates between years with no losses and years with large losses. Its losses vary more around the same mean.",
      "claimRef": "hazard-exposure-vulnerability-risk-framework:reading-risk-numbers-and-disaster-databases-honestly",
      "sourceRefs": [
       "em-dat",
@@ -430,10 +432,12 @@
     {
      "prompt": "Using the case-location map, explain why calling the 2010 Haiti earthquake simply a natural disaster hides the geography. Refer to exposure, vulnerability, and capacity.",
      "kind": "rubric",
-     "rubric": "Credit: dense fragile housing and poverty in the capital region; weak code enforcement and emergency capacity; contrast with stronger institutions elsewhere; caution that shaking conditions also differed. No credit for blaming victims' choices alone.",
-     "modelAnswer": "The shaking was natural; mass mortality followed exposure of a dense capital population in fragile housing, deep poverty, insecure services, and limited response capacity. Chile's stronger codes and institutions reduced deaths in a larger earthquake, though depth and distance differed, so the lesson is patterned vulnerability, not a controlled experiment.",
+     "rubric": "Identify local exposure, one source of structural vulnerability and a constraint on response. Explain why magnitude alone is insufficient.",
+     "modelAnswer": "Map people and buildings in the zone of strong shaking. Check building fragility, road access and emergency capacity. The epicentre and magnitude alone cannot tell us how these factors varied across neighbourhoods.",
      "sourceRefs": [
-      "undrr-gar2022"
+      "usgs-2010-events",
+      "smith-2023",
+      "wisner-2004"
      ]
     },
     {
@@ -449,7 +453,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def expected_annual_loss(probability, loss): return probability * loss print(expected_annual_loss(0.02, 500_000_000)) # 10000000.0\nprint(expected_annual_loss(0.20, 10_000_000)) # 2000000.0",
+    "snippet": "def expected_annual_loss(probability, loss):\n    return probability * loss\nprint(expected_annual_loss(0.02, 500_000_000)) # 10000000.0\nprint(expected_annual_loss(0.20, 10_000_000)) # 2000000.0",
     "sourceRefs": [
      "synthesis"
     ]
@@ -526,6 +530,12 @@
      "citation": "Government of Pakistan, Asian Development Bank, European Union, UNDP and World Bank (2022) Pakistan Floods 2022: Post-Disaster Needs Assessment.",
      "locator": "2022 monsoon flood impacts, relief and recovery needs, including tenant and landless households",
      "vintage": "2022 post-disaster assessment"
+    },
+    {
+     "id": "usgs-2010-events",
+     "citation": "U.S. Geological Survey, Earthquake Hazards Program: event pages for the M 7.0 Haiti earthquake of 12 January 2010 and the M 8.8 Chile earthquake of 27 February 2010.",
+     "locator": "USGS event pages for location, magnitude and date. https://earthquake.usgs.gov/earthquakes/eventpage/usp000h60h/executive and https://earthquake.usgs.gov/earthquakes/eventpage/us2010tfan",
+     "vintage": "Event records as published by USGS, accessed December 2026"
     }
    ],
    "lecture": {
@@ -672,7 +682,7 @@
     },
     {
      "heading": "Unequal seismic risk within the same city",
-     "body": "Within one city, seismic risk follows income and tenure. Wealthier households buy engineered buildings on safer ground, insure contents, and can rent elsewhere during repairs. Poorer residents occupy older, subdivided, or self-built housing, often on steep slopes, filled land, or flood-prone flats, and renters cannot retrofit what they do not own. Reconstruction support that requires formal title, documents or travel to administrative centres systematically reaches remote, tenant and lower-caste households last; camp displacement after major earthquakes likewise lasts longest for those without title or income. Retrofit subsidies, rental housing standards, and reconstruction grants that require formal title can each widen or narrow these gaps depending on design. PAGER, the USGS rapid loss-estimation system, combines shaking, population, and building fragility to estimate impact within minutes, but its global building inventory is modelled, not surveyed, and local knowledge must correct it. Global vulnerability, not only global hazard, decides who survives.",
+     "body": "Within one city, seismic risk can vary with income and tenure. Higher incomes can widen access to stronger buildings, insurance and temporary housing. Lower incomes can limit people to older or self-built homes, sometimes on weak ground. Renters usually need an owner's consent for structural retrofitting. Reconstruction support that requires formal title, documents or travel can delay or exclude tenants, remote households and people without papers. Retrofit subsidies, rental housing standards, and reconstruction grants that require formal title can each widen or narrow these gaps depending on design. PAGER, the USGS rapid loss-estimation system, combines shaking, population, and building fragility to estimate impact within minutes, but its global building inventory is modelled, not surveyed, and local knowledge must correct it. Vulnerability, and not only the hazard, affects who survives.",
      "sourceRefs": [
       "smith-2023",
       "hallegatte-2017",
@@ -750,15 +760,15 @@
    "maps": [
     {
      "id": "u2-active-margins",
-     "title": "Countries on active margins: Japan, Chile, Türkiye, Indonesia and peers (city cases in text)",
+     "title": "Selected plate-margin settings",
      "kind": "locator",
      "dataSource": "Natural Earth 110m countries; categorical case locations from cited sources",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Case selection and labels are original to this unit.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Japan, Chile, Türkiye, Indonesia, Nepal, Pakistan, Iran, Peru, New Zealand. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
-     "claim": "Highlighted countries locate the active-margin cases discussed in the text; city points and plate-margin geometry are not drawn. Seismic risk concentrates where plate margins cross dense settlement, across Asia, South America, and the Mediterranean.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: subduction margins — Japan, Chile, Indonesia, Peru; strike-slip and collision belts — Türkiye, Iran, Pakistan; Himalayan collision — Nepal; transform margin — New Zealand. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
+     "claim": "Host countries locate plate-margin cases discussed in the text. Cities, faults and plate boundaries are not drawn.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
@@ -775,8 +785,8 @@
       "Peru",
       "New Zealand"
      ],
-     "altText": "Cities on active margins: Japan, Chile, Türkiye, Indonesia and peers. Highlighted countries locate the active-margin cases discussed in the text; city points and plate-margin geometry are not drawn. Seismic risk concentrates where plate margins cross dense settlement, across Asia, South America, and the Mediterranean. Highlighted: Japan, Chile, Türkiye, Indonesia, Nepal, Pakistan, Iran, Peru, New Zealand.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
+     "altText": "Selected plate-margin settings. subduction margins — Japan, Chile, Indonesia, Peru; strike-slip and collision belts — Türkiye, Iran, Pakistan; Himalayan collision — Nepal; transform margin — New Zealand. Highlights locate each case by host country only and do not show its extent, magnitude or rank. Host countries locate plate-margin cases discussed in the text. Cities, faults and plate boundaries are not drawn.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour.",
      "displayNames": {
       "Turkey": "Türkiye"
      }
@@ -789,9 +799,9 @@
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Case selection and labels are original to this unit.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Indonesia, Sri Lanka, India, Thailand, Japan, Chile, Peru. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
-     "claim": "Low coasts near subduction zones, from Aceh to Tohoku to Chile, need self-evacuation on natural warning signs.",
+     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: 2004 Indian Ocean tsunami — Indonesia (Aceh), Sri Lanka, India (Tamil Nadu), Thailand; 2011 Tohoku tsunami — Japan; 1960 Valdivia tsunami — Chile; Peru-Chile subduction margin — Peru. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
+     "claim": "Host countries locate tsunami cases and one exposed margin. Flooded areas, wave heights and evacuation zones are not drawn.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
@@ -806,8 +816,8 @@
       "Chile",
       "Peru"
      ],
-     "altText": "Tsunami-exposed coasts of the Indian and Pacific Oceans. Low coasts near subduction zones, from Aceh to Tohoku to Chile, need self-evacuation on natural warning signs. Highlighted: Indonesia, Sri Lanka, India, Thailand, Japan, Chile, Peru.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
+     "altText": "Tsunami-exposed coasts of the Indian and Pacific Oceans. Host countries locate tsunami cases and one exposed margin. Flooded areas, wave heights and evacuation zones are not drawn. Locator assignment: 2004 Indian Ocean tsunami — Indonesia (Aceh), Sri Lanka, India (Tamil Nadu), Thailand; 2011 Tohoku tsunami — Japan; 1960 Valdivia tsunami — Chile; Peru-Chile subduction margin — Peru.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour.",
      "pointMarkers": []
     }
    ],
@@ -863,7 +873,7 @@
     },
     {
      "front": "How does seismic risk vary within one city?",
-     "back": "Income and tenure sort people into safer or fragile buildings and ground; renters cannot retrofit.",
+     "back": "Income and tenure affect access to safer buildings and ground; renters usually need the owner's consent to retrofit.",
      "sourceRefs": [
       "smith-2023"
      ]
@@ -885,12 +895,12 @@
    ],
    "quiz": [
     {
-     "question": "A magnitude 7 earthquake under a remote desert kills nobody, while a smaller one under a fragile city kills thousands. The difference is mainly:",
+     "question": "A magnitude 7 earthquake in an empty desert kills nobody. A smaller one below a city of fragile buildings kills thousands. What mainly explains the difference?",
      "options": [
-      "Magnitude being measured differently in deserts",
-      "Exposure and building vulnerability in the city",
-      "Desert earthquakes producing only surface fault rupture",
-      "Cities attracting stronger seismic waves"
+      "How magnitude is measured",
+      "Exposure and building strength",
+      "The depth of desert sand",
+      "The direction of plate motion"
      ],
      "answerIndex": 1,
      "explanation": "Deaths follow exposed people in collapsing buildings, not magnitude alone.",
@@ -902,12 +912,12 @@
      ]
     },
     {
-     "question": "Soft lakebed sediments, as in Mexico City in 1985, affect shaking by:",
+     "question": "What happens when sediment on a soft lakebed resonates during an earthquake?",
      "options": [
-      "Reducing damage across districts built on the sediments",
-      "Shifting building resonance to much shorter periods",
-      "Amplifying ground motion at certain periods",
-      "Preventing seismic waves from entering the urban area"
+      "It damps motion at the resonant period",
+      "It shifts the rupture to the lake floor",
+      "It amplifies motion at that period",
+      "It increases the energy at the source"
      ],
      "answerIndex": 2,
      "explanation": "Soft sediments amplify motion at certain periods and prolong shaking; liquefaction is a separate, site-specific failure mode.",
@@ -921,10 +931,10 @@
     {
      "question": "After strong, long shaking on a low coast, the safest action is to:",
      "options": [
-      "Watch whether the sea withdraws first",
-      "Collect belongings before deciding to leave",
-      "Move immediately to high ground or far inland",
-      "Wait at the shore for an official all-clear"
+      "Watch the sea for signs of retreat",
+      "Wait for an official message",
+      "Go to high ground or far inland",
+      "Return home to collect belongings"
      ],
      "answerIndex": 2,
      "explanation": "Natural warning signs require self-evacuation; near-source tsunamis arrive in minutes.",
@@ -937,10 +947,10 @@
     {
      "question": "Seismic early warning systems work by:",
      "options": [
-      "Detecting rupture and alerting before strong shaking",
-      "Measuring building damage after collapse",
-      "Preventing faults from slipping",
-      "Predicting earthquakes weeks before rupture from foreshocks"
+      "Detecting a rupture that has begun",
+      "Forecasting the date of a rupture",
+      "Recording damage after the shaking",
+      "Releasing strain before a rupture"
      ],
      "answerIndex": 0,
      "explanation": "P-wave detection buys seconds before stronger shaking arrives.",
@@ -950,12 +960,12 @@
      ]
     },
     {
-     "question": "Modern building codes fail to protect occupants when:",
+     "question": "A city has a modern building code, yet new buildings collapse in moderate shaking. Which explanation is most direct?",
      "options": [
-      "Earthquakes occur near plate boundaries",
-      "Buildings use reinforced concrete frames with steel ties",
-      "Codes exist in any written form",
-      "Construction and inspection do not follow the code"
+      "The city lies near a plate boundary",
+      "The buildings contain reinforced concrete",
+      "The code was written in recent years",
+      "The code was not followed on site"
      ],
      "answerIndex": 3,
      "explanation": "Enforcement and construction quality decide whether paper codes protect people.",
@@ -966,12 +976,12 @@
      ]
     },
     {
-     "question": "A quiet century on a locked fault segment most likely means:",
+     "question": "A fault segment stays locked while the plates on either side keep moving. What happens nearby?",
      "options": [
-      "The fault has become inactive for good",
-      "Strain may be accumulating toward a future event",
-      "Earthquakes have shifted to neighbouring fault segments",
-      "Hazard maps should lower its class to low risk"
+      "Slip releases strain along the locked patch",
+      "Elastic strain accumulates in the rock",
+      "Plate motion reverses at depth",
+      "A quiet interval lowers stored stress"
      ],
      "answerIndex": 1,
      "explanation": "Locked segments store strain; silence is not safety.",
@@ -982,15 +992,15 @@
      ]
     },
     {
-     "question": "Tsunami danger after the first wave has passed is best described as:",
+     "question": "Why should people stay away from a tsunami evacuation zone until authorities give the all-clear?",
      "options": [
-      "Continuing, because later surges may be larger",
-      "Highest at harbours and funnel-shaped estuaries",
-      "Decaying steadily after the first inundation",
-      "Over once the first wave has passed the coast"
+      "Later waves can be dangerous",
+      "The tide can predict the final wave",
+      "Wave height can peak before shaking",
+      "Calm water can mark the end of danger"
      ],
      "answerIndex": 0,
-     "explanation": "Tsunamis arrive as a series of surges over hours.",
+     "explanation": "Waves can arrive in a series over hours. The first need not be the largest.",
      "claimRef": "earthquake-tsunami-risk:tsunamis-the-second-wave-of-risk",
      "sourceRefs": [
       "noaa-tsunami",
@@ -998,12 +1008,12 @@
      ]
     },
     {
-     "question": "Renters in fragile buildings face higher seismic risk partly because they:",
+     "question": "A tenant wants to reinforce the load-bearing walls in a rented flat. Which barrier is directly related to tenure?",
      "options": [
-      "Can require landlords to retrofit buildings on request",
-      "Receive priority in post-earthquake reconstruction grants",
-      "Are insured against earthquake damage by default",
-      "Cannot retrofit buildings they do not own"
+      "Limited access to a structural survey",
+      "Loose sediments under the foundation",
+      "A shortage of skilled contractors",
+      "The need for owner approval"
      ],
      "answerIndex": 3,
      "explanation": "Tenure limits control over building safety and recovery options, alongside exposure in older housing.",
@@ -1049,7 +1059,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def expected_deaths(population, fatality_rate): return population * fatality_rate print(expected_deaths(100_000, 0.02)) # 2000.0 fragile housing\nprint(expected_deaths(100_000, 0.001)) # 100.0 engineered housing",
+    "snippet": "def expected_deaths(population, fatality_rate):\n    return population * fatality_rate\nprint(expected_deaths(100_000, 0.02)) # 2000.0 fragile housing\nprint(expected_deaths(100_000, 0.001)) # 100.0 engineered housing",
     "sourceRefs": [
      "synthesis"
     ]
@@ -1340,7 +1350,7 @@
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Case selection and labels are original to this unit.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers show approximate locations only. Each carries its place name and encodes no boundary, extent or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Indonesia, Philippines, Guatemala, Ecuador, Colombia, Ethiopia, Iceland, Japan, Papua New Guinea, Vanuatu, Dem. Rep. Congo, Cameroon. Rep. Congo, Cameroon. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
      "claim": "Volcanic risk concentrates in island arcs and rifts where fertile slopes draw settlement: Indonesia, Philippines, Central America, East Africa, Iceland.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -1362,8 +1372,8 @@
       "Dem. Rep. Congo",
       "Cameroon"
      ],
-     "altText": "Communities living with active volcanoes. Volcanic risk concentrates in island arcs and rifts where fertile slopes draw settlement: Indonesia, Philippines, Central America, East Africa, Iceland. Highlighted: Indonesia, Philippines, Guatemala, Ecuador, Colombia, Ethiopia, Iceland, Japan, Papua New Guinea, Vanuatu, Dem. Rep. Congo, Cameroon. Point markers locate Vanuatu, too small to read as polygons at this scale.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
+     "altText": "Communities living with active volcanoes. Volcanic risk concentrates in island arcs and rifts where fertile slopes draw settlement: Indonesia, Philippines, Central America, East Africa, Iceland. Highlighted: Indonesia, Philippines, Guatemala, Ecuador, Colombia, Ethiopia, Iceland, Japan, Papua New Guinea, Vanuatu, Dem. Rep. Congo, Cameroon. An approximate point marker locates Vanuatu.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour. Approximate point locations are supplied for Vanuatu.",
      "pointMarkers": [
       "Vanuatu"
      ]
@@ -1392,7 +1402,7 @@
       "Ecuador"
      ],
      "altText": "Lahar disasters follow river valleys far from the crater. Nevado del Ruiz, Pinatubo, and Merapi show lahars burying valley towns well beyond lava and pyroclastic zones. Highlighted: Colombia, Philippines, Indonesia, Guatemala, Ecuador.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
    ],
    "cards": [
@@ -1471,7 +1481,7 @@
    ],
    "quiz": [
     {
-     "question": "A town 30 km from a volcano, in a river valley draining its slopes, faces its greatest volcanic threat from:",
+     "question": "Heavy rain falls on thick loose volcanic ash. Which hazard follows the drainage network to a town 30 km downstream?",
      "options": [
       "Lahars travelling down the valley channel",
       "Volcanic lightning above the summit",
@@ -1493,7 +1503,7 @@
       "Confined mainly to the crater floor and upper flanks",
       "Slow, cold, and easy to outrun on foot",
       "Visible mainly at night during eruptions",
-      "Fast, hot, and unsurvivable in the open"
+      "Fast, intensely hot and debris laden"
      ],
      "answerIndex": 3,
      "explanation": "Speed and heat make escape on foot impossible once they approach.",
@@ -1507,10 +1517,10 @@
     {
      "question": "Ash fall distribution from an eruption is governed mainly by:",
      "options": [
-      "Wind direction and season at plume height",
-      "The location of the nearest capital city",
-      "Distance circles drawn around the crater",
-      "Ocean currents below the volcano"
+      "Wind at the height of the plume",
+      "Slope direction on the lower flanks",
+      "Drainage routes below the summit",
+      "Ground winds inside sheltered valleys"
      ],
      "answerIndex": 0,
      "explanation": "Ash travels downwind, so threatened districts change with season.",
@@ -1521,12 +1531,12 @@
      ]
     },
     {
-     "question": "Farmers return to fertile slopes inside an exclusion zone mainly because:",
+     "question": "Why might farmers return to dangerous slopes when their crops and income depend on that land?",
      "options": [
-      "Eruptions improve personal safety there by clearing vegetation",
-      "Volcanic soil and livelihoods leave few alternatives",
-      "Ash makes crops grow during eruptions",
-      "Officials require farming inside zones"
+      "Ash protects fields from future eruptions",
+      "Other livelihoods are hard to secure",
+      "Exclusion zones increase crop yields",
+      "Fresh ash rapidly restores mature soils"
      ],
      "answerIndex": 1,
      "explanation": "Livelihood dependence, not ignorance, drives re-entry.",
@@ -1538,19 +1548,19 @@
      ]
     },
     {
-     "question": "A volcano quiet for 300 years should be classified as:",
+     "question": "An eruption record includes several quiet intervals longer than 300 years. What follows after 300 quiet years today?",
      "options": [
-      "Potentially active, given long repose periods",
-      "Extinct and safe for dense settlement",
-      "Dangerous only if it has a crater lake",
-      "Safe wherever monitoring is absent and farms are established"
+      "The gap fits a known repose interval",
+      "The last eruption ended the active phase",
+      "The next eruption is already overdue",
+      "The recent gap sets a new maximum"
      ],
      "answerIndex": 0,
-     "explanation": "Long repose is normal for many volcanoes.",
-     "claimRef": "volcanic-hazards-lahars:monitoring-forecasting-and-evacuation-decisions",
+     "explanation": "Past gaps longer than the current one show why elapsed time cannot establish extinction.",
+     "claimRef": "volcanic-hazards-lahars:common-errors",
      "sourceRefs": [
-      "geonet-whakaari-2019",
-      "gvp"
+      "gvp",
+      "usgs-volcano"
      ]
     },
     {
@@ -1573,10 +1583,10 @@
     {
      "question": "Alert levels are best understood as:",
      "options": [
-      "Substitutes for monitoring instruments",
-      "Communication tools carrying uncertainty",
-      "Guarantees that zones outside are safe",
-      "Exact predictions of eruption date and size"
+      "Measurements of plume height",
+      "Summaries of activity and uncertainty",
+      "Estimates of seasonal rainfall",
+      "Maps of long-term lava deposits"
      ],
      "answerIndex": 1,
      "explanation": "Alert levels summarise activity and actions; they do not remove uncertainty.",
@@ -1587,7 +1597,7 @@
      ]
     },
     {
-     "question": "Relocation after an eruption most often fails when new sites provide:",
+     "question": "Which relocation plan risks losing residents because it fails to restore livelihoods?",
      "options": [
       "Fertile land and cultural continuity",
       "Water, schools, and market access",
@@ -1638,7 +1648,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def warning_minutes(distance_km, speed_kmh): return distance_km / speed_kmh * 60 print(warning_minutes(12, 40)) # 18.0 minutes",
+    "snippet": "def warning_minutes(distance_km, speed_kmh):\n    return distance_km / speed_kmh * 60\nprint(warning_minutes(12, 40)) # 18.0 minutes",
     "sourceRefs": [
      "synthesis"
     ]
@@ -1812,7 +1822,7 @@
    "study": [
     {
      "heading": "Return periods: probability, not a timetable",
-     "body": "A 100-year flood is a flood with a 1% chance of being equalled or exceeded in any given year, not a flood that arrives once a century on schedule. Two can occur in consecutive years, and a place can escape for 200 years, without contradicting the statistics. Over a 30-year mortgage, a 1% annual chance compounds to roughly a 26% chance of at least one such flood, a figure that surprises homeowners at the edge of the mapped 1% annual-chance flood zone, who often hear '100-year flood' as 'not in my lifetime'. Land just outside that line has a lower mapped annual chance, not zero, and the line itself carries mapping uncertainty. Estimates come from fitting distributions to gauge records that may span only decades, so the 1% flood is an extrapolation with wide uncertainty, and it assumes stationarity: that past climate, land use, and channel form still hold. Urbanisation, deforestation, wetland drainage, and climate change break that assumption, making historical return periods a moving target. Flood maps should state record length, method, and uncertainty, and planners increasingly test decisions against several scenarios rather than one line.",
+     "body": "A 100-year flood is a flood with a 1% chance of being equalled or exceeded in any given year, not a flood that arrives once a century on schedule. Two can occur in consecutive years, and a place can escape for 200 years, without contradicting the statistics. Assuming independent years and constant probability, over a 30-year mortgage a 1% annual chance compounds to roughly a 26% chance of at least one such flood, a figure that surprises homeowners at the edge of the mapped 1% annual-chance flood zone, who often hear '100-year flood' as 'not in my lifetime'. Land just outside that line has a lower mapped annual chance, not zero, and the line itself carries mapping uncertainty. Estimates come from fitting distributions to gauge records that may span only decades, so the 1% flood is an extrapolation with wide uncertainty, and it assumes stationarity: that past climate, land use, and channel form still hold. Urbanisation, deforestation, wetland drainage, and climate change break that assumption, making historical return periods a moving target. Flood maps should state record length, method, and uncertainty, and planners increasingly test decisions against several scenarios rather than one line.",
      "sourceRefs": [
       "kundzewicz-2014",
       "smith-2023"
@@ -1919,15 +1929,15 @@
    "maps": [
     {
      "id": "u4-delta-floodplains",
-     "title": "Fertile, crowded, flood-prone deltas and plains",
+     "title": "Selected floodplains and deltas",
      "kind": "locator",
      "dataSource": "Natural Earth 110m countries; categorical case locations from cited sources",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Case selection and labels are original to this unit.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Bangladesh, India, Vietnam, Egypt, Mali, Nigeria, Pakistan, Mozambique, Myanmar. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
-     "claim": "Ganges-Brahmaputra, Mekong, Nile, Niger, and Indus floodplains concentrate farming and flood exposure together.",
+     "classBreaks": "One locator highlight. Ganges–Brahmaputra in India and Bangladesh, Mekong in Vietnam, Nile in Egypt, Niger in Mali and Nigeria, Indus in Pakistan, floodplains in Mozambique and the Irrawaddy in Myanmar.",
+     "claim": "Countries locate the settings. Flood zones and population density are not drawn.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
@@ -1944,8 +1954,8 @@
       "Mozambique",
       "Myanmar"
      ],
-     "altText": "Fertile, crowded, flood-prone deltas and plains. Ganges-Brahmaputra, Mekong, Nile, Niger, and Indus floodplains concentrate farming and flood exposure together. Highlighted: Bangladesh, India, Vietnam, Egypt, Mali, Nigeria, Pakistan, Mozambique, Myanmar.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Selected floodplains and deltas. Ganges–Brahmaputra in India and Bangladesh, Mekong in Vietnam, Nile in Egypt, Niger in Mali and Nigeria, Indus in Pakistan, floodplains in Mozambique and the Irrawaddy in Myanmar. Countries locate the settings. Flood zones and population density are not drawn.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
      "id": "u4-return-period",
@@ -1955,9 +1965,9 @@
      "license": "Original diagram; illustrative values, no third-party data. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Original diagram from the values stated in the chart; no basemap and no third-party data reproduced.",
      "projection": "Not applicable (chart/diagram; no map projection)",
-     "normalization": "Percent chance over stated horizon; stationarity assumption stated on chart",
+     "normalization": "For n independent years with constant annual probability 0.01, the percentage chance of one or more exceedances is 100 × (1 − 0.99^n).",
      "classBreaks": "No class breaks; four labelled computed bars",
-     "claim": "A 100-year flood has about a 26% chance of occurring at least once in 30 years; it is not a timetable.",
+     "claim": "Under independent years and a constant annual chance of 1%, the chance of at least one exceedance over 30 years is about 26%.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "kundzewicz-2014",
@@ -1989,7 +1999,7 @@
        "sourceRef": "synthesis"
       }
      ],
-     "altText": "What a 1% annual flood chance compounds to. A 100-year flood has about a 26% chance of occurring at least once in 30 years; it is not a timetable. Chart values: At least one 1% flood in 1 year: 1 percent chance; At least one 1% flood in 10 years: 9.6 percent chance; At least one 1% flood in 30 years: 26 percent chance; At least one 1% flood in 100 years: 63.4 percent chance.",
+     "altText": "With independent years and a fixed 1% annual chance, the probability of at least one exceedance is 1% in one year, 9.6% in ten, 26% in thirty and 63.4% in a hundred.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -2067,12 +2077,12 @@
    ],
    "quiz": [
     {
-     "question": "A town suffered a 100-year flood last year. This year's chance of another is approximately:",
+     "question": "A 100-year flood occurred last year. With independent years and an unchanged flood distribution, what is the probability of reaching that level this year?",
      "options": [
-      "Near 100%, because floods cluster in wet decades",
-      "About 50%, because floods tend to alternate years",
-      "Still about 1%, if conditions are unchanged",
-      "Near zero, because the century quota is used"
+      "About 0.1%",
+      "About 10%",
+      "About 1%",
+      "About 50%"
      ],
      "answerIndex": 2,
      "explanation": "Annual exceedance probability does not reset a timetable.",
@@ -2084,12 +2094,12 @@
      "mapRef": "u4-return-period"
     },
     {
-     "question": "Over a 30-year mortgage, a 1% annual flood chance compounds to about:",
+     "question": "Years are independent and the annual exceedance probability stays at 1%. To the nearest whole percent, what is the chance of at least one exceedance in 30 years?",
      "options": [
-      "1% in total over the whole period",
-      "99% chance of at least one such flood",
-      "30% exactly, adding 1% each year",
-      "26% chance of at least one such flood"
+      "1%",
+      "74%",
+      "30%",
+      "26%"
      ],
      "answerIndex": 3,
      "explanation": "1 - 0.99^30 is about 0.26.",
@@ -2101,12 +2111,12 @@
      "mapRef": "u4-return-period"
     },
     {
-     "question": "The levee effect describes how flood defences can:",
+     "question": "What development pattern illustrates the levee effect?",
      "options": [
-      "Increase catastrophe when rare overtopping occurs",
-      "Reduce development on protected floodplains behind levees",
-      "Lower river levels during extreme floods",
-      "Eliminate flood risk behind the levee forever"
+      "Building intensifies behind defences",
+      "Homes move away from protected areas",
+      "New housing shifts above the floodplain",
+      "Wetlands replace protected buildings"
      ],
      "answerIndex": 0,
      "explanation": "Protection encourages intensive development that rare failure then devastates.",
@@ -2132,12 +2142,12 @@
      ]
     },
     {
-     "question": "Delta households occupy the lowest flood-prone plots mainly because:",
+     "question": "Safer land costs more than low-income households can pay. Why do some settle on flood-prone plots?",
      "options": [
-      "Relief registers require low addresses",
-      "Land scarcity and poverty constrain their choices",
-      "Low plots are safest during storm surge because water drains away",
-      "Floodwater improves housing materials"
+      "To gain access to insurance",
+      "To keep housing affordable",
+      "To meet evacuation requirements",
+      "To reduce structural maintenance"
      ],
      "answerIndex": 1,
      "explanation": "Land markets and poverty allocate the riskiest plots to the poorest.",
@@ -2152,7 +2162,7 @@
       "The vegetation index misses their actual losses",
       "Satellites measure greenness from orbit",
       "Payouts arrive by mobile money transfer",
-      "Premiums are always paid before the dry season starts"
+      "Premiums are collected before planting"
      ],
      "answerIndex": 0,
      "explanation": "Index and household loss can diverge.",
@@ -2163,15 +2173,15 @@
      ]
     },
     {
-     "question": "Historical flood return periods assume stationarity, meaning:",
+     "question": "What does stationarity mean when using historical annual flood maxima to estimate future return levels?",
      "options": [
-      "Flood magnitude is independent of land cover",
-      "Floods recur at roughly regular calendar intervals",
-      "Past climate, land use, and channels still hold",
-      "Gauges capture the largest floods without rating error"
+      "Floods occur independently each year",
+      "Flood peaks recur at fixed intervals",
+      "Their probability distribution persists",
+      "The mean and variance rise together"
      ],
      "answerIndex": 2,
-     "explanation": "Change in climate, land use, or drainage breaks the assumption.",
+     "explanation": "A shifting distribution changes the probability attached to a historical threshold. Independence is a separate assumption.",
      "claimRef": "flood-drought-hazards:return-periods-probability-not-a-timetable",
      "sourceRefs": [
       "kundzewicz-2014",
@@ -2228,7 +2238,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def chance_at_least_one(p_annual, years): return 1 - (1 - p_annual) ** years print(chance_at_least_one(0.01, 30)) # 0.2603\nprint(chance_at_least_one(0.02, 25)) # 0.3965",
+    "snippet": "def chance_at_least_one(p_annual, years):\n    return 1 - (1 - p_annual) ** years\nprint(chance_at_least_one(0.01, 30)) # 0.2603\nprint(chance_at_least_one(0.02, 25)) # 0.3965",
     "sourceRefs": [
      "synthesis"
     ]
@@ -2407,10 +2417,11 @@
    "study": [
     {
      "heading": "Fire needs fuel, dryness, ignition, and wind",
-     "body": "Wildfire behaviour emerges from fuel load and continuity, fuel moisture driven by temperature, humidity, and drought, ignition from lightning or people, and wind that spreads flames and embers. Bowman and colleagues framed fire as an Earth-system process shaping ecosystems and carbon storage across savannas, boreal forests, and Mediterranean shrublands, not merely a disaster to suppress. Most ignitions worldwide are human, from agriculture, power lines, machinery, and arson, while lightning dominates remote boreal Canada and Siberia. Fire regimes differ: frequent low-intensity savanna burning in northern Australia and West Africa, crown fires in conifer forests, and fast grass fires on urban fringes. Abatzoglou and Williams attributed about 55% of the increase in fuel aridity in western United States forests over 1979-2015 to human-caused climate change, and modelled a near-doubling of expected forest fire area attributable to that aridity increase. The aridity attribution and the fire-area result are separate quantities. The result is regional; fuel, suppression history, and settlement also matter elsewhere. Ember attack destroys many houses, often ahead of direct flame contact, though the ranking of ignition mechanisms varies by region and building type.",
+     "body": "Wildfire behaviour emerges from fuel load and continuity, fuel moisture driven by temperature, humidity, and drought, ignition from lightning or people, and wind that spreads flames and embers. Bowman and colleagues framed fire as an Earth-system process shaping ecosystems and carbon storage across savannas, boreal forests, and Mediterranean shrublands, not merely a disaster to suppress. Most ignitions worldwide are human, from agriculture, power lines, machinery, and arson, while lightning dominates remote boreal Canada and Siberia. Fire regimes differ: frequent low-intensity savanna burning in northern Australia and West Africa, crown fires in conifer forests, and fast grass fires on urban fringes. Abatzoglou and Williams attributed about 55% of the increase in fuel aridity in western United States forests over 1979-2015 to human-caused climate change. That percentage refers to a change in fuel dryness, a different measure from the area burned. The result is regional; fuel, suppression history, and settlement also matter elsewhere. Ember attack destroys many houses, often ahead of direct flame contact, though the ranking of ignition mechanisms varies by region and building type.",
      "sourceRefs": [
       "abatzoglou-2016",
-      "bowman-2009"
+      "bowman-2009",
+      "smith-2023"
      ]
     },
     {
@@ -2422,10 +2433,11 @@
     },
     {
      "heading": "Extreme heat: humidity, housing, and work",
-     "body": "Heat kills through cardiovascular strain and heatstroke, and humidity matters because sweat evaporates poorly in saturated air. Mora and colleagues identified an empirical temperature–humidity threshold associated with deadly heat events in their dataset — a population risk relationship, not a lethal limit for any individual — estimating about 30% of world population was exposed beyond it at least 20 days a year in the authors' study period as reported in 2017 — a dated study-period share, not a current share — concentrated in tropical and subtropical regions including South Asia, the Gulf, and parts of Africa and Latin America. Outdoor workers in agriculture, construction, and delivery face the highest exposure, often paid by piece rate that punishes rest; indoor heat in poorly ventilated housing, factories, and prisons extends risk through the night, preventing recovery. Urban heat islands raise night temperatures in dense districts with little vegetation, while wealthier leafy suburbs stay cooler. Karachi in 2015, Ahmedabad's heat action planning, and European heatwaves show mortality patterned by age, isolation, housing, and access to cooling and water, not temperature alone.",
+     "body": "Heat kills through cardiovascular strain and heatstroke, and humidity matters because sweat evaporates poorly in saturated air. Mora and colleagues (2017) studied the combinations of temperature and humidity associated with documented deadly heat events. The empirical boundary in that study describes population risk. It cannot predict a particular person's response. In South Asia and the Gulf, consider how outdoor work changes exposure as humidity rises. A worker paid by the piece may lose income for taking a break. Within a city, compare the heat stored in poorly ventilated housing overnight with conditions in shaded homes with reliable cooling. Warm nights can prevent recovery. A heat plan in Ahmedabad or Karachi would need to consider these differences alongside the forecast. For a European city, ask how isolation and access to water affect older residents during a heatwave. A regional temperature map misses both indoor conditions and access to help.",
      "sourceRefs": [
       "mora-2017",
-      "smith-2023"
+      "smith-2023",
+      "ipcc-wgii-2022"
      ]
     },
     {
@@ -2438,7 +2450,7 @@
     },
     {
      "heading": "Reducing harm: land, housing, cooling, and labour protection",
-     "body": "Fire risk reduction combines fuel management through prescribed and cultural burning, grazing, and mechanical thinning where appropriate; building codes for ember-resistant vents, roofing, and defensible space; land-use limits on single-exit subdivisions in extreme fire terrain; and evacuation planning with multiple routes. Indigenous fire management in northern Australia and cultural burning revived in parts of North America and Mediterranean Europe reduce fuel while sustaining ecosystems, though transfer to other landscapes needs local knowledge, not imitation. Heat reduction combines shade and vegetation, cool and reflective roofs, ventilation, water access, cooling centres that people can actually reach and trust, and occupational rules for rest, shade, water, and rescheduled work enforced for informal as well as formal workers. Ahmedabad's heat action plan combines forecasts, public communication, and health-system preparation; its transferable lesson is the combination, adapted locally, rather than its exact thresholds. Air conditioning saves lives and must be paired with efficient buildings and clean, reliable power to avoid shifting risk.",
+     "body": "Fire risk reduction combines fuel management through prescribed and cultural burning, grazing, and mechanical thinning where appropriate; building codes for ember-resistant vents, roofing, and defensible space; land-use limits on single-exit subdivisions in extreme fire terrain; and evacuation planning with multiple routes. Cultural burning involves decisions by Indigenous custodians about when, where and why to burn. Caring for particular species, maintaining access and passing on knowledge may be goals alongside fuel management. A prescribed burn for a fuel target does not by itself establish cultural authority. Heat reduction combines shade and vegetation, cool and reflective roofs, ventilation, water access, cooling centres that people can actually reach and trust, and occupational rules for rest, shade, water, and rescheduled work enforced for informal as well as formal workers. Ahmedabad's heat action plan combines forecasts, public communication, and health-system preparation; its transferable lesson is the combination, adapted locally, rather than its exact thresholds. Air conditioning saves lives and must be paired with efficient buildings and clean, reliable power to avoid shifting risk.",
      "sourceRefs": [
       "smith-2023",
       "undrr-gar2022"
@@ -2497,8 +2509,8 @@
      ]
     },
     {
-     "term": "Prescribed / cultural burning",
-     "definition": "Planned low-intensity fire to reduce fuel and sustain ecosystems, including Indigenous practice.",
+     "term": "Prescribed fire and cultural burning",
+     "definition": "Prescribed fire follows a burn plan. Cultural burning is guided by Indigenous knowledge, authority and purposes that can include habitat care and cultural continuity.",
      "sourceRefs": [
       "smith-2023"
      ]
@@ -2514,15 +2526,15 @@
    "maps": [
     {
      "id": "u5-fire-interface",
-     "title": "Fire-prone interfaces and smoke-affected regions",
+     "title": "Fire exposure and smoke transport",
      "kind": "locator",
      "dataSource": "Natural Earth 110m countries; categorical case locations from cited sources",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Case selection and labels are original to this unit.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: South Africa, Chile, Greece, Australia, Indonesia, Malaysia, Singapore, Russia, Canada, Portugal, Türkiye. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
-     "claim": "Wildfire risk concentrates at housing-vegetation interfaces and smoke travels far beyond flames, from Cape Town to Valparaiso to Southeast Asia.",
+     "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers show approximate locations only. Each carries its place name and encodes no boundary, extent or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "classBreaks": "One locator highlight. Settlements near vegetation in South Africa, Chile, Greece and Australia. Smoke transport from Indonesia toward Singapore. Boreal fires in Russia and Canada.",
+     "claim": "Selected countries locate examples. The highlights do not show actual fire footprints or plume paths.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
@@ -2534,52 +2546,38 @@
       "Greece",
       "Australia",
       "Indonesia",
-      "Malaysia",
       "Singapore",
       "Russia",
-      "Canada",
-      "Portugal",
-      "Turkey"
+      "Canada"
      ],
-     "altText": "Fire-prone interfaces and smoke-affected regions. Wildfire risk concentrates at housing-vegetation interfaces and smoke travels far beyond flames, from Cape Town to Valparaiso to Southeast Asia. Highlighted: South Africa, Chile, Greece, Australia, Indonesia, Malaysia, Singapore, Russia, Canada, Portugal, Türkiye. A point marker locates Singapore, too small to read as polygons at this scale.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
+     "altText": "Fire exposure and smoke transport. Settlements near vegetation in South Africa, Chile, Greece and Australia. Smoke transport from Indonesia toward Singapore. Boreal fires in Russia and Canada. Selected countries locate examples. The highlights do not show actual fire footprints or plume paths. Approximate point marker for Singapore.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour. Approximate point locations are supplied for Singapore.",
      "pointMarkers": [
       "Singapore"
-     ],
-     "displayNames": {
-      "Turkey": "Türkiye"
-     }
+     ]
     },
     {
      "id": "u5-deadly-heat",
-     "title": "Deadly-heat case countries: locator",
+     "title": "Cities for studying heat exposure",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m countries; categorical case locations from cited sources",
+     "dataSource": "Natural Earth 110m Admin 0 Countries. City examples in the heat discussion.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Case selection and labels are original to this unit.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: India, Pakistan, Bangladesh, Saudi Arabia, United Arab Emirates, Nigeria, Sudan, Brazil, Mexico, Indonesia. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
-     "claim": "Highlighted countries locate the deadly-heat cases discussed in the text across South and Southeast Asia, the Gulf, Africa, and Latin America; no exposure values or temperature-humidity thresholds are encoded in the highlights.",
+     "classBreaks": "One locator highlight. Ahmedabad in India and Karachi in Pakistan.",
+     "claim": "These locations illustrate questions about housing and work. The map does not measure temperature or mortality.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
-      "mora-2017"
+      "ipcc-wgii-2022"
      ],
      "highlightRegions": [
       "India",
-      "Pakistan",
-      "Bangladesh",
-      "Saudi Arabia",
-      "United Arab Emirates",
-      "Nigeria",
-      "Sudan",
-      "Brazil",
-      "Mexico",
-      "Indonesia"
+      "Pakistan"
      ],
-     "altText": "Where deadly heat exposure concentrates. Highlighted countries locate the deadly-heat cases discussed in the text across South and Southeast Asia, the Gulf, Africa, and Latin America; no exposure values or temperature-humidity thresholds are encoded in the highlights. Highlighted: India, Pakistan, Bangladesh, Saudi Arabia, United Arab Emirates, Nigeria, Sudan, Brazil, Mexico, Indonesia.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Cities for studying heat exposure. Ahmedabad in India and Karachi in Pakistan. These locations illustrate questions about housing and work. The map does not measure temperature or mortality.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
    ],
    "cards": [
@@ -2612,10 +2610,10 @@
      ]
     },
     {
-     "front": "Who faces highest heat exposure?",
+     "front": "Who may face severe heat stress?",
      "back": "Outdoor workers, older and isolated people, and residents of hot, poorly ventilated housing without cooling.",
      "sourceRefs": [
-      "mora-2017"
+      "ipcc-wgii-2022"
      ]
     },
     {
@@ -2656,12 +2654,12 @@
    ],
    "quiz": [
     {
-     "question": "Embers threaten houses ahead of a wildfire front mainly because they:",
+     "question": "How do windborne embers start fires in houses ahead of the main front?",
      "options": [
-      "Can ignite roofs and gutters well ahead of the flame front",
-      "Raise air temperature across the whole fire district",
-      "Remove fuel moisture from vegetation downwind",
-      "Carry smoke that ignites shingles on contact"
+      "Ignite debris caught in gutters",
+      "Carry radiant heat through glass",
+      "Increase oxygen inside roof tiles",
+      "Produce a pressure wave at windows"
      ],
      "answerIndex": 0,
      "explanation": "Wind-borne embers start spot fires and ignite vulnerable building details ahead of the main front; ranking ignition causes varies by region and building type, so no universal 'most often' claim is made.",
@@ -2671,12 +2669,12 @@
      ]
     },
     {
-     "question": "Two cities record the same maximum temperature; deaths are far higher in the humid city with metal-roof housing and little access to cooling because:",
+     "question": "Two cities have the same afternoon maximum. One is humid with poorly ventilated metal-roof homes and limited cooling. The other is dry with shaded homes and reliable cooling. Which mechanism raises risk in the first?",
      "options": [
-      "Humidity, indoor heat, and cooling access differ",
-      "Humidity raises the measured maximum temperature itself",
-      "Metal roofs reflect heat into neighbouring housing",
-      "Cooling access is equal but unused during heatwaves"
+      "Less sweat evaporation and hotter rooms",
+      "Higher measured afternoon temperature",
+      "Faster evaporation and cooler skin",
+      "More effective overnight ventilation"
      ],
      "answerIndex": 0,
      "explanation": "Humidity limits sweat cooling and housing traps heat through the night; night temperatures, work patterns and roof heat storage are parts of that exposure.",
@@ -2719,12 +2717,12 @@
      ]
     },
     {
-     "question": "Prescribed and cultural burning reduce wildfire risk mainly by:",
+     "question": "How does a prescribed burn intended for fuel management reduce the potential for fire spread?",
      "options": [
-      "Cooling the regional climate over coming decades",
-      "Removing vegetation across whole landscapes",
-      "Preventing lightning during dry storms",
-      "Lowering fuel load under controlled conditions"
+      "By shifting the regional rainfall season",
+      "By increasing tree density between homes",
+      "By reducing the frequency of lightning",
+      "By interrupting continuous surface fuels"
      ],
      "answerIndex": 3,
      "explanation": "Planned low-intensity fire consumes fuel before extreme weather.",
@@ -2751,12 +2749,12 @@
      ]
     },
     {
-     "question": "After a severe fire, intense rain on burned slopes commonly causes:",
+     "question": "What rapid hazard follows intense rain on a steep burned catchment with low infiltration?",
      "options": [
-      "Groundwater recharge with no runoff from burned slopes",
-      "Cooler nights with less smoke",
-      "Flash floods and debris flows downhill",
-      "Immediate regrowth of mature forest"
+      "Deep recharge through the soil profile",
+      "A prolonged period of steady baseflow",
+      "Flash floods carrying loose debris",
+      "A gradual rise in winter snow storage"
      ],
      "answerIndex": 2,
      "explanation": "Bare, water-repellent slopes shed water rapidly.",
@@ -2767,12 +2765,12 @@
      ]
     },
     {
-     "question": "Single-exit subdivisions in extreme fire terrain are dangerous because:",
+     "question": "Why does a single road serving a fire-prone subdivision complicate evacuation?",
      "options": [
-      "Fire spread is governed only by road access patterns",
-      "Residents prefer living near vegetation for shade and views",
-      "Insurance is unavailable in such places",
-      "Evacuation and fire-engine access share one route"
+      "Smoke remains concentrated at road level",
+      "Fire follows the paved road surface",
+      "Warning coverage depends on lane width",
+      "Residents and crews share one route"
      ],
      "answerIndex": 3,
      "explanation": "One blocked road traps residents and blocks crews.",
@@ -2984,7 +2982,7 @@
    "accelerated": true,
    "hoursNormal": 3.5,
    "hoursAccelerated": 2.3,
-   "entry": "Disasters are not only moments of impact. They are long processes in which earlier decisions about land, housing, infrastructure, and rights determine who is harmed and who recovers. A family with savings, insurance, documents, and a formal title may rebuild in a year, while neighbours without them remain displaced for a decade after the same flood or earthquake. Disaster risk reduction tries to act before impact: planning land use away from the worst hazards, warning people in time to act, strengthening buildings and livelihoods, and financing recovery fairly. This unit explains the Sendai Framework that organises global effort. It tests early warning and land-use tools against real cases from Bangladesh to Mozambique to Nepal, and shows why recovery so often reproduces the inequality that made the disaster unequal in the first place.",
+   "entry": "Disasters are not only moments of impact. They are long processes in which earlier decisions about land, housing, infrastructure, and rights determine who is harmed and who recovers. A family with savings, insurance, documents, and a formal title may rebuild in a year, while neighbours without them remain displaced for a decade after the same flood or earthquake. Disaster risk reduction tries to act before impact: planning land use away from the worst hazards, warning people in time to act, strengthening buildings and livelihoods, and financing recovery fairly. This unit explains the Sendai Framework that organises global effort. It tests early warning and land-use tools against real cases in Bangladesh and Mozambique, and shows why recovery so often reproduces the inequality that made the disaster unequal in the first place.",
    "study": [
     {
      "heading": "The Sendai Framework and what governments promised",
@@ -2995,7 +2993,7 @@
      ]
     },
     {
-     "heading": "Land-use planning: the cheapest protection is location",
+     "heading": "Land-use planning and exposure",
      "body": "Keeping new hospitals, schools, housing, and hazardous industry out of floodways, lahar channels, unstable slopes, and tsunami inundation zones prevents exposure from being created. Tools include hazard zoning, setbacks, building codes, subdivision standards requiring evacuation routes, and protecting wetlands, mangroves, and floodplains that buffer water. Planning fails when hazard maps are outdated, when enforcement bends for developers, when safe land is priced beyond poor households, and when existing settlements are treated as illegal rather than upgraded in place where feasible. Forced eviction in the name of safety, seen after floods and fires in cities across Africa, Asia, and Latin America, can push people to equally risky peripheries without services. Upgrading drainage, tenure, housing, and evacuation access in informal settlements often reduces risk more justly than clearance. The geographic question is always distributional: whose land becomes safe, whose becomes a buffer, and who is compensated.",
      "sourceRefs": [
       "smith-2023",
@@ -3005,7 +3003,7 @@
     },
     {
      "heading": "Early warning: a chain, not a siren",
-     "body": "Effective early warning is a chain: risk knowledge, monitoring and forecasting, dissemination, and preparedness to act. A break anywhere kills. Bangladesh's cyclone warning system combines meteorological forecasts, community volunteers, and cyclone shelters; cyclone mortality there has fallen over decades while exposure and storm intensity also changed, so the system's contribution is assessed as part of that wider change, not as a sole cause. Mozambique's Cyclone Idai in 2019 showed forecast skill without sufficient local preparedness, shelter, and flood planning in Beira and surrounding districts. Warnings must arrive in languages and formats people use, state the action and deadline, reach people without phones, electricity, or literacy, and be trusted, which requires honest communication of false alarms. Impact-based forecasting, warning of consequences such as homes flooded or roads cut rather than only wind speed or rainfall totals, helps households and agencies decide. The global Early Warnings for All initiative aims to extend coverage, but coverage on paper is not the same as a grandmother in a delta village receiving, believing, and being able to act on a message at night.",
+     "body": "Effective early warning is a chain: risk knowledge, monitoring and forecasting, dissemination, and preparedness to act. A break at any stage can leave people unprotected. Bangladesh's cyclone warning system combines meteorological forecasts, community volunteers, and cyclone shelters; cyclone mortality there has fallen over decades while exposure and storm intensity also changed, so the system's contribution is assessed as part of that wider change, not as a sole cause. Mozambique's Cyclone Idai in 2019 showed forecast skill without sufficient local preparedness, shelter, and flood planning in Beira and surrounding districts. Warnings must arrive in languages and formats people use, state the action and deadline, reach people without phones, electricity, or literacy, and be trusted, which requires honest communication of false alarms. Impact-based forecasting, warning of consequences such as homes flooded or roads cut rather than only wind speed or rainfall totals, helps households and agencies decide. The global Early Warnings for All initiative aims to extend coverage, but coverage on paper is not the same as a grandmother in a delta village receiving, believing, and being able to act on a message at night.",
      "sourceRefs": [
       "smith-2023",
       "sendai-2015",
@@ -3098,15 +3096,15 @@
    "maps": [
     {
      "id": "u6-warning-success-failure",
-     "title": "Early warning as a chain: Bangladesh and Mozambique compared",
+     "title": "Cyclone warning chains in Bangladesh and Mozambique",
      "kind": "locator",
      "dataSource": "Natural Earth 110m countries; categorical case locations from cited sources",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Case selection and labels are original to this unit.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Bangladesh, Mozambique. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
-     "claim": "Forecast skill protects only when dissemination, shelters, trust, and ability to act complete the chain, from Bangladesh cyclones to Cyclone Idai.",
+     "classBreaks": "One locator highlight. Bangladesh and Mozambique.",
+     "claim": "These two settings illustrate how warning delivery, trust and shelter access affect protective action.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
@@ -3116,20 +3114,20 @@
       "Bangladesh",
       "Mozambique"
      ],
-     "altText": "Early warning as a chain: Bangladesh and Mozambique compared. Forecast skill protects only when dissemination, shelters, trust, and ability to act complete the chain, from Bangladesh cyclones to Cyclone Idai. Highlighted: Bangladesh, Mozambique.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Cyclone warning chains in Bangladesh and Mozambique. Bangladesh and Mozambique. These two settings illustrate how warning delivery, trust and shelter access affect protective action.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
      "id": "u6-unequal-recovery",
-     "title": "Recovery gaps after major disasters",
+     "title": "Questions about disaster recovery",
      "kind": "locator",
      "dataSource": "Natural Earth 110m countries; categorical case locations from cited sources",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Case selection and labels are original to this unit.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no legend classes. Highlighted countries are locators for the cases listed here: Nepal, Pakistan, Mozambique. Highlights do not encode magnitude, extent or a ranking, and subnational cases are located by their host country only.",
-     "claim": "Nepal, Pakistan and Mozambique show recovery speed following money, title and representation across different major hazards (earthquake, floods and cyclone).",
+     "classBreaks": "One locator highlight. Flood recovery in Pakistan and post-cyclone resettlement in Mozambique.",
+     "claim": "Consider access to grants and distance to livelihoods. The highlights do not measure recovery speed.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
@@ -3138,12 +3136,11 @@
       "pakistan-pdna-2022"
      ],
      "highlightRegions": [
-      "Nepal",
       "Pakistan",
       "Mozambique"
      ],
-     "altText": "Recovery gaps after major disasters. Nepal, Pakistan and Mozambique show recovery speed following money, title and representation across different major hazards (earthquake, floods and cyclone). Highlighted: Nepal, Pakistan, Mozambique.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Questions about disaster recovery. Flood recovery in Pakistan and post-cyclone resettlement in Mozambique. Consider access to grants and distance to livelihoods. The highlights do not measure recovery speed.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
    ],
    "cards": [
@@ -3169,15 +3166,15 @@
      ]
     },
     {
-     "front": "Why did Bangladesh cyclone mortality fall?",
-     "back": "Forecasts plus community volunteers, shelters, and preparedness completed the warning chain over decades.",
+     "front": "How can the cyclone warning chain in Bangladesh protect residents?",
+     "back": "Forecasts and community volunteers give people time to reach accessible shelters. Storm intensity and exposure also affect outcomes.",
      "sourceRefs": [
       "smith-2023"
      ]
     },
     {
-     "front": "Cheapest disaster protection is what?",
-     "back": "Location: keeping new development out of floodways, lahar channels, unstable slopes, and inundation zones.",
+     "front": "How can planners avoid creating new exposure?",
+     "back": "Keep new development away from floodways, lahar channels, unstable slopes and tsunami inundation zones.",
      "sourceRefs": [
       "smith-2023"
      ]
@@ -3269,12 +3266,12 @@
      ]
     },
     {
-     "question": "Impact-based forecasting improves warnings by stating:",
+     "question": "Which message adds impact information to a forecast of heavy rain?",
      "options": [
-      "Only wind speed and rainfall totals for the district",
-      "The exact date of the next disaster",
-      "Expected consequences and actions to take",
-      "That uncertainty has been eliminated"
+      "The rainfall peak is expected at noon",
+      "Storms will move east during the day",
+      "Flooding could cut the hospital road",
+      "Wind gusts may accompany the showers"
      ],
      "answerIndex": 2,
      "explanation": "Consequence language helps households and agencies decide.",
@@ -3286,16 +3283,16 @@
      ]
     },
     {
-     "question": "Upgrading an informal settlement in place often beats clearance because it:",
+     "question": "Where upgrading is feasible, which package lowers flood vulnerability while keeping residents near their jobs?",
      "options": [
-      "Moves residents to distant unserviced land beyond the city edge",
-      "Removes the hazard from the whole city",
-      "Needs little investment once tenure is granted",
-      "Improves drainage, tenure, and evacuation without displacement"
+      "Remote resettlement and road building",
+      "Clearance and riverbank revegetation",
+      "New plots beyond the urban fringe",
+      "Local drainage and safe exit routes"
      ],
      "answerIndex": 3,
      "explanation": "In-place upgrading can reduce risk justly where feasible.",
-     "claimRef": "disaster-risk-reduction-recovery:land-use-planning-the-cheapest-protection-is-location",
+     "claimRef": "disaster-risk-reduction-recovery:land-use-planning-and-exposure",
      "sourceRefs": [
       "smith-2023",
       "sendai-2015",
@@ -3303,12 +3300,12 @@
      ]
     },
     {
-     "question": "Well-being losses fall hardest on poor households because they:",
+     "question": "Two households lose the same amount. One has low income and little savings. Why might its well-being fall further?",
      "options": [
-      "Own the most valuable assets in hazard zones",
-      "Lose a larger share of livelihood with fewer buffers",
-      "Receive the fastest insurance payouts",
-      "Can borrow cheaply after every shock"
+      "The loss buys more replacement assets",
+      "The loss consumes a larger income share",
+      "The household faces lower repair costs",
+      "The loss covers fewer insured buildings"
      ],
      "answerIndex": 1,
      "explanation": "Asset loss and well-being loss rank differently.",
@@ -3319,7 +3316,7 @@
      ]
     },
     {
-     "question": "A national risk strategy should be judged mainly by:",
+     "question": "A city wants to know whether its risk strategy reaches poorer neighbourhoods. Which evaluation best tests this?",
      "options": [
       "Funded actions, enforcement, and disaggregated outcomes",
       "Funded actions, enforcement records and citywide average outcomes",
@@ -3340,7 +3337,7 @@
       "Paid after reconstruction is complete",
       "Released on forecast triggers before impact",
       "Allocated by property value after loss",
-      "Offered only as loans to households"
+      "Distributed after a loss assessment"
      ],
      "answerIndex": 1,
      "explanation": "Early finance enables action before harm occurs.",
@@ -3354,7 +3351,7 @@
    ],
    "practice": [
     {
-     "prompt": "Illustrative calculation: a warning reaches 80% of a coastal population, 75% of those believe it, and 60% of believers can evacuate. What share of the whole population evacuates, and which link deserves investment first if each could rise by 10 percentage points?",
+     "prompt": "Illustrative calculation: a warning reaches 80% of a coastal population, 75% of those believe it, and 60% of believers evacuate. Assume nobody else evacuates and each proposed improvement costs the same. What share of the whole population evacuates, and which link deserves investment first if each could rise by 10 percentage points?",
      "kind": "deterministic",
      "checkerSpec": "Python: 0.8*0.75*0.6=0.36. Raising evacuation to 70% gives 0.42; reach to 90% gives 0.405; belief to 85% gives 0.408. Accept 36% and evacuation link.",
      "rubric": "Full credit: 36% evacuate; evacuation capacity link gives largest gain, with reasoning shown.",
@@ -3385,7 +3382,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def evacuating_share(reach, believe, able): return reach * believe * able print(evacuating_share(0.80, 0.75, 0.60)) # 0.36\nprint(evacuating_share(0.80, 0.75, 0.70)) # 0.42",
+    "snippet": "def evacuating_share(reach, believe, able):\n    return reach * believe * able\nprint(evacuating_share(0.80, 0.75, 0.60)) # 0.36\nprint(evacuating_share(0.80, 0.75, 0.70)) # 0.42",
     "sourceRefs": [
      "synthesis"
     ]
@@ -3517,7 +3514,7 @@
       {
        "heading": "Recovery politics",
        "bullets": [
-        "Nepal, Pakistan, Mozambique cases",
+        "Recovery in Pakistan and Mozambique",
         "Participation with decision power"
        ],
        "mapRef": "u6-unequal-recovery"
