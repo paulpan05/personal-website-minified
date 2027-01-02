@@ -5830,7 +5830,7 @@
    "accelerated": false,
    "entry": {
     "why": "Whether returns are predictable — and whether predictability means mispricing or varying risk compensation — is asset pricing's longest argument.",
-    "plainAnswer": "Expected bond term premiums and equity risk premiums appear to vary over time with yields and valuation ratios — expected returns, which are not directly observed, must be distinguished from realised returns, which mix expected return with news. Forecast performance is judged out of sample, not by in-sample fit. The evidence is real but fragile: in-sample fits flatter, out-of-sample performance is modest, and rational discount-rate variation can explain predictability without inefficiency — one side of a live debate, not a settled fact.",
+    "plainAnswer": "Expected bond term premiums and equity risk premiums appear to vary over time with yields and valuation ratios — expected returns, which are not directly observed, must be distinguished from realised returns, which mix expected return with news. Forecast performance is judged out of sample, not by in-sample fit. The evidence is real but fragile: fits on the same data used to discover them flatter, out-of-sample performance is modest, and rational discount-rate variation can explain predictability without inefficiency — one side of a live debate (see the attributed positions in the reading).",
     "canSay": [
      "Decompose yields into expected rates and term premium",
      "Evaluate return-predictability regressions with proper scepticism",
@@ -5898,7 +5898,7 @@
        ]
       },
       {
-       "text": "A single factor summarising forward rates captures much of that in-sample predictability in the cited research tradition.",
+       "text": "A single factor summarising forward rates captures much of that in-sample predictability in the Cochrane-Campbell return-predictability research tradition.",
        "sourceRefs": [
         {
          "sourceId": "cochrane",
@@ -5948,7 +5948,7 @@
        ]
       },
       {
-       "text": "Persistent predictors with persistent errors bias conventional significance tests, overstating predictability evidence.",
+       "text": "Persistent predictors whose innovations correlate with return errors bias conventional significance tests (the Stambaugh bias), overstating predictability evidence.",
        "sourceRefs": [
         {
          "sourceId": "bkm",
@@ -6053,7 +6053,7 @@
      ]
     },
     {
-     "text": "A single factor summarising forward rates captures much of that in-sample predictability in the cited research tradition.",
+     "text": "A single factor summarising forward rates captures much of that in-sample predictability in the Cochrane-Campbell return-predictability research tradition.",
      "sourceRefs": [
       {
        "sourceId": "cochrane",
@@ -6098,7 +6098,7 @@
      ]
     },
     {
-     "text": "Persistent predictors with persistent errors bias conventional significance tests, overstating predictability evidence.",
+     "text": "Persistent predictors whose innovations correlate with return errors bias conventional significance tests (the Stambaugh bias), overstating predictability evidence.",
      "sourceRefs": [
       {
        "sourceId": "bkm",
@@ -6157,7 +6157,7 @@
      }
     },
     {
-     "text": "Long-horizon predictability is stronger statistically and less actionable practically",
+     "text": "Long-horizon regressions show higher R-squared, but overlapping returns leave few independent observations, so the apparent strength is fragile",
      "synthesis": {
       "justification": "Original synthesis of the trade-offs in unit 13.12 (Term-structure & risk premia in equities/bonds), drawn from its cited reading."
      }
@@ -6209,8 +6209,8 @@
    ],
    "figure": {
     "kind": "diagram",
-    "description": "Yield curve decomposition: observed curve versus expected-short-rate component, gap labelled term premium.",
-    "alt": "Two curves over maturity with shaded gap between them.",
+    "description": "Hypothetical yield curve decomposition (illustrative numbers, not observed data): yield versus expected-short-rate component, gap labelled term premium.",
+    "alt": "Hypothetical two curves over maturity (1, 5, 10 years) with the gap between yield and expected average short rate labelled term premium (0.0, 0.5, 0.8 percentage points).",
     "dataTable": [
      [
       "Maturity years",
@@ -8452,7 +8452,7 @@
    "id": "term-structure-risk-premia-c5",
    "unitId": "term-structure-risk-premia",
    "front": "Why do persistent predictors bias tests?",
-   "back": "Predictor persistence correlates with return errors, inflating t-statistics.",
+   "back": "When a persistent predictor’s innovations correlate with return errors, t-statistics are inflated (Stambaugh bias).",
    "sourceRefs": [
     {
      "sourceId": "bkm",
@@ -8692,7 +8692,7 @@
     "A contractual claim to specified payments ahead of shareholders",
     "A pooled claim whose value depends on a fund manager's skill",
     "A claim guaranteed against inflation by the issuing company",
-    "A residual claim paid after all other claimants in liquidation "
+    "A residual claim paid after all other claimants in liquidation"
    ],
    "correct": 0,
    "explanation": "Bonds are contractual and senior to equity; residual, pooled, and inflation-guaranteed describe other claims.",
@@ -11129,7 +11129,7 @@
    "synthesis": {
     "justification": "Original code practice problem applying unit 13.12 (Term-structure & risk premia in equities/bonds); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Code (Python, standard library): simulate returns with a persistent predictor unrelated to returns and show how often predictive regressions falsely reach significance."
+   "promptText": "Code (Python, standard library): simulate returns with a persistent predictor with true beta = 0 whose innovations correlate about -0.9 with return errors, and compare with a zero-correlation case and show how often predictive regressions falsely reach significance."
   },
   {
    "id": "alternative-investments-p1",

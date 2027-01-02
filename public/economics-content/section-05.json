@@ -705,7 +705,7 @@
     },
     {
      "claim": "Historical and replication context for the unit",
-     "assessedBy": "justified-non-assessment: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
+     "assessedBy": "not separately keyed: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
     }
    ],
    "prerequisites": [
@@ -1337,7 +1337,7 @@
     },
     {
      "claim": "Historical and replication context for the unit",
-     "assessedBy": "justified-non-assessment: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
+     "assessedBy": "not separately keyed: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
     }
    ],
    "prerequisites": [
@@ -1993,7 +1993,7 @@
     },
     {
      "claim": "Historical and replication context for the unit",
-     "assessedBy": "justified-non-assessment: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
+     "assessedBy": "not separately keyed: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
     }
    ],
    "prerequisites": [
@@ -2621,7 +2621,7 @@
     },
     {
      "claim": "Historical and replication context for the unit",
-     "assessedBy": "justified-non-assessment: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
+     "assessedBy": "not separately keyed: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
     }
    ],
    "prerequisites": [
@@ -3258,7 +3258,7 @@
     },
     {
      "claim": "Historical and replication context for the unit",
-     "assessedBy": "justified-non-assessment: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
+     "assessedBy": "not separately keyed: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
     }
    ],
    "prerequisites": [
@@ -3292,7 +3292,7 @@
    "normalWeek": 2,
    "accelerated": false,
    "entry": {
-    "why": "Standard game theory predicts self-interested play in one-shot anonymous games. Experiments on ultimatum, dictator, and public-goods games show fairness and reciprocity also move behaviour.",
+    "why": "Models that assume players maximise only their own monetary payoffs predict self-interested play in one-shot anonymous games; game theory itself accommodates fairness, reciprocity and altruism as preferences. Experiments on ultimatum, dictator, and public-goods games show fairness and reciprocity also move behaviour.",
     "plainAnswer": "People often reject unfair offers at cost to themselves, give anonymously, punish free riders, and reciprocate kindness. Models add fairness, altruism, or reciprocity terms to utility.",
     "canSay": [
      "Predict self-interested play in ultimatum, dictator, and public-goods games.",
@@ -3344,7 +3344,7 @@
        }
       },
       {
-       "text": "Dictator giving is typically lower than ultimatum offers, separating generosity from strategic fairness.",
+       "text": "Dictator giving is typically lower than ultimatum offers; removing the rejection threat helps distinguish generosity from strategic fairness, without uniquely identifying it (norms, framing and experimenter demand remain).",
        "sourceRefs": [
         {
          "sourceId": "camerer-loewenstein-rabin-2004",
@@ -3485,7 +3485,7 @@
        }
       },
       {
-       "text": "Critics stress experimenter demand and confusion; defenders stress costly rejection that confusion alone struggles to explain.",
+       "text": "Critics (for example Binmore and Shaked) stress experimenter demand and confusion; defenders reply that costly rejection — giving up real money — is hard for confusion alone to explain, though it does not by itself identify which fairness norm is at work.",
        "sourceRefs": [
         {
          "sourceId": "camerer-loewenstein-rabin-2004",
@@ -3578,7 +3578,7 @@
      }
     },
     {
-     "text": "Dictator giving is typically lower than ultimatum offers, separating generosity from strategic fairness.",
+     "text": "Dictator giving is typically lower than ultimatum offers; removing the rejection threat helps distinguish generosity from strategic fairness, without uniquely identifying it (norms, framing and experimenter demand remain).",
      "sourceRefs": [
       {
        "sourceId": "camerer-loewenstein-rabin-2004",
@@ -3704,7 +3704,7 @@
      }
     },
     {
-     "text": "Critics stress experimenter demand and confusion; defenders stress costly rejection that confusion alone struggles to explain.",
+     "text": "Critics (for example Binmore and Shaked) stress experimenter demand and confusion; defenders reply that costly rejection — giving up real money — is hard for confusion alone to explain, though it does not by itself identify which fairness norm is at work.",
      "sourceRefs": [
       {
        "sourceId": "camerer-loewenstein-rabin-2004",
@@ -3816,26 +3816,26 @@
    "figure": {
     "kind": "bar",
     "description": "Illustrative ultimatum offer distribution (simulated teaching data, not a cited study).",
-    "alt": "Bar chart of simulated ultimatum offers clustered near an equal split.",
+    "alt": "Bar chart of simulated ultimatum offers: most proposers (60 of 100) offer 30-50% of the pie, 20 offer 10-30%, 15 offer 50% or more, 5 offer under 10%.",
     "dataTable": [
      [
       "Offer share",
       "Simulated proposers"
      ],
      [
-      "0-10%",
+      "0 to under 10%",
       5
      ],
      [
-      "10-30%",
+      "10 to under 30%",
       20
      ],
      [
-      "30-50%",
+      "30 to under 50%",
       60
      ],
      [
-      "50%+",
+      "50% or more",
       15
      ]
     ]
@@ -3889,7 +3889,7 @@
     },
     {
      "claim": "Historical and replication context for the unit",
-     "assessedBy": "justified-non-assessment: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
+     "assessedBy": "not separately keyed: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
     }
    ],
    "prerequisites": [
@@ -4531,7 +4531,7 @@
     },
     {
      "claim": "Historical and replication context for the unit",
-     "assessedBy": "justified-non-assessment: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
+     "assessedBy": "not separately keyed: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
     }
    ],
    "prerequisites": [
@@ -5160,7 +5160,7 @@
     },
     {
      "claim": "Historical and replication context for the unit",
-     "assessedBy": "justified-non-assessment: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
+     "assessedBy": "not separately keyed: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
     }
    ],
    "prerequisites": [
@@ -5783,7 +5783,7 @@
     },
     {
      "claim": "Historical and replication context for the unit",
-     "assessedBy": "justified-non-assessment: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
+     "assessedBy": "not separately keyed: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
     }
    ],
    "prerequisites": [
@@ -6477,7 +6477,7 @@
     },
     {
      "claim": "Historical and replication context for the unit",
-     "assessedBy": "justified-non-assessment: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
+     "assessedBy": "not separately keyed: context is taught for interpretation, while assessed items test the models and evidence standards themselves"
     }
    ],
    "prerequisites": [
@@ -7098,7 +7098,7 @@
    "id": "social-preferences-fairness-reciprocity-altruism-c1",
    "unitId": "social-preferences-fairness-reciprocity-altruism",
    "front": "Self-interested ultimatum prediction is what offer?",
-   "back": "A very small positive offer, accepted by the responder.",
+   "back": "A very small positive offer, accepted by the responder. (Exact prediction depends on the offer grid and tie-breaking at a zero offer.)",
    "sourceRefs": [
     {
      "sourceId": "wilkinson-klaes-2017",
@@ -7731,7 +7731,7 @@
    "unitId": "what-behavioral-economics-is-and-is-not",
    "question": "A laboratory effect found with small stakes in students should be reported as:",
    "options": [
-    "A welfare conclusion about optimal policy design without exception",
+    "A welfare conclusion about optimal policy design",
     "Evidence from that design, sample, and stake level",
     "A population magnitude for all adults everywhere",
     "Proof that markets cannot correct the behaviour"
@@ -7915,7 +7915,7 @@
    "unitId": "heuristics-and-biases-in-judgment",
    "question": "Before quoting an anchoring effect size for negotiations, you should check:",
    "options": [
-    "Only the direction reported in a textbook in the settings studied",
+    "Only the direction reported in a textbook",
     "Task, sample, incentives, and replication evidence",
     "Whether the anchor was a round number",
     "The colour of the negotiation room walls"
@@ -8084,7 +8084,7 @@
    "question": "Continuing a failing project only because much was already spent illustrates:",
    "options": [
     "Availability in frequency judgment",
-    "House-money treatment of windfall gains in the cases studied",
+    "House-money treatment of windfall gains",
     "Narrow bracketing of separate gambles",
     "The sunk-cost effect in continuation decisions"
    ],
@@ -8382,7 +8382,7 @@
    "question": "Outcome-based and intention-based fairness models differ when:",
    "options": [
     "Same outcome arises from different choice sets",
-    "Both players receive exactly equal payoffs in the settings studied",
+    "Both players receive exactly equal payoffs",
     "The game is played only once anonymously",
     "Payoffs are identical in every respect"
    ],
@@ -8474,7 +8474,7 @@
    "question": "Logit quantal response with lambda near zero predicts:",
    "options": [
     "Level-2 reasoning about opponents",
-    "Exact best response to opponent beliefs in the cases studied",
+    "Exact best response to opponent beliefs",
     "Coordination on the focal equilibrium",
     "Near-random choice among available actions"
    ],
@@ -8512,7 +8512,7 @@
    "question": "A fitted level-k distribution from one game should be treated as:",
    "options": [
     "A fitted object needing out-of-sample validation",
-    "A universal constant for all populations without exception",
+    "A universal constant for all populations",
     "Proof Nash equilibrium never applies",
     "A welfare criterion for policy design"
    ],
@@ -8566,7 +8566,7 @@
    "question": "Payoff-dominant equilibrium may not be chosen because players prefer:",
    "options": [
     "Random choice with lambda zero",
-    "Rejecting all available equilibria in the cases studied",
+    "Rejecting all available equilibria",
     "The risk-dominant safer equilibrium",
     "The sunk-cost continuation option"
    ],
@@ -8606,7 +8606,7 @@
     "Loss aversion over owned goods",
     "Present bias in saving plans",
     "Overplacement relative to other drivers",
-    "Overprecision in interval coverage without exception"
+    "Overprecision in interval coverage"
    ],
    "correct": 2,
    "explanation": "Above-average self-placement is overplacement. Intervals, ownership, and timing are other constructs.",
@@ -8752,7 +8752,7 @@
    "unitId": "nudges-defaults-and-choice-architecture",
    "question": "Reading the default as a recommendation is which channel?",
    "options": [
-    "Loss aversion over the endowment without exception",
+    "Loss aversion over the endowment",
     "Inertia from switching effort",
     "Complexity of comparing options",
     "Endorsement by the choice architect"
@@ -8864,7 +8864,7 @@
    "question": "Pre-registration primarily controls which problem?",
    "options": [
     "Student samples in experiments",
-    "Market discipline over biased firms in the settings studied",
+    "Market discipline over biased firms",
     "Low stakes in laboratory tasks",
     "Specification searching after seeing data"
    ],
@@ -8937,7 +8937,7 @@
    "question": "Market discipline may fail to erase a bias when:",
    "options": [
     "Biased agents are marginal price setters",
-    "Arbitrage is unlimited and costless in the cases studied",
+    "Arbitrage is unlimited and costless",
     "Feedback is fast and unambiguous",
     "Experts dominate every transaction"
    ],

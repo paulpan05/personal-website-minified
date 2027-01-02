@@ -800,7 +800,7 @@
     },
     {
      "claim": "Markup and elasticity reasoning returns in oligopoly, platforms, mergers, and regulation, where the same wedge is estimated rather than assumed.",
-     "assessedBy": "justified-non-assessment: orientation statement, assessed indirectly through unit quiz and practice"
+     "assessedBy": "not separately keyed: orientation statement, assessed indirectly through unit quiz and practice"
     }
    ],
    "prerequisites": [
@@ -1404,31 +1404,31 @@
    "datedFacts": [],
    "coverage": [
     {
-     "claim": "60 in A and 40 in B, following the segment markup rule",
+     "claim": "Answer correctly: Segment A elasticity is -2, segment B is -4, MC is 30. Third-degree prices are (assessed in quiz q1)",
      "assessedBy": "quiz q1"
     },
     {
-     "claim": "Total output increases compared with the uniform-price outcome",
+     "claim": "Answer correctly: Price discrimination raises total welfare relative to uniform pricing only if (assessed in quiz q2)",
      "assessedBy": "quiz q2"
     },
     {
-     "claim": "High types must be deterred from mimicking low types",
+     "claim": "Answer correctly: In a screening menu, information rents arise because (assessed in quiz q3)",
      "assessedBy": "quiz q3"
     },
     {
-     "claim": "Negatively correlated across the bundled components",
+     "claim": "Answer correctly: Bundling is most profitable as a sorting device when valuations are (assessed in quiz q4)",
      "assessedBy": "quiz q4"
     },
     {
-     "claim": "Can raise both profit and total welfare through output expansion",
+     "claim": "Answer correctly: A student discount that serves buyers who would not buy at full price (assessed in quiz q5)",
      "assessedBy": "quiz q5"
     },
     {
-     "claim": "Setting unit price near cost while extracting surplus via the fee",
+     "claim": "Answer correctly: Two-part tariffs improve on uniform monopoly pricing mainly by (assessed in quiz q6)",
      "assessedBy": "quiz q6"
     },
     {
-     "claim": "Prediction error about willingness to pay and strategic concealment",
+     "claim": "Answer correctly: Which factor most directly limits data-driven personalized pricing (assessed in quiz q7)",
      "assessedBy": "quiz q7"
     },
     {
@@ -1441,7 +1441,7 @@
     },
     {
      "claim": "Screening logic reappears in vertical contracts, platform pricing, insurance, and auction design later in this section.",
-     "assessedBy": "justified-non-assessment: orientation statement, assessed indirectly through unit quiz and practice"
+     "assessedBy": "not separately keyed: orientation statement, assessed indirectly through unit quiz and practice"
     }
    ],
    "prerequisites": [
@@ -2063,31 +2063,31 @@
    "datedFacts": [],
    "coverage": [
     {
-     "claim": "0.2, from share divided by absolute elasticity",
+     "claim": "Answer correctly: A Cournot firm has share 0.4 and market elasticity is -2. Its Lerner index is (assessed in quiz q1)",
      "assessedBy": "quiz q1"
     },
     {
-     "claim": "Price equal to marginal cost in the one-shot equilibrium",
+     "claim": "Answer correctly: Homogeneous Bertrand competition with two firms and no capacity limits gives (assessed in quiz q2)",
      "assessedBy": "quiz q2"
     },
     {
-     "claim": "Each firm faces downward-sloping residual demand from its segment",
+     "claim": "Answer correctly: Differentiation restores markups under price competition because (assessed in quiz q3)",
      "assessedBy": "quiz q3"
     },
     {
-     "claim": "Each firm internalizes only its own share of the price decline",
+     "claim": "Answer correctly: In the worked Cournot duopoly, price 46.7 lies between monopoly and competitive prices because (assessed in quiz q4)",
      "assessedBy": "quiz q4"
     },
     {
-     "claim": "Using the capacity aggressively after entry is actually profitable",
+     "claim": "Answer correctly: A capacity investment deters entry credibly only if (assessed in quiz q5)",
      "assessedBy": "quiz q5"
     },
     {
-     "claim": "Switchers move to other products in proportion to their shares",
+     "claim": "Answer correctly: Logit demand's IIA property implies that when one product's price rises (assessed in quiz q6)",
      "assessedBy": "quiz q6"
     },
     {
-     "claim": "Duplicated fixed costs exceed the surplus gained from lower prices",
+     "claim": "Answer correctly: More entry can reduce welfare despite lower markups when (assessed in quiz q7)",
      "assessedBy": "quiz q7"
     },
     {
@@ -2100,7 +2100,7 @@
     },
     {
      "claim": "Oligopoly models are the engine inside collusion, merger simulation, and platform competition units.",
-     "assessedBy": "justified-non-assessment: orientation statement, assessed indirectly through unit quiz and practice"
+     "assessedBy": "not separately keyed: orientation statement, assessed indirectly through unit quiz and practice"
     }
    ],
    "prerequisites": [
@@ -2699,31 +2699,31 @@
    "datedFacts": [],
    "coverage": [
     {
-     "claim": "20, the unrecoverable part of the investment",
+     "claim": "Answer correctly: Equipment costs 100 and resells for 80 on exit. The sunk cost of entry is (assessed in quiz q1)",
      "assessedBy": "quiz q1"
     },
     {
-     "claim": "Enter, serve customers, and exit before the incumbent reacts",
+     "claim": "Answer correctly: Perfect contestability disciplines a monopolist only if entrants can (assessed in quiz q2)",
      "assessedBy": "quiz q2"
     },
     {
-     "claim": "One firm supplies total output more cheaply than any split",
+     "claim": "Answer correctly: Natural monopoly is established by showing that (assessed in quiz q3)",
      "assessedBy": "quiz q3"
     },
     {
-     "claim": "Capture business from incumbents while duplicating fixed costs",
+     "claim": "Answer correctly: Excess entry under free entry occurs mainly because entrants (assessed in quiz q4)",
      "assessedBy": "quiz q4"
     },
     {
-     "claim": "Firms that entered during the boom stay while price exceeds the exit trigger",
+     "claim": "Answer correctly: With sunk costs, a temporary demand boom can permanently change structure because (assessed in quiz q5)",
      "assessedBy": "quiz q5"
     },
     {
-     "claim": "Exit decisions compare future operating profit with avoidable costs",
+     "claim": "Answer correctly: An incumbent stays in a market where price covers avoidable cost but not sunk cost because (assessed in quiz q6)",
      "assessedBy": "quiz q6"
     },
     {
-     "claim": "Larger markets escalate sunk spending rather than fragmenting among many firms",
+     "claim": "Answer correctly: Endogenous sunk costs, such as advertising races, tend to mean that (assessed in quiz q7)",
      "assessedBy": "quiz q7"
     },
     {
@@ -2736,7 +2736,7 @@
     },
     {
      "claim": "Entry logic underlies merger analysis, regulation of utilities, and platform tipping in later units.",
-     "assessedBy": "justified-non-assessment: orientation statement, assessed indirectly through unit quiz and practice"
+     "assessedBy": "not separately keyed: orientation statement, assessed indirectly through unit quiz and practice"
     }
    ],
    "prerequisites": [
@@ -3326,31 +3326,31 @@
    "datedFacts": [],
    "coverage": [
     {
-     "claim": "0.5, from (70-40) divided by (70-10)",
+     "claim": "Answer correctly: Collusive profit 40, deviation 70, punishment 10. The critical discount factor is (assessed in quiz q1)",
      "assessedBy": "quiz q1"
     },
     {
-     "claim": "Orders are lumpy, so one deviation captures a large prize",
+     "claim": "Answer correctly: Collusion is harder to sustain when (assessed in quiz q2)",
      "assessedBy": "quiz q2"
     },
     {
-     "claim": "Matching a rival's price can be individually rational interdependence",
+     "claim": "Answer correctly: Identical prices among oligopolists are weak evidence of agreement because (assessed in quiz q3)",
      "assessedBy": "quiz q3"
     },
     {
-     "claim": "Rewarding the first reporter, creating a race to confess",
+     "claim": "Answer correctly: A leniency program works mainly by (assessed in quiz q4)",
      "assessedBy": "quiz q4"
     },
     {
-     "claim": "False positives would punish the low prices competition aims for",
+     "claim": "Answer correctly: Predatory pricing enforcement is deliberately demanding because (assessed in quiz q5)",
      "assessedBy": "quiz q5"
     },
     {
-     "claim": "Helps buyers compare offers and helps cartels detect cheating",
+     "claim": "Answer correctly: Price transparency among rivals has ambiguous competitive effects because it (assessed in quiz q6)",
      "assessedBy": "quiz q6"
     },
     {
-     "claim": "Raises the critical discount factor needed to sustain collusion",
+     "claim": "Answer correctly: In grim-trigger collusion, a longer detection lag for cheating (assessed in quiz q7)",
      "assessedBy": "quiz q7"
     },
     {
@@ -3363,7 +3363,7 @@
     },
     {
      "claim": "Collusion logic feeds merger analysis, platform self-preferencing debates, and auction bidding rings.",
-     "assessedBy": "justified-non-assessment: orientation statement, assessed indirectly through unit quiz and practice"
+     "assessedBy": "not separately keyed: orientation statement, assessed indirectly through unit quiz and practice"
     }
    ],
    "prerequisites": [
@@ -3979,31 +3979,31 @@
    "datedFacts": [],
    "coverage": [
     {
-     "claim": "Each firm added its own markup over its perceived marginal cost",
+     "claim": "Answer correctly: In the worked example, separation raised price from 60 to 80 because (assessed in quiz q1)",
      "assessedBy": "quiz q1"
     },
     {
-     "claim": "Retail services matter and discounters free-ride on them",
+     "claim": "Answer correctly: Minimum resale price maintenance is most plausibly efficient when (assessed in quiz q2)",
      "assessedBy": "quiz q2"
     },
     {
-     "claim": "Rivals retain access to the remaining distribution channels",
+     "claim": "Answer correctly: Exclusive dealing by a firm with 5 percent share rarely forecloses because (assessed in quiz q3)",
      "assessedBy": "quiz q3"
     },
     {
-     "claim": "The per-unit wholesale price equals manufacturer marginal cost",
+     "claim": "Answer correctly: A two-part wholesale tariff replicates integration when (assessed in quiz q4)",
      "assessedBy": "quiz q4"
     },
     {
-     "claim": "The rival cost increase raises market price enough to offset its cost",
+     "claim": "Answer correctly: Raising rivals' costs is profitable for an incumbent only if (assessed in quiz q5)",
      "assessedBy": "quiz q5"
     },
     {
-     "claim": "Reduced intrabrand competition among the brand's own dealers",
+     "claim": "Answer correctly: Exclusive territories trade off dealer investment incentives against (assessed in quiz q6)",
      "assessedBy": "quiz q6"
     },
     {
-     "claim": "Underestimate lifetime system costs at the time of purchase",
+     "claim": "Answer correctly: Aftermarket lock-in is a serious concern mainly when buyers (assessed in quiz q7)",
      "assessedBy": "quiz q7"
     },
     {
@@ -4016,7 +4016,7 @@
     },
     {
      "claim": "Vertical logic returns in platform self-preferencing, franchising, and supply-chain competition.",
-     "assessedBy": "justified-non-assessment: orientation statement, assessed indirectly through unit quiz and practice"
+     "assessedBy": "not separately keyed: orientation statement, assessed indirectly through unit quiz and practice"
     }
    ],
    "prerequisites": [
@@ -4047,7 +4047,7 @@
    "normalWeek": 3,
    "accelerated": true,
    "entry": {
-    "why": "Platforms sell access to each other side of a market. That two-sidedness changes pricing, competition, and what counts as exclusion.",
+    "why": "Platforms sell each side of a market access to the other — a marketplace, for example, connects buyers and sellers, and attracting one group can benefit the other. That two-sidedness changes pricing, competition, and what counts as exclusion.",
     "plainAnswer": "A platform intermediates between groups whose value from joining depends on the other group. Pricing balances both sides, often subsidizing one; network effects can tip a market without proving that outcome inefficient or permanent.",
     "canSay": [
      "The price structure across sides matters, not only the total price level.",
@@ -4066,7 +4066,7 @@
      "heading": "Two-sided markets",
      "bullets": [
       {
-       "text": "A two-sided platform serves two distinct groups whose participation raises each other's value, as with buyers and sellers or users and advertisers.",
+       "text": "A two-sided platform serves two distinct groups whose participation decisions are interdependent; cross-side effects can be asymmetric or even negative (more advertising can reduce user value while more users attract advertisers), as with buyers and sellers or users and advertisers.",
        "sourceRefs": [
         {
          "sourceId": "belleflamme-peitz-platforms-2021",
@@ -4134,7 +4134,7 @@
        ]
       },
       {
-       "text": "Multihoming, using several platforms at once, is a powerful brake on tipping and on platform pricing power.",
+       "text": "Multihoming, using several platforms at once, can brake tipping and platform pricing power, but it depends which side multihomes: a platform can keep substantial power over a side that single-homes.",
        "synthesis": {
         "justification": "Unit synthesis under 'Network effects and tipping': multihoming as competitive constraint — stated as a standard implication of the models cited in 6.7, not as a separate empirical finding, so no source is cited for this step."
        }
@@ -4267,7 +4267,7 @@
    ],
    "notes": [
     {
-     "text": "A two-sided platform serves two distinct groups whose participation raises each other's value, as with buyers and sellers or users and advertisers.",
+     "text": "A two-sided platform serves two distinct groups whose participation decisions are interdependent; cross-side effects can be asymmetric or even negative (more advertising can reduce user value while more users attract advertisers), as with buyers and sellers or users and advertisers.",
      "sourceRefs": [
       {
        "sourceId": "belleflamme-peitz-platforms-2021",
@@ -4330,7 +4330,7 @@
      ]
     },
     {
-     "text": "Multihoming, using several platforms at once, is a powerful brake on tipping and on platform pricing power.",
+     "text": "Multihoming, using several platforms at once, can brake tipping and platform pricing power, but it depends which side multihomes: a platform can keep substantial power over a side that single-homes.",
      "synthesis": {
       "justification": "Unit synthesis under 'Network effects and tipping': multihoming as competitive constraint — stated as a standard implication of the models cited in 6.7, not as a separate empirical finding, so no source is cited for this step."
      }
@@ -4538,53 +4538,53 @@
     "title": "Subsidizing one side",
     "steps": [
      "A platform charges sellers a 15 percent take rate and users zero.",
-     "Cutting user price is impossible below zero, so it instead spends on user acquisition and quality.",
+     "User price can go below zero: sign-up credits, cashback and rewards are negative prices. Each added user here generates 200 of sales; at a 15% take rate that is 30 in fees, so a 20 sign-up credit leaves 10 per user before other costs.",
      "Each additional user raises seller willingness to pay by raising expected transactions.",
-     "The subsidy is profitable if the seller-side revenue gain exceeds acquisition cost per user."
+     "The subsidy is profitable if the incremental seller-side contribution per acquired user, after added servicing and quality costs over the same horizon, exceeds the acquisition cost per user."
     ],
     "result": "Zero user price can be ordinary two-sided pricing, not evidence of predation by itself."
    },
    "datedFacts": [],
    "coverage": [
     {
-     "claim": "Two-sided pricing balancing cross-side effects across groups",
+     "claim": "Answer correctly: A platform charges users zero and sellers 15 percent. The best first interpretation is (assessed in quiz q1)",
      "assessedBy": "quiz q1"
     },
     {
-     "claim": "Multihoming is cheap and platforms are strongly differentiated",
+     "claim": "Answer correctly: Tipping to one platform is least likely when (assessed in quiz q2)",
      "assessedBy": "quiz q2"
     },
     {
-     "claim": "Participation on each side responds to its own side's price",
+     "claim": "Answer correctly: Price structure matters in two-sided markets because (assessed in quiz q3)",
      "assessedBy": "quiz q3"
     },
     {
-     "claim": "Rivals lose access to demand they cannot replace, and prices or quality worsen",
+     "claim": "Answer correctly: Evidence most strongly supports competitive harm from an established self-preferencing practice when it shows (assessed in quiz q4)",
      "assessedBy": "quiz q4"
     },
     {
-     "claim": "Expand effective network size while reducing lock-in advantages",
+     "claim": "Answer correctly: Interoperability between platforms tends to (assessed in quiz q5)",
      "assessedBy": "quiz q5"
     },
     {
-     "claim": "The matching, trust, and demand value the platform provides",
+     "claim": "Answer correctly: A high take rate indicates excessive platform power only after comparing it with (assessed in quiz q6)",
      "assessedBy": "quiz q6"
     },
     {
-     "claim": "Stabilize multi-platform outcomes by limiting feedback loops",
+     "claim": "Answer correctly: Negative network effects, such as congestion or spam, tend to (assessed in quiz q7)",
      "assessedBy": "quiz q7"
     },
     {
-     "claim": "A platform has 10,000 sellers each paying 100 per month. A user-acquisition program costing 50,000 per month r",
+     "claim": "A platform has 10,000 sellers each paying 100 per month. A user-acquisition program costing 50,000 per month returns how much, and is it profitable?",
      "assessedBy": "practice p1"
     },
     {
-     "claim": "A marketplace ranks its own products first. Assess self-preferencing: efficiencies, foreclosure evidence, and ",
+     "claim": "A marketplace ranks its own products first. Assess self-preferencing: efficiencies, foreclosure evidence, and the counterfactual.",
      "assessedBy": "practice p2"
     },
     {
      "claim": "Platform economics connects oligopoly, vertical foreclosure, auctions for attention, and regulation design.",
-     "assessedBy": "justified-non-assessment: orientation statement, assessed indirectly through unit quiz and practice"
+     "assessedBy": "not separately keyed: orientation statement, assessed indirectly through unit quiz and practice"
     }
    ],
    "prerequisites": [
@@ -5202,31 +5202,31 @@
    "datedFacts": [],
    "coverage": [
     {
-     "claim": "Risks winning at a price above value and never helps otherwise",
+     "claim": "Answer correctly: In a private-value second-price auction, bidding above your value (assessed in quiz q1)",
      "assessedBy": "quiz q1"
     },
     {
-     "claim": "Values have a common component or bidders are risk-averse",
+     "claim": "Answer correctly: Revenue equivalence fails to rank formats when (assessed in quiz q2)",
      "assessedBy": "quiz q2"
     },
     {
-     "claim": "Value is common, estimates are noisy, and many bidders compete",
+     "claim": "Answer correctly: The winner's curse is most severe when (assessed in quiz q3)",
      "assessedBy": "quiz q3"
     },
     {
-     "claim": "Observe and punish a member who bids against the agreed allocation",
+     "claim": "Answer correctly: Open ascending procurement auctions can facilitate bid-rigging because rings can (assessed in quiz q4)",
      "assessedBy": "quiz q4"
     },
     {
-     "claim": "More bidders compete, raising the cost of bidding too low",
+     "claim": "Answer correctly: First-price bid shading decreases when (assessed in quiz q5)",
      "assessedBy": "quiz q5"
     },
     {
-     "claim": "A bidder who will shade quality or renegotiate after award",
+     "claim": "Answer correctly: Scoring procurement bids on price alone risks selecting (assessed in quiz q6)",
      "assessedBy": "quiz q6"
     },
     {
-     "claim": "Preserve downstream competition among service providers",
+     "claim": "Answer correctly: Spectrum auction caps on licences per bidder primarily aim to (assessed in quiz q7)",
      "assessedBy": "quiz q7"
     },
     {
@@ -5239,7 +5239,7 @@
     },
     {
      "claim": "Auction design connects screening, collusion enforcement, and public procurement policy.",
-     "assessedBy": "justified-non-assessment: orientation statement, assessed indirectly through unit quiz and practice"
+     "assessedBy": "not separately keyed: orientation statement, assessed indirectly through unit quiz and practice"
     }
    ],
    "prerequisites": [
@@ -5833,31 +5833,31 @@
    "datedFacts": [],
    "coverage": [
     {
-     "claim": "Profits in distant years are heavily discounted in present value",
+     "claim": "Answer correctly: Extending patent life from 20 to 30 years adds little incentive mainly because (assessed in quiz q1)",
      "assessedBy": "quiz q1"
     },
     {
-     "claim": "Too low in total value yet too duplicative in particular races",
+     "claim": "Answer correctly: Spillovers and patent races together imply private R&D can be (assessed in quiz q2)",
      "assessedBy": "quiz q2"
     },
     {
-     "claim": "Its new product cannibalizes profits from its existing product",
+     "claim": "Answer correctly: The replacement effect predicts an incumbent monopolist innovates less because (assessed in quiz q3)",
      "assessedBy": "quiz q3"
     },
     {
-     "claim": "The goal can be specified and verified in advance by the sponsor",
+     "claim": "Answer correctly: Prizes work best relative to patents when (assessed in quiz q4)",
      "assessedBy": "quiz q4"
     },
     {
-     "claim": "Block rival variations and improvements around the original invention",
+     "claim": "Answer correctly: Patent breadth matters for follow-on innovation because broad claims (assessed in quiz q5)",
      "assessedBy": "quiz q5"
     },
     {
-     "claim": "Spreads use while compensating the inventor through royalties",
+     "claim": "Answer correctly: Licensing a patented technology generally (assessed in quiz q6)",
      "assessedBy": "quiz q6"
     },
     {
-     "claim": "Variation in patent value and inventions never patented",
+     "claim": "Answer correctly: Measuring innovation by patent counts is misleading because counts ignore (assessed in quiz q7)",
      "assessedBy": "quiz q7"
     },
     {
@@ -5870,7 +5870,7 @@
     },
     {
      "claim": "Innovation incentives link monopoly pricing, entry, platform competition, and industrial policy.",
-     "assessedBy": "justified-non-assessment: orientation statement, assessed indirectly through unit quiz and practice"
+     "assessedBy": "not separately keyed: orientation statement, assessed indirectly through unit quiz and practice"
     }
    ],
    "prerequisites": [
@@ -6407,44 +6407,44 @@
    "datedFacts": [],
    "coverage": [
     {
-     "claim": "Maximizes allocative efficiency but fails to cover fixed costs",
+     "claim": "Answer correctly: Marginal-cost pricing for a natural monopoly typically (assessed in quiz q1)",
      "assessedBy": "quiz q1"
     },
     {
-     "claim": "Cost savings are largely passed to consumers at the next review",
+     "claim": "Answer correctly: Rate-of-return regulation dulls cost-reduction incentives because (assessed in quiz q2)",
      "assessedBy": "quiz q2"
     },
     {
-     "claim": "Services with less elastic demand, to minimize deadweight loss",
+     "claim": "Answer correctly: Ramsey pricing places proportionally higher markups on (assessed in quiz q3)",
      "assessedBy": "quiz q3"
     },
     {
-     "claim": "Shading unmeasured quality while cutting measured costs",
+     "claim": "Answer correctly: Price-cap regulation's characteristic failure mode is (assessed in quiz q4)",
      "assessedBy": "quiz q4"
     },
     {
-     "claim": "Benchmarking each firm's allowed costs against comparable firms",
+     "claim": "Answer correctly: Yardstick competition reduces information rents by (assessed in quiz q5)",
      "assessedBy": "quiz q5"
     },
     {
-     "claim": "Underinvestment, as firms anticipate expropriation of returns",
+     "claim": "Answer correctly: If a regulator repeatedly cuts returns after firms invest, the long-run result is (assessed in quiz q6)",
      "assessedBy": "quiz q6"
     },
     {
-     "claim": "Entrants cream-skim profitable segments, stranding fixed-cost recovery",
+     "claim": "Answer correctly: Hidden cross-subsidies in regulated tariffs become problematic when (assessed in quiz q7)",
      "assessedBy": "quiz q7"
     },
     {
-     "claim": "Fixed cost 2,000, marginal cost 5, demand Q = 1,000 - 50P. Find marginal-cost price outcome and loss, and the ",
+     "claim": "Fixed cost 2,000, marginal cost 5, demand Q = 1,000 - 50P. Find the marginal-cost price outcome and loss, and the average-cost price.",
      "assessedBy": "practice p1"
     },
     {
-     "claim": "Design regulation for a municipal water network: pricing structure, incentive regime, quality safeguards, and ",
+     "claim": "Design regulation for a municipal water network: pricing structure, incentive regime, quality safeguards, and review period.",
      "assessedBy": "practice p2"
     },
     {
      "claim": "Regulatory design reuses monopoly pricing, screening, and entry logic in an institutional setting.",
-     "assessedBy": "justified-non-assessment: orientation statement, assessed indirectly through unit quiz and practice"
+     "assessedBy": "not separately keyed: orientation statement, assessed indirectly through unit quiz and practice"
     }
    ],
    "prerequisites": [
@@ -7014,31 +7014,31 @@
    "datedFacts": [],
    "coverage": [
     {
-     "claim": "10 per unit, from diversion times partner margin",
+     "claim": "Answer correctly: Diversion from A to B is 0.25 and B's margin is 40. Gross UPP on A is (assessed in quiz q1)",
      "assessedBy": "quiz q1"
     },
     {
-     "claim": "0.04, from twice the product of the two shares",
+     "claim": "Answer correctly: A merger of firms with shares 0.2 and 0.1 raises HHI by (assessed in quiz q2)",
      "assessedBy": "quiz q2"
     },
     {
-     "claim": "Model-conditional, inheriting demand and conduct assumptions",
+     "claim": "Answer correctly: Merger simulation predictions are best described as (assessed in quiz q3)",
      "assessedBy": "quiz q3"
     },
     {
-     "claim": "Static pricing depends on marginal cost, not fixed cost levels",
+     "claim": "Answer correctly: Fixed-cost savings from a merger usually do not offset price effects because (assessed in quiz q4)",
      "assessedBy": "quiz q4"
     },
     {
-     "claim": "Prices correlate with unobserved demand shocks, biasing elasticity",
+     "claim": "Answer correctly: Demand estimation for merger review needs instruments mainly because (assessed in quiz q5)",
      "assessedBy": "quiz q5"
     },
     {
-     "claim": "Control markets track the treated market's pre-merger trends",
+     "claim": "Answer correctly: A merger retrospective is credible only if (assessed in quiz q6)",
      "assessedBy": "quiz q6"
     },
     {
-     "claim": "Diversion between the merging products drives unilateral effects",
+     "claim": "Answer correctly: Close substitutes with modest shares can raise more concern than distant rivals with large shares because (assessed in quiz q7)",
      "assessedBy": "quiz q7"
     },
     {
@@ -7051,7 +7051,7 @@
     },
     {
      "claim": "Merger tools apply oligopoly pricing, elasticity estimation, and causal retrospectives together.",
-     "assessedBy": "justified-non-assessment: orientation statement, assessed indirectly through unit quiz and practice"
+     "assessedBy": "not separately keyed: orientation statement, assessed indirectly through unit quiz and practice"
     }
    ],
    "prerequisites": [
@@ -7728,7 +7728,7 @@
     },
     {
      "claim": "Legal-rule design underlies antitrust standards, platform governance, and regulatory institutions across this section.",
-     "assessedBy": "justified-non-assessment: orientation statement, assessed indirectly through unit quiz and practice"
+     "assessedBy": "not separately keyed: orientation statement, assessed indirectly through unit quiz and practice"
     }
    ],
    "prerequisites": [
@@ -9206,7 +9206,7 @@
    "unitId": "monopoly-pricing-market-power",
    "question": "Rent-seeking adds to monopoly's social cost when firms:",
    "options": [
-    "Face demand that is elastic at the profit-maximizing price, in this model",
+    "Face demand that is elastic at the profit-maximizing price,",
     "Spend real resources competing to obtain the monopoly position",
     "Charge a uniform price to every buyer in the market",
     "Earn accounting profits above their fixed operating costs"
@@ -9352,7 +9352,7 @@
     "0.8, from share multiplied by absolute elasticity",
     "0.2, from share divided by absolute elasticity",
     "0.5, from one divided by absolute elasticity alone",
-    "0.4, equal to its market share in the cases studied"
+    "0.4, equal to its market share"
    ],
    "correct": 1,
    "explanation": "Cournot markup = s/|elasticity| = 0.4/2 = 0.2. The monopoly rule 1/|elasticity|=0.5 ignores share; the other options invert or ignore the formula.",
@@ -9533,7 +9533,7 @@
     "Receive subsidies that exceed their sunk entry costs",
     "Create consumer surplus they are unable to appropriate",
     "Capture business from incumbents while duplicating fixed costs",
-    "Charge prices below marginal cost to gain market share, in this model"
+    "Charge prices below marginal cost to gain market share,"
    ],
    "correct": 2,
    "explanation": "Business-stealing plus duplication is the mechanism. Unappropriated surplus causes the opposite problem, insufficient entry.",
@@ -9848,7 +9848,7 @@
    "unitId": "platforms-network-effects",
    "question": "A platform charges users zero and sellers 15 percent. The best first interpretation is:",
    "options": [
-    "Evidence users receive no value from the platform service in the benchmark model described",
+    "Evidence users receive no value from the platform service",
     "Predatory pricing intended to destroy rival platforms",
     "Proof the platform has no market power over anyone",
     "Two-sided pricing balancing cross-side effects across groups"
@@ -9888,7 +9888,7 @@
    "options": [
     "Sellers never observe the prices charged to platform users",
     "Participation on each side responds to its own side's price",
-    "Total price is always irrelevant to platform profitability, in this model",
+    "Total price is always irrelevant to platform profitability,",
     "Regulators set each side's price independently by law"
    ],
    "correct": 1,
@@ -9903,12 +9903,12 @@
   {
    "id": "platforms-network-effects-q4",
    "unitId": "platforms-network-effects",
-   "question": "A self-preferencing claim is strongest when evidence shows:",
+   "question": "Evidence most strongly supports competitive harm from an established self-preferencing practice when it shows:",
    "options": [
     "Rival sellers complain about fees they agreed to when joining",
     "Rivals lose access to demand they cannot replace, and prices or quality worsen",
     "The platform's own product appears first in some search results",
-    "The platform integrated a service it previously bought from rivals at the values given in the prompt"
+    "The platform integrated a service it previously bought from rivals"
    ],
    "correct": 1,
    "explanation": "Foreclosure plus effects is the standard. Ranking position, integration, and complaints alone do not establish harm.",
@@ -9941,7 +9941,7 @@
    "question": "A high take rate indicates excessive platform power only after comparing it with:",
    "options": [
     "The number of registered users on the subsidized side",
-    "The take rate charged by platforms in unrelated industries without exception",
+    "The take rate charged by platforms in unrelated industries",
     "The platform's total revenue in the previous calendar year",
     "The matching, trust, and demand value the platform provides"
    ],
@@ -9959,7 +9959,7 @@
     "Make multihoming impossible for users on both sides",
     "Remove the need for platform governance and moderation",
     "Stabilize multi-platform outcomes by limiting feedback loops",
-    "Accelerate tipping toward the largest platform available holding other margins constant"
+    "Accelerate tipping toward the largest platform available"
    ],
    "correct": 2,
    "explanation": "Congestion penalizes scale, counteracting positive feedback. It increases, not removes, the governance burden.",
@@ -10133,7 +10133,7 @@
    "options": [
     "It lacks the technical capability that entrants possess",
     "Its new product cannibalizes profits from its existing product",
-    "Patents are unavailable to firms that already hold monopolies in the settings studied",
+    "Patents are unavailable to firms that already hold monopolies",
     "Consumers refuse to buy improved products from incumbents"
    ],
    "correct": 1,
@@ -10188,7 +10188,7 @@
     "Spreads use while compensating the inventor through royalties",
     "Eliminates the patent's exclusivity for all future users",
     "Guarantees adoption regardless of royalty level charged",
-    "Is required by law whenever a patent is granted to a firm, in this model"
+    "Is required by law whenever a patent is granted to a firm,"
    ],
    "correct": 0,
    "explanation": "Licensing trades access for payment. Exclusivity persists against non-licensees, high royalties can choke adoption, and licensing is voluntary in general.",
@@ -10487,7 +10487,7 @@
    "unitId": "law-economics-property-tort-contract",
    "question": "Liability rules are favoured over property rules mainly when:",
    "options": [
-    "Owners' subjective values far exceed market value of rights holding other margins constant",
+    "Owners' subjective values far exceed market value of rights",
     "Courts systematically undervalue the harm being compensated",
     "Few parties are involved and bargaining is cheap and easy",
     "Transaction costs and holdout risk are high, harm is measurable"
@@ -10526,7 +10526,7 @@
    "question": "From the care table, efficient care is moderate because:",
    "options": [
     "Total social cost, precaution plus expected loss, is minimized there",
-    "Courts can observe moderate care more easily than other levels, in this model",
+    "Courts can observe moderate care more easily than other levels,",
     "Expected accident loss is lowest at the moderate care level",
     "Precaution cost exactly equals expected loss at that level"
    ],
@@ -10560,7 +10560,7 @@
    "unitId": "law-economics-property-tort-contract",
    "question": "A judgment-proof injurer underinvests in care because:",
    "options": [
-    "Negligence standards do not apply to defendants without assets in the benchmark model described",
+    "Negligence standards do not apply to defendants without assets",
     "Liability is capped by assets, so full accident costs are not borne",
     "Insurance is legally unavailable to low-asset defendants",
     "Victims cannot identify the injurer after an accident occurs"
@@ -10576,7 +10576,7 @@
    "unitId": "law-economics-property-tort-contract",
    "question": "Majoritarian default contract rules aim for efficiency by:",
    "options": [
-    "Always favour the party with greater bargaining power holding other margins constant",
+    "Always favour the party with greater bargaining power",
     "Specify every contingency the parties might ever face",
     "Override any terms the parties explicitly agreed upon",
     "Mimic what most parties would choose, saving drafting costs"

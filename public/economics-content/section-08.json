@@ -5239,7 +5239,7 @@
    "normalWeek": 5,
    "accelerated": false,
    "entry": {
-    "why": "Resource economics asks how fast to use a finite stock, how to manage a self-renewing one, and why resource wealth so often fails to make countries rich.",
+    "why": "Resource economics asks how fast to use a finite stock, how to manage a self-renewing one, and why resource wealth sometimes fails to make countries rich.",
     "plainAnswer": "For an exhaustible resource, using a unit today means not selling it tomorrow, so in the simplest model the net price (price minus extraction cost) must rise at the interest rate: the Hotelling rule. For fisheries and forests, growth replenishes the stock, and the danger is harvesting faster than regeneration. Resource-rich countries can suffer Dutch disease and rent-seeking.",
     "canSay": [
      "Derive and interpret the Hotelling rule for exhaustible resource prices.",
@@ -5286,7 +5286,7 @@
        ]
       },
       {
-       "text": "Market power slows extraction relative to competition in the basic model, because a monopolist internalizes price effects of its sales.",
+       "text": "Market power can slow extraction relative to competition — for example with linear demand — because a monopolist compares intertemporal marginal revenues; with constant-elasticity demand and zero extraction cost, marginal revenue is proportional to price and the two extraction paths can coincide.",
        "synthesis": {
         "justification": "Monopoly versus competitive extraction comparison."
        }
@@ -5297,7 +5297,7 @@
      "heading": "Renewable resources: fisheries and forests",
      "bullets": [
       {
-       "text": "A renewable stock grows logistically: growth is fastest at intermediate stock and zero at carrying capacity and at zero stock.",
+       "text": "A renewable stock is modelled here as growing logistically, G(S)=gS(1-S/K) — an illustrative biological model, not a law: growth is fastest at intermediate stock and zero at carrying capacity and at zero stock.",
        "sourceRefs": [
         {
          "sourceId": "gruber-2022",
@@ -5359,7 +5359,7 @@
        ]
       },
       {
-       "text": "Secure tenure lengthens horizons; insecure tenure accelerates extraction regardless of formal rules.",
+       "text": "Secure tenure lengthens horizons; insecure tenure can accelerate extraction when holders expect to lose access, with the size of the effect depending on enforcement and alternative livelihoods.",
        "sourceRefs": [
         {
          "sourceId": "core-economy",
@@ -5382,7 +5382,7 @@
        ]
       },
       {
-       "text": "Revenue volatility makes public spending pro-cyclical unless stabilization funds and fiscal rules smooth it.",
+       "text": "Revenue volatility can make public spending pro-cyclical, conditional on fiscal institutions, borrowing access and political incentives; stabilization funds and fiscal rules can smooth it.",
        "sourceRefs": [
         {
          "sourceId": "gruber-2022",
@@ -5437,13 +5437,13 @@
      ]
     },
     {
-     "text": "Market power slows extraction relative to competition in the basic model, because a monopolist internalizes price effects of its sales.",
+     "text": "Market power can slow extraction relative to competition — for example with linear demand — because a monopolist compares intertemporal marginal revenues; with constant-elasticity demand and zero extraction cost, marginal revenue is proportional to price and the two extraction paths can coincide.",
      "synthesis": {
       "justification": "Monopoly versus competitive extraction comparison."
      }
     },
     {
-     "text": "A renewable stock grows logistically: growth is fastest at intermediate stock and zero at carrying capacity and at zero stock.",
+     "text": "A renewable stock is modelled here as growing logistically, G(S)=gS(1-S/K) — an illustrative biological model, not a law: growth is fastest at intermediate stock and zero at carrying capacity and at zero stock.",
      "sourceRefs": [
       {
        "sourceId": "gruber-2022",
@@ -5500,7 +5500,7 @@
      ]
     },
     {
-     "text": "Secure tenure lengthens horizons; insecure tenure accelerates extraction regardless of formal rules.",
+     "text": "Secure tenure lengthens horizons; insecure tenure can accelerate extraction when holders expect to lose access, with the size of the effect depending on enforcement and alternative livelihoods.",
      "sourceRefs": [
       {
        "sourceId": "core-economy",
@@ -5518,7 +5518,7 @@
      ]
     },
     {
-     "text": "Revenue volatility makes public spending pro-cyclical unless stabilization funds and fiscal rules smooth it.",
+     "text": "Revenue volatility can make public spending pro-cyclical, conditional on fiscal institutions, borrowing access and political incentives; stabilization funds and fiscal rules can smooth it.",
      "sourceRefs": [
       {
        "sourceId": "gruber-2022",
@@ -5608,8 +5608,16 @@
       "0"
      ],
      [
+      "10",
+      "9"
+     ],
+     [
       "20",
       "16"
+     ],
+     [
+      "30",
+      "21"
      ],
      [
       "40",
@@ -5624,8 +5632,16 @@
       "24"
      ],
      [
+      "70",
+      "21"
+     ],
+     [
       "80",
       "16"
+     ],
+     [
+      "90",
+      "9"
      ],
      [
       "100",
@@ -5637,8 +5653,8 @@
     "title": "Open access versus managed fishery",
     "steps": [
      "Stock growth peaks at 25 per year when stock is 50 (illustrative logistic).",
-     "A manager targeting maximum sustainable yield sets harvest 25 and holds stock at 50.",
-     "Under open access, boats enter while revenue exceeds cost; effort expands, stock falls below 50, and rents dissipate.",
+     "A manager targeting maximum sustainable yield sets harvest 25 and holds stock at 50 if the stock starts there; a fixed catch of 25 depletes the stock further if it falls below 50, which is why fixed MSY quotas are fragile to adverse shocks.",
+     "Under open access, boats enter while revenue exceeds cost and rents dissipate. Where the stock settles depends on price, cost and catchability: with harvest H=qES, the zero-profit stock is c/(pq), which is below the MSY stock of 50 only when price is high relative to cost — as in this example, where those parameters put it below 50.",
      "With costly harvesting, the economic optimum holds stock above the open-access level, possibly above or below 50 depending on prices, costs, and discounting."
     ],
     "result": "Biology sets the growth curve; economics and institutions decide where on it the fishery sits."
@@ -7413,7 +7429,7 @@
    "unitId": "public-goods-externalities",
    "question": "In an open-access fishery, equilibrium catch exceeds the efficient catch mainly because:",
    "options": [
-    "Fish prices are set by government rather than by the market in the cases studied",
+    "Fish prices are set by government rather than by the market",
     "Each fisher's extra catch lowers the stock for everyone else",
     "Demand for fish is perfectly inelastic at the going price",
     "Fishers are irrational and ignore their own future income"
@@ -8328,7 +8344,7 @@
     "Grid operators refuse to dispatch solar at positive prices",
     "Demand for electricity falls whenever the sun is shining",
     "Solar output concentrates in hours when prices are depressed",
-    "Panels become less efficient when many are installed nearby without exception"
+    "Panels become less efficient when many are installed nearby"
    ],
    "correct": 2,
    "explanation": "Correlated output depresses prices exactly when solar generates: cannibalization. It is a timing effect, not panel efficiency.",
@@ -8456,7 +8472,7 @@
     "Direct physical damage from extraction to nearby industries",
     "Governments banning non-resource exports during the boom",
     "Real exchange-rate appreciation squeezing other tradable sectors",
-    "Workers leaving the country to work in foreign resource sectors in the settings studied"
+    "Workers leaving the country to work in foreign resource sectors"
    ],
    "correct": 2,
    "explanation": "Spending and resource-movement effects appreciate the real exchange rate. The other options are not the mechanism.",

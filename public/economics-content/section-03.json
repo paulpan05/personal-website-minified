@@ -4433,7 +4433,7 @@
    "normalWeek": 5,
    "accelerated": false,
    "entry": {
-    "why": "Eligibility cutoffs — test scores, income thresholds, age rules — create near-experiments: units just above and below a cutoff are comparable except for treatment.",
+    "why": "Eligibility cutoffs — test scores, income thresholds, age rules — create near-experiments: units just above and below a cutoff are comparable except for treatment IF potential outcomes evolve continuously through the cutoff and nothing else changes there — comparability is an assumption to defend, not a gift of the cutoff.",
     "plainAnswer": "Regression discontinuity uses a cutoff (a test score, an income threshold) that determines treatment: units just either side are nearly alike, so a jump in outcomes at the cutoff, beyond any smooth trend, is attributed to treatment locally.",
     "canSay": [
      "State the continuity assumption and the local estimand of an RDD.",
@@ -4460,7 +4460,7 @@
        ]
       },
       {
-       "text": "Continuity: E[Y0|X] and E[Y1|X] are continuous at c, so the jump in E[Y|X] at c equals the treatment effect at the cutoff.",
+       "text": "Sharp RDD: if E[Y0|X] and E[Y1|X] are continuous at c and treatment switches deterministically there, the jump in E[Y|X] at c equals the treatment effect at the cutoff. Fuzzy RDD needs more: a nonzero first-stage jump in treatment probability, continuity, an exclusion restriction (the cutoff affects outcomes only through treatment), and monotonicity (no defiers) for the Wald ratio to be a complier effect.",
        "sourceRefs": [
         {
          "sourceId": "cunningham-2021",
@@ -4620,7 +4620,7 @@
      ]
     },
     {
-     "text": "Continuity: E[Y0|X] and E[Y1|X] are continuous at c, so the jump in E[Y|X] at c equals the treatment effect at the cutoff.",
+     "text": "Sharp RDD: if E[Y0|X] and E[Y1|X] are continuous at c and treatment switches deterministically there, the jump in E[Y|X] at c equals the treatment effect at the cutoff. Fuzzy RDD needs more: a nonzero first-stage jump in treatment probability, continuity, an exclusion restriction (the cutoff affects outcomes only through treatment), and monotonicity (no defiers) for the Wald ratio to be a complier effect.",
      "sourceRefs": [
       {
        "sourceId": "cunningham-2021",
@@ -4875,7 +4875,7 @@
     },
     {
      "claim": "Sharp/fuzzy estimation",
-     "assessedBy": "practice p1"
+     "assessedBy": "quiz q1 and practice p1"
     },
     {
      "claim": "Bandwidth and functional form",
@@ -6331,7 +6331,7 @@
     },
     {
      "claim": "Model choice by estimand",
-     "assessedBy": "justified-non-assessment: judgement exercised in practice rubric of unit 3.7 and revisited in 3.14; no separate keyed item"
+     "assessedBy": "not separately keyed: judgement exercised in practice rubric of unit 3.7 and revisited in 3.14; no separate keyed item"
     }
    ],
    "prerequisites": [
@@ -8987,7 +8987,7 @@
    "options": [
     "the instrument strongly predicts treatment",
     "compliers resemble the full population",
-    "monotonicity is satisfied in the sample at the values given in the prompt",
+    "monotonicity is satisfied in the sample",
     "the exclusion restriction holds exactly"
    ],
    "correct": 0,
@@ -9023,7 +9023,7 @@
    "unitId": "instrumental-variables-late",
    "question": "An instrument that also provides information directly changing behaviour violates:",
    "options": [
-    "relevance, since treatment still responds in the benchmark model described",
+    "relevance, since treatment still responds",
     "monotonicity, since some units may defy",
     "exclusion, via a direct channel to outcome",
     "overlap, since scores approach the bounds"
@@ -9043,7 +9043,7 @@
    "question": "The LATE generalises to the population ATE only if:",
    "options": [
     "standard errors are clustered appropriately",
-    "the reduced form is statistically significant holding other margins constant",
+    "the reduced form is statistically significant",
     "effects are homogeneous or compliers representative",
     "the first stage is sufficiently strong"
    ],
@@ -9276,7 +9276,7 @@
     "sorting or another policy at same cutoff"
    ],
    "correct": 3,
-   "explanation": "Covariates determined before assignment should be smooth; jumps imply sorting or bundled changes at the threshold.",
+   "explanation": "Covariates determined before assignment should be smooth; jumps are warnings of possible sorting or bundled changes at the threshold and need investigation; smooth covariates do not by themselves rule out a simultaneous policy change.",
    "sourceRefs": [
     {
      "sourceId": "cunningham-2021",
@@ -9707,7 +9707,7 @@
     "the median specification is automatically the true model",
     "the effect is robust because some specs are significant",
     "significance counts alone do not diagnose fragility; inspect estimate sizes, intervals, and dependence across specs",
-    "multiple testing has been fully corrected by the curve itself in the benchmark model described"
+    "multiple testing has been fully corrected by the curve itself"
    ],
    "correct": 2,
    "explanation": "Significance can vary because precision changes while estimates stay similar. Fragility is judged from effect direction and magnitude, interval width, and dependence across specifications, not from a significance count alone.",
@@ -9720,7 +9720,7 @@
    "unitId": "replication-credibility",
    "question": "Meta-analysis of published significant results without selection modelling will tend to:",
    "options": [
-    "correct publication bias by precision weighting alone holding other margins constant",
+    "correct publication bias by precision weighting alone",
     "understate effects through regression to the mean",
     "estimate the ATE for the full population directly",
     "overstate magnitudes in the direction the filter favours"

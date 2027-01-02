@@ -4502,7 +4502,7 @@
    "normalWeek": 4,
    "accelerated": true,
    "entry": {
-    "why": "Housing is most households' largest expense and most cities' binding constraint on growth. Land economics, zoning incidence and rent-control evidence by design are where spatial equilibrium meets policy most consequentially.",
+    "why": "Housing is the largest expense for many households, and in high-demand cities limited building can restrict growth; in low-demand or shrinking cities it does not bind in the same way. Land economics, zoning incidence and rent-control evidence by design are where spatial equilibrium meets policy most consequentially.",
     "plainAnswer": "Land near productive centers is valuable because access is valuable, so rents fall with distance to compensate households for rising transport costs, until bid rent reaches the agricultural rent at the city fringe. Restricting building where demand is high raises prices and transfers wealth to incumbent owners. Rent control protects sitting tenants and, depending on design, discourages maintenance and new supply; the design details decide the size of each effect.",
     "canSay": [
      "Derive the bid-rent gradient from commuting costs and land substitution.",
@@ -4548,7 +4548,7 @@
        ]
       },
       {
-       "text": "The fringe is where household bid rent falls to agricultural rent; beyond it farming outbids housing, which is why the data table extends past the crossing instead of stopping inside the city.",
+       "text": "The fringe is where household bid rent falls to agricultural rent; beyond it farming outbids housing.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4621,7 +4621,7 @@
        ]
       },
       {
-       "text": "In the design-conditional studies summarized in urban-economics texts, evidence patterns match the design logic: sitting tenants gain stability and lower rents, mobility falls as tenants hold controlled units, and supply and maintenance effects grow with coverage breadth and horizon.",
+       "text": "In named design-conditional studies — Diamond, McQuade and Qian on San Francisco rent control (2019), and Autor, Palmer and Pathak on Cambridge, Massachusetts decontrol (2014) — evidence patterns match the design logic: sitting tenants gain stability and lower rents, mobility falls as tenants hold controlled units, and supply and maintenance effects grow with coverage breadth and horizon.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4711,7 +4711,7 @@
      ]
     },
     {
-     "text": "The fringe is where household bid rent falls to agricultural rent; beyond it farming outbids housing, which is why the data table extends past the crossing instead of stopping inside the city.",
+     "text": "The fringe is where household bid rent falls to agricultural rent; beyond it farming outbids housing.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4774,7 +4774,7 @@
      ]
     },
     {
-     "text": "In the design-conditional studies summarized in urban-economics texts, evidence patterns match the design logic: sitting tenants gain stability and lower rents, mobility falls as tenants hold controlled units, and supply and maintenance effects grow with coverage breadth and horizon.",
+     "text": "In named design-conditional studies — Diamond, McQuade and Qian on San Francisco rent control (2019), and Autor, Palmer and Pathak on Cambridge, Massachusetts decontrol (2014) — evidence patterns match the design logic: sitting tenants gain stability and lower rents, mobility falls as tenants hold controlled units, and supply and maintenance effects grow with coverage breadth and horizon.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4943,7 +4943,7 @@
    "workedExample": {
     "title": "Supply elasticity decides prices versus building",
     "steps": [
-     "Demand for housing in a city rises 10 percent at constant prices. Demand elasticity is -0.5 in absolute value 0.5.",
+     "Demand for housing in a city rises 10 percent at constant prices. Demand elasticity is -0.5 (absolute value 0.5).",
      "With supply elasticity 2.0 (elastic), price rises about 10/(2.0+0.5)=4 percent and quantity grows strongly.",
      "With supply elasticity 0.2 (constrained), price rises about 10/(0.2+0.5)=14.3 percent and quantity barely grows."
     ],
@@ -7807,7 +7807,7 @@
    "question": "Import substitution tends to preserve foreign-exchange scarcity because:",
    "options": [
     "Protected firms refuse to use any imported inputs",
-    "Tariffs automatically raise export earnings abroad, in this model",
+    "Tariffs automatically raise export earnings abroad,",
     "Industry imports machinery and inputs while exports are penalized",
     "Consumers stop buying manufactured goods entirely"
    ],
@@ -8107,7 +8107,7 @@
    "unitId": "housing-land-zoning-rent-control",
    "question": "The bid-rent gradient is steeper when:",
    "options": [
-    "Commuting is cheap and lots are large, in this model",
+    "Commuting is cheap and lots are large,",
     "Agricultural land is very valuable",
     "Firms value central access at zero",
     "Transport cost per mile is high relative to lot size"
@@ -8357,7 +8357,7 @@
     "Lowers aggregate output and narrows gaps",
     "Raises aggregate output and widens regional gaps",
     "Has no effect on either margin",
-    "Equalizes rents across all places, in this model"
+    "Equalizes rents across all places,"
    ],
    "correct": 1,
    "explanation": "Efficiency and spatial equity trade off.",

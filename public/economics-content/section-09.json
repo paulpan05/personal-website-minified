@@ -7934,7 +7934,7 @@
    "accelerated": true,
    "entry": {
     "why": "Development is structural change: labor leaves agriculture, cities grow, firms upgrade. Whether governments can accelerate that process with industrial policy — and at what failure rate — is the section's closing question.",
-    "plainAnswer": "Productivity gaps between sectors make reallocation a growth engine. Industrial policy can in principle address coordination and learning failures; whether it does so in practice is contested. Comparative accounts associate East Asian episodes with export discipline and import-substitution failures with its absence, but attribution is debated because initial conditions differed too — design and discipline are hypotheses to test case by case, not a settled verdict.",
+    "plainAnswer": "Productivity gaps between sectors make reallocation a growth engine. Industrial policy can in principle address coordination and learning failures; whether it does so in practice is disputed between named positions in the reading. Comparative accounts associate East Asian episodes with export discipline and import-substitution failures with its absence, but attribution is debated because initial conditions differed too — design and discipline are hypotheses to test case by case, not a settled verdict.",
     "canSay": [
      "Structural transformation reallocates labor from low- to high-productivity activities.",
      "Coordination failures and learning externalities are the coherent rationales for industrial policy.",
@@ -8075,7 +8075,7 @@
      "heading": "East Asia versus import substitution",
      "bullets": [
       {
-       "text": "South Korea and Taiwan combined protection and directed credit with export targets, performance discipline, and eventual liberalization in standard accounts.",
+       "text": "In the 1960s-1980s, South Korea and Taiwan combined protection and directed credit with export targets, performance discipline, and eventual liberalization (the standard accounts are Amsden 1989 on Korea and Wade 1990 on Taiwan); Latin American import substitution over the same decades is the usual contrast case.",
        "sourceRefs": [
         {
          "sourceId": "todaro",
@@ -8084,7 +8084,7 @@
        ]
       },
       {
-       "text": "Import-substitution regimes in parts of Latin America and elsewhere protected indefinitely without export discipline, producing high-cost industries dependent on continued protection.",
+       "text": "Import-substitution regimes in parts of Latin America and elsewhere protected without performance conditions or a sunset without export discipline, producing high-cost industries dependent on continued protection.",
        "sourceRefs": [
         {
          "sourceId": "todaro",
@@ -8268,7 +8268,7 @@
      ]
     },
     {
-     "text": "South Korea and Taiwan combined protection and directed credit with export targets, performance discipline, and eventual liberalization in standard accounts.",
+     "text": "In the 1960s-1980s, South Korea and Taiwan combined protection and directed credit with export targets, performance discipline, and eventual liberalization (the standard accounts are Amsden 1989 on Korea and Wade 1990 on Taiwan); Latin American import substitution over the same decades is the usual contrast case.",
      "sourceRefs": [
       {
        "sourceId": "todaro",
@@ -8277,7 +8277,7 @@
      ]
     },
     {
-     "text": "Import-substitution regimes in parts of Latin America and elsewhere protected indefinitely without export discipline, producing high-cost industries dependent on continued protection.",
+     "text": "Import-substitution regimes in parts of Latin America and elsewhere protected without performance conditions or a sunset without export discipline, producing high-cost industries dependent on continued protection.",
      "sourceRefs": [
       {
        "sourceId": "todaro",
@@ -8402,7 +8402,7 @@
      "meaning": "Lewis labor supply at near-constant wage until turning point."
     },
     {
-     "tex": "\\text{support if } MSB > MSC",
+     "tex": "\\text{support if } MSB > MSC \\text{ at the market quantity, net of programme cost}",
      "spoken": "support justified when marginal social benefit exceeds marginal social cost",
      "meaning": "Externality must be named and sized."
     }
@@ -8410,12 +8410,12 @@
    "figure": {
     "kind": "table",
     "description": "Illustrative sector productivity and employment shares (illustrative values).",
-    "alt": "Table showing reallocation potential.",
+    "alt": "Table of illustrative sector shares: agriculture 50% of employment at productivity index 0.4, manufacturing 15% at 1.6, services 35% at 1.1 — moving workers toward higher-index sectors raises average productivity.",
     "dataTable": [
      [
       "sector",
       "employment share",
-      "relative productivity"
+      "productivity index (illustrative, not normalised to average 1)"
      ],
      [
       "agriculture",
@@ -8444,7 +8444,14 @@
     ],
     "result": "Transformation buys level gains; sustained growth needs within-sector progress too."
    },
-   "datedFacts": [],
+   "datedFacts": [
+    {
+     "value": "South Korean and Taiwanese industrial policy episodes discussed are 1960s-1980s; Latin American import substitution is the same-era contrast",
+     "source": "todaro",
+     "vintage": "1960s-1980s episodes",
+     "jurisdiction": "South Korea, Taiwan, Latin America"
+    }
+   ],
    "coverage": [
     {
      "claim": "Lewis turning point?",

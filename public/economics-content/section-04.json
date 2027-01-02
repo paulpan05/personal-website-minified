@@ -568,7 +568,7 @@
     },
     {
      "claim": "Reading payoff matrices",
-     "assessedBy": "justified-non-assessment: surveyed in reading; assessed indirectly through practice p1"
+     "assessedBy": "not separately keyed: surveyed in reading; assessed indirectly through practice p1"
     },
     {
      "claim": "What the concept does and does not do",
@@ -1236,7 +1236,7 @@
        ]
       },
       {
-       "text": "In a fully mixed equilibrium of a two-by-two game, each player's mixture is uniquely determined by the other's indifference condition.",
+       "text": "In a fully mixed equilibrium of a two-by-two game, each player's mixture is uniquely determined by the other's indifference condition in non-degenerate games (in degenerate games, such as constant payoffs, infinitely many fully mixed equilibria can exist).",
        "sourceRefs": [
         {
          "sourceId": "osborne-game-theory-2004",
@@ -1432,7 +1432,7 @@
      ]
     },
     {
-     "text": "In a fully mixed equilibrium of a two-by-two game, each player's mixture is uniquely determined by the other's indifference condition.",
+     "text": "In a fully mixed equilibrium of a two-by-two game, each player's mixture is uniquely determined by the other's indifference condition in non-degenerate games (in degenerate games, such as constant payoffs, infinitely many fully mixed equilibria can exist).",
      "sourceRefs": [
       {
        "sourceId": "osborne-game-theory-2004",
@@ -1551,7 +1551,7 @@
    ],
    "tradeoffs": [
     {
-     "text": "Mixed equilibrium guarantees existence but can predict fragile, hard-to-observe frequencies.",
+     "text": "Allowing mixed strategies guarantees a Nash equilibrium exists in finite games; that equilibrium may be pure but can predict fragile, hard-to-observe frequencies.",
      "synthesis": {
       "justification": "Original synthesis of the trade-offs in unit 4.3 (Mixed strategies & rationalisability), drawn from its cited reading."
      }
@@ -1635,7 +1635,8 @@
      "Taxpayer cheats or complies; auditor audits at cost. Payoffs make each want to do the opposite of what the other expects.",
      "Let p be the audit probability. Taxpayer is indifferent when expected gain from cheating equals expected penalty, fixing p from taxpayer payoffs.",
      "Let q be the cheating probability. Auditor is indifferent when expected recovery equals audit cost, fixing q from auditor payoffs.",
-     "Raising the penalty lowers the audit probability needed for indifference, while the cheating rate responds to audit cost."
+     "Raising the penalty lowers the audit probability needed for indifference, while the cheating rate responds to audit cost.",
+     "With numbers: evasion gains 10 if undetected and costs 30 net if caught, so the taxpayer is indifferent when the audit probability p satisfies (1-p)10 - 30p = 0, giving p = 0.25. If an audit costs 8 and recovers 40 from a cheater, the auditor is indifferent when the cheating probability q satisfies 40q = 8, giving q = 0.20. A higher fine lowers the audit probability needed; if the auditor keeps the fine, it can also lower cheating itself."
     ],
     "result": "Equilibrium mixing probabilities are determined by the opponent's indifference, giving comparative statics opposite to naive intuition."
    },
@@ -1655,11 +1656,11 @@
     },
     {
      "claim": "Rationalisability",
-     "assessedBy": "justified-non-assessment: surveyed in reading; assessed indirectly through practice p1"
+     "assessedBy": "quiz q4 and cards c6-c8"
     },
     {
      "claim": "Computation and limits",
-     "assessedBy": "justified-non-assessment: surveyed in reading; assessed indirectly through practice p1"
+     "assessedBy": "practice p1 and p2"
     },
     {
      "claim": "Apply the unit method to a new case and state its limits",
@@ -3900,7 +3901,7 @@
     },
     {
      "claim": "Applications and evidence",
-     "assessedBy": "justified-non-assessment: surveyed in reading; assessed indirectly through practice p1"
+     "assessedBy": "not separately keyed: surveyed in reading; assessed indirectly through practice p1"
     },
     {
      "claim": "Apply the unit method to a new case and state its limits",
@@ -6907,7 +6908,7 @@
    "unitId": "canonical-games",
    "question": "Each firm gains by advertising heavily whatever the rival does, but both earn less when both advertise heavily than when neither does. This is:",
    "options": [
-    "A pure coordination game structure without exception",
+    "A pure coordination game structure",
     "A battle of the sexes structure",
     "A prisoners' dilemma game structure",
     "A stag hunt game structure"
@@ -7979,7 +7980,7 @@
    "options": [
     "Some games, such as Shapley's example",
     "Potential games with strict equilibria",
-    "All two-by-two games without exception",
+    "All two-by-two games",
     "Zero-sum games with mixed equilibria"
    ],
    "correct": 0,

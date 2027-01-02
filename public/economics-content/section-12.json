@@ -4222,7 +4222,7 @@
    "accelerated": true,
    "entry": {
     "why": "Returning cash to shareholders is a major corporate decision; theory says the form matters only through taxes, information, and agency — which is why practice is so varied.",
-    "plainAnswer": "Under perfect markets payout form is irrelevant (a dividend is offset by price drop; a buyback concentrates ownership); taxes, clienteles, signalling, and flexibility make dividends sticky and buybacks the flexible margin.",
+    "plainAnswer": "Under perfect markets payout form is irrelevant (a dividend is offset by price drop; a buyback concentrates ownership); taxes, investor clienteles (who prefers which payout form), and signalling (what the choice communicates), and flexibility make dividends sticky and buybacks the flexible margin.",
     "canSay": [
      "State payout irrelevance and its assumptions",
      "Compare dividends and buybacks on tax, flexibility, and signalling",
@@ -9620,7 +9620,7 @@
   {
    "id": "payout-policy-12.9-q2",
    "unitId": "payout-policy",
-   "question": "Buyback EPS accretion proves value creation only if:",
+   "question": "Ignoring taxes and frictions, a buyback raises per-share value for continuing shareholders when:",
    "options": [
     "Debt funded the repurchase at a low interest rate",
     "Shares repurchased below intrinsic value",
@@ -9628,7 +9628,7 @@
     "The program was announced"
    ],
    "correct": 1,
-   "explanation": "Accretion is arithmetic; price paid versus worth decides value.",
+   "explanation": "Repurchasing below intrinsic value transfers wealth from selling to continuing holders; EPS accretion alone proves nothing, since EPS can rise even when the price paid destroys per-share value. Accretion is arithmetic; price paid versus worth decides value.",
    "sourceRefs": [
     {
      "sourceId": "bmae-principles-corporate-finance",
@@ -9681,7 +9681,7 @@
    "options": [
     "Gross authorized program size announced to the market",
     "Net share-count change after employee issuance",
-    "Total cash spent of shares issued meanwhile",
+    "Total cash spent, ignoring shares issued meanwhile",
     "EPS change in the quarter of the announcement"
    ],
    "correct": 1,

@@ -4608,7 +4608,7 @@
     "canSay": [
      "State the classic lender-of-last-resort doctrine and its rationale.",
      "Explain why solvency is hard to judge in a panic and why collateral policy is the practical screen.",
-     "Anatomise crisis lending in 2008, 2020, and 2023 at the level of mechanism."
+     "Anatomise United States crisis lending in 2008, 2020, and 2023 at the level of mechanism (the 2023 Bank Term Funding Program stopped new lending in March 2024)."
     ],
     "shouldNotClaim": [
      "Claim crisis lending is costless because loans are repaid; risk and incentives are real costs.",
@@ -4655,6 +4655,15 @@
          "locator": "lender of last resort and discount lending"
         }
        ]
+      },
+      {
+       "text": "Stigma also suppresses take-up: borrowing from a last-resort facility can signal weakness to markets and supervisors, so banks may avoid it even when eligible — one reason broad-based facilities and delayed disclosure are used to encourage use.",
+       "sourceRefs": [
+        {
+         "sourceId": "mishkin",
+         "locator": "lender of last resort and discount lending"
+        }
+       ]
       }
      ]
     },
@@ -4691,7 +4700,7 @@
      "heading": "From banks to markets: 2008 and 2020",
      "bullets": [
       {
-       "text": "In 2008 runs centred on repo, money-market funds, and dealer funding, so facilities were extended beyond depository institutions to markets and non-banks.",
+       "text": "In the United States in 2008, runs centred on repo, money-market funds, and dealer funding, so facilities were extended beyond depository institutions to markets and non-banks.",
        "sourceRefs": [
         {
          "sourceId": "mishkin",
@@ -4808,6 +4817,15 @@
      ]
     },
     {
+     "text": "Stigma also suppresses take-up: borrowing from a last-resort facility can signal weakness to markets and supervisors, so banks may avoid it even when eligible — one reason broad-based facilities and delayed disclosure are used to encourage use.",
+     "sourceRefs": [
+      {
+       "sourceId": "mishkin",
+       "locator": "lender of last resort and discount lending"
+      }
+     ]
+    },
+    {
      "text": "In a panic, market prices reflect forced selling, so balance sheets valued at those prices make sound institutions look insolvent.",
      "synthesis": {
       "justification": "synthesis of illiquidity-versus-insolvency identification under panic pricing (the solvency problem in real time); derived mechanism, no new empirical claim."
@@ -4832,7 +4850,7 @@
      }
     },
     {
-     "text": "In 2008 runs centred on repo, money-market funds, and dealer funding, so facilities were extended beyond depository institutions to markets and non-banks.",
+     "text": "In the United States in 2008, runs centred on repo, money-market funds, and dealer funding, so facilities were extended beyond depository institutions to markets and non-banks.",
      "sourceRefs": [
       {
        "sourceId": "mishkin",
@@ -8239,7 +8257,7 @@
    "question": "Penalty-rate lending in a panic is intended to:",
    "options": [
     "Replace deposit insurance",
-    "Last resort, not subsidy",
+    "Serve as a last resort, not a subsidy",
     "Punish bankers",
     "Raise inflation"
    ],

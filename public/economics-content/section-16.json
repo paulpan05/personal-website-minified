@@ -4613,7 +4613,7 @@
        ]
       },
       {
-       "text": "Crypto assets are not covered by FDIC deposit insurance, including when held through platforms that also offer insured deposits.",
+       "text": "Crypto assets are not covered by United States FDIC deposit insurance (the $250,000 per-depositor, per-bank limit applies to insured deposits, not crypto assets), including when held through platforms that also offer insured deposits.",
        "sourceRefs": [
         {
          "sourceId": "fdic-deposits-at-a-glance",
@@ -4677,13 +4677,13 @@
        }
       },
       {
-       "text": "Mechanism claims (how a ledger works) are verifiable; monetary claims (store of value, inflation hedge) are empirical and contested, and should be weighted by evidence, not adoption anecdotes.",
+       "text": "Mechanism claims (how a ledger works) are verifiable; monetary claims (store of value, inflation hedge) are empirical, with named disagreements in the reading, and should be weighted by evidence, not adoption anecdotes.",
        "synthesis": {
         "justification": "Evidence-weighting distinction from the plan."
        }
       },
       {
-       "text": "Tax treatment of crypto transactions follows jurisdiction-specific rules for property or assets and is a dated fact requiring primary sources.",
+       "text": "Tax treatment of crypto transactions follows jurisdiction-specific rules for property or assets and requires primary sources with dates.",
        "sourceRefs": [
         {
          "sourceId": "irs-digital-assets-faq",
@@ -4747,7 +4747,7 @@
      ]
     },
     {
-     "text": "Crypto assets are not covered by FDIC deposit insurance, including when held through platforms that also offer insured deposits.",
+     "text": "Crypto assets are not covered by United States FDIC deposit insurance (the $250,000 per-depositor, per-bank limit applies to insured deposits, not crypto assets), including when held through platforms that also offer insured deposits.",
      "sourceRefs": [
       {
        "sourceId": "fdic-deposits-at-a-glance",
@@ -4801,13 +4801,13 @@
      }
     },
     {
-     "text": "Mechanism claims (how a ledger works) are verifiable; monetary claims (store of value, inflation hedge) are empirical and contested, and should be weighted by evidence, not adoption anecdotes.",
+     "text": "Mechanism claims (how a ledger works) are verifiable; monetary claims (store of value, inflation hedge) are empirical, with named disagreements in the reading, and should be weighted by evidence, not adoption anecdotes.",
      "synthesis": {
       "justification": "Evidence-weighting distinction from the plan."
      }
     },
     {
-     "text": "Tax treatment of crypto transactions follows jurisdiction-specific rules for property or assets and is a dated fact requiring primary sources.",
+     "text": "Tax treatment of crypto transactions follows jurisdiction-specific rules for property or assets and requires primary sources with dates.",
      "sourceRefs": [
       {
        "sourceId": "irs-digital-assets-faq",
@@ -4914,7 +4914,20 @@
     ],
     "result": "Percentage losses and gains are asymmetric, and leverage multiplies the asymmetry. Hypothetical figures."
    },
-   "datedFacts": [],
+   "datedFacts": [
+    {
+     "value": "United States FDIC deposit insurance covers insured deposits up to $250,000 per depositor, per insured bank, per ownership category; crypto assets are not insured deposits",
+     "source": "fdic-deposits-at-a-glance",
+     "vintage": "as recorded 2026-12-31",
+     "jurisdiction": "United States"
+    },
+    {
+     "value": "US CFTC customer advisories warn that virtual-currency spot markets have limited federal oversight compared with regulated derivatives markets",
+     "source": "cftc-virtual-currency-risks",
+     "vintage": "as recorded 2026-12-31",
+     "jurisdiction": "United States"
+    }
+   ],
    "coverage": [
     {
      "claim": "What controls a crypto asset?",
@@ -6359,7 +6372,7 @@
    "id": "crypto-mechanism-market-structure-c8",
    "unitId": "crypto-mechanism-market-structure",
    "front": "Mechanism claims versus monetary claims?",
-   "back": "Mechanism is verifiable; store-of-value claims are empirical and contested.",
+   "back": "Mechanism is verifiable; store-of-value claims are empirical, with named disagreements in the reading.",
    "synthesis": {
     "justification": "Definition or arithmetic from the 16.9 reading; no external empirical claim."
    }

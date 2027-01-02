@@ -5859,7 +5859,7 @@
      "heading": "Why conduct is its own problem",
      "bullets": [
       {
-       "text": "Retail customers face complexity, infrequent purchase and credence qualities they cannot verify even after use, weakening market discipline.",
+       "text": "Retail customers face complexity, infrequent purchase and credence qualities (qualities the buyer cannot easily judge even after use) they cannot verify even after use, weakening market discipline.",
        "sourceRefs": [
         {
          "sourceId": "mishkin13",
@@ -5877,7 +5877,7 @@
        ]
       },
       {
-       "text": "The CFPB states its supervision assesses compliance with federal consumer financial law and identifies risks to consumers, with attention to actual consumer harm.",
+       "text": "The US Consumer Financial Protection Bureau (CFPB) states its supervision assesses compliance with federal consumer financial law and identifies risks to consumers, with attention to actual consumer harm.",
        "sourceRefs": [
         {
          "sourceId": "cfpb-supervision",
@@ -5956,7 +5956,7 @@
        ]
       },
       {
-       "text": "Supervision priorities published by the CFPB in 2026 emphasise actual, material consumer harm including fraud, over purely technical violations.",
+       "text": "Supervision priorities issued by the US Consumer Financial Protection Bureau (CFPB) in April 2025 and updated in May 2026 emphasise actual, material consumer harm including fraud, over purely technical violations.",
        "sourceRefs": [
         {
          "sourceId": "cfpb-supervision",
@@ -5976,7 +5976,7 @@
      "heading": "Financial literacy evidence, attributed",
      "bullets": [
       {
-       "text": "Reviews of financial-education interventions generally find small average effects on behaviour, decaying over time, with just-in-time and default-design interventions performing better.",
+       "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; just-in-time and default-design interventions perform better in both accounts.",
        "sourceRefs": [
         {
          "sourceId": "bodie13",
@@ -5994,7 +5994,7 @@
        ]
       },
       {
-       "text": "Industry groups emphasise literacy and choice; consumer advocates emphasise product design and duties; the evidence supports combining both with duties carrying more weight for complex products.",
+       "text": "Industry groups emphasise literacy and choice; consumer advocates emphasise product design and duties; a synthesis of the two positions is that education and product duties complement each other, with duties mattering more for complex products — an interpretation, not a measured result.",
        "sourceRefs": [
         {
          "sourceId": "cfpb-supervision",
@@ -6051,7 +6051,7 @@
    ],
    "notes": [
     {
-     "text": "Retail customers face complexity, infrequent purchase and credence qualities they cannot verify even after use, weakening market discipline.",
+     "text": "Retail customers face complexity, infrequent purchase and credence qualities (qualities the buyer cannot easily judge even after use) they cannot verify even after use, weakening market discipline.",
      "sourceRefs": [
       {
        "sourceId": "mishkin13",
@@ -6069,7 +6069,7 @@
      ]
     },
     {
-     "text": "The CFPB states its supervision assesses compliance with federal consumer financial law and identifies risks to consumers, with attention to actual consumer harm.",
+     "text": "The US Consumer Financial Protection Bureau (CFPB) states its supervision assesses compliance with federal consumer financial law and identifies risks to consumers, with attention to actual consumer harm.",
      "sourceRefs": [
       {
        "sourceId": "cfpb-supervision",
@@ -6138,7 +6138,7 @@
      ]
     },
     {
-     "text": "Supervision priorities published by the CFPB in 2026 emphasise actual, material consumer harm including fraud, over purely technical violations.",
+     "text": "Supervision priorities issued by the US Consumer Financial Protection Bureau (CFPB) in April 2025 and updated in May 2026 emphasise actual, material consumer harm including fraud, over purely technical violations.",
      "sourceRefs": [
       {
        "sourceId": "cfpb-supervision",
@@ -6153,7 +6153,7 @@
      }
     },
     {
-     "text": "Reviews of financial-education interventions generally find small average effects on behaviour, decaying over time, with just-in-time and default-design interventions performing better.",
+     "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; just-in-time and default-design interventions perform better in both accounts.",
      "sourceRefs": [
       {
        "sourceId": "bodie13",
@@ -6171,7 +6171,7 @@
      ]
     },
     {
-     "text": "Industry groups emphasise literacy and choice; consumer advocates emphasise product design and duties; the evidence supports combining both with duties carrying more weight for complex products.",
+     "text": "Industry groups emphasise literacy and choice; consumer advocates emphasise product design and duties; a synthesis of the two positions is that education and product duties complement each other, with duties mattering more for complex products — an interpretation, not a measured result.",
      "sourceRefs": [
       {
        "sourceId": "cfpb-supervision",
@@ -8823,7 +8823,7 @@
    "id": "consumer-protection-conduct-c6",
    "unitId": "consumer-protection-conduct",
    "front": "Literacy intervention evidence?",
-   "back": "Small average behaviour effects, decaying; just-in-time and defaults do better.",
+   "back": "Fernandes, Lynch and Netemeyer (2014) found small average behaviour effects decaying over time; Kaiser et al. (2022), meta-analysing randomised trials, report larger effects without rapid decay. Just-in-time and defaults do better in both.",
    "sourceRefs": [
     {
      "sourceId": "bodie13",
@@ -9184,7 +9184,7 @@
    "question": "The FSB narrow measure is best described as:",
    "options": [
     "All finance outside central banks",
-    "Only hedge funds and family offices for a typical institution",
+    "Only hedge funds and family offices",
     "Bank-like NBFI activities with stability risk",
     "Bank deposits in foreign currency"
    ],
@@ -9316,7 +9316,7 @@
    "unitId": "market-microstructure-i",
    "question": "Adverse-selection cost arises because:",
    "options": [
-    "Exchanges charge listing fees for a typical institution",
+    "Exchanges charge listing fees",
     "Settlement takes two days",
     "Orders arrive in round lots",
     "Some counterparties trade on better information"
@@ -9716,7 +9716,7 @@
    "question": "Drawing into the conservation buffer triggers:",
    "options": [
     "Automatic bank closure that day",
-    "Deposit insurance payout at once for a typical institution",
+    "Deposit insurance payout at once",
     "Restrictions on dividends and bonuses",
     "Conversion of deposits to equity"
    ],
@@ -9984,7 +9984,7 @@
     "Hedging with futures contracts",
     "Orders meant to mislead, then cancelled",
     "Large orders that move prices",
-    "Two-sided market making quotes for a typical institution"
+    "Two-sided market making quotes"
    ],
    "correct": 1,
    "explanation": "Intent to create false appearance without execution is the violation.",
@@ -10359,7 +10359,7 @@
   {
    "id": "consumer-protection-conduct-q3",
    "unitId": "consumer-protection-conduct",
-   "question": "Financial literacy programmes, on review evidence, typically show:",
+   "question": "Fernandes, Lynch and Netemeyer (2014), reviewing financial-literacy programmes, found:",
    "options": [
     "Small, decaying average behaviour effects",
     "Effects exceeding product redesign",
@@ -10367,7 +10367,7 @@
     "No effect in any study ever run"
    ],
    "correct": 0,
-   "explanation": "Effects are modest; defaults and just-in-time help outperform classroom alone.",
+   "explanation": "That meta-analysis found small, decaying average effects; a later meta-analysis of randomised trials (Kaiser, Lusardi, Menkhoff and Urban, 2022) reports larger effects and does not support rapid decay, so the finding is attributed, not settled. Effects are modest; defaults and just-in-time help outperform classroom alone.",
    "sourceRefs": [
     {
      "sourceId": "bodie13",
@@ -10380,7 +10380,7 @@
    "unitId": "consumer-protection-conduct",
    "question": "A volume-only sales bonus without clawback predicts:",
    "options": [
-    "Perfect alignment with customers for a typical institution",
+    "Perfect alignment with customers",
     "Lower complaint rates over time",
     "Unsuitable sales and later redress costs",
     "Automatic suitability compliance"
@@ -10515,7 +10515,7 @@
    "options": [
     "Less regulated, less visible channels",
     "Insured deposit accounts only",
-    "Government payment systems only for a typical institution",
+    "Government payment systems only",
     "Central bank reserve accounts"
    ],
    "correct": 0,
