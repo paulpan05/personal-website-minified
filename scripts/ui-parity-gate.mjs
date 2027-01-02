@@ -487,7 +487,7 @@ function checkNoHasHostMatcher(tree) {
 }
 
 const SHARED_PANEL_RENDERERS =
-  /<(FlashcardDeck|SrsDeck|QuizPanel|PracticePanel|RubricPromptList)[\s>]/
+  /<(FlashcardDeck|SrsDeck|QuizPanel|PracticePanel|RubricPromptList|RubricAttemptView)[\s>]/
 const NON_STUDY_FORM_DIRS = [
   'src/components/Study/', 'src/components/StudyForm/',
   'src/components/shared/', 'src/components/Etch/',
@@ -502,9 +502,29 @@ function checkNoBespokePanels(tree) {
     if (NON_STUDY_FORM_DIRS.some((d) => p.startsWith(d))) continue
     const panels = functionBlocks(c,
       '\\w*(?:Flashcards|Cards|Quiz|Practice|SrsSession)(?:Tab|Panel|Item|Detail)?')
+    // A panel also passes by delegating to a same-file component
+    // that (transitively) renders a shared panel — page shells
+    // like ApologeticsCards -> ApologeticsDeck -> SrsDeck are not
+    // bespoke implementations. Seeded bespoke panels render no
+    // shared panel at any depth and still fail.
+    const all = functionBlocks(c, '\\w+')
+    const delegating = new Set(
+      all.filter((b) => SHARED_PANEL_RENDERERS.test(b.body)).map((b) => b.name),
+    )
+    for (let grew = true; grew;) {
+      grew = false
+      for (const b of all) {
+        if (delegating.has(b.name)) continue
+        for (const name of delegating) {
+          if (new RegExp(`<${name}[\\s>]`).test(b.body)) {
+            delegating.add(b.name); grew = true; break
+          }
+        }
+      }
+    }
     for (const b of panels) {
-      if (SHARED_PANEL_RENDERERS.test(b.body)) continue
-      v.push(`${p}: ${b.name} is a bespoke Cards/Quiz/Practice panel (does not render shared FlashcardDeck/SrsDeck/QuizPanel/PracticePanel/RubricPromptList) — migrate it to src/components/StudyForm/StudyForm.tsx`)
+      if (delegating.has(b.name)) continue
+      v.push(`${p}: ${b.name} is a bespoke Cards/Quiz/Practice panel (does not render shared FlashcardDeck/SrsDeck/QuizPanel/PracticePanel/RubricPromptList/RubricAttemptView, directly or via a same-file delegate) — migrate it to src/components/StudyForm/StudyForm.tsx`)
     }
   }
   return v
@@ -912,6 +932,9 @@ function cleanFixture() {
         </nav></footer>)
       }
       export { SURFACE_CHROME }`,
+    'src/components/Art/ArtCards.tsx': `
+      function ArtDeck() { return <SrsDeck cards={[]} /> }
+      export function ArtCards() { return <main><ArtDeck /></main> }`,
     'src/styles/_tokens.scss': ':root { --h1-study: clamp(1.625rem, 5vw, 2.75rem); --h1-editorial: clamp(2.25rem, 6vw, 3.5rem); }',
     'src/styles/_study.scss': '.study { h1 { font-size: var(--h1-study); } }',
     'src/styles/_lecture-player.scss': '.lecture-player-video { width: 100%; }',

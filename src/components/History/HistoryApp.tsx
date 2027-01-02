@@ -10,8 +10,9 @@ import { RubricAttemptView, RubricPromptList } from '@/components/Study/RubricPr
 import type { SectionContext, SectionState } from '@/components/Study/StudySection'
 import type { HistoryCard, HistoryHomeData, HistoryPathId, HistoryReviewData, HistoryUnit, HistoryUnitNav, } from '@/lib/history/types'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
-import { buildCardQueue, DEFAULT_NEW_CARDS_PER_DAY, dueCardCounts, gradeCardSm2, introducedTodayKey } from '@/lib/study/polish-logic'
+import { buildCardQueue, DEFAULT_NEW_CARDS_PER_DAY, dueCardCounts, introducedTodayKey } from '@/lib/study/polish-logic'
 import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
+import { QuizPanel, SrsDeck } from '@/components/StudyForm/StudyForm'
 
 /** History client surfaces. Progress under section key `history` via
  * shared section-keyed state: signed-out localStorage, merged at
@@ -173,43 +174,29 @@ export function HistoryModulePage({ module: unit, homeHref, nav }: { module: His
 }
 
 /* ------------------------------- Cards / SRS ------------------------------- */
+/** Card session on the shared SrsDeck (SM-2 Again/Hard/Good/Easy,
+ * Again requeues, snapshot queue): gradeCard payload, introduced-
+ * today counting, card meta, empty and finished actions unchanged. */
 function SrsSession({ initialCards, ctx, cardMeta, empty, finishedActions }: { initialCards: HistoryCard[]; ctx: SectionContext | null; cardMeta: (card: HistoryCard, position: string) => ReactNode; empty: ReactNode; finishedActions: (restart: () => void) => ReactNode }) {
-  const [initial] = useState<HistoryCard[]>(() => initialCards)
-  const [session, setSession] = useState<HistoryCard[]>(() => initial)
-  const [total, setTotal] = useState(() => initial.length)
-  const [doneCount, setDoneCount] = useState(0)
-  const [revealed, setRevealed] = useState(false)
-  const gradedRows = useRef(new Map<string, { ease: number; interval_days: number; repetitions: number; due_at: string }>())
-  const card = session[0]
-  const grade = (quality: number) => {
-    if (!card) return
-    const now = Date.now()
-    const row = gradedRows.current.get(card.id) ?? ctx?.state.cards.find(c => c.card_id === card.id) ?? null
-    const wasNew = !row
-    const next = gradeCardSm2(row ? { card_id: card.id, ...row } : null, quality, now)
-    gradedRows.current.set(card.id, { ease: next.ease, interval_days: next.intervalDays, repetitions: next.repetitions, due_at: next.dueAt })
-    if (wasNew) { const key = introducedTodayKey(SECTION, now); try { localStorage.setItem(key, String((Number(localStorage.getItem(key) ?? 0) || 0) + 1)) } catch {} }
-    if (ctx) void ctx.post({ type: 'gradeCard', cardId: card.id, ease: next.ease, intervalDays: next.intervalDays, repetitions: next.repetitions, dueAt: next.dueAt }, { reload: false })
-    setRevealed(false)
-    setSession(prev => quality === 0 ? [...prev.slice(1), card] : prev.slice(1))
-    if (quality === 0) setTotal(n => n + 1); else setDoneCount(n => n + 1)
-  }
-  const restart = () => { setSession(initial); setTotal(initial.length); setDoneCount(0); setRevealed(false) }
-  if (initial.length === 0) return <>{empty}</>
-  if (!card) return <article className="history-card" data-card-id="end"><p className="history-meta">Deck complete</p><h2>{doneCount} cards reviewed</h2><p className="history-actions">{finishedActions(restart)}</p></article>
+  const byId = new Map(initialCards.map(c => [c.id, c]))
   return (
-    <article className="history-card history-flashcard" data-card-id={card.id}>
-      <p className="history-meta">{cardMeta(card, `Card ${doneCount + 1} of ${total}`)}</p>
-      <h2>{card.front}</h2>
-      {revealed ? <><p>{card.back}<CitationLine item={card} /></p>
-        <p className="history-actions">
-          <button type="button" className="sf-pill sf-pill-again" onClick={() => grade(0)}>Again</button>
-          <button type="button" className="sf-pill" onClick={() => grade(3)}>Hard</button>
-          <button type="button" className="sf-pill" onClick={() => grade(4)}>Good</button>
-          <button type="button" className="sf-pill sf-pill-easy" onClick={() => grade(5)}>Easy</button>
-        </p></>
-        : <p className="history-actions"><button type="button" className="sf-pill sf-pill-primary" onClick={() => setRevealed(true)}>Reveal answer</button></p>}
-    </article>
+    <SrsDeck
+      heading={null}
+      cards={initialCards.map(card => ({
+        id: card.id,
+        front: card.front,
+        back: card.back,
+        footer: <CitationLine item={card} />,
+      }))}
+      getRow={card => ctx?.state.cards.find(c => c.card_id === card.id)}
+      onGrade={({ card, next, wasNew }) => {
+        if (wasNew) { const key = introducedTodayKey(SECTION, Date.now()); try { localStorage.setItem(key, String((Number(localStorage.getItem(key) ?? 0) || 0) + 1)) } catch {} }
+        if (ctx) void ctx.post({ type: 'gradeCard', cardId: card.id, ease: next.ease, intervalDays: next.intervalDays, repetitions: next.repetitions, dueAt: next.dueAt }, { reload: false })
+      }}
+      cardMeta={(card, position) => cardMeta(byId.get(card.id) ?? (card as HistoryCard), position)}
+      empty={empty}
+      finishedActions={({ restart }) => finishedActions(restart)}
+    />
   )
 }
 export function HistoryCards({ module: unit, homeHref }: { module: HistoryUnit; homeHref: string }) {
@@ -252,41 +239,40 @@ export function HistoryReview({ homeHref, data }: { homeHref: string; data: Hist
  * refresh/Back survives; completion records once per finished run. */
 export function HistoryQuiz({ module: unit, homeHref }: { module: HistoryUnit; homeHref: string }) {
   const { ctx, error } = useHistoryState()
-  const storageKey = `history-quiz-session:${unit.id}`
-  const [position, setPosition] = useState(0)
-  const [picked, setPicked] = useState<number | null>(null)
-  const [answers, setAnswers] = useState<Array<number | null>>([])
-  const [restored, setRestored] = useState(false)
-  const recordedRef = useRef(false)
+  // Completion records once per finished run; if progress state has
+  // not loaded when the quiz finishes, the record waits for it
+  // (the bespoke panel recorded from an effect once ctx arrived).
+  const pendingRef = useRef<{ score: number; total: number } | null>(null)
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from browser storage
-    try { const raw = localStorage.getItem(storageKey); if (raw) { const s = JSON.parse(raw) as { position: number; answers: Array<number | null> }; setPosition(Math.min(s.position, unit.quiz.length)); setAnswers(s.answers ?? []) } } catch {}
-    setRestored(true)
-  }, [storageKey, unit.quiz.length])
-  useEffect(() => { if (restored) try { localStorage.setItem(storageKey, JSON.stringify({ position, answers })) } catch {} }, [restored, storageKey, position, answers])
-  const finished = position >= unit.quiz.length
-  const item = finished ? null : unit.quiz[position]
-  const score = answers.reduce<number>((n, a, i) => n + (a === unit.quiz[i]?.correct ? 1 : 0), 0)
-  useEffect(() => {
-    if (!finished || !ctx || recordedRef.current || answers.length < unit.quiz.length) return
-    recordedRef.current = true
-    void ctx.post({ type: 'recordQuiz', scope: unit.id, score, total: unit.quiz.length }, { reload: false })
-  }, [finished, ctx, score, unit.id, unit.quiz.length, answers.length])
-  const retake = () => { recordedRef.current = false; setPosition(0); setPicked(null); setAnswers([]); try { localStorage.removeItem(storageKey) } catch {} }
+    if (ctx && pendingRef.current) {
+      const pending = pendingRef.current
+      pendingRef.current = null
+      void ctx.post({ type: 'recordQuiz', scope: unit.id, score: pending.score, total: pending.total }, { reload: false })
+    }
+  }, [ctx, unit.id])
   return <Shell homeHref={homeHref}><p className="history-eyebrow">Check yourself</p><h1>{unit.title}</h1><SyncNotice error={error} />
-    {finished ? <article className="history-card"><p className="history-meta">Quiz complete</p><h2>{score}/{unit.quiz.length}</h2>
-      <p>{score === unit.quiz.length ? 'Clean sweep — now practise arguing from the evidence.' : 'Re-read the short answer, then try again. Retakes are allowed; attempted and mastered stay distinct in your progress.'}</p>
-      <p className="history-actions"><button type="button" className="sf-pill sf-pill-primary" onClick={retake}>Retake quiz</button> <Link className="sf-pill" href={`${unitHref(unit)}/practice`}>Practice</Link> <Link className="sf-pill" href={unitHref(unit)}>Back to unit</Link></p></article>
-    : item ? <article className="history-card history-quiz-item" data-quiz-id={item.id}>
-      <p className="history-meta">Question {position + 1} of {unit.quiz.length}</p>
-      <h2 className="history-question">{item.question}</h2>
-      <div className="sf-quiz-options">{item.options.map((option, i) => {
-        const cls = picked === null ? '' : i === item.correct ? ' sf-option-correct' : i === picked ? ' sf-option-wrong' : ''
-        return <button key={i} type="button" className={`sf-pill sf-quiz-option${cls}`} aria-pressed={picked === i} disabled={picked !== null} onClick={() => { setPicked(i); setAnswers(prev => { const next = [...prev]; next[position] = i; return next }) }}>{option}</button>
-      })}</div>
-      {picked !== null ? <><p role="status">{picked === item.correct ? 'Correct. ' : 'Not quite. '}{item.explanation}<CitationLine item={item} /></p>
-        <p className="history-actions"><button type="button" className="sf-pill sf-pill-primary" onClick={() => { setPicked(null); setPosition(p => p + 1) }}>{position + 1 === unit.quiz.length ? 'See score' : 'Next question'}</button></p></> : null}
-    </article> : null}
+    <QuizPanel
+      heading={null}
+      storageKey={`history-quiz-session:${unit.id}`}
+      questions={unit.quiz.map(item => ({
+        id: item.id,
+        question: item.question,
+        options: item.options,
+        answer: item.correct,
+        why: item.explanation,
+        footer: <CitationLine item={item} />,
+      }))}
+      onComplete={(score, total) => {
+        if (ctx) void ctx.post({ type: 'recordQuiz', scope: unit.id, score, total }, { reload: false })
+        else pendingRef.current = { score, total }
+      }}
+      finishedActions={({ score, total, retake }) => <>
+        <p>{score === total ? 'Clean sweep — now practise arguing from the evidence.' : 'Re-read the short answer, then try again. Retakes are allowed; attempted and mastered stay distinct in your progress.'}</p>
+        <button type="button" className="sf-pill sf-pill-primary" onClick={retake}>Retake quiz</button>
+        <Link className="sf-pill" href={`${unitHref(unit)}/practice`}>Practice</Link>
+        <Link className="sf-pill" href={unitHref(unit)}>Back to unit</Link>
+      </>}
+    />
   </Shell>
 }
 

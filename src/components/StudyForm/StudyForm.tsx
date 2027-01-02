@@ -959,6 +959,8 @@ export function PracticePanel({
   initialChecked,
   onCheckedChange,
   rubricInitiallyHidden = false,
+  revealRequiresAttempt = true,
+  modelHideLabel,
 }: {
   title?: ReactNode
   /** Null hides the heading (multi-item practice lists carry their own). */
@@ -988,6 +990,14 @@ export function PracticePanel({
    * `initialChecked` and reports through `onCheckedChange`.
    */
   rubricInitiallyHidden?: boolean
+  /**
+   * False keeps a surface's ungated reveal (Biology: model outline
+   * revealable before an attempt, and hideable again) instead of
+   * the attempt-gated default. No surface loses a control it had.
+   */
+  revealRequiresAttempt?: boolean
+  /** Hide-toggle label when revealRequiresAttempt is false. */
+  modelHideLabel?: string
 }) {
   const [attempt, setAttempt] = useState('')
   const [rubricShown, setRubricShown] = useState(!rubricInitiallyHidden)
@@ -1124,13 +1134,20 @@ export function PracticePanel({
           <button
             type="button"
             className="sf-pill sf-pill-primary"
-            disabled={!attempt.trim() || revealed}
+            disabled={revealRequiresAttempt && (!attempt.trim() || revealed)}
+            aria-expanded={revealed}
             onClick={() => {
+              if (revealed && !revealRequiresAttempt) {
+                setRevealed(false)
+                return
+              }
               setRevealed(true)
               onReveal?.(checked.filter(Boolean).length)
             }}
           >
-            {modelLabel}
+            {revealed && !revealRequiresAttempt
+              ? (modelHideLabel ?? 'Hide model answer')
+              : modelLabel}
           </button>
         ) : null}
         {onSave ? (
@@ -1144,7 +1161,7 @@ export function PracticePanel({
           </button>
         ) : null}
       </div>
-      {model !== undefined && !attempt.trim() ? (
+      {model !== undefined && revealRequiresAttempt && !attempt.trim() ? (
         <p className="sf-meta">Write an attempt first; the model is revealed after you try.</p>
       ) : null}
       {checkResult ? (

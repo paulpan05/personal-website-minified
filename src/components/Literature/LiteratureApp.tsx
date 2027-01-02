@@ -1,10 +1,10 @@
 'use client'
 
 import Link from 'next/link'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { LocalMergePrompt } from '@/components/Study/AuthForms'
 import { RubricAttemptView } from '@/components/Study/RubricPractice'
-import { ModuleTabs } from '@/components/StudyForm/StudyForm'
+import { ModuleTabs, QuizPanel, SrsDeck } from '@/components/StudyForm/StudyForm'
 import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 import type { SectionContext, SectionState } from '@/components/Study/StudySection'
 import type { LitLectureEntry } from '@/lib/literature/lecture'
@@ -18,7 +18,6 @@ import type {
 } from '@/lib/literature/types'
 import type { PracticePrompt, PromptRubric } from '@/lib/study/types'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
-import { gradeCardSm2 } from '@/lib/study/polish-logic'
 import { LiteratureLecturePlayer } from './LecturePlayer'
 import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 
@@ -354,171 +353,67 @@ function ReadTab({
   )
 }
 
+/** Cards/quiz on the shared Study-form panels (SM-2 deck with
+ * Again requeue; one-at-a-time quiz with immediate feedback):
+ * gradeCard/recordQuiz payloads and citations unchanged. The quiz
+ * session now persists (Study standard) so refresh/Back resumes. */
 function CardsTab({ m, ctx }: { m: LitModule; ctx: SectionContext | null }) {
-  const [session, setSession] = useState(() => [...m.cards])
-  const [revealed, setRevealed] = useState(false)
-  const [done, setDone] = useState(0)
-  const graded = useRef(new Map<string, { ease: number; interval_days: number; repetitions: number; due_at: string }>())
-  const card = session[0]
-  if (!card) {
-    return (
-      <section className="literature-card">
-        <h2>Deck complete</h2>
-        <p>{done} cards reviewed.</p>
-        <button
-          type="button"
-          className="sf-pill sf-pill-primary"
-          onClick={() => {
-            setSession([...m.cards])
-            setDone(0)
-            setRevealed(false)
-          }}
-        >
-          Review again
-        </button>
-      </section>
-    )
-  }
-  const grade = (quality: number) => {
-    const now = Date.now()
-    const row =
-      graded.current.get(card.id) ??
-      ctx?.state.cards.find((c) => c.card_id === card.id) ??
-      null
-    const next = gradeCardSm2(row ? { card_id: card.id, ...row } : null, quality, now)
-    graded.current.set(card.id, {
-      ease: next.ease,
-      interval_days: next.intervalDays,
-      repetitions: next.repetitions,
-      due_at: next.dueAt,
-    })
-    void ctx?.post(
-      {
-        type: 'gradeCard',
-        cardId: card.id,
-        ease: next.ease,
-        intervalDays: next.intervalDays,
-        repetitions: next.repetitions,
-        dueAt: next.dueAt,
-      },
-      { reload: false },
-    )
-    setRevealed(false)
-    setSession((prev) => {
-      const rest = prev.slice(1)
-      return quality === 0 ? [...rest, card] : rest
-    })
-    if (quality !== 0) setDone((n) => n + 1)
-  }
   return (
     <section className="literature-card" aria-label="Flashcards">
-      <p className="literature-meta">
-        Card {done + 1} of {m.cards.length}
-      </p>
-      <h2>{card.front}</h2>
-      {revealed ? (
-        <>
-          <p>{card.back}</p>
-          <CitationLine m={m} refs={card.sourceRefs} />
-          <p className="literature-actions">
-            <button type="button" className="sf-pill sf-pill-again" onClick={() => grade(0)}>Again</button>{' '}
-            <button type="button" className="sf-pill" onClick={() => grade(3)}>Hard</button>{' '}
-            <button type="button" className="sf-pill" onClick={() => grade(4)}>Good</button>{' '}
-            <button type="button" className="sf-pill sf-pill-easy" onClick={() => grade(5)}>Easy</button>
-          </p>
-        </>
-      ) : (
-        <button type="button" className="sf-pill sf-pill-primary" onClick={() => setRevealed(true)}>
-          Reveal answer
-        </button>
-      )}
+      <SrsDeck
+        heading={null}
+        cards={m.cards.map((card) => ({
+          id: card.id,
+          front: card.front,
+          back: card.back,
+          footer: <CitationLine m={m} refs={card.sourceRefs} />,
+        }))}
+        getRow={(card) => ctx?.state.cards.find((c) => c.card_id === card.id)}
+        onGrade={({ card, next }) =>
+          void ctx?.post(
+            {
+              type: 'gradeCard',
+              cardId: card.id,
+              ease: next.ease,
+              intervalDays: next.intervalDays,
+              repetitions: next.repetitions,
+              dueAt: next.dueAt,
+            },
+            { reload: false },
+          )
+        }
+        empty={
+          <>
+            <h2>Deck complete</h2>
+            <p>0 cards reviewed.</p>
+          </>
+        }
+      />
     </section>
   )
 }
 
 function QuizTab({ m, ctx }: { m: LitModule; ctx: SectionContext | null }) {
-  const [index, setIndex] = useState(0)
-  const [picked, setPicked] = useState<number | null>(null)
-  const [score, setScore] = useState(0)
-  const [finished, setFinished] = useState(false)
-  const q = m.quiz[index]
-  if (finished) {
-    return (
-      <section className="literature-card" aria-label="Quiz result">
-        <h2>
-          Score {score} of {m.quiz.length}
-        </h2>
-        <button
-          type="button"
-          className="sf-pill sf-pill-primary"
-          onClick={() => {
-            setIndex(0)
-            setPicked(null)
-            setScore(0)
-            setFinished(false)
-          }}
-        >
-          Retake quiz
-        </button>
-      </section>
-    )
-  }
-  if (!q) return null
-  const pick = (i: number) => {
-    if (picked !== null) return
-    setPicked(i)
-    if (i === q.correct) setScore((s) => s + 1)
-  }
-  const next = () => {
-    if (index + 1 >= m.quiz.length) {
-      setFinished(true)
-      void ctx?.post(
-        { type: 'recordQuiz', scope: m.slug, score, total: m.quiz.length },
-        { reload: false },
-      )
-    } else {
-      setIndex(index + 1)
-      setPicked(null)
-    }
-  }
   return (
     <section className="literature-card" aria-label="Quiz">
-      <p className="literature-meta">
-        Question {index + 1} of {m.quiz.length}
-      </p>
-      <h2>{q.question}</h2>
-      <ol className="literature-options">
-        {q.options.map((option, i) => (
-          <li key={option}>
-            <button
-              type="button"
-              onClick={() => pick(i)}
-              disabled={picked !== null}
-              aria-pressed={picked === i}
-              className={`sf-pill sf-quiz-option${
-                picked === null
-                  ? ''
-                  : i === q.correct
-                    ? ' sf-option-correct'
-                    : picked === i
-                      ? ' sf-option-wrong'
-                      : ''
-              }`}
-            >
-              {option}
-            </button>
-          </li>
-        ))}
-      </ol>
-      {picked !== null ? (
-        <>
-          <p role="status">{picked === q.correct ? 'Correct.' : 'Not quite.'} {q.explanation}</p>
-          <CitationLine m={m} refs={q.sourceRefs} />
-          <button type="button" className="sf-pill sf-pill-primary" onClick={next}>
-            {index + 1 >= m.quiz.length ? 'See result' : 'Next question'}
-          </button>
-        </>
-      ) : null}
+      <QuizPanel
+        heading={null}
+        storageKey={`literature:quiz:${m.slug}`}
+        questions={m.quiz.map((q) => ({
+          id: q.id,
+          question: q.question,
+          options: q.options,
+          answer: q.correct,
+          why: q.explanation,
+          footer: <CitationLine m={m} refs={q.sourceRefs} />,
+        }))}
+        onComplete={(score, total) =>
+          void ctx?.post(
+            { type: 'recordQuiz', scope: m.slug, score, total },
+            { reload: false },
+          )
+        }
+      />
     </section>
   )
 }

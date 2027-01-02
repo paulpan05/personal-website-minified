@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { useCallback, useEffect, useState } from 'react'
 import { BiologyDiagramFigure } from '@/components/Biology/Diagram'
 import { BiologyLecturePlayer } from '@/components/Biology/LecturePlayer'
-import { FlashcardDeck, ModulePanel, ModuleTabs, QuizPanel } from '@/components/StudyForm/StudyForm'
+import { FlashcardDeck, ModulePanel, ModuleTabs, PracticePanel, QuizPanel } from '@/components/StudyForm/StudyForm'
 import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 import type { BiologyLectureEntry } from '@/lib/biology/lecture'
@@ -379,98 +379,60 @@ function Quiz({ unit, ctx }: { unit: BiologyUnitRecord; ctx: BiologyContext | nu
   )
 }
 
+/** Practice on the shared PracticePanel: same draft storage key,
+ * code starter, checker note, rubric, model outline (reveal stays
+ * ungated and hideable, as before), and savePractice payload
+ * (rating = checked-rubric count, capped at 5). */
 function Practice({ unit, ctx }: { unit: BiologyUnitRecord; ctx: BiologyContext | null }) {
   const practice = unit.practice
-  const storageKey = `biology:practice:${unit.id}`
-  const [draft, setDraft] = useState('')
-  const [checked, setChecked] = useState<boolean[]>(practice.rubric.map(() => false))
-  const [revealed, setRevealed] = useState(false)
-
-  useEffect(() => {
-    try {
-      setDraft(window.localStorage.getItem(storageKey) ?? '')
-    } catch {
-      setDraft('')
-    }
-  }, [storageKey])
-
   return (
     <section className="biology-card" aria-label="Practice">
-      <h2>Practice: {practice.title}</h2>
-      <p className="biology-meta">{practice.kind}</p>
-      <p>{practice.prompt}</p>
-      {practice.code && (
-        <>
-          <h3>Code starter</h3>
-          <pre className="biology-code">{practice.code}</pre>
-        </>
-      )}
-      {practice.checker && (
-        <p>
-          <strong>Checker:</strong> {practice.checker}
-        </p>
-      )}
-      <label className="biology-practice-label">
-        Your answer
-        <textarea
-          className="sf-textarea"
-          value={draft}
-          rows={8}
-          onChange={(e) => {
-            setDraft(e.target.value)
-            try {
-              window.localStorage.setItem(storageKey, e.target.value)
-            } catch {
-              // Storage blocked: draft lives in memory only.
-            }
-          }}
-        />
-      </label>
-      <h3>Self-check rubric</h3>
-      <ul className="biology-rubric">
-        {practice.rubric.map((criterion, i) => (
-          <li key={i}>
-            <label className="sf-option-row">
-              <input
-                type="checkbox"
-                checked={checked[i]}
-                onChange={(e) => {
-                  const next = [...checked]
-                  next[i] = e.target.checked
-                  setChecked(next)
-                }}
-              />{' '}
-              {criterion}
-            </label>
-          </li>
-        ))}
-      </ul>
-      <div className="biology-actions">
-        <button type="button" className="sf-pill" onClick={() => setRevealed((r) => !r)}>
-          {revealed ? 'Hide model outline' : 'Reveal model outline'}
-        </button>
-        <button
-          type="button"
-          className="sf-pill sf-pill-primary"
-          onClick={() =>
-            void ctx?.post({
-              type: 'savePractice',
-              questionId: unit.id,
-              rating: Math.min(5, checked.filter(Boolean).length),
-              durationSec: 0,
-            })
-          }
-        >
-          Save practice attempt
-        </button>
-      </div>
-      {revealed && (
-        <ol>
-          {practice.modelOutline.map((line, i) => (
-            <li key={i}>{line}</li>
-          ))}
-        </ol>
-      )}
+      <PracticePanel
+        title={practice.title}
+        prompt={
+          <>
+            <p className="biology-meta">{practice.kind}</p>
+            <p>{practice.prompt}</p>
+          </>
+        }
+        extras={
+          practice.code ? (
+            <>
+              <h3>Code starter</h3>
+              <pre className="biology-code">{practice.code}</pre>
+            </>
+          ) : undefined
+        }
+        checker={
+          practice.checker ? (
+            <p>
+              <strong>Checker:</strong> {practice.checker}
+            </p>
+          ) : undefined
+        }
+        storageKey={`biology:practice:${unit.id}`}
+        rubric={practice.rubric}
+        model={
+          <ol>
+            {practice.modelOutline.map((line, i) => (
+              <li key={i}>{line}</li>
+            ))}
+          </ol>
+        }
+        modelLabel="Reveal model outline"
+        modelHideLabel="Hide model outline"
+        modelHeading="Model outline"
+        revealRequiresAttempt={false}
+        saveLabel="Save practice attempt"
+        onSave={({ checkedCount }) =>
+          ctx?.post({
+            type: 'savePractice',
+            questionId: unit.id,
+            rating: Math.min(5, checkedCount),
+            durationSec: 0,
+          })
+        }
+      />
     </section>
   )
 }
