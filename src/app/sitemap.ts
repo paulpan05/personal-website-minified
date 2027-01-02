@@ -24,7 +24,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     host.endsWith('.workers.dev')
   if (apex || isDev) {
     const domain = apex ?? mainHosts[0]
-    return [{ url: `https://${domain}` }, { url: `https://${domain}/sites` }]
+    return [
+      { url: `https://${domain}` },
+      { url: `https://${domain}${registry.sitesHubRoute}` },
+    ]
   }
   const domain = mainHosts.find((m) => host.endsWith(`.${m}`))
   const surface = domain

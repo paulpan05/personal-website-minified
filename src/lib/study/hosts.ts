@@ -25,9 +25,10 @@ export interface SurfaceRegistryEntry {
 	/** Sites Hub listing, or null when unlisted (apex, owner-only,
 	 * not-live surfaces are never listed). */
 	hub: { order: number; blurb: string; audience: string } | null;
-	/** Prefix of the surface's <PREFIX>GOOGLE_CLIENT_ID/SECRET pair
-	 * ("" for Study's bare GOOGLE_*), or null when the surface has
-	 * no Google sign-in (apex, Writing, Travel). */
+	/** Prefix of the surface's <PREFIX>_GOOGLE_CLIENT_ID/SECRET pair,
+	 * with no trailing underscore ("" for Study's bare GOOGLE_*), or
+	 * null when the surface has no Google sign-in (apex, Writing,
+	 * Travel). Consumers build `${prefix}_GOOGLE_CLIENT_ID`. */
 	authEnvPrefix: string | null;
 	/** Static content asset directory, or null when content is not
 	 * a public/ asset tree (D1-backed or not built yet). */
@@ -117,7 +118,7 @@ export const LIFE_HOSTS = hostsFor("life");
  * route falls through to the apex homepage and the not-live
  * surface silently masquerades as the personal site with a 200.
  * Every path on these hosts answers an honest 404 instead
- * (middleware host matchers + root/sites guards as fallback).
+ * (middleware host check + root/sites guards as fallback).
  * Launching one = flip its status to "live" (and add its hub
  * listing) in the registry, in the same change that attaches the
  * custom domains. No other subdomain is a surface host: a host
@@ -146,6 +147,60 @@ export function notLiveSurfaceForHost(
 
 export function isNotLiveSurfaceHost(host: string): boolean {
 	return notLiveSurfaceForHost(host) !== null;
+}
+
+/**
+ * Every host this Worker legitimately serves under the main
+ * domains: both apexes, their www aliases, and both hosts of
+ * every registry surface (live, owner-only, and not-live alike —
+ * not-live hosts get their own honest 404 above). Anything else
+ * under a main domain is an unregistered subdomain: wildcard DNS
+ * resolves it here, so without a general guard it falls through
+ * to the apex homepage with a 200 and masquerades as the personal
+ * site. No unregistered name is ever special-cased or listed
+ * anywhere; registering a surface in the registry is the only
+ * way a subdomain becomes legitimate.
+ */
+const REGISTERED_HOSTS: ReadonlySet<string> = new Set([
+	...SURFACE_REGISTRY.mainHosts,
+	...SURFACE_REGISTRY.mainHosts.map((main) => `www.${main}`),
+	...SURFACE_REGISTRY.surfaces
+		.filter((s) => s.subdomain !== null)
+		.flatMap((s) =>
+			SURFACE_REGISTRY.mainHosts.map((main) => `${s.subdomain}.${main}`),
+		),
+]);
+
+export function isRegisteredHost(host: string): boolean {
+	return REGISTERED_HOSTS.has(bareHost(host));
+}
+
+/** A subdomain of a main domain that no registry surface owns. */
+export function isUnregisteredSubdomainHost(host: string): boolean {
+	const h = bareHost(host);
+	return (
+		SURFACE_REGISTRY.mainHosts.some((main) => h.endsWith(`.${main}`)) &&
+		!REGISTERED_HOSTS.has(h)
+	);
+}
+
+/**
+ * URL path prefixes of the externalized content corpora, derived
+ * from the registry contentDirs (public/<dir> serves at /<dir>).
+ * These ship as static assets loaded server-side through the
+ * ASSETS binding; the raw files must never serve publicly, so
+ * middleware 404s them and wrangler run_worker_first routes them
+ * to the Worker first (gate-checked against this same list).
+ */
+export const CONTENT_PATH_PREFIXES: readonly string[] =
+	SURFACE_REGISTRY.surfaces
+		.filter((s) => s.contentDir !== null)
+		.map((s) => `/${(s.contentDir as string).replace(/^public\//, "")}`);
+
+export function isContentAssetPath(path: string): boolean {
+	return CONTENT_PATH_PREFIXES.some(
+		(prefix) => path === prefix || path.startsWith(`${prefix}/`),
+	);
 }
 
 /** Sites Hub route on both apexes: the single listing of public surfaces. */

@@ -514,8 +514,8 @@ function checkRegistrySchema(tree) {
       else seen.order.add(s.hub.order)
       if (!s.hub?.blurb || !s.hub?.audience) v.push(`${where}: hub blurb/audience missing`)
     }
-    if (s.authEnvPrefix !== null && !/^[A-Z][A-Z0-9_]*_?$|^$/.test(s.authEnvPrefix ?? '')) {
-      v.push(`${where}: authEnvPrefix must be null, "" (bare GOOGLE_*), or an UPPER_SNAKE prefix`)
+    if (s.authEnvPrefix !== null && !/^[A-Z]([A-Z0-9_]*[A-Z0-9])?$|^$/.test(s.authEnvPrefix ?? '')) {
+      v.push(`${where}: authEnvPrefix must be null, "" (bare GOOGLE_*), or an UPPER_SNAKE prefix with no trailing underscore (consumers build <PREFIX>_GOOGLE_CLIENT_ID)`)
     }
     if (s.contentDir !== null && !/^public\/[a-z0-9-]+$/.test(s.contentDir ?? '')) {
       v.push(`${where}: contentDir must be null or public/<dir>`)
@@ -642,9 +642,13 @@ function checkMatcherWranglerSync(tree) {
   else {
     const matcherHosts = [...mw.matchAll(/type:\s*['"]host['"],\s*value:\s*['"]([^'"]+)['"]/g)]
       .map((m) => m[1]).sort()
-    const broad = /matcher:\s*\[[\s\S]*?['"]\/:path\*['"]/.test(mw) && matcherHosts.length === 0
+    // Broad matcher shapes: '/:path*' or the OpenNext hotfix
+    // negative-lookahead matcher '/((?!_next/...).*)' (2027-01-02:
+    // `has: host` matchers matched every host under OpenNext).
+    const broad = (/matcher:\s*\[[\s\S]*?['"]\/:path\*['"]/.test(mw) ||
+      /matcher:\s*\[\s*['"]\/\(\(\?!/.test(mw)) && matcherHosts.length === 0
     const inMiddlewareCheck =
-      /notLiveSurfaceForHost|isNotLiveSurfaceHost|isKnownHost|unknownHost|NOT_LIVE/.test(mw) &&
+      /notLiveSurfaceForHost|isNotLiveSurfaceHost|isUnregisteredSubdomainHost|isKnownHost|unknownHost|NOT_LIVE/.test(mw) &&
       /status:\s*404/.test(mw)
     if (broad) {
       // Hotfix shape: broad matcher is accepted only with the host
@@ -728,9 +732,9 @@ function cleanFixture() {
     surfaces: [
       { id: 'apex', label: 'Main site', subdomain: null, status: 'live', indexable: true, hub: null, authEnvPrefix: null, contentDir: null, previewRoute: null },
       { id: 'study', label: 'Study', subdomain: 'study', status: 'live', indexable: false, hub: { order: 1, blurb: 'b', audience: 'a' }, authEnvPrefix: '', contentDir: 'public/study-content', previewRoute: null },
-      { id: 'life', label: 'Practical Life', subdomain: 'life', status: 'live', indexable: true, hub: { order: 2, blurb: 'b', audience: 'a' }, authEnvPrefix: 'LIFE_', contentDir: null, previewRoute: '/life' },
+      { id: 'life', label: 'Practical Life', subdomain: 'life', status: 'live', indexable: true, hub: { order: 2, blurb: 'b', audience: 'a' }, authEnvPrefix: 'LIFE', contentDir: null, previewRoute: '/life' },
       { id: 'travel', label: 'Travel', subdomain: 'travel', status: 'owner-only', indexable: false, hub: null, authEnvPrefix: null, contentDir: null, previewRoute: null },
-      { id: 'chemistry', label: 'Chemistry', subdomain: 'chemistry', status: 'not-live', indexable: false, hub: null, authEnvPrefix: 'CHEMISTRY_', contentDir: null, previewRoute: null },
+      { id: 'chemistry', label: 'Chemistry', subdomain: 'chemistry', status: 'not-live', indexable: false, hub: null, authEnvPrefix: 'CHEMISTRY', contentDir: null, previewRoute: null },
     ],
   }
   return {
