@@ -126,14 +126,14 @@ export function PhysicsSectionPage({
       </ol>
       <nav className="physics-prev-next" aria-label="Sections">
         {prev ? (
-          <Link href={physicsSectionHref(prev.id)}>
+          <Link className="sf-pill" href={physicsSectionHref(prev.id)}>
             ← {prev.index}. {prev.title}
           </Link>
         ) : (
           <span />
         )}
         {next ? (
-          <Link href={physicsSectionHref(next.id)}>
+          <Link className="sf-pill" href={physicsSectionHref(next.id)}>
             {next.index}. {next.title} →
           </Link>
         ) : (
@@ -235,22 +235,18 @@ export function PhysicsUnitPage({
 
       <section aria-label="Check yourself">
         <h2>Check yourself</h2>
-        <ul className="physics-check-links">
-          <li>
-            <Link href={`${base}/cards`}>
-              Flashcards ({unit.cards.length})
-            </Link>
-          </li>
-          <li>
-            <Link href={`${base}/quiz`}>Quiz ({unit.quiz.length})</Link>
-          </li>
-          <li>
-            <Link href={`${base}/practice`}>
-              Practice ({unit.practice.length}
-              {unit.codeExercise ? ' + code exercise' : ''})
-            </Link>
-          </li>
-        </ul>
+        <p className="sf-controls">
+          <Link className="sf-pill" href={`${base}/cards`}>
+            Flashcards ({unit.cards.length})
+          </Link>
+          <Link className="sf-pill" href={`${base}/quiz`}>
+            Quiz ({unit.quiz.length})
+          </Link>
+          <Link className="sf-pill" href={`${base}/practice`}>
+            Practice ({unit.practice.length}
+            {unit.codeExercise ? ' + code exercise' : ''})
+          </Link>
+        </p>
         <PracticeStatus
           practiceIds={unit.practice.map((_, i) =>
             physicsPracticeId(unit.id, i),
@@ -266,14 +262,20 @@ export function PhysicsUnitPage({
 
       <nav className="physics-prev-next" aria-label="Units">
         {prev ? (
-          <Link href={physicsUnitHref(prev.sectionId, prev.id)}>
+          <Link
+            className="sf-pill"
+            href={physicsUnitHref(prev.sectionId, prev.id)}
+          >
             ← {prev.title}
           </Link>
         ) : (
           <span />
         )}
         {next ? (
-          <Link href={physicsUnitHref(next.sectionId, next.id)}>
+          <Link
+            className="sf-pill"
+            href={physicsUnitHref(next.sectionId, next.id)}
+          >
             {next.title} →
           </Link>
         ) : (
@@ -304,6 +306,7 @@ export function PhysicsCardsPage({
         </p>
       </header>
       <PhysicsCards
+        unitHref={physicsUnitHref(section.id, unit.id)}
         cards={unit.cards.map((card, i) => ({
           id: physicsCardId(unit.id, i),
           questionHtml: richHtml(card.q),
@@ -329,11 +332,12 @@ export function PhysicsQuizPage({
         <h1>Quiz — {unit.title}</h1>
         <p className="physics-meta">
           {unit.quiz.length} questions with worked explanations.
-          Option order is shuffled per attempt.
+          Question and option order are shuffled per attempt.
         </p>
       </header>
       <PhysicsQuiz
         unitId={unit.id}
+        unitHref={physicsUnitHref(section.id, unit.id)}
         items={unit.quiz.map((item, i) => ({
           id: physicsQuizId(unit.id, i),
           questionHtml: richHtml(item.q),
@@ -431,6 +435,7 @@ export function PhysicsPracticeItemPage({
           criteria: physicsRubricCriteria(item.rubric).map(
             (label, i) => ({
               id: `c${i + 1}`,
+              label,
               labelHtml: richHtml(label),
             }),
           ),

@@ -35,6 +35,7 @@ import {
   promptJudgedSections,
   type PracticePrompt,
   type PromptRubric,
+  type RubricCriterion,
 } from '@/lib/study/types'
 import {
   attemptTrend,
@@ -55,6 +56,20 @@ import {
  * `<section>-rubric`, versioned saves, attempt history detail.
  * Section components supply prompt + rubric from their content.
  */
+
+/**
+ * A pre-migration Physics draft is the bare answer string under the
+ * same `physics-rubric` kind/item; normalize it into the single
+ * `answer` section so existing drafts survive the move onto this
+ * view instead of being spread into a corrupt object.
+ */
+function normalizeRubricDraft(
+  raw: RubricDraft | string | null | undefined,
+): RubricDraft {
+  if (typeof raw === 'string')
+    return { answers: { answer: raw }, checked: [], stage: 'write' }
+  return raw ?? { answers: {}, checked: [], stage: 'write' }
+}
 
 interface RubricDraft {
   answers: Record<string, string | undefined>
@@ -91,11 +106,20 @@ export function RubricAttemptView({
   prompt,
   rubric,
   ctx,
+  renderCriterion,
+  renderModelAnswer,
 }: {
   section: RubricSectionId
   prompt: PracticePrompt
   rubric: PromptRubric | undefined
   ctx: SectionContext
+  /**
+   * Rich-text overrides for surfaces whose criteria/model answers
+   * carry rendered markup (Physics KaTeX HTML); the plain strings
+   * still drive scoring, history, and accessible text elsewhere.
+   */
+  renderCriterion?: (criterion: RubricCriterion) => ReactNode
+  renderModelAnswer?: (sectionId: string, text: string) => ReactNode
 }) {
   const promptId = prompt.id
   const answerSections = promptAnswerSections(prompt)
@@ -113,13 +137,16 @@ export function RubricAttemptView({
       targetMin: defaultTargetMinutes(prompt.kind),
     },
   })
-  const value = draft.value
+  const value = normalizeRubricDraft(draft.value as RubricDraft | string)
   const answers = value.answers ?? {}
   const checked = new Set(value.checked ?? [])
   const stage = normalizeRubricStage(value)
   const targetMin = value.targetMin ?? defaultTargetMinutes(prompt.kind)
   const patch = (next: Partial<RubricDraft>) =>
-    draft.setValue((prev) => ({ ...prev, ...next }))
+    draft.setValue((prev) => ({
+      ...normalizeRubricDraft(prev as RubricDraft | string),
+      ...next,
+    }))
 
   const headingRef = useRef<HTMLElement>(null)
   useEffect(() => {
@@ -143,13 +170,16 @@ export function RubricAttemptView({
   const overTarget = seconds > targetMin * 60
 
   const setAnswer = (sectionId: string, text: string) => {
-    draft.setValue((prev) => ({
-      ...prev,
-      answers: { ...prev.answers, [sectionId]: text },
-      ...(prev.started
-        ? {}
-        : { started: true, runningSince: prev.runningSince ?? Date.now() }),
-    }))
+    draft.setValue((rawPrev) => {
+      const prev = normalizeRubricDraft(rawPrev as RubricDraft | string)
+      return {
+        ...prev,
+        answers: { ...prev.answers, [sectionId]: text },
+        ...(prev.started
+          ? {}
+          : { started: true, runningSince: prev.runningSince ?? Date.now() }),
+      }
+    })
   }
   const toggleTimer = () => {
     if (running) {
@@ -292,9 +322,9 @@ export function RubricAttemptView({
   const filledSections = completeness.filter((c) => c.words > 0).length
 
   return (
-    <article className="study-practice-detail" ref={headingRef} tabIndex={-1} aria-label={prompt.title}>
+    <article className="study-practice-detail sf-rubric-detail" ref={headingRef} tabIndex={-1} aria-label={prompt.title}>
       {/* Page H1 (StudyGate) carries the item title (F-67). */}
-      <p className="study-unit-meta">
+      <p className="study-unit-meta sf-meta">
         {prompt.difficulty} ·{' '}
         <span role="status">{draftStatusLabel(draft.status)}</span>
         {attempts.length > 0 && ` · ${trendLabel(attemptTrend(attempts))}`}
@@ -304,7 +334,7 @@ export function RubricAttemptView({
           <h2>Prompt</h2>
           <p>{prompt.promptText}</p>
           {prompt.starterCode && (
-            <pre className="study-code-block">{prompt.starterCode}</pre>
+            <pre className="study-code-block sf-code-block">{prompt.starterCode}</pre>
           )}
         </>
       )}
@@ -327,7 +357,7 @@ export function RubricAttemptView({
         ))}
       </div>
 
-      <p className="study-timer">
+      <p className="study-timer sf-rubric-timer">
         Timer:{' '}
         <span className={overTarget ? 'study-timer-over' : undefined}>
           {Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}
@@ -335,6 +365,7 @@ export function RubricAttemptView({
         / target{' '}
         <label>
           <select
+            className="sf-select"
             value={targetMin}
             onChange={(e) => patch({ targetMin: Number(e.target.value) })}
             aria-label="Target minutes"
@@ -344,7 +375,7 @@ export function RubricAttemptView({
             ))}
           </select>
         </label>{' '}
-        <button type="button" onClick={toggleTimer}>
+        <button type="button" className="sf-pill" onClick={toggleTimer}>
           {running ? 'Pause' : value.started ? 'Resume' : 'Start'}
         </button>{' '}
         <span className="study-timer-note">
@@ -365,12 +396,13 @@ export function RubricAttemptView({
       {answerSections.map((def) => {
         const words = wordCount(answers[def.id] ?? '')
         return (
-          <label key={def.id} className="study-notes study-rubric-answer">
+          <label key={def.id} className="study-notes study-rubric-answer sf-field">
             {def.label}{' '}
             <span className={words > 0 ? 'study-section-count study-section-filled' : 'study-section-count'}>
               {words > 0 ? `✓ ${words} words` : '○ empty'}
             </span>
             <textarea
+              className="sf-textarea"
               value={answers[def.id] ?? ''}
               onChange={(e) => setAnswer(def.id, e.target.value)}
               rows={def.judged === false ? 3 : 4}
@@ -381,12 +413,12 @@ export function RubricAttemptView({
       })}
 
       {!rubric ? (
-        <p className="study-notice">No rubric authored for this prompt yet.</p>
+        <p className="study-notice sf-feedback sf-feedback-wrong">No rubric authored for this prompt yet.</p>
       ) : stage === 'write' ? (
-        <div className="study-unit-controls">
+        <div className="study-unit-controls sf-controls">
           <button
             type="button"
-            className="study-primary"
+            className="sf-pill sf-pill-primary study-primary"
             onClick={() => patch({ stage: nextRubricStage(stage) })}
           >
             Reveal rubric to self-judge
@@ -409,16 +441,16 @@ export function RubricAttemptView({
             if (criteria.length === 0) return null
             const answerText = (answers[def.id] ?? '').trim()
             return (
-              <div key={def.id} className="study-rubric-group">
+              <div key={def.id} className="study-rubric-group sf-rubric-group">
                 <h3>{def.label}</h3>
-                <details className="study-your-answer">
+                <details className="study-your-answer sf-rubric-your-answer">
                   <summary>
                     Your answer — {wordCount(answerText)} words
                   </summary>
                   <p>{answerText || '(empty)'}</p>
                 </details>
                 {criteria.map((c) => (
-                  <label key={c.id} className="study-rubric-criterion">
+                  <label key={c.id} className="study-rubric-criterion sf-option-row sf-rubric-criterion">
                     <input
                       type="checkbox"
                       checked={checked.has(c.id)}
@@ -430,21 +462,28 @@ export function RubricAttemptView({
                       }}
                     />{' '}
                     <span>
-                      <strong>{c.criterion}</strong> ({c.points} pts)
+                      <strong>
+                        {renderCriterion ? renderCriterion(c) : c.criterion}
+                      </strong>{' '}
+                      ({c.points} pts)
                       {c.gate && (
-                        <strong className="study-rubric-gate">
+                        <strong className="study-rubric-gate sf-rubric-gate">
                           {' '}
                           · GATE — must pass
                         </strong>
                       )}
-                      <span className="study-rubric-guidance">{c.guidance}</span>
+                      <span className="study-rubric-guidance sf-rubric-guidance">{c.guidance}</span>
                     </span>
                   </label>
                 ))}
                 {stage === 'model' && (
-                  <details className="study-model-answer" open>
+                  <details className="study-model-answer sf-rubric-model" open>
                     <summary>Model answer — {def.label}</summary>
-                    <p>{rubric.modelAnswer[def.id]}</p>
+                    {renderModelAnswer ? (
+                      renderModelAnswer(def.id, rubric.modelAnswer[def.id] ?? '')
+                    ) : (
+                      <p>{rubric.modelAnswer[def.id]}</p>
+                    )}
                   </details>
                 )}
               </div>
@@ -476,17 +515,22 @@ export function RubricAttemptView({
             {stage === 'rubric' && (
               <button
                 type="button"
+                className="sf-pill"
                 onClick={() => patch({ stage: nextRubricStage(stage) })}
               >
                 Reveal model answers to compare
               </button>
             )}
-            <button type="button" onClick={() => patch({ stage: 'write' })}>
+            <button
+              type="button"
+              className="sf-pill"
+              onClick={() => patch({ stage: 'write' })}
+            >
               Back to writing
             </button>
             <button
               type="button"
-              className="study-primary"
+              className="sf-pill sf-pill-primary study-primary"
               disabled={saving || !dirty}
               onClick={() => void save()}
             >
@@ -499,17 +543,17 @@ export function RubricAttemptView({
                   : 'Attempt saved ✓'}
             </button>
             {!confirmReset ? (
-              <button type="button" onClick={() => setConfirmReset(true)}>
+              <button type="button" className="sf-pill" onClick={() => setConfirmReset(true)}>
                 Start new attempt
               </button>
             ) : (
               <span role="alertdialog" aria-label="Confirm new attempt">
                 Clear this draft and start over? Saved attempts stay in
                 history.{' '}
-                <button type="button" className="study-primary" onClick={startNewAttempt}>
+                <button type="button" className="sf-pill sf-pill-primary study-primary" onClick={startNewAttempt}>
                   Yes, start new
                 </button>{' '}
-                <button type="button" onClick={() => setConfirmReset(false)}>
+                <button type="button" className="sf-pill" onClick={() => setConfirmReset(false)}>
                   Keep draft
                 </button>
               </span>
@@ -532,7 +576,7 @@ export function RubricAttemptView({
               <li key={a.id}>
                 <button
                   type="button"
-                  className="study-history-item"
+                  className="sf-pill study-history-item sf-rubric-history-item"
                   aria-expanded={attemptDetail?.id === a.id}
                   onClick={() => void openAttempt(a.id)}
                 >
@@ -545,7 +589,7 @@ export function RubricAttemptView({
               </li>
             ))}
           </ul>
-          {attemptError && <p role="alert" className="study-alert">{attemptError}</p>}
+          {attemptError && <p role="alert" className="study-alert sf-feedback sf-feedback-wrong">{attemptError}</p>}
           {attemptDetail && rubric && (
             <div className="study-history-detail">
               <h3>
@@ -553,25 +597,26 @@ export function RubricAttemptView({
                 · {attemptDetail.score}/{attemptDetail.total_points}
                 {rubricGateStatus(rubric, attemptDetail.checkedCriteria)
                   .failed && (
-                  <strong className="study-rubric-gate">
+                  <strong className="study-rubric-gate sf-rubric-gate">
                     {' '}
                     · FAILED — gate criterion unmet
                   </strong>
                 )}
               </h3>
-              <div className="study-unit-controls">
+              <div className="study-unit-controls sf-controls">
                 {!confirmRestoreAttempt ? (
-                  <button type="button" onClick={() => setConfirmRestoreAttempt(true)}>
+                  <button type="button" className="sf-pill" onClick={() => setConfirmRestoreAttempt(true)}>
                     Restore answers into draft
                   </button>
                 ) : (
                   <span role="alertdialog" aria-label="Confirm restore attempt">
                     Replace the current draft with this attempt?{' '}
-                    <button type="button" className="study-primary" onClick={restoreAttempt}>
+                    <button type="button" className="sf-pill sf-pill-primary study-primary" onClick={restoreAttempt}>
                       Yes, restore
                     </button>{' '}
                     <button
                       type="button"
+                      className="sf-pill"
                       onClick={() => setConfirmRestoreAttempt(false)}
                     >
                       Keep current draft
@@ -587,7 +632,7 @@ export function RubricAttemptView({
                     : rubric.criteria.filter((c) => c.section === def.id)
                 if (!text && criteria.length === 0) return null
                 return (
-                  <div key={def.id} className="study-rubric-group">
+                  <div key={def.id} className="study-rubric-group sf-rubric-group">
                     <h3>{def.label}</h3>
                     <p className="study-history-answer">{text || '(empty)'}</p>
                     {criteria.length > 0 && (
@@ -602,11 +647,18 @@ export function RubricAttemptView({
                       </ul>
                     )}
                     {def.judged !== false && (
-                      <details className="study-model-answer">
+                      <details className="study-model-answer sf-rubric-model">
                         <summary>
                           Model answer — {def.label}
                         </summary>
-                        <p>{rubric.modelAnswer[def.id]}</p>
+                        {renderModelAnswer ? (
+                          renderModelAnswer(
+                            def.id,
+                            rubric.modelAnswer[def.id] ?? '',
+                          )
+                        ) : (
+                          <p>{rubric.modelAnswer[def.id]}</p>
+                        )}
                       </details>
                     )}
                   </div>
@@ -655,7 +707,7 @@ export function RubricPromptList({
       {groups.map(({ kind, label }) => (
         <div key={kind} className="study-practice-group">
           <h3>{label}</h3>
-          <ul className="study-practice-list">
+          <ul className="study-practice-list sf-rubric-list">
             {prompts
               .filter((p) => p.kind === kind)
               .map((p) => {
@@ -740,9 +792,9 @@ export function RubricProblemPage({
         </span>
       </nav>
       {error && !ctx ? (
-        <p role="alert" className="study-alert">Progress unavailable: {error}</p>
+        <p role="alert" className="study-alert sf-feedback sf-feedback-wrong">Progress unavailable: {error}</p>
       ) : !ctx ? (
-        <p className="study-loading">Loading your study progress…</p>
+        <p className="study-loading sf-meta">Loading your study progress…</p>
       ) : (
         <RubricAttemptView
           key={prompt.id}

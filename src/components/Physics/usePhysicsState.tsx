@@ -51,7 +51,8 @@ export function usePhysicsState(): PhysicsStateHook {
   }, [])
 
   useEffect(() => {
-    void load()
+    const frame = requestAnimationFrame(() => void load())
+    return () => cancelAnimationFrame(frame)
   }, [load])
 
   const act = useCallback(
@@ -98,7 +99,7 @@ export function usePhysicsState(): PhysicsStateHook {
 export function SyncNotice({ error }: { error: string | null }) {
   if (!error) return null
   return (
-    <p className="study-callout study-callout-warn" role="alert">
+    <p className="sf-feedback sf-feedback-wrong" role="alert">
       {error}
     </p>
   )

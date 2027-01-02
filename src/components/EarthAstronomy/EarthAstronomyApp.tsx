@@ -278,6 +278,18 @@ export async function EarthAstronomyUnitPage({
         )}
       </header>
 
+      <UnitInteractive
+        unit={{
+          id: unit.id,
+          slug: unit.slug,
+          sectionId: unitSectionId(unit),
+          title: unit.title,
+          practice: unit.practice,
+          cards: unit.cards,
+          quiz: unit.quiz,
+        }}
+        lectureOutline={unit.sections.map((s) => s.title)}
+        entry={
       <section className="ea-card" aria-label="Start here">
         <p className="ea-eyebrow">Start here</p>
         <p className="ea-invitation">{entry.invitation}</p>
@@ -310,18 +322,7 @@ export async function EarthAstronomyUnitPage({
           <RichText text={entry.whereThisLands} />
         </p>
       </section>
-
-      <UnitInteractive
-        unit={{
-          id: unit.id,
-          slug: unit.slug,
-          sectionId: unitSectionId(unit),
-          title: unit.title,
-          practice: unit.practice,
-          cards: unit.cards,
-          quiz: unit.quiz,
-        }}
-        lectureOutline={unit.sections.map((s) => s.title)}
+        }
       >
         <section aria-label="Study layer">
           <h2 className="ea-section-title">Go deeper</h2>
@@ -404,10 +405,10 @@ export async function EarthAstronomyUnitPage({
           <p>This is the final unit in the course.</p>
         )}
         <p className="ea-actions">
-          <Link href={homeHref(basePath)} className="ea-button ea-button-ghost">
+          <Link href={homeHref(basePath)} className="sf-pill">
             Back to hub
           </Link>
-          <a href={sitesHubHref} className="ea-button ea-button-ghost">
+          <a href={sitesHubHref} className="sf-pill">
             Sites Hub ↗
           </a>
         </p>

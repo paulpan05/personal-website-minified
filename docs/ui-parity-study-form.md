@@ -59,6 +59,29 @@ so existing sessions restore.
   inputs/selects (was raw unstyled), unit Cards/Quiz/Practice
   route links + status buttons as pills, SRS grade pills
   (Again/Hard/Good/Easy), quiz option pills with semantic states.
+- **Earth & Astronomy, Geography** — unit Learn/Cards/Quiz/
+  Practice tabs (lecture, diagrams/maps inside Learn), shared
+  cards/quiz/practice panels. Synced settings keep their legacy
+  shapes through QuizPanel storage adapters (Earth
+  `quiz.answers` record + `quiz.recorded` fingerprint,
+  `cards.index`, `practice.checked`; Geography
+  `geography.quiz.<unit>` `{a, done}`, practice draft keys);
+  checkers preserved (Earth numeric + staged rubric, Geography
+  deterministic numeric/text with model answer only after a
+  correct check, rubric + self-rating). Orphan per-surface
+  panel/button CSS deleted.
+- **Math** — unit Learn/Cards/Quiz/Practice tabs (lecture inside
+  Learn), shared cards/quiz panels and one `PracticePanel` per
+  problem (KaTeX HTML injected into the shared panels); quiz
+  drafts keep the legacy `math:quiz:<section>:<unit>` key and
+  `{answers, submitted, recorded}` shape via a storage adapter,
+  gradeCard / recordQuiz / savePractice payloads unchanged.
+- **Physics, Apologetics** — per-unit routes kept (separate
+  pages, SRS queues, rubric prompt lists), cards on the shared
+  SM-2 `SrsDeck`, quizzes on `QuizPanel`, practice on
+  `RubricAttemptView` / `RubricPractice`, remaining controls in
+  the `sf-pill` / `sf-input` / `sf-select` system; payloads,
+  section keys, and routes unchanged.
 - **Study + Economics** — already the standard (`StudySection`).
 
 ## Residual (named, not migrated here)
@@ -66,16 +89,5 @@ so existing sessions restore.
 - **Biology Practice panel** — bespoke (code starter/checker,
   save separate from reveal); controls are pill classes, panel is
   not `PracticePanel`.
-- **Math, Geography, Earth & Astronomy** — bespoke inline
-  cards/quiz/practice with surface semantics (Math KaTeX +
-  graded-set cards,
-  Geography setting-persisted quiz answers, Earth numeric-check
-  practice placed before cards). Their primary buttons are already
-  pill-styled per-surface (`*-button`); panel migration needs
-  per-surface behavior decisions, not a mechanical swap.
-- **Physics, Apologetics** — route-based cards/quiz/practice
-  (separate pages, SRS queues, rubric prompt lists); History got
-  pill controls for its routes, these two still use their own
-  button classes.
 - **Etch** — intentional microlearning variant (card lessons,
   daily quiz), not a Study-form module surface.

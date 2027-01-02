@@ -360,17 +360,18 @@ test("100% of surfaces pass the clipping gate at 390px and 360px", async ({
 	}
 	await expect(page.getByText("Deck complete")).toBeVisible();
 	expect(await clippingFailures(page), "cards end screen").toEqual([]);
-	// Every quiz question, answered, at 390px.
+	// Every quiz question, answered, at 390px. Shared QuizPanel
+	// shuffles question order per attempt, so walk by position.
 	await page.goto(`${UNIT_PATH}/quiz`);
 	for (let i = 0; i < UNIT.quiz.length; i++) {
-		await expect(page.locator(`[data-quiz-id="${UNIT.quiz[i].id}"]`)).toBeVisible();
-		await page.locator(".apologetics-option:not([disabled])").first().click();
-		await expect(page.locator(".apologetics-explanation")).toBeVisible();
-		expect(await clippingFailures(page), `quiz ${UNIT.quiz[i].id}`).toEqual(
+		await expect(page.getByText(`Question ${i + 1} of`)).toBeVisible();
+		await page.locator(".sf-quiz-option:not([disabled])").first().click();
+		await expect(page.locator(".sf-feedback")).toBeVisible();
+		expect(await clippingFailures(page), `quiz question ${i + 1}`).toEqual(
 			[],
 		);
 		await page
-			.getByRole("button", { name: /Next question|See result/ })
+			.getByRole("button", { name: /Next question|Finish quiz/ })
 			.click();
 	}
 	await expect(page.getByText("Quiz complete")).toBeVisible();
@@ -584,13 +585,16 @@ test("signed-out walk: home, unit, cards, quiz, practice, back", async ({
 	await page.getByRole("link", { name: "Quiz", exact: true }).last().click();
 	await expect(page.getByText("Question 1 of")).toBeVisible();
 	for (let i = 0; i < UNIT.quiz.length; i++) {
-		await page.locator(".apologetics-option:not([disabled])").first().click();
-		await expect(page.locator(".apologetics-explanation")).toBeVisible();
+		await page.locator(".sf-quiz-option:not([disabled])").first().click();
+		await expect(page.locator(".sf-feedback")).toBeVisible();
 		await page
-			.getByRole("button", { name: /Next question|See result/ })
+			.getByRole("button", { name: /Next question|Finish quiz/ })
 			.click();
 	}
 	await expect(page.getByText("Quiz complete")).toBeVisible();
+	await expect(
+		page.getByText(new RegExp(`Score: \\d+ of ${UNIT.quiz.length}`)),
+	).toBeVisible();
 
 	// Attempt + completion persisted in browser-local progress.
 	const local = await page.evaluate(() => {

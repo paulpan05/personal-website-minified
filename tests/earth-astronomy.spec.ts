@@ -45,6 +45,14 @@ import {
 } from "../src/lib/study/hosts";
 import { googleCredentialsForHost } from "../src/lib/study/google-credentials";
 import { isAssessmentSection } from "../src/lib/study/sections";
+import { createElement as h } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { UnitInteractive } from "../src/components/EarthAstronomy/Interactive";
+import {
+	earthQuizSessionRaw,
+	earthQuizSettingsFromSession,
+	unitSettingKey,
+} from "../src/components/EarthAstronomy/progress";
 
 const ORIGIN = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
 const EARTH_HOSTS = [
@@ -239,8 +247,12 @@ test("host matrix: hub/section/unit on earth hosts, 404 elsewhere", async ({
 	expect(unitHtml).not.toContain("Spec:");
 	expect(unitHtml).toContain(first.diagrams[0].caption.slice(0, 40));
 	expect(unitHtml).not.toMatch(/diagram-only|Registry marks/);
-		expect(unitHtml).toContain("Flashcards");
-		expect(unitHtml).toContain("Quiz");
+		// Study-form unit tab shell: Learn/Cards/Quiz/Practice tabs
+		// render server-side; panels mount per tab on the client.
+		expect(unitHtml).toContain("Learn");
+		expect(unitHtml).toContain(`Cards (${first.cards.length})`);
+		expect(unitHtml).toContain(`Quiz (${first.quiz.length})`);
+		expect(unitHtml).toContain("Practice");
 
 		// Other surfaces' paths 404 on earth hosts; auth serves.
 		for (const path of [
@@ -334,6 +346,92 @@ test("host matrix: hub/section/unit on earth hosts, 404 elsewhere", async ({
 	}
 });
 
+test("quiz storage adapter round-trips the synced settings shape", () => {
+	const ids = ["q1", "q2", "q3"];
+	// Legacy partial session resumes at the first unanswered question.
+	const partial = {
+		[unitSettingKey("E01", "quiz.answers")]: JSON.stringify({ q1: 2, q3: 0 }),
+		[unitSettingKey("E01", "quiz.recorded")]: "",
+	};
+	expect(JSON.parse(earthQuizSessionRaw(partial, "E01", ids) ?? "{}")).toEqual({
+		answers: [2, null, 0],
+		position: 1,
+		recorded: false,
+	});
+	// Legacy complete + matching fingerprint: finished and recorded.
+	const done = {
+		[unitSettingKey("E01", "quiz.answers")]: JSON.stringify({ q1: 2, q2: 1, q3: 0 }),
+		[unitSettingKey("E01", "quiz.recorded")]: "2,1,0",
+	};
+	expect(JSON.parse(earthQuizSessionRaw(done, "E01", ids) ?? "{}")).toEqual({
+		answers: [2, 1, 0],
+		position: 3,
+		recorded: true,
+	});
+	// Complete but fingerprint mismatch: finished, re-records once.
+	const stale = { ...done, [unitSettingKey("E01", "quiz.recorded")]: "0,0,0" };
+	expect(
+		JSON.parse(earthQuizSessionRaw(stale, "E01", ids) ?? "{}").recorded,
+	).toBe(false);
+	// Saving writes the exact legacy settings back.
+	expect(
+		earthQuizSettingsFromSession(
+			JSON.stringify({ answers: [2, null, 0], position: 1, recorded: false }),
+			ids,
+		),
+	).toEqual({
+		answers: JSON.stringify({ q1: 2, q3: 0 }),
+		recorded: "",
+	});
+	expect(
+		earthQuizSettingsFromSession(
+			JSON.stringify({ answers: [2, 1, 0], position: 3, recorded: true }),
+			ids,
+		),
+	).toEqual({
+		answers: JSON.stringify({ q1: 2, q2: 1, q3: 0 }),
+		recorded: "2,1,0",
+	});
+	// Corrupt / empty settings start fresh.
+	expect(earthQuizSessionRaw({}, "E01", ids)).toBeNull();
+	expect(
+		earthQuizSessionRaw(
+			{ [unitSettingKey("E01", "quiz.answers")]: "not json" },
+			"E01",
+			ids,
+		),
+	).toBeNull();
+});
+
+test("unit tab shell renders Learn with entry and reading layer", () => {
+	const first = UNITS[0];
+	const html = renderToStaticMarkup(
+		h(
+			UnitInteractive,
+			{
+				unit: {
+					id: first.id,
+					slug: first.slug,
+					sectionId: "earth-a",
+					title: first.title,
+					practice: first.practice,
+					cards: first.cards,
+					quiz: first.quiz,
+				},
+				entry: h("p", null, "Plain entry"),
+				children: h("p", null, "Reading layer"),
+			},
+		),
+	);
+	expect(html).toContain('role="tablist"');
+	expect(html).toContain("Learn");
+	expect(html).toContain(`Cards (${first.cards.length})`);
+	expect(html).toContain(`Quiz (${first.quiz.length})`);
+	expect(html).toContain("Practice");
+	expect(html).toContain("Plain entry");
+	expect(html).toContain("Reading layer");
+});
+
 test("hub search, quiz/cards/practice interaction and persistence", async ({
 	page,
 }) => {
@@ -343,42 +441,65 @@ test("hub search, quiz/cards/practice interaction and persistence", async ({
 	await expect(page.getByRole("status").filter({ hasText: "match" })).toBeVisible();
 
 	await page.goto(`${ORIGIN}/earth-astronomy/earth-a/${first.slug}`);
-	// Lecture degrades gracefully with no media sidecar in tests.
+	// Learn is the default tab; lecture degrades gracefully with no
+	// media sidecar in tests.
+	await expect(page.getByRole("tab", { name: "Learn" })).toHaveAttribute(
+		"aria-selected",
+		"true",
+	);
 	await expect(page.getByText(/No lecture media/)).toBeVisible();
 
-	// Practice rubric (with expected values) is hidden until revealed,
-	// matching Study staged reveal; solution stays separately hidden.
+	// Practice tab: rubric (with expected values) is staged behind
+	// an explicit reveal, matching Study staged reveal.
+	await page.getByRole("tab", { name: "Practice" }).click();
 	await expect(page.getByText(first.practice.rubric[0])).toBeHidden();
 	await page
 		.getByRole("button", { name: "Reveal rubric to self-check" })
 		.click();
 	await expect(page.getByText(first.practice.rubric[0])).toBeVisible();
+	// Rubric checks persist in the synced practice.checked setting.
+	await page.getByRole("checkbox").first().check();
 
 	// Practice numeric checker (E01 residence time).
 	if (first.practice.checker.type === "numeric") {
 		await page
-			.getByLabel(/Your answer/)
+			.getByLabel(/Your attempt/)
 			.fill(String(first.practice.checker.expected));
 		await page.getByRole("button", { name: "Check answer" }).click();
-		await expect(page.getByText("Correct — within tolerance.")).toBeVisible();
+		await expect(page.getByText(/Correct —/)).toBeVisible();
 	}
 
-	// Flashcards: flip, grade known, position/known survive reload.
-	await page.getByRole("button", { name: "Flip card" }).click();
-	await page.getByRole("button", { name: "I knew this" }).click();
-	await expect(page.getByText(/marked known/)).toBeVisible();
+	// Cards tab: reveal, grade Known, position/known survive reload
+	// (cards.index setting + gradeCard row).
+	await page.getByRole("tab", { name: /Cards/ }).click();
+	await page.getByRole("button", { name: "Reveal answer" }).click();
+	await page.getByRole("button", { name: "Known" }).click();
+	await expect(page.getByText(/1 marked known/)).toBeVisible();
+	await expect(page.getByText(`Card 2 of ${first.cards.length}`)).toBeVisible();
 
-	// Quiz: answer first question correctly, feedback shows.
+	// Quiz tab: answer first question correctly, feedback shows.
+	await page.getByRole("tab", { name: /Quiz/ }).click();
 	const q1 = first.quiz[0];
-	const article = page.locator(`article[data-quiz-id="${q1.id}"]`);
-	await article.locator("button").nth(q1.answerIndex).click();
+	const article = page.locator(`section[data-quiz-id="${q1.id}"]`);
+	await article.locator(".sf-quiz-option").nth(q1.answerIndex).click();
 	await expect(article.getByText(/Correct\./)).toBeVisible();
 
 	await page.reload();
+	// Quiz session resumes at the first unanswered question.
+	await page.getByRole("tab", { name: /Quiz/ }).click();
 	await expect(
-		page.locator(`article[data-quiz-id="${q1.id}"]`).getByText(/Correct\./),
+		page.getByText(`Question 2 of ${first.quiz.length}`),
 	).toBeVisible();
+	// Cards resume at the saved index with the known count intact.
+	await page.getByRole("tab", { name: /Cards/ }).click();
 	await expect(page.getByText(/1 marked known/)).toBeVisible();
+	await expect(page.getByText(`Card 2 of ${first.cards.length}`)).toBeVisible();
+	// Practice rubric check survives (staged again after reload).
+	await page.getByRole("tab", { name: "Practice" }).click();
+	await page
+		.getByRole("button", { name: "Reveal rubric to self-check" })
+		.click();
+	await expect(page.getByRole("checkbox").first()).toBeChecked();
 });
 
 test("phone width has no horizontal overflow (hub + unit sample)", async ({

@@ -266,3 +266,137 @@
   gap: 0.5rem;
   flex-wrap: wrap;
 }
+
+// Rubric practice (RubricPractice.tsx): the same card/group/criterion
+// layout Study renders via descendant `.study-study …` rules in
+// _study.scss, lifted to surface-neutral classes so Physics and
+// Apologetics practice render identically outside `.study-page`.
+// Buttons/inputs/selects/textareas use the sf-pill system above.
+.sf-rubric-detail {
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-top: 1.5rem;
+  overflow-wrap: anywhere;
+
+  h2,
+  h3 {
+    font-size: 1.375rem;
+  }
+
+  p {
+    margin-top: 0.75rem;
+    line-height: 1.7;
+  }
+
+  ul {
+    margin-top: 0.5rem;
+    padding-left: 1.375rem;
+    line-height: 1.7;
+    max-width: 70ch;
+  }
+}
+
+.sf-rubric-timer {
+  font-family: $font-meta;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.sf-rubric-group {
+  border-top: 1px solid $border;
+  padding: 0.75rem 0;
+}
+
+.sf-rubric-criterion {
+  display: flex;
+  gap: 0.625rem;
+  align-items: flex-start;
+  padding: 0.5rem 0;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+
+  input {
+    margin-top: 0.25rem;
+    flex: none;
+  }
+}
+
+.sf-rubric-gate {
+  color: $red;
+  white-space: nowrap;
+}
+
+.sf-rubric-guidance {
+  display: block;
+  color: $dim;
+  font-size: 0.9375rem;
+  margin-top: 0.125rem;
+}
+
+.sf-rubric-model {
+  background-color: $teal-bg;
+  border-radius: $radius-sm;
+  padding: 0.625rem 1rem;
+  margin: 0.5rem 0;
+  overflow-x: auto;
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+}
+
+.sf-rubric-your-answer {
+  background-color: $surface2;
+  border-radius: $radius-sm;
+  padding: 0.625rem 1rem;
+  margin: 0.5rem 0;
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  p {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
+
+.sf-code-block {
+  font-family: $font-meta;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  background-color: $surface2;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  padding: 0.875rem 1rem;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.sf-rubric-history-item {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+// Prompt list rows (RubricPromptList), as Study's practice list.
+.sf-rubric-list {
+  list-style: none;
+  padding: 0;
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+
+  li {
+    padding: 0.625rem $card-pad;
+    color: $dim;
+  }
+
+  li + li {
+    border-top: 1px solid $border;
+  }
+}

@@ -1,12 +1,26 @@
 'use client'
 
 import Link from 'next/link'
-import { useMemo, useRef, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { SyncNotice, usePhysicsState } from './usePhysicsState'
-import { gradeCardSm2 } from '@/lib/study/polish-logic'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
-import type { SectionState } from '@/components/Study/StudySection'
+import { QuizPanel, SrsDeck } from '@/components/StudyForm/StudyForm'
+import { RubricAttemptView } from '@/components/Study/RubricPractice'
+import type {
+  SectionContext,
+  SectionState,
+} from '@/components/Study/StudySection'
+import type { PracticePrompt, PromptRubric } from '@/lib/study/types'
 import type { PhysicsPlan } from '@/lib/physics/types'
+
+/**
+ * Physics client islands. Routes stay per-unit (cards / quiz /
+ * practice pages); the activities themselves are the shared
+ * Study-form controls — SrsDeck, QuizPanel, RubricAttemptView —
+ * with sf-pill controls everywhere else. Progress payloads
+ * (gradeCard / recordQuiz / saveRubricAttempt / savePractice)
+ * and the `physics` section key are unchanged.
+ */
 
 /* ------------------------------------------------------------------ */
 /* Shared prop shapes (server pre-renders math HTML into these)         */
@@ -81,7 +95,7 @@ export function PhysicsHubClient({
   const nextUnit =
     planUnits.find((u) => statusOf(state?.topics, u.id) === 'in-progress') ??
     planUnits.find((u) => statusOf(state?.topics, u.id) !== 'done')
-  const now = Date.now()
+  const [now] = useState(() => Date.now())
   const dueCards = (state?.cards ?? []).filter(
     (c) => Date.parse(c.due_at) <= now,
   ).length
@@ -92,12 +106,14 @@ export function PhysicsHubClient({
   }
 
   return (
-    <div className="physics-hub-client">
+    <div>
       <SyncNotice error={error} />
-      <div className="physics-plan-toggle" role="group" aria-label="Study plan">
+      <div className="sf-controls" role="group" aria-label="Study plan">
         <button
           type="button"
-          className={effectivePlan === 'normal' ? 'active' : ''}
+          className={
+            effectivePlan === 'normal' ? 'sf-pill sf-pill-active' : 'sf-pill'
+          }
           aria-pressed={effectivePlan === 'normal'}
           onClick={() => choosePlan('normal')}
         >
@@ -105,7 +121,11 @@ export function PhysicsHubClient({
         </button>
         <button
           type="button"
-          className={effectivePlan === 'accelerated' ? 'active' : ''}
+          className={
+            effectivePlan === 'accelerated'
+              ? 'sf-pill sf-pill-active'
+              : 'sf-pill'
+          }
           aria-pressed={effectivePlan === 'accelerated'}
           onClick={() => choosePlan('accelerated')}
         >
@@ -120,9 +140,9 @@ export function PhysicsHubClient({
           : 'Loading progress…'}
       </p>
       {nextUnit && state ? (
-        <p>
+        <p className="sf-controls">
           <Link
-            className="physics-continue"
+            className="sf-pill sf-pill-primary"
             href={`/physics/${nextUnit.sectionId}/${nextUnit.id}`}
           >
             {done + inProgress > 0 ? 'Continue' : 'Start'}:{' '}
@@ -183,10 +203,16 @@ export function PhysicsHubClient({
           )
         })}
       </ol>
-      <p className="physics-meta">
-        <Link href={homeHref}>Physics home</Link> ·{' '}
-        <Link href="/physics/constants">Constants</Link> ·{' '}
-        <Link href="/physics/sources">Sources</Link>
+      <p className="sf-controls">
+        <Link className="sf-pill" href={homeHref}>
+          Physics home
+        </Link>
+        <Link className="sf-pill" href="/physics/constants">
+          Constants
+        </Link>
+        <Link className="sf-pill" href="/physics/sources">
+          Sources
+        </Link>
       </p>
     </div>
   )
@@ -202,7 +228,7 @@ export function UnitProgress({ unitId }: { unitId: string }) {
   const set = (next: string) =>
     void act({ type: 'setTopic', topicId: unitId, status: next })
   return (
-    <div className="physics-unit-progress">
+    <div className="sf-controls">
       <SyncNotice error={error} />
       <span className="physics-meta">Unit status: </span>
       {(
@@ -215,7 +241,7 @@ export function UnitProgress({ unitId }: { unitId: string }) {
         <button
           key={value}
           type="button"
-          className={status === value ? 'active' : ''}
+          className={status === value ? 'sf-pill sf-pill-active' : 'sf-pill'}
           aria-pressed={status === value}
           onClick={() => set(value)}
         >
@@ -237,22 +263,26 @@ export type CardProp = {
   citations: string[]
 }
 
-const GRADES: { quality: number; label: string }[] = [
-  { quality: 0, label: 'Again' },
-  { quality: 3, label: 'Hard' },
-  { quality: 4, label: 'Good' },
-  { quality: 5, label: 'Easy' },
-]
-
-export function PhysicsCards({ cards }: { cards: CardProp[] }) {
+/**
+ * Unit deck on the shared SM-2 session (SrsDeck): due cards first,
+ * then new, then the rest — the queue is snapshotted when progress
+ * state first loads, so grading never reshuffles it mid-session.
+ * Again requeues within the session (Study form); grades post the
+ * same gradeCard payload as before.
+ */
+export function PhysicsCards({
+  cards,
+  unitHref,
+}: {
+  cards: CardProp[]
+  unitHref: string
+}) {
   const { state, error, act } = usePhysicsState()
-  const [index, setIndex] = useState(0)
-  const [revealed, setRevealed] = useState(false)
-  const [graded, setGraded] = useState(0)
-
+  const [now] = useState(() => Date.now())
+  const stateLoaded = state !== null
   const queue = useMemo(() => {
-    const now = Date.now()
-    const rows = new Map((state?.cards ?? []).map((r) => [r.card_id, r]))
+    if (!state) return null
+    const rows = new Map(state.cards.map((r) => [r.card_id, r]))
     const due = cards.filter((c) => {
       const row = rows.get(c.id)
       return row && Date.parse(row.due_at) <= now
@@ -263,79 +293,63 @@ export function PhysicsCards({ cards }: { cards: CardProp[] }) {
     // Queue order is fixed once state first loads; grading updates
     // rows but must not reshuffle the deck mid-session.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [cards, state === null])
+  }, [cards, stateLoaded])
 
-  if (queue.length === 0) return <p>No flashcards in this unit.</p>
-  if (index >= queue.length) {
-    return (
-      <div>
-        <SyncNotice error={error} />
-        <p role="status">
-          Deck finished: {graded} card{graded === 1 ? '' : 's'} graded.
-          Come back when cards are due.
-        </p>
-        <button
-          type="button"
-          onClick={() => {
-            setIndex(0)
-            setGraded(0)
-            setRevealed(false)
-          }}
-        >
-          Review again
-        </button>
-      </div>
-    )
-  }
-  const card = queue[index]
-  const grade = (quality: number) => {
-    const row = state?.cards.find((r) => r.card_id === card.id)
-    const schedule = gradeCardSm2(row, quality, Date.now())
-    void act({
-      type: 'gradeCard',
-      cardId: card.id,
-      ease: schedule.ease,
-      intervalDays: schedule.intervalDays,
-      repetitions: schedule.repetitions,
-      dueAt: schedule.dueAt,
-    })
-    setGraded((n) => n + 1)
-    setRevealed(false)
-    setIndex((i) => i + 1)
-  }
   return (
-    <div className="physics-cards">
+    <div>
       <SyncNotice error={error} />
-      <p className="physics-meta" role="status">
-        Card {index + 1} of {queue.length}
-      </p>
-      <div
-        className="physics-card-question"
-        dangerouslySetInnerHTML={{ __html: card.questionHtml }}
-      />
-      {revealed ? (
-        <>
-          <div
-            className="physics-card-answer"
-            dangerouslySetInnerHTML={{ __html: card.answerHtml }}
-          />
-          {card.citations.length > 0 ? (
-            <p className="physics-citations">
-              Sources: {card.citations.join('; ')}
-            </p>
-          ) : null}
-          <div className="physics-grade-row" role="group" aria-label="Grade">
-            {GRADES.map(({ quality, label }) => (
-              <button key={quality} type="button" onClick={() => grade(quality)}>
-                {label}
-              </button>
-            ))}
-          </div>
-        </>
+      {!queue ? (
+        <p className="physics-meta" role="status">
+          Loading flashcards…
+        </p>
       ) : (
-        <button type="button" onClick={() => setRevealed(true)}>
-          Reveal answer
-        </button>
+        <SrsDeck
+          heading={null}
+          cards={queue.map((card) => ({
+            id: card.id,
+            front: (
+              <span dangerouslySetInnerHTML={{ __html: card.questionHtml }} />
+            ),
+            back: (
+              <span dangerouslySetInnerHTML={{ __html: card.answerHtml }} />
+            ),
+            footer:
+              card.citations.length > 0 ? (
+                <p className="physics-citations">
+                  Sources: {card.citations.join('; ')}
+                </p>
+              ) : undefined,
+          }))}
+          getRow={(card) => state?.cards.find((r) => r.card_id === card.id)}
+          onGrade={({ card, next }) =>
+            void act({
+              type: 'gradeCard',
+              cardId: card.id,
+              ease: next.ease,
+              intervalDays: next.intervalDays,
+              repetitions: next.repetitions,
+              dueAt: next.dueAt,
+            })
+          }
+          empty={<p>No flashcards in this unit.</p>}
+          finishedActions={({ restart }) => (
+            <>
+              <button
+                type="button"
+                className="sf-pill sf-pill-primary"
+                onClick={restart}
+              >
+                Review again
+              </button>
+              <Link className="sf-pill" href={`${unitHref}/quiz`}>
+                Take the quiz
+              </Link>
+              <Link className="sf-pill" href={unitHref}>
+                Back to unit
+              </Link>
+            </>
+          )}
+        />
       )}
     </div>
   )
@@ -354,149 +368,76 @@ export type QuizProp = {
   citations: string[]
 }
 
-/** Deterministic per-attempt option shuffle (seeded by item id +
- * attempt number) so the correct position is not learnable. */
-function shuffledOrder(length: number, seedText: string): number[] {
-  let seed = 0
-  for (let i = 0; i < seedText.length; i++) {
-    seed = (seed * 31 + seedText.charCodeAt(i)) >>> 0
-  }
-  const order = Array.from({ length }, (_, i) => i)
-  for (let i = length - 1; i > 0; i--) {
-    seed = (seed * 1664525 + 1013904223) >>> 0
-    const j = seed % (i + 1)
-    ;[order[i], order[j]] = [order[j], order[i]]
-  }
-  return order
-}
-
+/**
+ * Unit quiz on the shared QuizPanel: one question at a time,
+ * question + option order shuffled deterministically per attempt
+ * (retake bumps the seed), picks changeable before advancing as
+ * before, score recorded once via the same recordQuiz payload.
+ */
 export function PhysicsQuiz({
   unitId,
+  unitHref,
   items,
 }: {
   unitId: string
+  unitHref: string
   items: QuizProp[]
 }) {
   const { error, act } = usePhysicsState()
   const [attempt, setAttempt] = useState(0)
-  const [answers, setAnswers] = useState<Record<string, number>>({})
-  const [finished, setFinished] = useState(false)
-  const recordedRef = useRef(false)
-
-  const orders = useMemo(
-    () =>
-      items.map((item) =>
-        shuffledOrder(item.optionsHtml.length, `${item.id}:${attempt}`),
-      ),
-    [items, attempt],
-  )
-  const answered = Object.keys(answers).length
-  const score = items.filter((item) => answers[item.id] === item.answerIndex)
-    .length
-
-  const finish = () => {
-    setFinished(true)
-    if (!recordedRef.current) {
-      recordedRef.current = true
-      void act({
-        type: 'recordQuiz',
-        scope: unitId,
-        score,
-        total: items.length,
-      })
-    }
-  }
-
   return (
-    <div className="physics-quiz">
+    <div>
       <SyncNotice error={error} />
-      <p className="physics-meta" role="status">
-        {answered} of {items.length} answered
-        {finished ? ` · Score ${score}/${items.length}` : ''}
-      </p>
-      <ol className="physics-quiz-list">
-        {items.map((item, itemIdx) => {
-          const chosen = answers[item.id]
-          const order = orders[itemIdx]
-          return (
-            <li key={item.id} className="physics-quiz-item">
-              <div
-                className="physics-quiz-question"
-                dangerouslySetInnerHTML={{ __html: item.questionHtml }}
-              />
-              <div
-                className="physics-quiz-options"
-                role="group"
-                aria-label={`Options for question ${itemIdx + 1}`}
-              >
-                {order.map((optionIdx) => {
-                  const isChosen = chosen === optionIdx
-                  const isAnswer = item.answerIndex === optionIdx
-                  const cls = [
-                    isChosen ? 'chosen' : '',
-                    chosen !== undefined && isAnswer ? 'correct' : '',
-                    isChosen && !isAnswer ? 'wrong' : '',
-                  ]
-                    .join(' ')
-                    .trim()
-                  return (
-                    <button
-                      key={optionIdx}
-                      type="button"
-                      className={cls}
-                      aria-pressed={isChosen}
-                      onClick={() =>
-                        setAnswers((prev) => ({ ...prev, [item.id]: optionIdx }))
-                      }
-                      dangerouslySetInnerHTML={{
-                        __html: item.optionsHtml[optionIdx],
-                      }}
-                    />
-                  )
-                })}
-              </div>
-              {chosen !== undefined ? (
-                <div className="physics-quiz-feedback" role="status">
-                  <p>
-                    {chosen === item.answerIndex
-                      ? 'Correct.'
-                      : 'Not quite — the highlighted option is correct.'}
-                  </p>
-                  <div
-                    dangerouslySetInnerHTML={{ __html: item.explanationHtml }}
-                  />
-                  {item.citations.length > 0 ? (
-                    <p className="physics-citations">
-                      Sources: {item.citations.join('; ')}
-                    </p>
-                  ) : null}
-                </div>
-              ) : null}
-            </li>
-          )
-        })}
-      </ol>
-      {!finished ? (
-        <button
-          type="button"
-          disabled={answered < items.length}
-          onClick={finish}
-        >
-          Finish and record score
-        </button>
-      ) : (
-        <button
-          type="button"
-          onClick={() => {
-            setAttempt((a) => a + 1)
-            setAnswers({})
-            setFinished(false)
-            recordedRef.current = false
-          }}
-        >
-          Retake quiz
-        </button>
-      )}
+      <QuizPanel
+        heading={null}
+        shuffleSeed={`physics:${unitId}:${attempt}`}
+        allowChange
+        questions={items.map((item) => ({
+          id: item.id,
+          question: (
+            <span dangerouslySetInnerHTML={{ __html: item.questionHtml }} />
+          ),
+          options: item.optionsHtml.map((optionHtml, i) => (
+            <span
+              key={i}
+              dangerouslySetInnerHTML={{ __html: optionHtml }}
+            />
+          )),
+          answer: item.answerIndex,
+          why: (
+            <span
+              dangerouslySetInnerHTML={{ __html: item.explanationHtml }}
+            />
+          ),
+          footer:
+            item.citations.length > 0 ? (
+              <p className="physics-citations">
+                Sources: {item.citations.join('; ')}
+              </p>
+            ) : undefined,
+        }))}
+        onComplete={(score, total) =>
+          void act({ type: 'recordQuiz', scope: unitId, score, total })
+        }
+        onRetake={() => setAttempt((a) => a + 1)}
+        finishedActions={({ retake }) => (
+          <>
+            <button
+              type="button"
+              className="sf-pill sf-pill-primary"
+              onClick={retake}
+            >
+              Retake quiz
+            </button>
+            <Link className="sf-pill" href={`${unitHref}/practice`}>
+              Practice
+            </Link>
+            <Link className="sf-pill" href={unitHref}>
+              Back to unit
+            </Link>
+          </>
+        )}
+      />
     </div>
   )
 }
@@ -511,50 +452,65 @@ export type PracticeProp = {
   title: string
   promptHtml: string
   solutionHtml: string
-  criteria: { id: string; labelHtml: string }[]
+  criteria: { id: string; label: string; labelHtml: string }[]
   citations: string[]
   codeHtml: string | null
 }
 
+/**
+ * Practice item on the shared rubric engine (RubricAttemptView,
+ * section `physics`): staged write → self-judge → model, timer,
+ * draft autosave, versioned saves, attempt history. The single
+ * `answer` section keeps the saved answers shape
+ * ({ answer: … }) and criteria ids (c1…) the server rubric
+ * registry recomputes from; criterion/model KaTeX HTML renders
+ * through the view's rich-text slots. Pre-migration string drafts
+ * under the same `physics-rubric` kind normalize into `answer`.
+ */
 export function PhysicsPracticeDetail({ item }: { item: PracticeProp }) {
-  const { state, error, act } = usePhysicsState()
-  const [revealed, setRevealed] = useState(false)
-  const [checked, setChecked] = useState<Record<string, boolean>>({})
-  const [saved, setSaved] = useState(false)
-  const startedRef = useRef(Date.now())
-  const draft = useDraft<string>({
-    kind: 'physics-rubric',
-    itemId: item.id,
-    initial: '',
-  })
-  const attempts = (state?.rubricAttempts ?? []).filter(
-    (a) => a.prompt_id === item.id,
-  )
-  const checkedIds = item.criteria
-    .filter((c) => checked[c.id])
-    .map((c) => c.id)
-
-  const save = async () => {
-    const ok = await act({
-      type: 'saveRubricAttempt',
-      promptId: item.id,
-      checkedCriteria: checkedIds,
-      answers: { answer: draft.value },
-      durationSec: Math.round((Date.now() - startedRef.current) / 1000),
-      // Local mode cannot recompute; signed-in server recomputes
-      // from the rubric registry and ignores these.
-      score: checkedIds.length,
-      totalPoints: item.criteria.length,
-    })
-    if (ok) setSaved(true)
+  const { state, error, mode, act, reload } = usePhysicsState()
+  const prompt: PracticePrompt = {
+    id: item.id,
+    title: item.title,
+    kind: item.kind,
+    difficulty: item.kind,
+    clarifying: [],
+    outline: [],
+    sources: [],
+    answerSections: [
+      {
+        id: 'answer',
+        label: 'Your answer',
+        placeholder:
+          'Work the problem here before revealing the solution…',
+      },
+    ],
   }
-
+  const rubric: PromptRubric = {
+    promptId: item.id,
+    totalPoints: item.criteria.length,
+    criteria: item.criteria.map((criterion) => ({
+      id: criterion.id,
+      section: 'answer',
+      criterion: criterion.label,
+      points: 1,
+      guidance: '',
+    })),
+    modelAnswer: { answer: '' },
+    sources: [],
+  }
+  const ctx: SectionContext | null = state
+    ? {
+        state,
+        signedOut: mode === 'local',
+        post: (payload) => act(payload),
+        reload,
+        openUnit: () => {},
+      }
+    : null
   return (
-    <div className="physics-practice-detail">
+    <div>
       <SyncNotice error={error} />
-      <p className="physics-meta">
-        {item.kind} · self-judged against the rubric below
-      </p>
       <div
         className="physics-practice-prompt"
         dangerouslySetInnerHTML={{ __html: item.promptHtml }}
@@ -565,83 +521,36 @@ export function PhysicsPracticeDetail({ item }: { item: PracticeProp }) {
           <div dangerouslySetInnerHTML={{ __html: item.codeHtml }} />
         </details>
       ) : null}
-      <label className="physics-answer-label" htmlFor="physics-answer">
-        Your answer
-      </label>
-      <textarea
-        id="physics-answer"
-        className="physics-answer"
-        rows={10}
-        value={draft.value}
-        onChange={(e) => draft.setValue(e.target.value)}
-        placeholder="Work the problem here before revealing the solution…"
-      />
-      <p className="physics-meta" role="status">
-        {draftStatusLabel(draft.status)}
-      </p>
-      {!revealed ? (
-        <button type="button" onClick={() => setRevealed(true)}>
-          Reveal solution and rubric
-        </button>
+      {!ctx ? (
+        <p className="physics-meta" role="status">
+          Loading practice…
+        </p>
       ) : (
-        <>
-          <h3>Model solution</h3>
-          <div
-            className="physics-practice-solution"
-            dangerouslySetInnerHTML={{ __html: item.solutionHtml }}
-          />
-          {item.citations.length > 0 ? (
-            <p className="physics-citations">
-              Sources: {item.citations.join('; ')}
-            </p>
-          ) : null}
-          <h3>Rubric — check what your answer achieved</h3>
-          <ul className="physics-rubric">
-            {item.criteria.map((criterion) => (
-              <li key={criterion.id}>
-                <label>
-                  <input
-                    type="checkbox"
-                    checked={Boolean(checked[criterion.id])}
-                    onChange={(e) =>
-                      setChecked((prev) => ({
-                        ...prev,
-                        [criterion.id]: e.target.checked,
-                      }))
-                    }
-                  />{' '}
-                  <span
-                    dangerouslySetInnerHTML={{ __html: criterion.labelHtml }}
-                  />
-                </label>
-              </li>
-            ))}
-          </ul>
-          <p role="status">
-            Score: {checkedIds.length} of {item.criteria.length} criteria
-          </p>
-          <button type="button" onClick={() => void save()}>
-            Save attempt
-          </button>
-          {saved ? (
-            <p className="physics-meta" role="status">
-              Attempt saved.
-            </p>
-          ) : null}
-        </>
+        <RubricAttemptView
+          key={item.id}
+          section="physics"
+          prompt={prompt}
+          rubric={rubric}
+          ctx={ctx}
+          renderCriterion={(criterion) => {
+            const html = item.criteria.find(
+              (c) => c.id === criterion.id,
+            )?.labelHtml
+            return html ? (
+              <span dangerouslySetInnerHTML={{ __html: html }} />
+            ) : (
+              criterion.criterion
+            )
+          }}
+          renderModelAnswer={() => (
+            <div dangerouslySetInnerHTML={{ __html: item.solutionHtml }} />
+          )}
+        />
       )}
-      {attempts.length > 0 ? (
-        <>
-          <h3>Past attempts</h3>
-          <ul className="physics-attempts">
-            {attempts.map((attempt, i) => (
-              <li key={i}>
-                {new Date(attempt.created_at).toLocaleString()} —{' '}
-                {attempt.score}/{attempt.total_points}
-              </li>
-            ))}
-          </ul>
-        </>
+      {item.citations.length > 0 ? (
+        <p className="physics-citations">
+          Sources: {item.citations.join('; ')}
+        </p>
       ) : null}
     </div>
   )
@@ -684,7 +593,7 @@ export function PhysicsCodeExercise({ exercise }: { exercise: CodeProp }) {
   }
 
   return (
-    <div className="physics-code-exercise">
+    <div>
       <SyncNotice error={error} />
       <div
         className="physics-practice-prompt"
@@ -695,12 +604,12 @@ export function PhysicsCodeExercise({ exercise }: { exercise: CodeProp }) {
         with the expected output below. Nothing is executed or sent
         to a judging service.
       </p>
-      <label className="physics-answer-label" htmlFor="physics-code">
+      <label className="sf-field" htmlFor="physics-code">
         Your code
       </label>
       <textarea
         id="physics-code"
-        className="physics-code"
+        className="sf-textarea physics-code"
         rows={16}
         spellCheck={false}
         value={draft.value}
@@ -710,17 +619,23 @@ export function PhysicsCodeExercise({ exercise }: { exercise: CodeProp }) {
         {draftStatusLabel(draft.status)}
       </p>
       {!revealed ? (
-        <button type="button" onClick={() => setRevealed(true)}>
-          Reveal expected output
-        </button>
+        <p className="sf-controls">
+          <button
+            type="button"
+            className="sf-pill sf-pill-primary"
+            onClick={() => setRevealed(true)}
+          >
+            Reveal expected output
+          </button>
+        </p>
       ) : (
         <>
           <h3>Expected output</h3>
           <div
-            className="physics-code-expected"
+            className="sf-model"
             dangerouslySetInnerHTML={{ __html: exercise.expectedHtml }}
           />
-          <label className="physics-self-check">
+          <label className="sf-option-row">
             <input
               type="checkbox"
               checked={matches}
@@ -728,9 +643,15 @@ export function PhysicsCodeExercise({ exercise }: { exercise: CodeProp }) {
             />{' '}
             My output matches (within the stated tolerance)
           </label>
-          <button type="button" onClick={() => void save()}>
-            Save self-check
-          </button>
+          <p className="sf-controls">
+            <button
+              type="button"
+              className="sf-pill sf-pill-primary"
+              onClick={() => void save()}
+            >
+              Save self-check
+            </button>
+          </p>
           {saved ? (
             <p className="physics-meta" role="status">
               Self-check saved.

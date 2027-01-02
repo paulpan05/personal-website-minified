@@ -3,6 +3,7 @@ import { createElement as h } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import {
 	checkPracticeAttempt,
+	FlashcardDeck,
 	normalizeSrsRow,
 	orderQuizQuestions,
 	parseQuizSession,
@@ -219,6 +220,47 @@ test("panels render with the extended props (SSR smoke)", () => {
 	expect(practice).toContain("Check answer");
 	expect(practice).toContain("Save attempt");
 	expect(practice).not.toContain("Self-rating");
+	// FlashcardDeck resume: initialIndex lands on the saved card.
+	const resumed = renderToStaticMarkup(
+		h(FlashcardDeck, {
+			cards: [
+				{ front: "One?", back: "1" },
+				{ front: "Two?", back: "2" },
+			],
+			initialIndex: 1,
+		}),
+	);
+	expect(resumed).toContain("Card 2 of 2");
+	expect(resumed).toContain("Two?");
+	// Out-of-range resume clamps instead of rendering nothing.
+	expect(
+		renderToStaticMarkup(
+			h(FlashcardDeck, {
+				cards: [{ front: "One?", back: "1" }],
+				initialIndex: 99,
+			}),
+		),
+	).toContain("Card 1 of 1");
+
+	// Staged rubric: criteria stay out of the markup until revealed.
+	const staged = renderToStaticMarkup(
+		h(PracticePanel, {
+			prompt: h("p", null, "Work it out."),
+			rubric: ["Expected value is 9.8"],
+			rubricInitiallyHidden: true,
+			initialChecked: [true],
+		}),
+	);
+	expect(staged).not.toContain("Expected value is 9.8");
+	expect(staged).toContain("Reveal rubric to self-check");
+
+	// Headingless practice (multi-item lists carry their own h2).
+	expect(
+		renderToStaticMarkup(
+			h(PracticePanel, { heading: null, prompt: h("p", null, "Answer.") }),
+		),
+	).not.toContain("<h2>");
+
 	// Descriptive checker node + checker-only practice (no model/rubric).
 	const checkerOnly = renderToStaticMarkup(
 		h(PracticePanel, {
