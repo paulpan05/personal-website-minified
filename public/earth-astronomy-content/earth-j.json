@@ -812,7 +812,7 @@
    "entry": {
     "invitation": "Rain falling on granite is, very slowly, regulating Earth's climate. This unit traces how dissolving rock, burying carbon, and recycling nutrients keep the planet habitable over billions of years.",
     "whyItMatters": "Element cycles explain why Earth has stayed within liquid-water temperatures despite a brightening Sun, why oxygen accumulated, and what limits ocean productivity. They also set the timescale on which the Earth system can absorb perturbations — fast for some cycles, glacially slow for carbon.",
-    "shortAnswer": "Volcanoes and metamorphism release carbon dioxide; silicate weathering consumes it. Rainwater charged with carbon dioxide forms weak acid that dissolves calcium and magnesium silicates, delivering alkalinity (acid-neutralising capacity, carried mainly as bicarbonate) and dissolved carbon to rivers and ocean, where carbonate precipitation and burial lock carbon into limestone. Net, each mole of silicate weathered and buried removes about one mole of carbon dioxide. Weathering rates rise with temperature, rainfall, and fresh mineral surface, so a warmer climate weathers faster and draws carbon dioxide down — a negative feedback operating over roughly one hundred thousand to a million years. Organic carbon burial additionally releases oxygen, while pyrite burial and oxidation couple sulfur and oxygen budgets. Phosphorus, supplied only by rock weathering, limits productivity on geologic timescales; nitrogen is fixed from the air by biology and lightning and returned to inert N₂ by denitrification (microbes converting nitrate back to nitrogen gas). These cycles share reservoirs and rate-limiting steps, so perturbing one — by uplift, glaciation, or rapid fossil carbon release — propagates through the others at speeds set by reservoir sizes.",
+    "shortAnswer": "Volcanoes and metamorphism release carbon dioxide; silicate weathering consumes it. Rainwater charged with carbon dioxide forms weak acid that dissolves calcium and magnesium silicates, delivering alkalinity (acid-neutralising capacity, carried mainly as bicarbonate) and dissolved carbon to rivers and ocean, where carbonate precipitation and burial lock carbon into limestone. Net, each mole of calcium metasilicate (CaSiO3) weathered and buried as carbonate removes about one mole of carbon dioxide — one mole per mole of divalent cation buried; the stoichiometry depends on mineral composition, so magnesium olivine, Mg2SiO4, can consume two carbon dioxide equivalents per mole through weathering and subsequent carbonate burial. Weathering rates rise with temperature, rainfall, and fresh mineral surface, so a warmer climate weathers faster and draws carbon dioxide down — a negative feedback operating over roughly one hundred thousand to a million years. Organic carbon burial additionally releases oxygen, while pyrite burial and oxidation couple sulfur and oxygen budgets. Phosphorus, supplied only by rock weathering, limits productivity on geologic timescales; nitrogen is fixed from the air by biology and lightning and returned to inert N₂ by denitrification (microbes converting nitrate back to nitrogen gas). These cycles share reservoirs and rate-limiting steps, so perturbing one — by uplift, glaciation, or rapid fossil carbon release — propagates through the others at speeds set by reservoir sizes.",
     "canSay": [
      "Silicate weathering plus carbonate burial is a net carbon dioxide sink balancing volcanic outgassing.",
      "The weathering feedback stabilises climate but operates over 10⁵-year timescales, far slower than human emissions.",
@@ -878,7 +878,7 @@
      "title": "The silicate-weathering thermostat",
      "bullets": [
       {
-       "text": "Carbon dioxide dissolved in rain forms carbonic acid that attacks calcium silicate minerals, schematically CaSiO3 plus two CO2 plus water yielding dissolved calcium, two bicarbonate ions, and silica. Rivers carry the alkalinity, the acid-neutralising capacity held mainly in bicarbonate ions, to the ocean, where carbonate precipitation returns one CO2 and buries CaCO3. Net removal is about one mole of CO2 per mole of silicate weathered and buried.",
+       "text": "Carbon dioxide dissolved in rain forms carbonic acid that attacks calcium silicate minerals, schematically CaSiO3 plus two CO2 plus water yielding dissolved calcium, two bicarbonate ions, and silica. Rivers carry the alkalinity, the acid-neutralising capacity held mainly in bicarbonate ions, to the ocean, where carbonate precipitation returns one CO2 and buries CaCO3. Net removal is about one mole of CO2 per mole of CaSiO3 weathered and buried as carbonate — per mole of divalent cation, not per mole of any silicate: Mg2SiO4 carries two divalent cations and can net two CO2 equivalents.",
        "claimIds": [
         "C01"
        ],
@@ -957,7 +957,7 @@
        ]
       },
       {
-       "text": "Phosphorus enters the ocean only from rock weathering and dust, with a residence time near tens of thousands of years, and is removed by burial. Because nitrogen can be fixed from the vast atmospheric reservoir but phosphorus has no such gas phase, phosphorus supply limits total productivity and organic carbon burial on geologic timescales — a control knob linking uplift and weathering to oxygen.",
+       "text": "The ultimate geological supply of phosphorus is rock weathering; it reaches the ocean immediately through rivers, atmospheric dust deposition and, in the modern world, human inputs such as fertiliser runoff and sewage, with a residence time near tens of thousands of years, and is removed by burial. The long-term limitation argument concerns that geological supply, not the delivery pathway. Because nitrogen can be fixed from the vast atmospheric reservoir but phosphorus has no such gas phase, phosphorus supply limits total productivity and organic carbon burial on geologic timescales — a control knob linking uplift and weathering to oxygen.",
        "claimIds": [
         "C08"
        ],
@@ -987,7 +987,7 @@
      "title": "Residence times, budgets, and feedback strength",
      "bullets": [
       {
-       "text": "Residence time — reservoir divided by through-flux — orders the cycles: atmospheric carbon dioxide turns over in years against gross exchange but its geologic removal takes about one hundred thousand years; ocean phosphorus resides tens of thousands of years; sodium in the ocean, tens of millions. Perturbations shorter than the residence time accumulate; longer ones are buffered.",
+       "text": "Residence time — reservoir divided by through-flux — orders the cycles: atmospheric carbon dioxide turns over in years against gross exchange but its geologic removal takes about one hundred thousand years; ocean phosphorus resides tens of thousands of years; sodium in the ocean, tens of millions. Residence time alone does not decide the response: how fast a reservoir adjusts depends on how its sources and sinks change as the reservoir grows or shrinks. Residence time approximates adjustment time only under stated assumptions, such as a sink proportional to reservoir size; a fixed sink or a saturating one gives a different response.",
        "claimIds": [
         "C11"
        ],
@@ -1133,8 +1133,8 @@
    "code": {
     "language": "python",
     "title": "Single-box model of the weathering thermostat",
-    "code": "# Simplified box model: atmospheric CO2 vs weathering feedback\n# (ocean buffering omitted, so the pace is illustrative, not a forecast)\n# dC/dt = outgassing - weathering, weathering scales with (C/C0)^beta\nC = 560.0        # ppm, doubled preindustrial starting point\nC0 = 280.0\noutgas = 0.10    # GtC/yr geologic source, in ppm-equivalent units below\nk = 0.10         # weathering at C0 balances outgassing\nbeta = 0.5       # weathering sensitivity to CO2 (via temperature/runoff)\ndt = 1000.0     # years per step; 1 ppm ~ 2.12 GtC in atmosphere\nfor step in range(201):\n    if step % 50 == 0:\n        print(f'year {step*1000:6d}: CO2 = {C:6.1f} ppm')\n    weathering = k * (C / C0) ** beta\n    C += (outgas - weathering) / 2.12 * dt\nprint(f'Final CO2 after 200 kyr: {C:.1f} ppm (equilibrium 280)')",
-    "explanation": "Starting from doubled carbon dioxide (560 ppm), weathering exceeds outgassing and draws CO₂ back toward the 280 ppm equilibrium: about 284 ppm after 50,000 years and essentially 280 ppm by 100,000 years in this single-box model. Its near-equilibrium adjustment time is about 12,000 years, roughly ten times shorter than the 10⁵–10⁶-year adjustment taught in the sections, because the model omits ocean buffering: the ocean holds far more carbon than the atmosphere, so in reality each increment of drawdown must also drain that much larger reservoir, stretching the approach. The feedback is reliable but slow, and slower than this simplified model suggests."
+    "code": "# Simplified box model: atmospheric CO2 vs weathering feedback\n# (ocean buffering omitted, so the pace is illustrative, not a forecast)\n# dC/dt = outgassing - weathering, weathering scales with (C/C0)^beta\nC = 560.0        # ppm, doubled preindustrial starting point\nC0 = 280.0\noutgas = 0.10    # GtC/yr geologic source, in ppm-equivalent units below\nk = 0.10         # weathering at C0 balances outgassing\nbeta = 0.5       # weathering sensitivity to CO2 (via temperature/runoff)\ndt = 1000.0     # years per step; 1 ppm ~ 2.12 GtC in atmosphere\nfor step in range(200):\n    if step % 50 == 0:\n        print(f'year {step*1000:6d}: CO2 = {C:6.1f} ppm')\n    weathering = k * (C / C0) ** beta\n    C += (outgas - weathering) / 2.12 * dt\nprint(f'Final CO2 after 200 kyr: {C:.1f} ppm (equilibrium 280)')",
+    "explanation": "Starting from doubled carbon dioxide (560 ppm), weathering exceeds outgassing and draws CO₂ back toward the 280 ppm equilibrium: about 284 ppm after 50,000 years and essentially 280 ppm by 100,000 years in this single-box model. Its near-equilibrium adjustment time is about 12,000 years, roughly an order of magnitude shorter than the lower end of the 10⁵–10⁶-year adjustment taught in the sections, and up to about eighty times shorter than its upper end, because the model omits ocean buffering: the ocean holds far more carbon than the atmosphere, so in reality each increment of drawdown must also drain that much larger reservoir, stretching the approach. The feedback is reliable but slow, and slower than this simplified model suggests."
    },
    "practice": {
     "title": "Residence time and feedback response from stated budgets",
@@ -1298,15 +1298,15 @@
    "quiz": [
     {
      "id": "q1",
-     "question": "Silicate weathering followed by carbonate burial nets approximately:",
+     "question": "Calcium-metasilicate (CaSiO3) weathering followed by carbonate burial nets approximately:",
      "options": [
-      "Two moles of CO₂ removed per mole of silicate",
-      "One mole of CO₂ removed per mole of silicate",
+      "Two moles of CO₂ removed per mole of CaSiO3",
+      "One mole of CO₂ removed per mole of CaSiO3",
       "No net change in atmospheric CO₂ over time",
-      "One mole of CO₂ released per mole of silicate"
+      "One mole of CO₂ released per mole of CaSiO3"
      ],
      "answerIndex": 1,
-     "explanation": "Precipitation returns one of the two CO₂ consumed in dissolution.",
+     "explanation": "Dissolution consumes two CO₂ per CaSiO3; precipitation returns one, netting one removed per divalent cation buried.",
      "claimIds": [
       "C01"
      ],

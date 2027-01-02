@@ -3873,9 +3873,9 @@
    "entry": {
     "invitation": "The Moon is unusually large for a planet Earth's size, and its rocks are strikingly similar to Earth's mantle.",
     "whyItMatters": "A giant impact is the leading explanation for both facts, though the isotope similarity below is a real difficulty for simple versions of it. Ever since, tides have been slowing Earth's rotation and driving the Moon away, a process still measurable today.",
-    "shortAnswer": "About 4.5 billion years ago, a Mars-sized body, often called Theia, struck the proto-Earth. Debris from the impact, mostly silicate mantle material from both bodies, formed a disk around Earth that accreted into the Moon within years to millennia in many models, depending on disk state. This explains the Moon's small iron core, its volatile depletion, and isotopic similarities to Earth, though exact mixing remains debated. The young Moon orbited much closer, raising enormous tides. Tidal friction dissipates Earth's rotational energy as heat while conserving total angular momentum, so Earth's day lengthens and the Moon recedes, currently at 3.8 centimetres per year measured by lunar laser ranging. Fossil and sedimentary records show days near 22 hours several hundred million years ago. Lunar geology, from ancient highlands to basaltic maria, preserves early Solar System history that Earth's recycling erased. The Moon also remains the best-dated surface in the inner Solar System, so its impact history, tidal record, and magma-ocean crust anchor interpretations of Mars, Mercury, and asteroids whose samples we mostly do not have.",
+    "shortAnswer": "About 4.5 billion years ago, a Mars-sized body, often called Theia, struck the proto-Earth. Debris from the impact, mostly silicate mantle material from both bodies, formed a disk around Earth that accreted into the Moon within years to millennia in many models, depending on disk state. This accounts well for the Moon's small iron core and its volatile depletion. The isotopic similarity to Earth is not explained by the bare impact: it is a real difficulty for simple versions and constrains competing impact and mixing models, as below. The young Moon orbited much closer, raising enormous tides. Tidal friction dissipates Earth's rotational energy as heat while conserving total angular momentum, so Earth's day lengthens and the Moon recedes, currently at 3.8 centimetres per year measured by lunar laser ranging. Fossil and sedimentary records show days near 22 hours several hundred million years ago. Lunar geology, from ancient highlands to basaltic maria, preserves early Solar System history that Earth's recycling erased. The Moon also remains the best-dated surface in the inner Solar System, so its impact history, tidal record, and magma-ocean crust anchor interpretations of Mars, Mercury, and asteroids whose samples we mostly do not have.",
     "canSay": [
-     "A giant impact best explains the Moon's size, small core, and Earth-like isotopes.",
+     "A giant impact accounts well for the Moon's size and small core; the Earth-like isotopes constrain which impact and mixing models can work.",
      "Tidal friction transfers angular momentum from Earth's spin to the Moon's orbit.",
      "The Moon currently recedes at 3.8 centimetres per year.",
      "Lunar surfaces preserve early Solar System history lost on Earth."
@@ -4170,13 +4170,13 @@
      "id": "d2",
      "title": "Lunar surface ages: highlands versus maria",
      "kind": "map",
-     "spec": "Schematic near-side map with crater density shading: highlands labelled about 4.4 Gyr anorthosite, maria 3.9-3.1 Gyr basalt, major basins outlined; side bar of crater density versus age calibration points from Apollo sample sites with error bars.",
+     "spec": "Schematic near-side map with crater density shading: highlands labelled about 4.4 Gyr anorthosite, maria main floods 3.9-3.1 Gyr basalt with youngest sampled basalt about 2.03 Gyr, major basins outlined; side bar of crater density versus age calibration points from Apollo sample sites with error bars.",
      "caption": "Crater density calibrated by samples dates lunar terrains and anchors inner Solar System chronology. Schematic figure with illustrative values, not a measured dataset.",
      "alt": "Schematic map figure — Lunar surface ages: highlands versus maria: Crater density calibrated by samples dates lunar terrains and anchors inner Solar System chronology.",
      "labels": {
       "parts": [
        "Highlands: 4.4 Gyr anorthosite",
-       "Maria: 3.9–3.1 Gyr basalt",
+       "Maria: main floods 3.9–3.1 Gyr, youngest sampled basalt about 2.03 Gyr",
        "Major impact basins",
        "Crater-density age calibration"
       ]
@@ -4408,12 +4408,12 @@
     },
     {
      "id": "q4",
-     "question": "Which mechanisms could explain Earth-Moon isotopic near-identity?",
+     "question": "Which set contains the proposed explanations for Earth-Moon isotopic near-identity discussed in the reading?",
      "options": [
-      "No impactor material entered the disk at all",
+      "No impactor material in the disk, a volatile-rich disk, or late lunar capture",
       "Thorough mixing, an Earth-like impactor, or a mostly terrestrial disk",
-      "The Moon formed before any giant impact occurred",
-      "The disk stayed volatile-rich and unmixed throughout"
+      "Formation before the impact, no mixing at all, or a metal-rich disk",
+      "A volatile-rich unmixed disk, capture of a twin, or fission of the core"
      ],
      "answerIndex": 1,
      "explanation": "Candidate explanations include thorough vapour-phase mixing, a coincidentally Earth-like impactor, and a disk made predominantly of terrestrial material; these are not an exhaustive dichotomy and none alone is proven.",

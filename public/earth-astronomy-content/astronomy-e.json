@@ -3148,7 +3148,7 @@
     "whyItMatters": "Black holes power the most luminous objects in the universe through accretion, and merger ringdown and horizon-scale imaging can test general relativity. The relativistic solutions are stated here; their consequences are the subject.",
     "shortAnswer": "A black hole forms when mass is compressed within its event horizon, inside which no outward causal path exists in the general-relativistic description. For a non-rotating, uncharged hole that horizon is the Schwarzschild radius, about 3 kilometres per solar mass; the Kerr solution adds spin, dragging spacetime around, giving a different horizon radius, and moving the innermost stable prograde orbit inward (retrograde orbits sit farther out). Remarkably, for a stationary, isolated classical black hole, mass, spin, and charge specify the exterior completely. Gas spiralling inward through an accretion disk converts gravitational energy to heat and radiation: falling to the innermost stable orbit of a non-rotating hole releases about 6 percent of rest-mass energy, and up to 42 percent for prograde orbits in the ideal maximal-spin thin-disk limit, far above fusion's 0.7 percent; retrograde disks have larger innermost stable orbits and lower efficiencies. Radiation pressure caps steady luminosity near the Eddington limit, proportional to mass. Magnetic fields threading the disk and hole launch collimated jets, some moving near light speed, carrying energy far beyond the hole's immediate surroundings. Stellar-mass holes form from collapsing massive stars, while supermassive holes of millions to billions of solar masses occupy most large galaxy centres.",
     "canSay": [
-     "Schwarzschild radius, the horizon of a non-rotating hole, is about 3 km per solar mass; a Kerr horizon radius differs, and either horizon is a causal boundary, not a surface.",
+     "Schwarzschild radius, the horizon of a non-rotating hole, is about 3 km per solar mass; a Kerr horizon radius differs, and either horizon is a null hypersurface, a causal boundary with no material surface.",
      "Accretion efficiency ranges from about 6 percent to 42 percent for prograde orbits in the ideal maximal-spin thin-disk limit; retrograde disks are less efficient.",
      "Eddington luminosity scales linearly with mass and caps steady spherical accretion.",
      "Kerr spin moves the innermost stable prograde orbit inward and the retrograde orbit outward, and enables jet power extraction."
@@ -3208,7 +3208,7 @@
      "title": "Mechanism",
      "bullets": [
       {
-       "text": "Compress mass enough and escape becomes impossible. For a non-rotating, uncharged hole the event horizon sits at the Schwarzschild radius, 2GM/c^2, about 3 kilometres for one solar mass and 3 x 10^6 kilometres for a million-solar-mass hole; a spinning Kerr hole has a different horizon radius. Inside the horizon, all paths in the relativistic geometry lead inward.",
+       "text": "Compress mass enough and escape becomes impossible. For a non-rotating, uncharged hole the event horizon sits at the Schwarzschild radius, 2GM/c^2, about 3 kilometres for one solar mass and 3 x 10^6 kilometres for a million-solar-mass hole; a spinning Kerr hole has a different horizon radius. Inside the horizon, all future-directed causal paths in the relativistic geometry lead inward.",
        "claimIds": [
         "C01"
        ],
@@ -3220,7 +3220,7 @@
        ]
       },
       {
-       "text": "The horizon is not a surface. A falling observer crosses it without local drama for a large hole, where tidal forces at crossing are gentle; for a 10 solar-mass hole they are lethal well outside. What cannot happen is a signal returning to the outside universe, which is why interiors are inference, not observation.",
+       "text": "The horizon is not a material surface; geometrically it is a null hypersurface. A falling observer crosses it without local drama for a large hole, where tidal forces at crossing are gentle; for a 10 solar-mass hole they are lethal well outside. What cannot happen is a signal returning to the outside universe, which is why interiors are inference, not observation.",
        "claimIds": [
         "C01"
        ],
@@ -3293,7 +3293,7 @@
        "sourceRefs": [
         {
          "sourceId": "rybicki-lightman",
-         "locator": "radiative processes in hot accreting plasma; thin-disk temperature law from the cited accretion-disk reference"
+         "locator": "radiative processes in hot accreting plasma; thin-disk temperature law from Shakura & Sunyaev (1973)"
         },
         {
          "sourceId": "shakura-sunyaev-1973",
@@ -3542,7 +3542,7 @@
      "sourceRefs": [
       {
        "sourceId": "rybicki-lightman",
-       "locator": "radiative processes in hot accreting plasma; thin-disk temperature law from the cited accretion-disk reference"
+       "locator": "radiative processes in hot accreting plasma; thin-disk temperature law from Shakura & Sunyaev (1973)"
       }
      ]
     },
@@ -3702,7 +3702,7 @@
      "sourceRefs": [
       {
        "sourceId": "rybicki-lightman",
-       "locator": "radiative processes in hot accreting plasma; thin-disk temperature law from the cited accretion-disk reference"
+       "locator": "radiative processes in hot accreting plasma; thin-disk temperature law from Shakura & Sunyaev (1973)"
       }
      ]
     },

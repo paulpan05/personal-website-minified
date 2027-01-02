@@ -3108,7 +3108,7 @@
    "summary": "The Milky Way combines a thin and thick disk, a barred bulge, and a sparse stellar halo inside an extended dark halo. Rotation speeds near 220 kilometres per second staying high far from the centre require most mass to be dark and extended.",
    "entry": {
     "invitation": "We live inside a barred spiral galaxy, about 8 kiloparsecs from its centre, and must map it through dust from within.",
-    "whyItMatters": "The Milky Way is the one galaxy whose stars we can resolve individually and date, so it calibrates how all disk galaxies are read. Its flat rotation curve is also the most direct local evidence for an extended dark-matter halo.",
+    "whyItMatters": "The Milky Way is the galaxy whose stars we can resolve individually and date with exceptional precision and coverage — individual stars and populations are also resolved in the Magellanic Clouds, Andromeda and other nearby galaxies, but nowhere else star by star across a whole disk — so it calibrates how all disk galaxies are read. Its flat rotation curve is also the most direct local evidence for an extended dark-matter halo.",
     "shortAnswer": "Star counts, infrared maps and gas kinematics divide the Milky Way into components: a thin disk with scale height near 300 parsecs holding young stars and gas, a thick disk near 900 parsecs of older stars, a central bar and bulge a few kiloparsecs long, and a stellar halo of globular clusters and old stars reaching tens of kiloparsecs. The Sun orbits at about 8.2 kiloparsecs with circular speed near 230 kilometres per second, a period around 220 million years. If mass followed light, rotation speed would fall beyond the disk's bright edge; instead it stays roughly flat to tens of kiloparsecs, so enclosed mass keeps growing linearly with radius. That requires an extended dark halo containing most of the Galaxy's roughly trillion-solar-mass total. Spiral arms, traced by masers, young clusters and gas, are patterns of enhanced star formation rather than fixed material structures, and their pitch angle and multiplicity remain measured with real uncertainty from our interior viewpoint.",
     "canSay": [
      "Thin disk, thick disk, bar/bulge and stellar halo differ in age, chemistry and geometry.",
@@ -3226,7 +3226,7 @@
      "title": "Weighing the Galaxy",
      "bullets": [
       {
-       "text": "The Sun's distance to the centre, about 8.2 kiloparsecs from stellar orbits around the central black hole and from maser parallaxes, anchors every galactic scale. Its circular speed, 220 to 235 kilometres per second depending on method and reference frame, sets the orbital period near 220 million years and the enclosed mass within the solar circle near 9×10¹⁰ solar masses from v squared r over G.",
+       "text": "The Sun's distance to the centre, about 8.2 kiloparsecs from stellar orbits around the central black hole and from maser parallaxes, anchors every galactic scale. Its circular speed, 220 to 235 kilometres per second depending on method and reference frame, sets the orbital period near 220 million years and the enclosed mass within the solar circle near 9×10¹⁰ solar masses from v squared r over G at the adopted pair 220 kilometres per second and 8.0 kiloparsecs (the code below uses 230 at 8.2 and gets about 1.0×10¹¹; the difference is the adopted parameters, stated beside each estimate).",
        "claimIds": [
         "C04"
        ],
@@ -3346,26 +3346,34 @@
        ]
       },
       {
-       "text": "Non-circular motions from the bar and spiral arms reach 10 to 20 kilometres per second in places, comparable to the precision claimed for rotation-curve features. Bumps in the curve may be real mass structure or streaming artefacts, and distinguishing them needs full three-dimensional velocities, which Gaia provides for stars but not for the gas that traces the outer disk.",
+       "text": "Non-circular motions from the bar and spiral arms reach 10 to 20 kilometres per second in places, comparable to the precision claimed for rotation-curve features. Bumps in the curve may be real mass structure or streaming artefacts, and distinguishing them needs full three-dimensional velocities: Gaia DR3 (released 2022) provides positions and proper motions for well over a billion stars but radial velocities, completing the space velocity, only for a subset of tens of millions of brighter stars — and not for the gas that traces the outer disk.",
        "claimIds": [
         "C02"
        ],
        "sourceRefs": [
         {
-         "sourceId": "mo-galaxy-formation",
-         "locator": "ch. on Milky Way dynamics"
+         "sourceId": "esa-gaia-dr3",
+         "locator": "DR3 astrometry for >1 billion stars; radial velocities for a brighter subset"
+        },
+        {
+         "sourceId": "antoja-2018-phase-spiral",
+         "locator": "stellar streaming motions and phase spiral in Gaia data"
         }
        ]
       },
       {
-       "text": "The Galaxy is not in perfect equilibrium: the Sagittarius dwarf's passage has set the disk ringing, with vertical waves and phase spirals in stellar velocities, so equilibrium-based mass estimators carry bias at the several-percent level. Modern analyses model the disequilibrium rather than assume it away, and quoted masses increasingly state which assumption was made.",
+       "text": "The Galaxy is not in perfect equilibrium: Gaia data revealed vertical waves and a phase spiral in local stellar velocities (Antoja et al. 2018), the signature of a disk still phase-mixing after a perturbation. Simulations show repeated Sagittarius dwarf passages can reproduce much of that structure (Laporte et al. 2019), making Sagittarius the leading candidate perturber, though its present-day mass and other drivers such as bar buckling remain debated, so the identification is qualified, not settled. Equilibrium-based mass estimators carry bias at the several-percent level; modern analyses model the disequilibrium rather than assume it away, and quoted masses increasingly state which assumption was made.",
        "claimIds": [
         "C10"
        ],
        "sourceRefs": [
         {
-         "sourceId": "binney-tremaine-2e",
-         "locator": "ch. on disk disequilibrium"
+         "sourceId": "antoja-2018-phase-spiral",
+         "locator": "Gaia phase spiral discovery, vertical disequilibrium"
+        },
+        {
+         "sourceId": "laporte-2019-sagittarius",
+         "locator": "Sagittarius impacts reproducing phase spiral and velocity waves"
         }
        ]
       },
@@ -3416,7 +3424,7 @@
     "language": "python",
     "title": "Enclosed mass from rotation speed",
     "code": "G=6.674e-11; Msun=1.989e30; kpc=3.086e19\nfor r_kpc,v in [(8.2,230),(20,220),(30,220)]:\n    M=(v*1e3)**2*(r_kpc*kpc)/G/Msun\n    print(f'r={r_kpc} kpc v={v} km/s  M(<r)={M:.2e} Msun')",
-    "explanation": "Spherical estimator M=v²r/G at three radii shows enclosed mass keeps growing where speed stays flat."
+    "explanation": "Spherical estimator M=v²r/G at three radii shows enclosed mass keeps growing where speed stays flat; at the solar circle the code adopts 8.2 kpc and 230 km/s, giving about 1.01×10¹¹ solar masses, versus about 9.0×10¹⁰ for the practice pair 8.0 kpc and 220 km/s — quote the adopted pair with the estimate."
    },
    "practice": {
     "title": "Mass inside the solar circle",
@@ -3855,6 +3863,14 @@
     {
      "sourceId": "draine-ism",
      "note": "Interstellar medium phases within the disk"
+    },
+    {
+     "sourceId": "antoja-2018-phase-spiral",
+     "note": "Discovery of the stellar phase spiral in Gaia data (2018)"
+    },
+    {
+     "sourceId": "laporte-2019-sagittarius",
+     "note": "Sagittarius dwarf impacts as candidate driver of disk disequilibrium"
     }
    ],
    "datedFacts": [

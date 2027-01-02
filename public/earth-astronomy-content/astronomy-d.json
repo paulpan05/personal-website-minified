@@ -2325,7 +2325,7 @@
     },
     {
      "sourceId": "openstax-astronomy-2e",
-     "note": "Plain-entry readability floor and basic observational context."
+     "note": "Introductory treatment and basic observational context."
     },
     {
      "sourceId": "esa-gaia-dr3",
@@ -6929,7 +6929,7 @@
     },
     {
      "sourceId": "openstax-astronomy-2e",
-     "note": "Plain-entry readability floor and basic observational context."
+     "note": "Introductory treatment and basic observational context."
     }
    ],
    "datedFacts": [
@@ -8483,7 +8483,7 @@
     },
     {
      "sourceId": "openstax-astronomy-2e",
-     "note": "Plain-entry readability floor and basic observational context."
+     "note": "Introductory treatment and basic observational context."
     },
     {
      "sourceId": "kippenhahn-stellar-2e",
@@ -9282,7 +9282,7 @@
    "entry": {
     "invitation": "A dying Sun-like star does not fade quietly: it pulses, manufactures carbon, blows its envelope into space, and briefly lights the wreckage as a glowing nebula.",
     "whyItMatters": "This phase returns enriched material to the interstellar medium, sets white-dwarf masses, and produces planetary nebulae whose physics, photoionisation, is a laboratory for nebular astrophysics.",
-    "shortAnswer": "After core helium exhaustion, a low- or intermediate-mass star has a carbon-oxygen core, a helium-burning shell, a hydrogen-burning shell, and a huge cool envelope: the asymptotic giant branch, named for its approach to the red-giant branch in the HR diagram. The helium shell is thermally unstable, igniting in thermal pulses every ten thousand to a hundred thousand years, each briefly raising shell luminosity by orders of magnitude and driving convection that dredges carbon and slow neutron-capture elements to the surface. Cool, luminous and pulsating, these stars drive dusty winds at ten to thirty kilometres per second, losing up to a hundred-thousandth of a solar mass per year in the final superwind (the last, fastest mass-loss phase), until the envelope is gone. The exposed core, heating through tens of thousands of kelvin at roughly constant luminosity, ionises the ejected shell: a planetary nebula, glowing by recombination (electrons recaptured by ions) and forbidden lines (slow atomic transitions possible only in thin gas) for tens of thousands of years while expanding. The core then fades down the white-dwarf cooling track. Initial-to-final mass relations connect progenitor mass to remnant mass through this mass-loss history.",
+    "shortAnswer": "After core helium exhaustion, a low- or intermediate-mass star has a carbon-oxygen core, a helium-burning shell, a hydrogen-burning shell, and a huge cool envelope: the asymptotic giant branch, named for its approach to the red-giant branch in the HR diagram. The helium shell is thermally unstable, igniting in thermal pulses every ten thousand to a hundred thousand years, each briefly raising shell luminosity by orders of magnitude and driving convection that dredges carbon and slow neutron-capture elements to the surface. Cool, luminous and pulsating, these stars drive dusty winds at ten to thirty kilometres per second, losing up to a hundred-thousandth of a solar mass per year in the final superwind (the last, fastest mass-loss phase), until the envelope is gone. The exposed core, heating through tens of thousands of kelvin at roughly constant luminosity, ionises the ejected shell: a planetary nebula, glowing by recombination (electrons recaptured by ions) and forbidden lines (transitions that violate the usual electric-dipole selection rules, so they radiate slowly and are seen where low density lets that slow decay beat collisional de-excitation) for tens of thousands of years while expanding. The core then fades down the white-dwarf cooling track. Initial-to-final mass relations connect progenitor mass to remnant mass through this mass-loss history.",
     "canSay": [
      "AGB: carbon-oxygen core, double shell burning, thermal pulses, dredge-up.",
      "Dusty pulsation-driven winds eject the envelope in a final superwind.",
@@ -9311,7 +9311,7 @@
     },
     {
      "id": "C04",
-     "claim": "Pulsation and radiation pressure on dust drive AGB winds at 10–30 km/s, reaching superwind rates near 10⁻⁵ M☉/yr."
+     "claim": "Pulsation and radiation pressure on dust drive AGB winds at 10–30 km/s, reaching representative superwind rates near 10⁻⁵ M☉/yr, extremes approaching 10⁻⁴."
     },
     {
      "id": "C05",
@@ -9410,7 +9410,7 @@
        ]
       },
       {
-       "text": "Wind speeds of ten to thirty kilometres per second and mass-loss rates from 10⁻⁷ up to 10⁻⁵ solar masses per year in the superwind phase remove the envelope within roughly a hundred thousand years at peak rates. Rates inferred from CO lines and dust emission carry factor-of-two systematics from distances and assumed gas-to-dust ratios.",
+       "text": "Wind speeds of ten to thirty kilometres per second — a velocity, distinct from the mass-loss rate — accompany mass-loss rates from 10⁻⁷ up to a representative high superwind rate near 10⁻⁵ solar masses per year, with extreme AGB winds approaching 10⁻⁴; at peak rates the envelope is removed within roughly a hundred thousand years. Rates inferred from CO lines and dust emission carry factor-of-two systematics from distances and assumed gas-to-dust ratios.",
        "claimIds": [
         "C04"
        ],
@@ -9464,14 +9464,14 @@
        ]
       },
       {
-       "text": "Nebular spectra are dominated by recombination lines of hydrogen and helium and collisionally excited forbidden lines, notably doubly ionised oxygen at 500.7 nanometres, which can outshine hydrogen-beta. Line ratios diagnose electron temperature near ten thousand kelvin and densities from hundreds to tens of thousands per cubic centimetre.",
+       "text": "Nebular spectra are dominated by recombination lines of hydrogen and helium and collisionally excited forbidden lines — transitions violating the usual electric-dipole selection rules, radiating slowly enough that low nebular densities are needed for the photons to escape collisional de-excitation — notably doubly ionised oxygen at 500.7 nanometres, which can outshine hydrogen-beta. Line ratios diagnose electron temperature near ten thousand kelvin and densities from hundreds to tens of thousands per cubic centimetre.",
        "claimIds": [
         "C07"
        ],
        "sourceRefs": [
         {
-         "sourceId": "kippenhahn-stellar-2e",
-         "locator": "ch. on nebular forbidden lines and diagnostics"
+         "sourceId": "osterbrock-ferland-2006",
+         "locator": "nebular forbidden lines, emissivities and diagnostics"
         }
        ]
       },
@@ -9661,7 +9661,7 @@
     {
      "id": "k5",
      "front": "Superwind rates and speeds?",
-     "back": "Up to ~10⁻⁵ M☉/yr at 10–30 km/s, removing the envelope.",
+     "back": "Representative high rate ~10⁻⁵ M☉/yr (extremes toward 10⁻⁴) at wind speeds 10–30 km/s, removing the envelope.",
      "claimIds": [
       "C04"
      ],
@@ -9832,13 +9832,13 @@
      "id": "q5",
      "question": "The [O III] 500.7 nm line is called forbidden because:",
      "options": [
-      "Its transition is slow, needing low density",
+      "Its transition breaks dipole selection rules",
       "It is absorbed by Earth's atmosphere",
       "Oxygen cannot emit in visible light",
       "It violates energy conservation in the nebula"
      ],
      "answerIndex": 0,
-     "explanation": "Metastable transition radiates only where collisions are rare.",
+     "explanation": "\"Forbidden\" names the selection-rule violation, not the density: the metastable level radiates slowly, and low density lets that slow radiative decay compete against collisional de-excitation.",
      "claimIds": [
       "C07"
      ],
@@ -10010,7 +10010,11 @@
     },
     {
      "sourceId": "openstax-astronomy-2e",
-     "note": "Plain-entry readability floor and basic observational context."
+     "note": "Introductory treatment of AGB stars and planetary nebulae, basic observational context."
+    },
+    {
+     "sourceId": "osterbrock-ferland-2006",
+     "note": "Nebular forbidden-line physics and plasma diagnostics"
     }
    ],
    "datedFacts": [
@@ -11562,7 +11566,7 @@
     },
     {
      "sourceId": "openstax-astronomy-2e",
-     "note": "Plain-entry readability floor for Cepheids and RR Lyrae."
+     "note": "Introductory treatment for Cepheids and RR Lyrae."
     },
     {
      "sourceId": "esa-gaia-dr3",

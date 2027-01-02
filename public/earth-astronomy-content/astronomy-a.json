@@ -770,7 +770,7 @@
     },
     {
      "sourceId": "openstax-astronomy-2e",
-     "note": "Plain-entry readability floor."
+     "note": "Introductory treatment."
     },
     {
      "sourceId": "iau-codata",
@@ -6461,7 +6461,7 @@
    "entry": {
     "invitation": "Astronomers still measure brightness on a scale invented in antiquity, now made precise: magnitudes, where smaller means brighter.",
     "whyItMatters": "Photometry is the workhorse measurement: light curves, colour-magnitude diagrams, and distance moduli all start here. Its traps, extinction and calibration, bias everything downstream if ignored.",
-    "shortAnswer": "Magnitude difference is −2.5 × log10(flux ratio), so 5 magnitudes equal a factor of 100 in flux. Apparent magnitude measures flux received; absolute magnitude is the apparent magnitude a source would have at 10 parsecs, converting brightness into luminosity. Their difference, the distance modulus, grows as 5 × log10(distance / 10 pc). Real measurements happen through filters, so magnitude belongs to a bandpass: U, B, V, or modern survey filters, calibrated against standard stars. Colour is a difference of magnitudes in two bands, a crude spectral slope and temperature indicator. Dust between us and the source absorbs and scatters blue light more than red, causing extinction, total dimming, and reddening, colour shift. Observed colour mixes intrinsic colour with reddening; separating them, using known intrinsic colours, infrared bands where extinction is small, or colour-colour diagrams, is essential before colour means temperature or distance modulus means distance.",
+    "shortAnswer": "Magnitude difference is −2.5 × log10(flux ratio), so 5 magnitudes equal a factor of 100 in flux. Apparent magnitude measures flux received; absolute magnitude is the apparent magnitude a source would have at 10 parsecs, converting brightness into luminosity. Their difference, the observed distance modulus m − M, equals 5 × log10(distance / 10 pc) + A, with A the extinction in the same band. Real measurements happen through filters, so magnitude belongs to a bandpass: U, B, V, or modern survey filters, calibrated against standard stars. Colour is a difference of magnitudes in two bands, a crude spectral slope and temperature indicator. Dust between us and the source absorbs and scatters blue light more than red, causing extinction, total dimming, and reddening, colour shift. Observed colour mixes intrinsic colour with reddening; separating them, using known intrinsic colours, infrared bands where extinction is small, or colour-colour diagrams, is essential before colour means temperature or distance modulus means distance.",
     "canSay": [
      "5 magnitudes equal a factor of 100 in flux.",
      "Absolute magnitude is apparent magnitude at 10 parsecs.",
@@ -6510,7 +6510,7 @@
     },
     {
      "id": "C09",
-     "claim": "Surface brightness is distance-independent for resolved sources in Euclidean space, dimming as (1+z)^4 cosmologically."
+     "claim": "Bolometric surface brightness is distance-independent for resolved sources in Euclidean space, dimming as (1+z)^4 cosmologically."
     },
     {
      "id": "C10",
@@ -6553,7 +6553,7 @@
        ]
       },
       {
-       "text": "Absolute magnitude removes distance: M equals m minus five log(d over ten parsecs). Sun at ten parsecs would shine at V magnitude four point eight three, a modest naked-eye star. Luminosity ratios follow magnitude differences with same Pogson factor, and bolometric magnitude sums all wavelengths using bolometric correction.",
+       "text": "Absolute magnitude removes distance and extinction together: in any one band, M equals m minus five log(d over ten parsecs) minus A, where A is the extinction in that same band; the shorter form without A holds only for an already extinction-corrected apparent magnitude. Sun at ten parsecs would shine at V magnitude four point eight three, a modest naked-eye star. Luminosity ratios follow magnitude differences with same Pogson factor, and bolometric magnitude sums all wavelengths using bolometric correction.",
        "claimIds": [
         "C03",
         "C08"
@@ -6633,7 +6633,7 @@
        ]
       },
       {
-       "text": "Photometric calibration chains reach millimagnitude repeatability in surveys using overlapping fields, standard stars, and atmospheric monitoring. Residual zero-point errors of one to two percent, zero point zero one to zero point zero two magnitudes, often dominate bright-star error budgets, while the faint end is photon and sky noise from the noise budget of AS07.",
+       "text": "Photometric calibration chains in well-run surveys reach millimagnitude repeatability using overlapping fields, standard stars, and atmospheric monitoring — a survey-operations result that introductory magnitude treatments describe only in outline, so the figure should be read as best-practice performance, not a property of photometry itself. Residual zero-point errors of one to two percent, zero point zero one to zero point zero two magnitudes, often dominate bright-star error budgets, while the faint end is photon and sky noise from the noise budget of AS07.",
        "claimIds": [
         "C07"
        ],
@@ -6663,7 +6663,7 @@
        ]
       },
       {
-       "text": "Error propagation is logarithmic: fractional distance error about zero point four six times modulus error in magnitudes. Modulus uncertainty of 0.1 magnitude gives about 4.6 percent distance error; 0.5 magnitude gives about 26 percent (exact factor 10^(0.5/5), above the linear approximation). Quoting distances without modulus error budget, including M calibration and extinction, hides the dominant terms.",
+       "text": "Error propagation is logarithmic: fractional distance error about zero point four six times modulus error in magnitudes. Modulus uncertainty of 0.1 magnitude gives about 4.6 percent distance error; a symmetric ±0.5 magnitude uncertainty gives about +26 percent and −21 percent in distance (exact factors 10^(±0.5/5)), an asymmetry the linear approximation hides. Quoting distances without modulus error budget, including M calibration and extinction, hides the dominant terms.",
        "claimIds": [
         "C02"
        ],
@@ -6687,7 +6687,7 @@
        ]
       },
       {
-       "text": "Surface brightness conservation surprises intuition: resolved galaxy surface brightness, magnitudes per square arcsecond, is independent of distance locally because flux and solid angle both fall as distance squared. Cosmological redshift dims it as (one plus z) to fourth, ten log(1+z) magnitudes, a test of expanding universe and a selection effect against high-redshift extended sources.",
+       "text": "Surface brightness conservation surprises intuition: resolved galaxy surface brightness, magnitudes per square arcsecond, is independent of distance locally because flux and solid angle both fall as distance squared. Cosmological redshift dims bolometric surface brightness as (one plus z) to the fourth, ten log(1+z) magnitudes — the bolometric law; a fixed observed band samples different rest wavelengths and dims differently — a test of expanding universe and a selection effect against high-redshift extended sources.",
        "claimIds": [
         "C09"
        ],
@@ -6746,7 +6746,7 @@
        ]
       },
       {
-       "text": "Frontier photometry, time-domain surveys alerting on transients, must calibrate in real time against references with different seeing and background. Difference imaging subtracts static sky to find variable flux; artefacts near bright stars mimic transients. Injection tests measure completeness and false rate, the discriminating evidence behind any transient rate claim.",
+       "text": "Frontier photometry, time-domain surveys alerting on transients, must calibrate in real time against references with different seeing and background. Difference imaging subtracts static sky to find variable flux; artefacts near bright stars mimic transients. Injection-recovery tests measure completeness; the false-positive rate needs complementary controls such as negative-image and blank-field tests, and together they are the discriminating evidence behind any transient rate claim.",
        "claimIds": [
         "C07"
        ],
