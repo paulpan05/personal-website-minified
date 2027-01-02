@@ -3186,9 +3186,9 @@
      "Chemically distinct systems agreeing is the strongest confirmation of an age."
     ],
     "shouldNotClaim": [
-     "Do not date a rock with a system whose half-life mismatches its age.",
-     "Do not ignore initial daughter or open-system loss and gain.",
-     "Do not quote ages without uncertainty and decay-system identification."
+     "That a system whose half-life mismatches the age can still date the rock.",
+     "That initial daughter and open-system loss and gain can be ignored.",
+     "That an age needs no uncertainty or decay-system identification."
     ],
     "whereThisLands": "Decay constants measured in laboratories, applied to closed minerals, turn ratios into deep time."
    },
@@ -3239,7 +3239,7 @@
     },
     {
      "id": "C12",
-     "claim": "Argon-argon step heating can reveal and correct for argon loss."
+     "claim": "Argon-argon step heating can diagnose argon loss and sometimes identify retained age information in a plateau; it cannot generally reconstruct an original age from arbitrary loss."
     }
    ],
    "sections": [
@@ -3274,7 +3274,7 @@
        ]
       },
       {
-       "text": "Carbon-14 is produced in the atmosphere, incorporated by living tissue at a known ratio, and decays with a 5,730-year half-life after death stops exchange. It dates wood, bone, and shells to about fifty thousand years, beyond which contamination by modern carbon dominates. Calibration curves from tree rings correct for past atmospheric production variations.",
+       "text": "Carbon-14 is produced in the atmosphere and incorporated by living tissue; the initial activity is not a fixed known ratio but must be estimated for the time and reservoir the sample drew carbon from, because atmospheric production varies and marine and freshwater reservoirs hold older, carbon-14-depleted carbon. After death stops exchange it decays with a 5,730-year half-life. It dates wood, bone, and shells to about fifty thousand years, beyond which contamination by modern carbon dominates. Calibration curves from tree rings and other dated archives correct for past atmospheric production variations, and shells need a marine or freshwater reservoir correction with the appropriate calibration curve before a calendar age is quoted.",
        "claimIds": [
         "C03"
        ],
@@ -3341,7 +3341,7 @@
        ]
       },
       {
-       "text": "Argon-argon dating irradiates a sample to convert potassium-39 to argon-39 as a proxy, then releases gas in heating steps. Undisturbed crystals give a flat age spectrum across steps; argon loss from rims yields young early steps rising to a plateau. The spectrum thus audits its own closed-system assumption.",
+       "text": "Argon-argon dating irradiates a sample to convert potassium-39 to argon-39 as a proxy, then releases gas in heating steps. Undisturbed crystals give a flat age spectrum across steps; argon loss from rims yields young early steps rising toward a plateau. A plateau from the least-disturbed domains can retain reliable age information, but step heating diagnoses disturbance rather than generally correcting for arbitrary argon loss: if loss affected all domains, no step recovers the original age. The spectrum thus audits its own closed-system assumption.",
        "claimIds": [
         "C12",
         "C08"
@@ -3367,7 +3367,7 @@
        "sourceRefs": [
         {
          "sourceId": "iugs-timescale",
-         "locator": "International Chronostratigraphic Chart, current version"
+         "locator": "International Chronostratigraphic Chart v2026/06"
         },
         {
          "sourceId": "renne-2013-kpg",
@@ -3376,7 +3376,7 @@
        ]
       },
       {
-       "text": "Earth's age comes from meteorites, because Earth's oldest rocks have been recycled. Lead-lead dating compares lead isotope ratios across meteorites: troilite in the Canyon Diablo iron meteorite, nearly free of uranium, preserves the primitive lead composition the Solar System started with, and other meteorites plus terrestrial lead fall on the isochron defined from that starting point, giving about 4.54 billion years for Earth and the meteorites as one system. That is younger than the earliest dated Solar System solids, calcium-aluminium-rich inclusions in primitive meteorites at about 4.567 billion years: That offset does not by itself date the end of accretion: Earth grew over an extended interval, the 4.54-billion-year lead-isotope model age carries substantial uncertainty, and accretion and core-formation duration are constrained separately by chronometers such as hafnium-tungsten. Oldest terrestrial zircons near 4.4 billion years and lunar rocks near 4.5 billion years corroborate the scale.",
+       "text": "Earth's age comes from meteorites, because Earth's oldest rocks have been recycled. Lead-lead dating compares lead isotope ratios across meteorites: troilite in the Canyon Diablo iron meteorite, nearly free of uranium, preserves the primitive lead composition the Solar System started with, and other meteorites plus terrestrial lead fall on the isochron defined from that starting point, giving about 4.54 billion years for Earth and the meteorites as one system. That is younger than the earliest dated Solar System solids, calcium-aluminium-rich inclusions in primitive meteorites at about 4.567 billion years. That offset does not by itself date the end of accretion: Earth grew over an extended interval, the 4.54-billion-year lead-isotope model age carries substantial uncertainty, and accretion and core-formation duration are constrained separately by chronometers such as hafnium-tungsten. Oldest terrestrial zircons near 4.4 billion years and lunar rocks near 4.5 billion years corroborate the scale.",
        "claimIds": [
         "C11"
        ],
@@ -3487,7 +3487,7 @@
      "labels": {
       "x": "Time (half-lives)",
       "y": "Parent fraction remaining (log scale)",
-      "series": "All three systems on one normalized curve (half-lives 5,730 years, 1.25 and 4.47 billion years); measurable window shaded"
+      "series": "Carbon-14, potassium-40 and uranium-238; measurable window shaded"
      }
     },
     {
@@ -3515,17 +3515,17 @@
     "prompt": "A zircon has lead-206/uranium-238 ratio 0.50, no initial lead, closed system. Uranium-238 half-life is 4.47 Gyr. Compute the age in Gyr and state one check you would run.",
     "checker": {
      "type": "numeric",
-     "expected": 2.62,
+     "expected": 2.61,
      "tolerance": 0.05,
      "unit": "Gyr"
     },
     "rubric": [
      "Uses t = ln(1 + D/P)/lambda with lambda = ln2/4.47 Gyr.",
-     "Computes ln(1.5)/0.155 ≈ 2.62 Gyr.",
+     "Computes ln(1.5)/0.15507 ≈ 2.61 Gyr, keeping precision through the division (0.4055/0.15507 = 2.6148).",
      "Names a concordance or isochron check.",
      "Notes closed-system and initial-lead assumptions."
     ],
-    "solution": "lambda = 0.693/4.47 = 0.155 per Gyr. t = ln(1.50)/0.155 = 0.405/0.155 ≈ 2.62 Gyr. Check uranium-235/lead-207 concordance in the same crystal to test closed-system behaviour."
+    "solution": "lambda = ln2/4.47 = 0.15507 per Gyr. t = ln(1.50)/0.15507 = 0.40547/0.15507 ≈ 2.61 Gyr (2.6148 before rounding). Check uranium-235/lead-207 concordance in the same crystal to test closed-system behaviour."
    },
    "cards": [
     {
@@ -3965,8 +3965,8 @@
    ],
    "datedFacts": [
     {
-     "fact": "Boundary ages quoted are those of the current IUGS International Chronostratigraphic Chart and are revised as dating improves; the Cretaceous-Paleogene age 66.043 ± 0.043 Ma and its uncertainty come from the cited argon-argon study (Renne et al. 2013), not from a universal chart uncertainty",
-     "asOf": "2026",
+     "fact": "Boundary names and displayed ages follow the IUGS International Chronostratigraphic Chart v2026/06, whose numerical ages are revised as dating improves; the chart displays the Cretaceous-Paleogene boundary at 66.00 Ma, while the more precise 66.043 ± 0.043 Ma estimate and its uncertainty come from the cited argon-argon study (Renne et al. 2013), not from the chart",
+     "asOf": "Chart v2026/06; Renne et al. 2013",
      "sourceId": "iugs-timescale"
     }
    ]
@@ -5576,7 +5576,7 @@
    "entry": {
     "invitation": "Earth history is a long book whose first chapters are mostly missing and whose last chapter contains all familiar life.",
     "whyItMatters": "An outline with evidence attached prevents two errors: compressing deep time into a blur, and treating eon names as arbitrary labels. Each transition changed what the planet could do next.",
-    "shortAnswer": "Earth's 4.54-billion-year history divides into the Hadean, Archean, Proterozoic, and Phanerozoic eons (Ga means billion years ago and Ma means million years ago). The Hadean, from formation to about 4.03 Ga, saw accretion, differentiation, magma oceans, and the first crust and oceans, known mainly from zircons and isotopes because almost no rock survives. The Archean, about 4.03 to 2.5 Ga, built stable continental cratons (long-lived continental cores), sustained a carbon-dioxide-rich anoxic (oxygen-free) atmosphere, and hosted the earliest convincing evidence of life, with microbial ecosystems altering surface chemistry. The Proterozoic, 2.5 billion to 539 million years ago, began with the Great Oxidation Event as photosynthetic oxygen overwhelmed sinks, saw eukaryotes (cells with nuclei) and eventually multicellular life, repeated supercontinent cycles, and severe Snowball Earth glaciations. The Phanerozoic, the last 539 million years, records abundant animal fossils, land colonization by plants and then vertebrates during the Paleozoic era, forests, dinosaurs, mass extinctions including the end-Cretaceous impact, and the rise of mammals and eventually humans in its final sliver. Transitions were driven by coupled interior, atmosphere, ocean, and biosphere changes: oxygenation enabled ozone and later animal respiration, land plants accelerated weathering and buried carbon, and plate tectonics rearranged continents and climate throughout.",
+    "shortAnswer": "Earth's 4.54-billion-year history divides into the Hadean, Archean, Proterozoic, and Phanerozoic eons (Ga means billion years ago and Ma means million years ago). The Hadean, from formation to about 4.03 Ga, saw accretion, differentiation, magma oceans, and the first crust and oceans, known mainly from zircons and isotopes because almost no rock survives. The Archean, about 4.03 to 2.5 Ga, built stable continental cratons (long-lived continental cores), sustained a carbon-dioxide-rich anoxic (oxygen-free) atmosphere, and hosted the earliest convincing evidence of life, with microbial ecosystems altering surface chemistry. The Proterozoic, 2.5 billion to 539 million years ago, began with the Great Oxidation Event as photosynthetic oxygen overwhelmed sinks, saw eukaryotes (cells with nuclei) and eventually multicellular life, repeated supercontinent cycles, and severe Cryogenian Snowball Earth glaciations. The Phanerozoic, the last 539 million years, records abundant animal fossils, land colonization by plants and then vertebrates during the Paleozoic era, forests, dinosaurs, mass extinctions including the end-Cretaceous impact, and the rise of mammals and eventually humans in its final sliver. Transitions were driven by coupled interior, atmosphere, ocean, and biosphere changes: oxygenation enabled ozone and later animal respiration, land plants accelerated weathering and buried carbon, and plate tectonics rearranged continents and climate throughout.",
     "canSay": [
      "Hadean: formation, differentiation, first crust and oceans, zircon evidence.",
      "Archean: cratons, anoxic atmosphere, earliest life evidence.",
@@ -5667,7 +5667,7 @@
        ]
       },
       {
-       "text": "Proterozoic transitions were chemical and biological: oxygenic photosynthesis eventually overwhelmed reduced sinks, oxygenating air and surface ocean near 2.4 billion years ago, collapsing methane greenhouse warming and likely triggering glaciation. Eukaryotic cells with nuclei and mitochondria diversified, supercontinents assembled and broke apart, and late Proterozoic Snowball episodes, about 720 to 635 Ma, iced low latitudes.",
+       "text": "Proterozoic transitions were chemical and biological: oxygenic photosynthesis eventually overwhelmed reduced sinks, oxygenating air and surface ocean near 2.4 billion years ago, collapsing methane greenhouse warming and likely triggering glaciation. Eukaryotic cells with nuclei and mitochondria diversified, supercontinents assembled and broke apart, and Cryogenian Snowball episodes, about 720 to 635 Ma, in the late Proterozoic, iced low latitudes.",
        "claimIds": [
         "C04",
         "C05"
@@ -5680,7 +5680,7 @@
        ]
       },
       {
-       "text": "Phanerozoic history is fossil-rich because animals evolved hard parts and ecosystems complexified on land and sea. During the Paleozoic era (539 to 252 Ma), plants colonized land first, followed by arthropods and then vertebrates, with four-limbed tetrapods established on land by the Devonian; forests later spread across continents. Plate tectonics cycled continents through Pangaea and breakup, sea level rose and fell over continental interiors, and climate swung between greenhouse and icehouse states, with mass extinctions resetting ecosystems notably at the end-Permian and end-Cretaceous era boundaries and at several period boundaries.",
+       "text": "Phanerozoic history is fossil-rich because animals evolved hard parts and ecosystems complexified on land and sea. During the Paleozoic era (539 to 252 Ma), plants colonized land first, followed by arthropods and then vertebrates, with tetrapod evidence appearing in the Devonian — how terrestrial those earliest four-limbed vertebrates were remains debated, and sustained terrestrial occupation came later — while forests also arose during the Devonian and spread across continents, not necessarily after tetrapods moved onto land. Plate tectonics cycled continents through Pangaea and breakup, sea level rose and fell over continental interiors, and climate swung between greenhouse and icehouse states, with mass extinctions resetting ecosystems notably at the end-Permian and end-Cretaceous era boundaries and at several period boundaries.",
        "claimIds": [
         "C06",
         "C07",
@@ -5700,7 +5700,7 @@
      "title": "How transitions are recognized",
      "bullets": [
       {
-       "text": "Boundary definitions anchor the timescale: the Phanerozoic base at 538.8 Ma is defined in a Newfoundland section by trace fossils, then dated by ash-bed radiometry. Precambrian boundaries are instead fixed by agreed numerical ages in the chart of the International Union of Geological Sciences (IUGS): the Archean base at 4,031 Ma, tied to the oldest known intact rocks, and the Proterozoic base at the round number 2,500 Ma. They approximate crustal and atmospheric transitions rather than marking a fossil-defined point in one section.",
+       "text": "Boundary definitions anchor the timescale: the Phanerozoic base at 538.8 Ma is defined in a Newfoundland section by trace fossils, then dated by ash-bed radiometry. Many Precambrian boundaries are instead fixed by agreed numerical ages in the chart of the International Union of Geological Sciences (IUGS): the Archean base at 4,031 Ma, tied to the oldest known intact rocks, and the Proterozoic base at the round number 2,500 Ma. Those approximate crustal and atmospheric transitions rather than marking a fossil-defined point in one section. Not every Precambrian boundary works that way: the Ediacaran base, for example, is formally defined at a stratigraphic section (a Global Boundary Stratotype Section and Point) at the end of the Marinoan glaciation, then dated numerically.",
        "claimIds": [
         "C06",
         "C01"
@@ -5708,7 +5708,7 @@
        "sourceRefs": [
         {
          "sourceId": "iugs-timescale",
-         "locator": "International Chronostratigraphic Chart, current version"
+         "locator": "International Chronostratigraphic Chart v2026/06"
         }
        ]
       },
@@ -5826,7 +5826,7 @@
        ]
       },
       {
-       "text": "Transitions were rarely single-cause. Oxygenation required photosynthesis, burial of organic carbon, declining reduced volcanic gases, and tectonic change together; Snowball glaciations coupled weathering, continental position, and albedo feedback. Single-driver stories for eon-scale change should be treated as incomplete until the coupled budget is shown.",
+       "text": "Transitions were rarely single-cause. Oxygenation required oxygenic photosynthesis to outpace sinks; organic-carbon burial, declining reduced volcanic-gas fluxes, and tectonic change are candidate contributions to that changing budget, not a proven necessary combination; Snowball glaciations coupled weathering, continental position, and albedo feedback. Single-driver stories for eon-scale change should be treated as incomplete until the coupled budget is shown.",
        "claimIds": [
         "C10",
         "C04"
@@ -5849,7 +5849,7 @@
        ]
       },
       {
-       "text": "Textbooks present the four-eon outline as shared scaffolding, with active debate over transition timing, mechanisms, and earliest-life claims. The outline's value is organizational: it tells learners which evidence to demand for each chapter and prevents anachronism, such as invoking land plants to explain Archean weathering or animals to explain Proterozoic sediments.",
+       "text": "Textbooks present the four-eon outline as shared scaffolding, with active debate over transition timing, mechanisms, and earliest-life claims. The outline's value is organizational: it tells learners which evidence to demand for each chapter and prevents anachronism, such as invoking land plants to explain Archean weathering or animals to explain early or middle Proterozoic sediments. Animals did exist by the late Proterozoic: Ediacaran animal activity can explain some late Proterozoic sedimentary structures, so the anachronism warning applies only to sufficiently early deposits.",
        "claimIds": [
         "C10"
        ],
@@ -5882,12 +5882,12 @@
      "title": "Transition evidence map",
      "kind": "timeline",
      "spec": "Schematic rows for crust, atmosphere, life, climate against time 4.54-0 Ga, with approximate labelled ranges, not precise event dates: craton growth mainly 4.03-2.5 Ga (proxy: surviving cratons and isotope ages); oxygen rise steps from 2.4 Ga to near-modern by about 0.4 Ga (proxy: sulfur isotopes, red beds, paleosols); eukaryotes present by about 1.6 Ga onward (proxy: microfossils); land plants about 0.47 Ga onward (proxy: spores and plant fossils); present icehouse onset about 0.034 Ga onward (proxy: glacial deposits and ocean isotopes). Label all bar ends approximate.",
-     "caption": "Each transition rests on distinct proxy evidence; some Precambrian boundaries are agreed numerical ages. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic timeline figure — Transition evidence map: Each transition rests on distinct proxy evidence; some Precambrian boundaries are agreed numerical ages.",
+     "caption": "Each transition rests on distinct proxy evidence — zircon ages, sulfur isotopes, microfossils, root traces, glacial deposits; some Precambrian boundaries are agreed numerical ages. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic timeline figure — Transition evidence map: Each transition rests on distinct proxy evidence — zircon ages, sulfur isotopes, microfossils, root traces, glacial deposits; some Precambrian boundaries are agreed numerical ages.",
      "labels": {
       "x": "Time (Ga before present)",
       "y": "Transition: crust, atmosphere, life, climate",
-      "series": "Craton growth, oxygen rise, eukaryotes, land plants and icehouse onset"
+      "series": "Proxies: zircon ages and isotopes; sulfur isotopes and red beds; microfossils; root traces and spores; glacial deposits"
      }
     }
    ],
@@ -5904,7 +5904,7 @@
      "Names a proxy or marker for each, such as sulfur isotopes or iridium.",
      "Notes Precambrian proportion of total history."
     ],
-    "solution": "Oldest zircons ~4.4 Ga (Hadean, radiometric ages and oxygen isotopes); Great Oxidation ~2.4 Ga (early Proterozoic, sulfur isotopes and red beds); Snowball glaciations ~720-635 Ma (late Proterozoic, low-latitude glacial deposits); abundant animal fossils from 539 Ma (Phanerozoic base, trace and body fossils); end-Cretaceous extinction 66 Ma (Phanerozoic, iridium layer and crater). Precambrian time, everything before 539 Ma, is about eighty-eight percent of Earth history."
+    "solution": "Oldest zircons ~4.4 Ga (Hadean, radiometric ages and oxygen isotopes); Great Oxidation ~2.4 Ga (early Proterozoic, sulfur isotopes and red beds); Snowball glaciations ~720-635 Ma (Cryogenian, late Proterozoic, low-latitude glacial deposits); abundant animal fossils from 539 Ma (Phanerozoic base, trace and body fossils); end-Cretaceous extinction 66 Ma (Phanerozoic, iridium layer and crater). Precambrian time, everything before 539 Ma, is about eighty-eight percent of Earth history."
    },
    "cards": [
     {
@@ -6097,11 +6097,11 @@
      "options": [
       "Early Archean eon, first cratons",
       "Hadean eon of heavy impacts",
-      "Late Proterozoic eon, pre-animal",
+      "Late Proterozoic, Cryogenian period",
       "Mesozoic era of the dinosaurs"
      ],
      "answerIndex": 2,
-     "explanation": "Low-latitude glacial deposits date to late Proterozoic.",
+     "explanation": "Low-latitude glacial deposits date to the Cryogenian Period of the late Proterozoic, about 720 to 635 Ma.",
      "claimIds": [
       "C05"
      ],

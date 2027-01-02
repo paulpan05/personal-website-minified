@@ -8,7 +8,7 @@ import type { LitModuleMeta } from './types'
 
 export const LITERATURE_CONTENT_PIN: ContentPin = {
  "surface": "literature",
- "version": "0492a7fc33927c87",
+ "version": "75634c7d49ac2ee9",
  "counts": {
   "sections": 18,
   "units": 224,
@@ -17,93 +17,93 @@ export const LITERATURE_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "foundations-of-reading": {
-   "sha256": "e31c5247c849736825e0003dbeac6904ebb81a7665659d4ac5dcb0501cf45196",
-   "bytes": 292428,
+   "sha256": "4a3633e6399967892dee9bf94d7e49419d320fdc649d06c448aac49afe64d5e1",
+   "bytes": 299946,
    "units": 12
   },
   "literary-theory-criticism": {
-   "sha256": "1f86aca7a88697a6e076f0dace731947650ea3f4f6298ea0718f6af1b87987d6",
-   "bytes": 308749,
+   "sha256": "91ff52e73bb04d8bb6304f89ec06842407aa25dce899565d6d14eb5b876a30dd",
+   "bytes": 315187,
    "units": 14
   },
   "ancient-worlds": {
-   "sha256": "75fabb6ae646f62d7e196520da2d9387271ad910739ca53c9d67ad2d797d9adc",
-   "bytes": 257532,
+   "sha256": "9daf44d79af0a5bf41abad78848a1d64a670db53a9052998b7fa7a3a6880b3ce",
+   "bytes": 260503,
    "units": 14
   },
   "south-asian": {
-   "sha256": "ca0c23197ebae14a56c37dc415720943eedce9b108fafa5bd44e7ea84defa180",
-   "bytes": 238667,
+   "sha256": "9ea677cb7f94ec4c5b5d49409b9073c2ceb1b8061ce01c076a4bea95528eed23",
+   "bytes": 243653,
    "units": 12
   },
   "chinese": {
-   "sha256": "14761c426f829228c8862b263fffba9a6a911ae006c2cdec25f0253fa590aa53",
-   "bytes": 262078,
+   "sha256": "539dc91ec82bc38eb66068cd6bc0e7e98cbe191e8999ce8767ced8ca70079271",
+   "bytes": 268343,
    "units": 14
   },
   "japanese-korean": {
-   "sha256": "af902543ee8bf16b5ec139d255ab17a30c7a7dc8f0facbc36afbecddd78464c3",
-   "bytes": 232479,
+   "sha256": "45fb562685dd8e07d8044199bd73395722f1ebe70ce91bcb3e9d5cceeca5540e",
+   "bytes": 239374,
    "units": 12
   },
   "persian-arabic-turkish": {
-   "sha256": "0ff1fd0b03d2c4a52d5b02ab300993df68a0803add5f6316bc063ef9682ba2d6",
-   "bytes": 258428,
+   "sha256": "c19ac9f83df0c50b0a4765ad2914d4362f4730549dc252364dc70c05b2dc992a",
+   "bytes": 262240,
    "units": 12
   },
   "african": {
-   "sha256": "8d2be873a6e8c1d5c0b3bff51795c3c1bce51b45d82de7317e75572b47eabc76",
-   "bytes": 248449,
+   "sha256": "201afeb4fa12d903f508a6ecef9fca6fae35ccabd2107e64ac25dd48abf1ca4c",
+   "bytes": 254495,
    "units": 12
   },
   "indigenous-pacific-oral": {
-   "sha256": "d12444cb89548eba2ef4de554bfcc8cd70ddd3fda18ecb05cfcb54d82de88fd3",
-   "bytes": 225249,
+   "sha256": "99c29e4b4c0cec30475abdfd46e9658d6b97511b1513aed57125c69e94ff336c",
+   "bytes": 231251,
    "units": 10
   },
   "medieval-renaissance-europe": {
-   "sha256": "7f02ee0e0c256bdd30220da95ccd10ad5e8340bd85bb96b9843e93a4dd25e0bd",
-   "bytes": 275059,
+   "sha256": "33f7ca7785a8f2f98381c66cee23512c7cbb72c82fbff2836c83cdb4bcb70461",
+   "bytes": 280968,
    "units": 14
   },
   "europe-russia-18-19": {
-   "sha256": "6f633e54d8babd12bbe9cb3e3b19e6a3c0bcf1567177f6e2b2d21b2c43322af5",
-   "bytes": 275202,
+   "sha256": "1eb40964e8622abc9fa74b73777a30a544090b63835d0fd13c771aefb3ea07e9",
+   "bytes": 278689,
    "units": 14
   },
   "united-states": {
-   "sha256": "11b54c4959e2cf438dd68551c1e38f4da6481ddab43bdb3ecea7f9990b0949f1",
-   "bytes": 243993,
+   "sha256": "06c9dd71e89fa1c485a563d995c4417385c62b375aa41001c7319146844dfe3e",
+   "bytes": 249036,
    "units": 12
   },
   "latin-american-caribbean": {
-   "sha256": "c8799076370c07bf9cba8008e591e5d1d61aa4805ac43e2001a1bf9887df61e6",
-   "bytes": 253292,
+   "sha256": "6dcc51bd3e622dc3b8b86fe8f8ce1ddbb3b279f409ed54e37c41c5321cdd8da8",
+   "bytes": 258173,
    "units": 12
   },
   "global-modernism": {
-   "sha256": "65e77d3eef439db14b8118cbcca5319b8b63e449238dded1b7c005320f3ab664",
-   "bytes": 242653,
+   "sha256": "c4cf29eae62c26f9f437955a8ca753bcf8b25b74c744079013269198e615d6d2",
+   "bytes": 250471,
    "units": 12
   },
   "postcolonial-contemporary": {
-   "sha256": "55eb86cb047ebc440d477ea5f6d3791bd6ec802212bca4fac9f0e67e133f6a27",
-   "bytes": 304398,
+   "sha256": "3658a8ce8e83f311baa40662c4f1375691f2d23e65f5fca0f408ad3c64a9288e",
+   "bytes": 310012,
    "units": 14
   },
   "drama-performance": {
-   "sha256": "10828c8c9e3780a4b1de3810cc4ec0013b495f60289d0e73f30da1a26988aba0",
-   "bytes": 250442,
+   "sha256": "03a4cac103fa2994de99db847de073dbdf6682689eb3ba1c69f02270f8010683",
+   "bytes": 256562,
    "units": 12
   },
   "poetry-poetics": {
-   "sha256": "c130f2475b0bc861e96d26f75560403af3de324906a1f2e4c9062a99c427c00f",
-   "bytes": 246393,
+   "sha256": "881602cbdea85e4d8b420e6eed0c81cfd91d81d9742df65ff59da6285b2b9633",
+   "bytes": 255142,
    "units": 12
   },
   "genre-childrens-graphic": {
-   "sha256": "a81fe976d48e76d99b42a6046cde1de52d33a556eb374063ee4f4e7e17ebb005",
-   "bytes": 191043,
+   "sha256": "5198ab31ba2c75684bcc6c9a015c5b48f5377fdd22c5c3c6eba4328f0537fa19",
+   "bytes": 200001,
    "units": 10
   }
  }
@@ -1082,7 +1082,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "JK1",
   "slug": "manyoshu-early-poetry",
   "title": "Man'yoshu and Early Japanese Poetry",
-  "question": "How does Japan's first anthology — poems in Chinese characters used phonetically — record court, frontier, and commoner voices?",
+  "question": "How does the earliest surviving anthology of Japanese-language poetry — written in Chinese characters used for meaning, for sound, and in mixture — record court, frontier, and commoner voices?",
   "hours": 3.5,
   "accelerated": true,
   "sectionSlug": "japanese-korean",
@@ -1097,7 +1097,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "JK2",
   "slug": "genji-heian-prose",
   "title": "The Tale of Genji and Heian Prose",
-  "question": "How does Murasaki Shikibu's monogatari — written in kana by a court woman — invent psychological interiority, and what do Sei Shonagon's lists do differently?",
+  "question": "How does Murasaki Shikibu's monogatari — written in kana by a court woman, after earlier kana diaries had already explored inner life — represent thought and feeling, and what do Sei Shonagon's lists do differently?",
   "hours": 6,
   "accelerated": true,
   "sectionSlug": "japanese-korean",
@@ -1629,7 +1629,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
  {
   "code": "IN2",
   "slug": "popol-vuh-mesoamerican",
-  "title": "*Popol Vuh* and Mesoamerican Literatures",
+  "title": "Popol Vuh and Mesoamerican Literatures",
   "question": "How does the K'iche' Maya *Popol Vuh* — creation, Hero Twins, kingly lineage — survive through alphabetic transcription under colonisation, and how do Nahua song-poems (cuicatl) work as literature?",
   "hours": 8,
   "accelerated": true,
@@ -1843,7 +1843,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "MR7",
   "slug": "chaucer-canterbury",
   "title": "Chaucer & *The Canterbury Tales*",
-  "question": "How does a frame of competing voices let Chaucer judge a whole society without a single verdict?",
+  "question": "How does a frame of competing voices let Chaucer judge a whole society — and is there a single verdict?",
   "hours": 8,
   "accelerated": true,
   "sectionSlug": "medieval-renaissance-europe",
@@ -2625,7 +2625,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "GM7",
   "slug": "mann-german-modernism",
   "title": "Mann & German Modernism",
-  "question": "How do Mann, Döblin, and Musil each narrate the crisis of bourgeois Europe — irony, montage, or essayism?",
+  "question": "How do Mann, Döblin, and Musil each narrate the crisis of bourgeois Europe — the middle-class order of property, respectability, and disciplined selfhood — through irony, montage, or essayism?",
   "hours": 8,
   "accelerated": false,
   "sectionSlug": "global-modernism",
@@ -2731,7 +2731,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
  {
   "code": "CW2",
   "slug": "rushdie-midnights-children",
-  "title": "Rushdie: *Midnight's Children* and the Nation",
+  "title": "Rushdie: Midnight's Children and the Nation",
   "question": "How does Saleem's unreliable, pickle-jar narration both found and fracture the Indian national story?",
   "hours": 8,
   "accelerated": true,
@@ -2865,7 +2865,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "CW11",
   "slug": "translated-fiction-prizes-publishing",
   "title": "Translated Fiction, Prizes & Publishing",
-  "question": "How do translation, prizes (Booker International, Nobel), and publishing economics decide which books become \"world literature\"?",
+  "question": "How do translation, prizes (International Booker, Nobel), and publishing economics decide which books become \"world literature\"?",
   "hours": 7,
   "accelerated": true,
   "sectionSlug": "postcolonial-contemporary",
@@ -3120,7 +3120,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "PO2",
   "slug": "meter-rhyme-form-craft",
   "title": "Meter, Rhyme & Form: The Craft",
-  "question": "How do stress, syllable-count, rhyme, and stanza create meaning — and how do quantitative (Greek/Latin/Arabic), syllabic (French/Japanese), and accentual systems differ?",
+  "question": "How do stress, syllable-count, rhyme, and stanza create meaning — and how do quantitative (Greek/Latin/Arabic), syllable- and mora-counting (French/Japanese), and accentual systems differ?",
   "hours": 3.5,
   "accelerated": true,
   "sectionSlug": "poetry-poetics",
@@ -3148,7 +3148,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "PO4",
   "slug": "ghazal-qasida-forms",
   "title": "Ghazal & Qaṣīda",
-  "question": "How do monorhyme, refrain (*radīf*), autonomous couplets, and the beloved's cruelty structure Arabic/Persian/Urdu lyric — and what survives translation into English ghazals?",
+  "question": "How do monorhyme, refrain (*radīf*) when present, autonomous couplets, and the beloved's cruelty structure Arabic/Persian/Urdu lyric — and what survives translation into English ghazals?",
   "hours": 3,
   "accelerated": true,
   "sectionSlug": "poetry-poetics",

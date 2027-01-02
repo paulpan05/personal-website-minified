@@ -133,8 +133,12 @@ Progress reuses `/api/state` under the stable key `geography`
 the handler surface-scopes it (geography hosts serve only
 `geography`, study hosts 404 it). Signed-out progress lives in
 localStorage and merges at sign-in; the merge clears only the
-sections the serving host actually merged. Quiz sessions persist
-per unit as a compact setting (refresh/Back-safe in both modes);
+sections the serving host actually merged. The unit page is the
+Study-form tab shell (Learn / Cards / Quiz / Practice, lecture +
+maps inside Learn) over the shared StudyForm panels. Quiz
+sessions persist per unit as a compact setting through a storage
+adapter that keeps the legacy `{a, done}` shape
+(refresh/Back-safe in both modes);
 practice drafts stay in the browser and say so. Deterministic
 practice checks locally against `checkerSpec` (numeric tolerance
 or normalized text); rubric practice reveals rubric + model

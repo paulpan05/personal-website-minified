@@ -15,7 +15,7 @@
    "entry": {
     "invitation": "Stand at an abandoned campsite in the desert and listen to a poet turn traces in the sand into a whole society's memory.",
     "whyItMatters": "These odes set patterns Arabic poetry kept reworking for centuries, and they show how oral verse stores history without archives. They also teach careful reading: what looks like a fixed formula is often where the poet is most inventive.",
-    "shortAnswer": "A qasida is a long formal ode, usually in one metre and one rhyme throughout. Many early odes open with the nasib, a halt at a ruined campsite where the poet remembers a departed beloved and a vanished encampment. The poem then turns to the rahil, a journey across hard country, often on a camel described in exact, admiring detail. It closes with fakhr, boast of the poet and tribe, or madih, praise of a patron. The sequence is not a travel diary. Moving from loss, through endurance, to honour lets the poem argue that memory survives ruin and that the tribe's worth is proved under pressure. Individual poets bend the pattern: Imru al-Qays lingers over love and the storm, Tarafa over fate and the camel, Labid over what time erases. Reading the shared structure against those differences is the core skill of this module.",
+    "shortAnswer": "A qasida is a long formal ode, usually in one metre and one rhyme throughout. Many early odes open with the nasib, a halt at a ruined campsite where the poet remembers a departed beloved and a vanished encampment. The poem then turns to the rahil, a journey across hard country, often on a camel described in exact, admiring detail. It often closes with fakhr, boast of the poet and tribe, or madih, praise of a patron — but not always: Imru al-Qays's ode ends with a desert storm where a boast might be expected, and that substitution complicates any simple heroic close. The sequence is not a travel diary. Moving from loss, through endurance, to honour lets the poem argue that memory survives ruin and that the tribe's worth is proved under pressure. Individual poets bend the pattern: Imru al-Qays lingers over love and the storm, Tarafa over fate and the camel, Labid over what time erases. Reading the shared structure against those differences is the core skill of this module.",
     "canSay": [
      "The classical qasida commonly moves from campsite memory to journey to boast or praise.",
      "Monorhyme and a single metre bind a long ode into a memorable oral performance.",
@@ -25,15 +25,15 @@
      "Do not claim the odes were literally hung on the Kaaba; that story about the Muallaqat is a later tradition, not established fact.",
      "Do not treat the poems as transparent records of events; they reached us through later transmitters and editors."
     ],
-    "sixtySeconds": "A qasida is a long ode in one metre and rhyme. It often begins at a ruined campsite, crosses the desert in a journey section, and ends in boast or praise. That movement turns private loss into public honour, and each poet makes the inherited pattern his own."
+    "sixtySeconds": "A qasida is a long ode in one metre and rhyme. It often begins at a ruined campsite, crosses the desert in a journey section, and ends in boast or praise — though Imru al-Qays closes with a storm instead. That movement turns private loss toward public honour, and each poet makes the inherited pattern his own."
    },
    "primary": {
     "work": "The Muallaqat: odes by Imru al-Qays, Tarafa, Labid, Antara and others",
-    "edition": "The Seven Odes, trans. A. J. Arberry (1957); selections in Desert Tracings, trans. Michael A. Sells (Wesleyan University Press, 1989); William Jones (1782) for comparison only",
+    "edition": "The Seven Odes, trans. A. J. Arberry (1957), for the four assigned odes (Imru al-Qays, Tarafa, Labid, Antara); Desert Tracings, trans. Michael A. Sells (Wesleyan University Press, 1989), as a supplement for Labid and Antara only among those four — Sells's six poets are 'Alqama, Shanfara, Labid, 'Antara, Al-A'sha and Dhu al-Rumma, so Imru al-Qays and Tarafa are not in Sells; William Jones (1782) for comparison only",
     "translator": "A. J. Arberry; Michael A. Sells; William Jones (1782, comparison passage)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read four odes in full in Arberry or Sells, excerpt-first, then compare one passage with Jones to see how early English versions reshape the poem. Arabic texts are openly available through OpenITI; the assigned English translations are library or bookstore copies."
+    "readingNote": "Read the four assigned odes (Imru al-Qays, Tarafa, Labid, Antara) in full in Arberry's The Seven Odes, excerpt-first; Sells's Desert Tracings cannot supply all four, so use it only to compare Sells's Labid and Antara (and, optionally, his 'Alqama, Shanfara, Al-A'sha and Dhu al-Rumma). Then compare one passage with Jones to see how early English versions reshape the poem. Arabic texts are openly available through OpenITI; the assigned English translations are library or bookstore copies."
    },
    "sections": [
     {
@@ -153,11 +153,11 @@
        ]
       },
       {
-       "text": "Michael Sells emphasises the desert tracings themselves, arguing that signs, tracks and ruins structure how these poems think about loss.",
+       "text": "Michael Sells emphasises the desert tracings themselves, arguing that signs, tracks and ruins structure how these poems think about loss; his Desert Tracings translates 'Alqama, Shanfara, Labid, 'Antara, Al-A'sha and Dhu al-Rumma — not Imru al-Qays or Tarafa.",
        "sourceRefs": [
         {
          "sourceId": "sells-desert-tracings",
-         "locator": "introduction and the Imru al-Qays and Labid odes in Sells's translation"
+         "locator": "introduction and the Labid and 'Antara odes in Sells's translation (the volume's six poets are 'Alqama, Shanfara, Labid, 'Antara, Al-A'sha and Dhu al-Rumma)"
         }
        ]
       },
@@ -212,7 +212,7 @@
      },
      {
       "label": "Fakhr / madih",
-      "detail": "Boast of self and tribe, or praise of a patron, closing the argument."
+      "detail": "Boast of self and tribe, or praise of a patron — the usual close, though some odes end otherwise (Imru al-Qays with a storm)."
      },
      {
       "label": "Monorhyme",
@@ -245,7 +245,7 @@
     {
      "id": "sells-desert-tracings",
      "title": "Desert Tracings: Six Classic Arabian Odes",
-     "author": "Michael A. Sells",
+     "author": "Michael A. Sells, trans. (odes by 'Alqama, Shanfara, Labid, 'Antara, Al-A'sha and Dhu al-Rumma)",
      "publisher": "Wesleyan University Press",
      "kind": "primary-text"
     }
@@ -416,7 +416,7 @@
       "The odes were first written down by European travellers",
       "Later transmission leaves some lines' authorship uncertain",
       "The odes survive chiefly in nineteenth-century translation",
-      "Every ode was composed by a committee of tribal poets"
+      "The odes survive in autograph manuscripts in the poets' own hands"
      ],
      "correct": 1,
      "explanation": "Collectors and editors mediated survival, so interpolation and attribution are real issues.",
@@ -471,8 +471,8 @@
     ],
     "modelAnswer": {
      "claim": "Both poets begin at a ruined campsite, but Imru al-Qays resists departure while Labid accepts erasure, so the same scene carries opposite arguments about memory.",
-     "evidence": "Imru al-Qays lingers over traces and past encounters, delaying the journey; Labid lets rain, torrents and wild animals overwrite the encampment, making nature the active agent.",
-     "counter": "A rival reading says the difference is only conventional variation between poets. That underplays how each opening sets up the journey and boast that follow, which confirm the opening's stance."
+     "evidence": "In A. J. Arberry's translation, The Seven Odes (George Allen and Unwin, 1957), Imru al-Qays lingers over traces and past encounters, delaying the journey; Labid lets rain, torrents and wild animals overwrite the encampment, making nature the active agent.",
+     "counter": "A rival reading says the difference is only conventional variation between poets. That underplays how differently each poem proceeds: Labid's ode moves toward tribal boast, while Imru al-Qays's closes with a storm scene where conventional heroic boasting might be expected, so the endings do not simply confirm one shared stance — they test it in opposite directions."
     },
     "sourceRefs": [
      {
@@ -2019,22 +2019,22 @@
    "accelerated": true,
    "entry": {
     "invitation": "A cup of wine, a rose, a nightingale and an absent beloved: Persian lyric makes a small set of images carry love, intoxication and longing for God.",
-    "whyItMatters": "Rumi, Hafez and Saadi are among the most translated poets in the world, and the most flattened. Learning their shared symbolic vocabulary, and their forms, lets a reader tell translation from paraphrase.",
-    "shortAnswer": "Persian lyric works through a shared vocabulary: wine and the cupbearer, the rose and the nightingale, the beloved's lock of hair, the tavern against the mosque. Each image can be literal, erotic, courtly or mystical, and great poets keep those levels in play at once. The ghazal, perfected by Hafez, is a short poem of couplets in one rhyme with a refrain, each couplet semi-independent, signed in the final couplet by the poet's pen name. Rumi's Masnavi is different: a vast didactic poem in rhyming couplets, telling stories and then unpacking them as spiritual teaching. Saadi's Gulistan, the Rose Garden, mixes prose anecdotes with verse to teach conduct through wit. Because the symbols are conventional, originality lies in recombination and ambiguity. Popular English versions often remove the ambiguity, the Islamic and courtly context, and the form itself, leaving smooth uplift. This module reads Nicholson, Bell and Rehatsek to keep the strangeness visible.",
+    "whyItMatters": "Rumi, Hafez and Saadi circulate widely in English, often in versions far from their Persian forms and contexts. Learning their shared symbolic vocabulary, and their forms, lets a reader tell translation from paraphrase.",
+    "shortAnswer": "Persian lyric works through a shared vocabulary: wine and the cupbearer, the rose and the nightingale, the beloved's lock of hair, the tavern against the mosque. Each image can be literal, erotic, courtly or mystical, and a poem can keep those levels in play at once. The ghazal, of which Hafez is a central practitioner, is a short poem of semi-independent couplets sharing one rhyme and, where a radif is used, a repeated refrain; the final couplet conventionally, though not invariably, carries the poet's pen name. Rumi's Masnavi is different: a long teaching poem (didactic, that is, meant to instruct) in rhyming couplets, telling stories and then unpacking them as spiritual teaching. Saadi's Gulistan, the Rose Garden, mixes prose anecdotes with verse to teach conduct through wit. Because the symbols are conventional, originality lies in recombination and ambiguity. Jawid Mojaddedi, quoted by Rozina Ali, argues that popular English versions of Rumi can cut the culture and religion; whether a given version also drops form or ambiguity has to be checked against a scholarly translation, not assumed. This module reads Nicholson, Bell and Rehatsek to keep the strangeness visible.",
     "canSay": [
      "Wine, rose, nightingale and beloved form a shared symbolic vocabulary with literal and mystical levels.",
-     "The ghazal's couplets are semi-independent, bound by rhyme, refrain and the poet's signature.",
+     "The ghazal's couplets are semi-independent, bound by one rhyme and, where used, a refrain; a pen-name signature is conventional, not universal.",
      "Rumi teaches through story in the Masnavi; Saadi teaches through anecdote and verse in the Gulistan."
     ],
     "shouldNotClaim": [
      "Do not present popular adaptations as translations when the adapter did not work from Persian; a later module on translation and reception examines that case.",
      "Do not decide that every wine image is only mystical or only literal; ambiguity is often the point."
     ],
-    "sixtySeconds": "Persian lyric shares images of wine, rose, nightingale and beloved that can be literal and mystical at once. Hafez perfects the ghazal, Rumi teaches through stories in couplets, and Saadi mixes anecdote with verse. Flattened translation loses the ambiguity that makes these poems work."
+    "sixtySeconds": "Persian lyric shares images of wine, rose, nightingale and beloved that can be literal and mystical at once. Hafez writes ghazals in semi-independent couplets, Rumi teaches through stories in couplets, and Saadi mixes anecdote with verse. A version that fixes each image at one level loses the ambiguity that makes these poems work."
    },
    "primary": {
     "work": "Rumi, Masnavi (excerpts); Hafez, Divan (selections); Saadi, Gulistan (excerpts)",
-    "edition": "Masnavi, trans. R. A. Nicholson (1925-40); Divan of Hafez, trans. Gertrude Bell (1897), with Peter Avery and John Heath-Stubbs (Penguin) for comparison; Gulistan, trans. Edward Rehatsek (1888), with Wheeler M. Thackston for comparison",
+    "edition": "Masnavi, trans. R. A. Nicholson (1925-40); Divan of Hafez, trans. Gertrude Bell (1897), with Hafiz of Shiraz: Thirty Poems, trans. Peter Avery and John Heath-Stubbs (John Murray, 1952; Other Press reissue) for comparison; Gulistan, trans. Edward Rehatsek (1888), with Wheeler M. Thackston for comparison",
     "translator": "R. A. Nicholson; Gertrude Bell; Edward Rehatsek; Peter Avery and John Heath-Stubbs and Wheeler M. Thackston (comparison versions)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
@@ -2053,7 +2053,11 @@
        "sourceRefs": [
         {
          "sourceId": "history-persian-literature",
-         "locator": "the ghazal and court-lyric chapters of vol. II"
+         "locator": "ch. 8, 'The Ghazal in Medieval Persian Poetry' (J. T. P. de Bruijn)"
+        },
+        {
+         "sourceId": "meisami-court-poetry",
+         "locator": "ch. I, 'Poet and Court in Persia'; ch. VI, 'Ghazal: The Ideals of Love'"
         }
        ]
       },
@@ -2062,7 +2066,7 @@
        "sourceRefs": [
         {
          "sourceId": "history-persian-literature",
-         "locator": "the Rumi, Saadi and Hafez chapters of vol. II"
+         "locator": "ch. 8, 'The Ghazal in Medieval Persian Poetry' (J. T. P. de Bruijn)"
         }
        ]
       },
@@ -2071,7 +2075,7 @@
        "sourceRefs": [
         {
          "sourceId": "meisami-court-poetry",
-         "locator": "the chapters on the court divan and its genres"
+         "locator": "ch. VI, 'Ghazal: The Ideals of Love'"
         }
        ]
       }
@@ -2095,7 +2099,11 @@
        "sourceRefs": [
         {
          "sourceId": "bell-hafez",
-         "locator": "ghazals in Bell's translation, with her introduction"
+         "locator": "Introduction; translated ghazals"
+        },
+        {
+         "sourceId": "history-persian-literature",
+         "locator": "ch. 8, 'The Ghazal in Medieval Persian Poetry' (J. T. P. de Bruijn)"
         }
        ]
       },
@@ -2104,7 +2112,7 @@
        "sourceRefs": [
         {
          "sourceId": "rehatsek-gulistan",
-         "locator": "anecdotes and verse in Rehatsek's translation"
+         "locator": "ch. I, 'On the Manners of Kings', anecdotes and closing verse"
         }
        ]
       }
@@ -2115,11 +2123,15 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "A ghazal's rhyme (qafiya) and refrain (radif) recur in every couplet, while the opening couplet rhymes in both lines.",
+       "text": "A ghazal's rhyme (qafiya) recurs at each couplet's end, with a repeated refrain (radif) after it where one is used — the radif is optional in Persian ghazals — while the opening couplet rhymes in both lines.",
        "sourceRefs": [
         {
          "sourceId": "meisami-court-poetry",
-         "locator": "the ghazal chapters, on form and the beloved"
+         "locator": "ch. VI, 'Ghazal: The Ideals of Love'"
+        },
+        {
+         "sourceId": "history-persian-literature",
+         "locator": "ch. 8, 'The Ghazal in Medieval Persian Poetry' (J. T. P. de Bruijn)"
         }
        ]
       },
@@ -2127,8 +2139,12 @@
        "text": "The final couplet often carries the takhallus, the poet's pen name, turning the poem back on its maker.",
        "sourceRefs": [
         {
-         "sourceId": "bell-hafez",
-         "locator": "ghazals in Bell's translation, with her introduction"
+         "sourceId": "meisami-court-poetry",
+         "locator": "ch. VI, 'Ghazal: The Ideals of Love'"
+        },
+        {
+         "sourceId": "history-persian-literature",
+         "locator": "ch. 8, 'The Ghazal in Medieval Persian Poetry' (J. T. P. de Bruijn)"
         }
        ]
       },
@@ -2141,7 +2157,7 @@
         },
         {
          "sourceId": "rehatsek-gulistan",
-         "locator": "anecdotes and verse in Rehatsek's translation"
+         "locator": "ch. I, 'On the Manners of Kings', anecdotes and closing verse"
         }
        ]
       }
@@ -2156,7 +2172,7 @@
        "sourceRefs": [
         {
          "sourceId": "meisami-court-poetry",
-         "locator": "the chapters on court patronage and the divan"
+         "locator": "ch. I, 'Poet and Court in Persia'; ch. VI, 'Ghazal: The Ideals of Love'"
         }
        ]
       },
@@ -2165,16 +2181,16 @@
        "sourceRefs": [
         {
          "sourceId": "schimmel-veil",
-         "locator": "the Rumi and Hafez chapters, on wine, rose and beloved symbolism"
+         "locator": "ch. 2, 'Tiny Mirrors of Divine Beauty: Classical Persian Mystical Poetry'; ch. 3, 'Sun Triumphal—Love Triumphant: Maulana Rumi and the Metaphors of Love'"
         }
        ]
       },
       {
-       "text": "Contributors to Yarshater's lyric-poetry volume distinguish the three poets' milieux rather than merging them into one timeless Sufi voice.",
+       "text": "J. T. P. de Bruijn treats the ghazal as a historically developing form across courts and centuries, rather than merging Rumi, Saadi and Hafez into one timeless Sufi voice.",
        "sourceRefs": [
         {
          "sourceId": "history-persian-literature",
-         "locator": "the Rumi, Saadi and Hafez chapters of vol. II"
+         "locator": "ch. 8, 'The Ghazal in Medieval Persian Poetry' (J. T. P. de Bruijn)"
         }
        ]
       }
@@ -2189,16 +2205,20 @@
        "sourceRefs": [
         {
          "sourceId": "schimmel-veil",
-         "locator": "the Rumi and Hafez chapters, on wine, rose and beloved symbolism"
+         "locator": "ch. 2, 'Tiny Mirrors of Divine Beauty: Classical Persian Mystical Poetry'"
         }
        ]
       },
       {
-       "text": "Archaic English in Nicholson, Bell and Rehatsek can make lively poems sound remote; compare a modern scholarly version before judging tone.",
+       "text": "Archaic English in Nicholson, Bell and Rehatsek can make lively poems sound remote, so compare a modern scholarly version before judging tone. The popular-translation loss is concrete in Rozina Ali's comparison: where A. J. Arberry renders a Rumi line with the houris of Paradise, Coleman Barks's version paraphrases the image away, and Jawid Mojaddedi argues the price of such versions is cutting Rumi's culture and religion.",
        "sourceRefs": [
         {
          "sourceId": "nicholson-masnavi",
          "locator": "Book One in Nicholson's translation, with his commentary"
+        },
+        {
+         "sourceId": "ali-erasure-rumi",
+         "locator": "Rozina Ali, 'The Erasure of Islam from the Poetry of Rumi', quoting Jawid Mojaddedi and comparing Arberry with Barks"
         }
        ]
       }
@@ -2216,7 +2236,7 @@
      },
      {
       "label": "Qafiya and radif",
-      "detail": "Rhyme and repeated refrain closing each couplet."
+      "detail": "Rhyme closing each couplet, with a repeated refrain after it where a radif is used (it is optional)."
      },
      {
       "label": "Maqta",
@@ -2274,17 +2294,28 @@
      "author": "Saadi, trans. Edward Rehatsek",
      "publisher": "Kama Shastra Society",
      "kind": "primary-text"
+    },
+    {
+     "id": "ali-erasure-rumi",
+     "title": "The Erasure of Islam from the Poetry of Rumi",
+     "author": "Rozina Ali",
+     "publisher": "The New Yorker (5 January 2017)",
+     "kind": "paper"
     }
    ],
    "cards": [
     {
      "id": "PA5-C1",
      "front": "What is a radif?",
-     "back": "The repeated refrain word or phrase closing each couplet of a ghazal, after the rhyme.",
+     "back": "Where one is used, the repeated refrain word or phrase closing each couplet of a ghazal, after the rhyme; a radif is optional.",
      "sourceRefs": [
       {
        "sourceId": "meisami-court-poetry",
-       "locator": "the ghazal chapters, on form and the beloved"
+       "locator": "ch. VI, 'Ghazal: The Ideals of Love'"
+      },
+      {
+       "sourceId": "history-persian-literature",
+       "locator": "ch. 8, 'The Ghazal in Medieval Persian Poetry' (J. T. P. de Bruijn)"
       }
      ]
     },
@@ -2294,8 +2325,8 @@
      "back": "The poet's pen name, often placed in the final couplet of a ghazal.",
      "sourceRefs": [
       {
-       "sourceId": "bell-hafez",
-       "locator": "ghazals in Bell's translation, with her introduction"
+       "sourceId": "meisami-court-poetry",
+       "locator": "ch. VI, 'Ghazal: The Ideals of Love'"
       }
      ]
     },
@@ -2317,7 +2348,7 @@
      "sourceRefs": [
       {
        "sourceId": "rehatsek-gulistan",
-       "locator": "anecdotes and verse in Rehatsek's translation"
+       "locator": "ch. I, 'On the Manners of Kings', anecdotes and closing verse"
       }
      ]
     },
@@ -2328,7 +2359,7 @@
      "sourceRefs": [
       {
        "sourceId": "schimmel-veil",
-       "locator": "the Rumi and Hafez chapters, on wine, rose and beloved symbolism"
+       "locator": "ch. 2, 'Tiny Mirrors of Divine Beauty: Classical Persian Mystical Poetry'"
       }
      ]
     },
@@ -2339,7 +2370,7 @@
      "sourceRefs": [
       {
        "sourceId": "meisami-court-poetry",
-       "locator": "the chapters on court patronage and the divan"
+       "locator": "ch. I, 'Poet and Court in Persia'; ch. VI, 'Ghazal: The Ideals of Love'"
       }
      ]
     }
@@ -2355,11 +2386,11 @@
       "The refrain word or phrase repeated after the rhyme at each couplet's end"
      ],
      "correct": 3,
-     "explanation": "Where a radif is used, rhyme plus refrain bind the semi-independent couplets together.",
+     "explanation": "Where a radif is used — it is optional in Persian ghazals — rhyme plus refrain bind the semi-independent couplets together.",
      "sourceRefs": [
       {
        "sourceId": "meisami-court-poetry",
-       "locator": "the ghazal chapters, on form and the beloved"
+       "locator": "ch. VI, 'Ghazal: The Ideals of Love'"
       }
      ]
     },
@@ -2395,7 +2426,7 @@
      "sourceRefs": [
       {
        "sourceId": "rehatsek-gulistan",
-       "locator": "anecdotes and verse in Rehatsek's translation"
+       "locator": "ch. I, 'On the Manners of Kings', anecdotes and closing verse"
       }
      ]
     },
@@ -2413,7 +2444,7 @@
      "sourceRefs": [
       {
        "sourceId": "schimmel-veil",
-       "locator": "the Rumi and Hafez chapters, on wine, rose and beloved symbolism"
+       "locator": "ch. 2, 'Tiny Mirrors of Divine Beauty: Classical Persian Mystical Poetry'"
       }
      ]
     },
@@ -2421,7 +2452,7 @@
      "id": "PA5-Q5",
      "question": "A takhallus in a ghazal is which feature?",
      "options": [
-      "A refrain repeated at the end of every couplet",
+      "A refrain repeated after the rhyme, where a radif is used",
       "A musical mode in which the poem is performed at court gatherings",
       "The beloved's name concealed in an acrostic",
       "The poet's pen name, often in the closing couplet"
@@ -2430,8 +2461,8 @@
      "explanation": "The signature turns the poem back on its maker.",
      "sourceRefs": [
       {
-       "sourceId": "bell-hafez",
-       "locator": "ghazals in Bell's translation, with her introduction"
+       "sourceId": "meisami-court-poetry",
+       "locator": "ch. VI, 'Ghazal: The Ideals of Love'"
       }
      ]
     },
@@ -2441,7 +2472,7 @@
      "options": [
       "Narrative stories and illustrative anecdotes in the poems",
       "The poet's signature and the titles of his collections",
-      "Form, ambiguity and Islamic courtly context",
+      "The ambiguity between literal, courtly and mystical senses",
       "References to love, longing and separation from the beloved"
      ],
      "correct": 2,
@@ -2449,7 +2480,7 @@
      "sourceRefs": [
       {
        "sourceId": "schimmel-veil",
-       "locator": "the Rumi and Hafez chapters, on wine, rose and beloved symbolism"
+       "locator": "ch. 2, 'Tiny Mirrors of Divine Beauty: Classical Persian Mystical Poetry'"
       }
      ]
     }
@@ -2507,7 +2538,7 @@
      },
      {
       "sourceId": "schimmel-veil",
-      "locator": "the Rumi and Hafez chapters, on wine, rose and beloved symbolism"
+      "locator": "ch. 2, 'Tiny Mirrors of Divine Beauty: Classical Persian Mystical Poetry'; ch. 3, 'Sun Triumphal—Love Triumphant: Maulana Rumi and the Metaphors of Love'"
      }
     ]
    }

@@ -1,7 +1,8 @@
 import Link from 'next/link'
 import MapFigure from './MapFigure'
 import GeographyLecturePlayer from './LecturePlayer'
-import { PlanList, UnitAssessment } from './GeographyProgress'
+import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
+import { PlanList, UnitShell } from './GeographyProgress'
 import {
   GEOGRAPHY_SECTIONS,
   GEOGRAPHY_UNIT_SUMMARIES,
@@ -19,7 +20,9 @@ import type {
 } from '@/lib/geography/types'
 
 /**
- * Geography surface: college geography in Study form. Hub at the
+ * Geography surface: college geography in Study form (unit tab
+ * shell Learn / Cards / Quiz / Practice in GeographyProgress,
+ * lecture + maps inside Learn). Hub at the
  * geography.* root (preview /geography on dev hosts); sections
  * and units under /geography/<section>/<unit> on every serving
  * host, mirroring apologetics unit routing so the static segment
@@ -178,7 +181,7 @@ export function GeographySectionPage({
         ))}
       </ol>
       <p className="geo-actions">
-        <Link className="geo-button geo-button-ghost" href={homeHref}>
+        <Link className="sf-pill" href={homeHref}>
           Back to Geography hub
         </Link>
       </p>
@@ -233,6 +236,12 @@ export function GeographyUnitPage({
         </p>
       </header>
 
+      <UnitShell
+        unitId={unit.id}
+        cards={unit.cards}
+        quiz={unit.quiz}
+        practice={unit.practice}
+      >
       <section aria-label="The short version" className="geo-card geo-entry">
         <h2>The short version</h2>
         {unit.entry.split('\n\n').map((para, i) => (
@@ -240,7 +249,11 @@ export function GeographyUnitPage({
         ))}
       </section>
 
-      {lecture && <GeographyLecturePlayer lecture={lecture} />}
+      {lecture ? (
+        <GeographyLecturePlayer lecture={lecture} title={unit.title} />
+      ) : (
+        <SharedLecturePlaceholder sectionClassName="geo-card" />
+      )}
 
       {unit.maps.map((map) => (
         <MapFigure key={map.id} map={map} mapData={mapData} />
@@ -286,13 +299,6 @@ export function GeographyUnitPage({
       ) : unit.codeReason ? (
         <p className="geo-meta">No code in this unit: {unit.codeReason}</p>
       ) : null}
-
-      <UnitAssessment
-        unitId={unit.id}
-        cards={unit.cards}
-        quiz={unit.quiz}
-        practice={unit.practice}
-      />
 
       {unit.sources.length > 0 && (
         <section aria-label="Sources" className="geo-card">
@@ -342,26 +348,28 @@ export function GeographyUnitPage({
         </section>
       )}
 
+      </UnitShell>
+
       <nav aria-label="Unit navigation" className="geo-actions">
-        <Link className="geo-button geo-button-ghost" href={homeHref}>
+        <Link className="sf-pill" href={homeHref}>
           Geography hub
         </Link>
         <Link
-          className="geo-button geo-button-ghost"
+          className="sf-pill"
           href={geographySectionHref(section)}
         >
           {section.title}
         </Link>
         {prevInSection && (
           <Link
-            className="geo-button geo-button-ghost"
+            className="sf-pill"
             href={geographyUnitHref(prevInSection)}
           >
             ← {prevInSection.title}
           </Link>
         )}
         {nextInSection && (
-          <Link className="geo-button" href={geographyUnitHref(nextInSection)}>
+          <Link className="sf-pill sf-pill-primary" href={geographyUnitHref(nextInSection)}>
             {nextInSection.title} →
           </Link>
         )}

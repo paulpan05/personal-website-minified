@@ -536,8 +536,12 @@
        ]
       },
       {
-       "text": "Magazine publication suited self-contained cases that could be read in any order.",
+       "text": "Poe's Dupin tales of 1841-44 — 'The Murders in the Rue Morgue', 'The Mystery of Marie Rogêt', and 'The Purloined Letter' — set the template Doyle inherits: a brilliant amateur, an admiring companion-narrator, baffled police, and reasoning performed for the reader. Magazine publication then suited the self-contained cases that followed.",
        "sourceRefs": [
+        {
+         "sourceId": "primary-texts",
+         "locator": "'The Murders in the Rue Morgue' (1841), opening essay on analysis and Dupin's introduction"
+        },
         {
          "sourceId": "knight",
          "locator": "ch. 1, 'Beginnings'; ch. 2, 'The Development of Detection'"
@@ -545,7 +549,7 @@
        ]
       },
       {
-       "text": "Christie's 1926 narrator twist tested the fair-play contract and remains a reference point for its limits.",
+       "text": "Christie's The Murder of Roger Ackroyd (1926) tested the fair-play contract from inside the narration: Dr Sheppard, the Watson-like narrator, withholds his own part in the crime, so the clues shown to the reader are filtered by the culprit — a limit case for what 'shown' means.",
        "sourceRefs": [
         {
          "sourceId": "knight",
@@ -563,7 +567,7 @@
        "text": "Watson's admiration frames Holmes's deductions as performance, delaying explanation to create wonder.",
        "sourceRefs": [
         {
-         "sourceId": "doyle",
+         "sourceId": "primary-texts",
          "locator": "“A Scandal in Bohemia”"
         }
        ]
@@ -572,17 +576,17 @@
        "text": "In “A Scandal in Bohemia,” Irene Adler outwits Holmes, qualifying the myth of the infallible detective.",
        "sourceRefs": [
         {
-         "sourceId": "doyle",
+         "sourceId": "primary-texts",
          "locator": "“A Scandal in Bohemia”"
         }
        ]
       },
       {
-       "text": "Clues such as mud, ash, or a timetable are ordinary details promoted into evidence by the detective's gaze.",
+       "text": "In Poe's 'The Murders in the Rue Morgue', the locked fourth-floor room, the witnesses who disagree about the voice's language, and a nail that only looks fastened are ordinary details promoted into evidence: Dupin reads them against the police assumption that the killer must be human and must have left by the door.",
        "sourceRefs": [
         {
-         "sourceId": "doyle",
-         "locator": "the Adventures stories, clue episodes"
+         "sourceId": "primary-texts",
+         "locator": "'The Murders in the Rue Morgue', newspaper reports and Dupin's inspection of the room"
         }
        ]
       }
@@ -611,11 +615,11 @@
        ]
       },
       {
-       "text": "Red herrings are not random: they must be plausible enough to absorb suspicion without cheating.",
+       "text": "Japanese honkaku, 'orthodox' detective fiction, makes the puzzle contract explicit: the investigation's logical reconstruction is the centre, clues are fairly shown, and the solution must be reachable by deduction — as in Yokomizo's The Honjin Murders (1946), where a locked-room killing at a wedding is solved from physical traces and testimony rather than a late revelation. Kawana traces this orthodox ideal, against 'unorthodox' (henkaku) sensationalism, in interwar Japanese debates.",
        "sourceRefs": [
         {
-         "sourceId": "knight",
-         "locator": "ch. 1, 'Beginnings'; ch. 2, 'The Development of Detection'"
+         "sourceId": "japanese-crime-studies",
+         "locator": "Introduction, 'Detective Fiction, Diphtheria, and Modernity', on orthodox (honkaku) and unorthodox (henkaku) detective fiction"
         }
        ]
       }
@@ -644,11 +648,11 @@
        ]
       },
       {
-       "text": "Tzvetan Todorov's typology separates whodunit, thriller, and suspense by how knowledge is distributed.",
+       "text": "Scandinavian noir, in Barry Forshaw's survey, runs from Sjöwall and Wahlöö's Martin Beck police procedurals through Henning Mankell's Wallander to Stieg Larsson: the investigation exposes cracks in the Swedish welfare-state ideal — institutions, social damage, and compromised investigators carry weight the classic puzzle gave to clueing alone.",
        "sourceRefs": [
         {
-         "sourceId": "todorov-detective",
-         "locator": "'The Typology of Detective Fiction', in The Poetics of Prose, trans. Richard Howard"
+         "sourceId": "forshaw-noir",
+         "locator": "'Crime and the Left'; 'The Cracks Appear: Henning Mankell'; 'Last Orders: The Larsson Phenomenon'"
         }
        ]
       }
@@ -668,15 +672,15 @@
        ]
       },
       {
-       "text": "Translated traditions reach Anglophone readers unevenly: Silver's study ends in 1937, before postwar honkaku, so claims about honkaku here rest on named translated examples such as Yokomizo's The Honjin Murders (trans. Louise Heal Kawai), not on Silver.",
+       "text": "Translated traditions reach Anglophone readers unevenly: Silver's and Kawana's studies centre on the decades before and around the Second World War, so the definition of honkaku here rests on Kawana's account of the orthodox/unorthodox debate, and its postwar life is illustrated by a named translated example, Yokomizo's The Honjin Murders (trans. Louise Heal Kawai), not by either study alone.",
        "sourceRefs": [
         {
-         "sourceId": "doyle",
-         "locator": "Yokomizo, The Honjin Murders, trans. Louise Heal Kawai, opening chapters"
+         "sourceId": "japanese-crime-studies",
+         "locator": "Introduction, 'Detective Fiction, Diphtheria, and Modernity'"
         },
         {
-         "sourceId": "silver-japanese",
-         "locator": "Introduction (coverage ends in 1937)"
+         "sourceId": "japanese-crime-studies",
+         "locator": "Introduction (coverage 1868-1937)"
         }
        ]
       }
@@ -733,13 +737,6 @@
      "kind": "academic-book"
     },
     {
-     "id": "doyle",
-     "title": "The Adventures of Sherlock Holmes (1892); The Murder of Roger Ackroyd (1926); The Honjin Murders, trans. Louise Heal Kawai; Japanese Tales of Mystery and Imagination, trans. James B. Harris",
-     "author": "Arthur Conan Doyle; Agatha Christie; Seishi Yokomizo, trans. Louise Heal Kawai; Edogawa Ranpo, trans. James B. Harris",
-     "publisher": "Project Gutenberg (Doyle, public domain); library copies, brief quotation (Christie; Yokomizo trans. Louise Heal Kawai; Ranpo trans. James B. Harris)",
-     "kind": "primary-text"
-    },
-    {
      "id": "forshaw-noir",
      "title": "Death in a Cold Climate: A Guide to Scandinavian Crime Fiction",
      "author": "Barry Forshaw",
@@ -747,10 +744,17 @@
      "kind": "academic-book"
     },
     {
-     "id": "silver-japanese",
-     "title": "Purloined Letters: Cultural Borrowing and Japanese Crime Literature, 1868-1937",
-     "author": "Mark Silver",
-     "publisher": "University of Hawaii Press",
+     "id": "primary-texts",
+     "title": "Edgar Allan Poe, the Dupin tales (1841-44); Arthur Conan Doyle, The Adventures of Sherlock Holmes (1892); Agatha Christie, The Murder of Roger Ackroyd (1926); Seishi Yokomizo, The Honjin Murders, trans. Louise Heal Kawai; Edogawa Ranpo, Japanese Tales of Mystery and Imagination, trans. James B. Harris",
+     "author": "Edgar Allan Poe; Arthur Conan Doyle; Agatha Christie; Seishi Yokomizo, trans. Louise Heal Kawai; Edogawa Ranpo, trans. James B. Harris",
+     "publisher": "Project Gutenberg (Poe and Doyle, public domain); library copies, brief quotation (Christie; Yokomizo trans. Louise Heal Kawai; Ranpo trans. James B. Harris)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "japanese-crime-studies",
+     "title": "Sari Kawana, Murder Most Modern: Detective Fiction and Japanese Culture (University of Minnesota Press, 2008); Mark Silver, Purloined Letters: Cultural Borrowing and Japanese Crime Literature, 1868-1937 (University of Hawai'i Press, 2008)",
+     "author": "Sari Kawana; Mark Silver",
+     "publisher": "University of Minnesota Press, 2008; University of Hawai'i Press, 2008",
      "kind": "academic-book"
     }
    ],
@@ -783,8 +787,8 @@
      "back": "Japanese orthodox puzzle mystery prizing logical construction and fair clueing.",
      "sourceRefs": [
       {
-       "sourceId": "doyle",
-       "locator": "Yokomizo, The Honjin Murders, trans. Louise Heal Kawai, opening chapters"
+       "sourceId": "japanese-crime-studies",
+       "locator": "Introduction, 'Detective Fiction, Diphtheria, and Modernity', on orthodox (honkaku) detective fiction"
       }
      ]
     },
@@ -794,7 +798,7 @@
      "back": "His admiration stages deduction as performance and delays its explanation.",
      "sourceRefs": [
       {
-       "sourceId": "doyle",
+       "sourceId": "primary-texts",
        "locator": "“A Scandal in Bohemia”"
       }
      ]
@@ -817,7 +821,7 @@
      "sourceRefs": [
       {
        "sourceId": "forshaw-noir",
-       "locator": "Introduction"
+       "locator": "Introduction; 'Crime and the Left'; 'The Cracks Appear: Henning Mankell'"
       }
      ]
     }
@@ -827,10 +831,10 @@
      "id": "GE2-Q1",
      "question": "Todorov's whodunit contains which pair of stories?",
      "options": [
-      "Childhood story and adult memoir combined",
-      "Crime story and investigation story together",
-      "Journey and homecoming stories in parallel",
-      "Love story and war story told in parallel"
+      "Two investigation stories, police and amateur, with no earlier crime story to reconstruct",
+      "A hidden story of the crime and the investigation story that reconstructs it",
+      "An investigation story told first, then the crime story repeated unchanged by the culprit",
+      "A crime story in one volume and its investigation story in a sequel volume"
      ],
      "correct": 1,
      "explanation": "The investigation reconstructs the earlier, hidden story of the crime.",
@@ -845,12 +849,12 @@
      "id": "GE2-Q2",
      "question": "Fair play in golden-age detection means what?",
      "options": [
+      "Clues are available before the solution is revealed",
       "Violence is kept largely off the page",
       "The detective never makes a mistaken guess",
-      "The culprit is the least likely person present",
-      "Clues are available before the solution is revealed"
+      "The culprit is the least likely person present"
      ],
-     "correct": 3,
+     "correct": 0,
      "explanation": "Readers must in principle be able to solve from shown evidence.",
      "sourceRefs": [
       {
@@ -869,10 +873,10 @@
       "Confesses to a murder she did not commit"
      ],
      "correct": 1,
-     "explanation": "Adler anticipates Holmes's disguise and leaves with the photograph.",
+     "explanation": "Holmes's disguise and staged fire alarm at first deceive Adler into revealing the photograph's hiding place; her letter says she grew suspicious only afterwards, then outwits him, leaves, and keeps the photograph, leaving him her portrait instead.",
      "sourceRefs": [
       {
-       "sourceId": "doyle",
+       "sourceId": "primary-texts",
        "locator": "“A Scandal in Bohemia”"
       }
      ]
@@ -890,8 +894,8 @@
      "explanation": "Honkaku means orthodox, puzzle-centred detective fiction.",
      "sourceRefs": [
       {
-       "sourceId": "doyle",
-       "locator": "Yokomizo, The Honjin Murders, trans. Louise Heal Kawai, opening chapters"
+       "sourceId": "japanese-crime-studies",
+       "locator": "Introduction, 'Detective Fiction, Diphtheria, and Modernity', on orthodox (honkaku) detective fiction"
       }
      ]
     },
@@ -900,11 +904,11 @@
      "question": "Moretti links clue-reading to which broader belief?",
      "options": [
       "Detectives explain solutions to clients",
-      "Signs can be decoded and order restored",
       "Evidence misleads readers in modern city life generally",
+      "Signs can be decoded and order restored",
       "Readers prefer endings left unresolved"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "Clues rehearse confidence in legible signs and restored order.",
      "sourceRefs": [
       {
@@ -927,7 +931,7 @@
      "sourceRefs": [
       {
        "sourceId": "forshaw-noir",
-       "locator": "Introduction"
+       "locator": "Introduction; 'Crime and the Left'; 'The Cracks Appear: Henning Mankell'"
       }
      ]
     }
@@ -982,6 +986,10 @@
      {
       "sourceId": "knight",
       "locator": "ch. 2, 'The Development of Detection', section 'Detective Apotheosis: Sherlock Holmes'"
+     },
+     {
+      "sourceId": "primary-texts",
+      "locator": "“A Scandal in Bohemia”, Adler's letter and the portrait she leaves"
      }
     ]
    }
@@ -1492,17 +1500,20 @@
    "entry": {
     "invitation": "Fantasy builds a world where magic, myth, or the impossible is part of how things work, then asks you to live there a while.",
     "whyItMatters": "Its maps and quests carry ideas about home, power, and whose myths count as universal. Writers worldwide are reshaping those inheritances.",
-    "shortAnswer": "Fantasy creates a secondary world, Tolkien's term for an invented world with its own consistency, which the reader enters and believes in on its terms. Farah Mendlesohn sorts fantasies by how the fantastic enters: through a portal from our world, immersively as normal there, by intrusion into our world, or liminally at its edge. Each mode makes different demands. A portal quest, like The Hobbit's journey out and home, measures growth against return. Immersive fantasy must teach its rules without a guide from Earth. Magic systems matter less as physics than as economy: who may use power, at what cost, and who is excluded. When writers such as Nnedi Okorafor draw on African mythic and spiritual traditions, or Roshani Chokshi on South Asian inheritances, the supposedly universal quest map changes its centre.",
+    "shortAnswer": "Fantasy creates a secondary world, Tolkien's term for an invented world with its own consistency, which the reader enters and believes in on its terms. Farah Mendlesohn sorts fantasies by how the fantastic enters: portal-quest, immersive, intrusion, or liminal. Her portal-quest is broader than a door from our world: the protagonist leaves a settled, everyday place — which may be our world, or a quiet corner of the secondary world itself, as Bilbo leaves the Shire — and is guided into an unknown that must be learned, usually on a quest. Immersive fantasy, by contrast, treats the fantastic as normal from inside and must teach its rules without such an outsider guide. This module examines magic systems as an economy of power: who may use power, at what cost, and who is excluded. That is an analytical lens, not a law of the genre. Two assigned novels show different inheritances at work, and they should not be flattened into one claim about whole continents. In Nnedi Okorafor's Akata Witch, Sunny, a Nigerian-American albino girl in Aba, Nigeria, is initiated into the Leopard People, whose juju, rules, debts, and coven obligations organise her quest communally rather than as a lone hero's. In Roshani Chokshi's The Star-Touched Queen, steeped in Indian folklore and mythology, Maya's cursed horoscope, her marriage to Amar, the locked doors and memory-bearing tree of Akaran, and a mystery spanning reincarnated lives make the quest one of recovering memory, voice, and rule. In each case the centre and logic of the quest are supplied by the specific tradition the novel works from, not by a European-romance template treated as universal.",
     "canSay": [
      "Secondary worlds need internal consistency, not realism.",
-     "Portal, immersive, intrusion, and liminal modes differ.",
-     "Magic systems distribute power and cost."
+     "Portal-quest, immersive, intrusion, and liminal modes differ; a portal-quest need not start in our world.",
+     "Magic systems can be analysed by who may use power, at what cost, and who is excluded.",
+     "Okorafor's Leopard People and Chokshi's horoscope, Akaran, and reincarnated lives each supply a quest logic of their own."
     ],
     "shouldNotClaim": [
      "Fantasy is escapism and therefore makes no argument.",
-     "All fantasy derives from European medieval romance."
+     "All fantasy derives from European medieval romance.",
+     "A portal-quest must begin in our world; Mendlesohn's category includes quests out of a settled corner of a secondary world.",
+     "Writers drawing on African or South Asian traditions all change the genre in one chief way; name the specific novel and tradition."
     ],
-    "sixtySeconds": "Fantasy builds a secondary world and decides how the fantastic enters it: portal, immersive, intrusion, or liminal. Quests and magic systems distribute power, cost, and belonging. Non-European mythic traditions move the centre of the map."
+    "sixtySeconds": "Fantasy builds a secondary world and decides how the fantastic enters it: portal-quest, immersive, intrusion, or liminal. Quests and magic systems distribute power, cost, and belonging. Okorafor's Leopard People and Chokshi's Akaran show specific non-European inheritances supplying the quest's centre and logic."
    },
    "primary": {
     "work": "George MacDonald, Phantastes (1858); J. R. R. Tolkien, The Hobbit (1937), brief quotation only; Nnedi Okorafor, Akata Witch (2011), and Roshani Chokshi, The Star-Touched Queen (2016), brief quotation only",
@@ -1513,7 +1524,7 @@
      "text": "In a hole in the ground there lived a hobbit.",
      "attribution": "J. R. R. Tolkien, The Hobbit (1937), opening sentence, brief quotation"
     },
-    "readingNote": "Read MacDonald excerpts openly at Project Gutenberg. Tolkien, Okorafor, and Chokshi are excerpt-first from library copies; the single famous sentence above is the only in-copyright quotation."
+    "readingNote": "Read MacDonald's Phantastes excerpts openly at Project Gutenberg. The Hobbit, Akata Witch, and The Star-Touched Queen are excerpt-first from library copies; the single famous sentence above is the only in-copyright quotation. For the non-European-traditions question, read the opening chapters of both Okorafor and Chokshi, not Okorafor alone."
    },
    "sections": [
     {
@@ -1528,7 +1539,7 @@
          "locator": "Introduction, on fantasy as a fuzzy set"
         },
         {
-         "sourceId": "macdonald",
+         "sourceId": "macdonald-phantastes",
          "locator": "Phantastes, opening chapters"
         }
        ]
@@ -1561,26 +1572,30 @@
        "text": "The Hobbit opens with domestic comfort, a hole that means comfort, so adventure is measured against home.",
        "sourceRefs": [
         {
-         "sourceId": "tolkien",
-         "locator": "'On Fairy-Stories', sections on recovery, escape, and consolation"
+         "sourceId": "tolkien-hobbit",
+         "locator": "ch. 1, 'An Unexpected Party', opening description of Bilbo's hole"
         }
        ]
       },
       {
-       "text": "Bilbo's contract and share of profit parody business language inside a heroic quest.",
+       "text": "Bilbo's contract — Thorin and Company's note promising cash on delivery up to one-fourteenth of total profits, travelling expenses, and funeral expenses if needed — parodies business language inside a heroic quest.",
        "sourceRefs": [
         {
-         "sourceId": "attebery",
-         "locator": "Introduction, on fantasy as a fuzzy set"
+         "sourceId": "tolkien-hobbit",
+         "locator": "chs. 1–2, Thorin and Company's note to 'Burglar Bilbo' and its terms"
         }
        ]
       },
       {
-       "text": "In Akata Witch, Okorafor’s heroine Sunny negotiates spiritual and communal obligations — a Leopard People society with its own rules and debts — that a lone-hero quest model fits poorly.",
+       "text": "Okorafor and Chokshi reshape the quest differently. In Akata Witch, Sunny — Nigerian-American, albino, living in Aba — is a 'free agent' initiated into the Leopard People: juju is learned under teachers, within a coven (an Oha) and a society with its own rules and debts, so a lone-hero quest model fits poorly. In The Star-Touched Queen, Maya's horoscope promises a marriage of death and destruction; married to Amar and made queen of Akaran, she faces locked doors, a tree that bears memories, and a mystery spanning reincarnated lives, so her quest is to recover memory and a ruling voice inside a marriage and an Otherworld, not to cross a map and seize a treasure. Neither novel is evidence for a single claim about 'African' or 'South Asian' fantasy in general; each works from specific Nigerian and Indian inheritances.",
        "sourceRefs": [
         {
          "sourceId": "okorafor-akata",
-         "locator": "Akata Witch, opening chapters (Sunny and the Leopard People introduced)"
+         "locator": "Akata Witch, opening chapters (Sunny, the Leopard People, and her initiation)"
+        },
+        {
+         "sourceId": "chokshi-star-touched",
+         "locator": "The Star-Touched Queen, opening chapters (Maya's horoscope, marriage to Amar, and arrival in Akaran)"
         }
        ]
       }
@@ -1591,7 +1606,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Mendlesohn's portal fantasy sends a protagonist from our world into the fantastic, with a guide or threshold.",
+       "text": "Mendlesohn's portal-quest fantasy sends a protagonist out of a settled everyday — our world, or a quiet corner of the secondary world such as the Shire — through a threshold or along a road into an unknown fantastic that a guide helps them learn, usually on a quest.",
        "sourceRefs": [
         {
          "sourceId": "mendlesohn",
@@ -1657,20 +1672,32 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Quest structures inherited from European romance can make other mythic logics look like deviations.",
+       "text": "Quest structures inherited from European romance can make other mythic logics look like deviations; Okorafor's coven obligations and Chokshi's horoscope-and-reincarnation plot are better read on their own terms than as variations on a lone-hero template.",
        "sourceRefs": [
         {
          "sourceId": "attebery",
          "locator": "Introduction, on fantasy as a fuzzy set"
+        },
+        {
+         "sourceId": "okorafor-akata",
+         "locator": "Akata Witch, opening chapters (Sunny and the Leopard People)"
+        },
+        {
+         "sourceId": "chokshi-star-touched",
+         "locator": "The Star-Touched Queen, opening chapters (Maya's horoscope and Akaran)"
         }
        ]
       },
       {
-       "text": "Detailed magic rules can become mere system display if cost and exclusion carry no stakes.",
+       "text": "On this module's power-and-cost criterion, detailed magic rules can become mere system display if who may use power, at what cost, and who is excluded carry no stakes — as they do in the Leopard People's debts and in Akaran's withheld memories.",
        "sourceRefs": [
         {
-         "sourceId": "mendlesohn",
-         "locator": "ch. 2, 'The Immersive Fantasy'"
+         "sourceId": "okorafor-akata",
+         "locator": "Akata Witch, opening chapters (Leopard People rules and obligations)"
+        },
+        {
+         "sourceId": "chokshi-star-touched",
+         "locator": "The Star-Touched Queen, opening chapters (Akaran's locked doors and memory tree)"
         }
        ]
       }
@@ -1683,8 +1710,8 @@
     "caption": "How the fantastic enters the story.",
     "items": [
      {
-      "label": "Portal",
-      "detail": "A threshold leads from our world to another"
+      "label": "Portal-quest",
+      "detail": "A threshold or road leads out of a settled everyday — our world or a quiet corner of the secondary world — into an unknown fantastic"
      },
      {
       "label": "Immersive",
@@ -1723,10 +1750,24 @@
      "kind": "paper"
     },
     {
-     "id": "macdonald",
-     "title": "Phantastes (1858); The Hobbit (1937); The Star-Touched Queen (2016)",
-     "author": "George MacDonald; J. R. R. Tolkien; Roshani Chokshi",
-     "publisher": "Project Gutenberg (MacDonald, public domain); library copies, brief quotation (Tolkien; Chokshi)",
+     "id": "macdonald-phantastes",
+     "title": "Phantastes (1858)",
+     "author": "George MacDonald",
+     "publisher": "Project Gutenberg (public domain)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "tolkien-hobbit",
+     "title": "The Hobbit (1937)",
+     "author": "J. R. R. Tolkien",
+     "publisher": "Library copy, brief quotation only",
+     "kind": "primary-text"
+    },
+    {
+     "id": "chokshi-star-touched",
+     "title": "The Star-Touched Queen (2016)",
+     "author": "Roshani Chokshi",
+     "publisher": "St. Martin's Griffin (library copy, brief quotation only)",
      "kind": "primary-text"
     },
     {
@@ -1752,7 +1793,7 @@
     {
      "id": "GE4-C2",
      "front": "Name Mendlesohn's four modes.",
-     "back": "Portal, immersive, intrusion, and liminal fantasy.",
+     "back": "Portal-quest, immersive, intrusion, and liminal fantasy. A portal-quest leaves a settled everyday — which may be inside the secondary world, like the Shire — for an unknown fantastic.",
      "sourceRefs": [
       {
        "sourceId": "mendlesohn",
@@ -1784,12 +1825,16 @@
     },
     {
      "id": "GE4-C5",
-     "front": "Why do magic systems matter beyond spectacle?",
+     "front": "On this module's power-and-cost analysis, why do magic systems matter beyond spectacle?",
      "back": "They distribute who may use power, at what cost, and who is excluded.",
      "sourceRefs": [
       {
-       "sourceId": "mendlesohn",
-       "locator": "ch. 2, 'The Immersive Fantasy'"
+       "sourceId": "okorafor-akata",
+       "locator": "Akata Witch, opening chapters (Leopard People rules and obligations)"
+      },
+      {
+       "sourceId": "chokshi-star-touched",
+       "locator": "The Star-Touched Queen, opening chapters (Akaran's locked doors and memory tree)"
       }
      ]
     },
@@ -1799,8 +1844,8 @@
      "back": "Domestic comfort and the return home, starting from Bilbo's hole.",
      "sourceRefs": [
       {
-       "sourceId": "attebery",
-       "locator": "Introduction, on fantasy as a fuzzy set"
+       "sourceId": "tolkien-hobbit",
+       "locator": "ch. 1, 'An Unexpected Party', opening description of Bilbo's hole"
       }
      ]
     }
@@ -1808,7 +1853,7 @@
    "quiz": [
     {
      "id": "GE4-Q1",
-     "question": "A portal fantasy is organised around what movement?",
+     "question": "A portal-quest fantasy is organised around what movement?",
      "options": [
       "Magic treated as ordinary from page one",
       "Crossing a threshold into the fantastic",
@@ -1816,7 +1861,7 @@
       "The fantastic breaking into our own world"
      ],
      "correct": 1,
-     "explanation": "Portal fantasy sends a protagonist through a threshold, often with a guide.",
+     "explanation": "Portal-quest fantasy moves a protagonist out of a settled everyday — our world, or a quiet corner of the secondary world such as the Shire — into an unknown fantastic, often with a guide.",
      "sourceRefs": [
       {
        "sourceId": "mendlesohn",
@@ -1834,8 +1879,12 @@
       "It treats the fantastic as normal inside its world"
      ],
      "correct": 3,
-     "explanation": "Immersive worlds naturalise their rules without an Earth guide.",
+     "explanation": "Immersive worlds naturalise their rules from inside, without an outsider who must be guided into the unknown.",
      "sourceRefs": [
+      {
+       "sourceId": "mendlesohn",
+       "locator": "ch. 2, 'The Immersive Fantasy'"
+      },
       {
        "sourceId": "mendlesohn",
        "locator": "ch. 1, 'The Portal-Quest Fantasy'"
@@ -1880,37 +1929,45 @@
     },
     {
      "id": "GE4-Q5",
-     "question": "A magic system's most important narrative question is often what?",
+     "question": "In this module's power-and-cost analysis of a magic system, the central questions are:",
      "options": [
       "Who may use power, at what cost, and who is excluded",
-      "Whether its names sound sufficiently ancient",
-      "How closely it copies medieval European lore",
-      "How many spells can be listed in an appendix at the end"
+      "How consistently the rules are stated and then obeyed",
+      "How spectacularly the magic is described on the page",
+      "How closely the system copies a named historical lore"
      ],
      "correct": 0,
-     "explanation": "Power, cost, and exclusion give magic social stakes.",
+     "explanation": "That is this module's stated analytical lens — power, cost, and exclusion give magic social stakes — not a claim that every reader or critic must rank it first; consistency, spectacle, and lore are other legitimate criteria.",
      "sourceRefs": [
       {
-       "sourceId": "mendlesohn",
-       "locator": "ch. 2, 'The Immersive Fantasy'"
+       "sourceId": "okorafor-akata",
+       "locator": "Akata Witch, opening chapters (Leopard People rules and obligations)"
+      },
+      {
+       "sourceId": "chokshi-star-touched",
+       "locator": "The Star-Touched Queen, opening chapters (Akaran's locked doors and memory tree)"
       }
      ]
     },
     {
      "id": "GE4-Q6",
-     "question": "Writers drawing on African or South Asian mythic traditions chiefly change what?",
+     "question": "In Akata Witch and The Star-Touched Queen as read in this module, what supplies the quest's centre and logic?",
      "options": [
-      "The need for internal consistency",
-      "Whose myths supply the quest's centre",
-      "Whether readers enter a secondary world",
-      "The requirement that fantasy have a world"
+      "A European-romance quest template with local names and settings substituted",
+      "Leopard People obligations in one; horoscope, Akaran, reincarnation in the other",
+      "A fully listed magic system whose rules are set out in an appendix",
+      "A portal from our world that each heroine crosses at the opening"
      ],
      "correct": 1,
-     "explanation": "They move the supposedly universal map's centre and logic.",
+     "explanation": "Sunny's initiation into the Leopard People and Maya's cursed horoscope, marriage, and memory-quest in Akaran each organise the quest from within a specific Nigerian or Indian inheritance. That is a claim about these two novels, not a generalisation about African or South Asian traditions as a whole.",
      "sourceRefs": [
       {
        "sourceId": "okorafor-akata",
        "locator": "Akata Witch, opening chapters (Sunny and the Leopard People introduced)"
+      },
+      {
+       "sourceId": "chokshi-star-touched",
+       "locator": "The Star-Touched Queen, opening chapters (Maya's horoscope, marriage to Amar, and Akaran)"
       }
      ]
     }
@@ -1957,14 +2014,18 @@
      }
     ],
     "modelAnswer": {
-     "claim": "The Hobbit is portal fantasy without a literal portal: Bilbo crosses from domestic Shire into a wider, older world.",
-     "evidence": "The opening hole establishes home as measure, and the contract scene imports business language into heroic questing.",
+     "claim": "The Hobbit is portal-quest fantasy in Mendlesohn's broader sense, without a literal portal or a departure from our world: Bilbo crosses from the settled everyday of the Shire into a wider, older, unknown world he must learn with guides.",
+     "evidence": "The opening hole establishes home and domestic comfort as the measure of adventure, and Thorin and Company's note — up to one-fourteenth of total profits, travelling expenses guaranteed, funeral expenses if needed — imports business language into heroic questing, marking Bilbo as an outsider being inducted into the company's world.",
      "counter": "A rival reading calls it immersive because Middle-earth is self-contained; Bilbo's outsider position and return home keep the portal structure active."
     },
     "sourceRefs": [
      {
       "sourceId": "mendlesohn",
       "locator": "ch. 1, 'The Portal-Quest Fantasy'"
+     },
+     {
+      "sourceId": "tolkien-hobbit",
+      "locator": "chs. 1–2, Bilbo's hole and Thorin and Company's note"
      }
     ]
    }

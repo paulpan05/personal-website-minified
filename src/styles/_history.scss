@@ -30,6 +30,11 @@
     cursor: default;
     opacity: 0.5;
   }
+
+  h1 {
+    margin: 0.25rem 0 0.5rem;
+    font-size: var(--h1-study);
+  }
 }
 
 .history-eyebrow,
@@ -89,8 +94,7 @@
   }
 }
 
-.history-controls,
-.history-lecture-controls {
+.history-controls {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
@@ -122,19 +126,14 @@
   border-radius: $radius-sm;
 }
 
-.history-chapters {
-  margin: 0.5rem 0;
-  padding-left: 1.25rem;
-}
-
 .history-page input { font: inherit; max-width: 100%; box-sizing: border-box; }
 .history-map, .history-timeline { margin-bottom: $gutter; min-width: 0; }
 .history-map-svg { width: 100%; max-width: 100%; height: auto; border: 1px solid $border; border-radius: $radius; background: $surface; }
 .history-map-point { fill: $text; }
-.history-map-approximate { fill: none; stroke: $text; stroke-dasharray: 1 1; }
+.history-map-approximate { fill: none; stroke: $text; stroke-dasharray: 3 3; }
 .history-map-contested { fill: $amber-bg; stroke: $text; }
-.history-map-route { stroke: $dim; stroke-dasharray: 2 2; }
-.history-map-label { font-size: 3px; fill: $text; }
+.history-map-route { stroke: $dim; stroke-dasharray: 6 6; }
+.history-map-label { font-size: 15px; fill: $text; }
 .history-timeline ol { padding-left: 1.25rem; }
 .history-timeline-date { font-family: $font-meta; color: $dim; }
 .history-quiz-options { display: grid; gap: 0.4rem; }

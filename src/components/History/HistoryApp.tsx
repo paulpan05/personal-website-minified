@@ -10,7 +10,9 @@ import { RubricAttemptView, RubricPromptList } from '@/components/Study/RubricPr
 import type { SectionContext, SectionState } from '@/components/Study/StudySection'
 import type { HistoryCard, HistoryHomeData, HistoryPathId, HistoryReviewData, HistoryUnit, HistoryUnitNav, } from '@/lib/history/types'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
-import { buildCardQueue, DEFAULT_NEW_CARDS_PER_DAY, dueCardCounts, gradeCardSm2, introducedTodayKey } from '@/lib/study/polish-logic'
+import { buildCardQueue, DEFAULT_NEW_CARDS_PER_DAY, dueCardCounts, introducedTodayKey } from '@/lib/study/polish-logic'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
+import { QuizPanel, SrsDeck } from '@/components/StudyForm/StudyForm'
 
 /** History client surfaces. Progress under section key `history` via
  * shared section-keyed state: signed-out localStorage, merged at
@@ -89,20 +91,22 @@ export function HistoryHome({ homeHref, data }: { homeHref: string; data: Histor
         <p className="history-meta" role="status">{counts.units} of {counts.plannedUnits} planned units published · {counts.sections} sections · {counts.cards} flashcards · {counts.quiz} quiz questions · {counts.prompts} practice prompts · {done} completed</p>
         <p><Link href={reviewHref(homeHref)}>Review queue</Link> · Sign in only to save and sync progress; everything here is open signed out.</p>
         <SyncNotice error={error} />
-        <label>Search units <input type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Title, place, theme…" /></label>
+        <label className="sf-label">Search units <input className="sf-input" type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Title, place, theme…" /></label>
       </header>
       {visible ? <section aria-labelledby="history-search"><h2 id="history-search">Matching units ({visible.length})</h2><ul>{visible.map(u => <li key={u.id}><Link href={unitHref(u)}>{u.title}</Link> — {u.sectionTitle} · {u.dateRange}</li>)}</ul></section> : null}
       <section aria-labelledby="history-paths">
         <h2 id="history-paths">Paths and plans</h2>
         <div className="history-controls">
-          <label>Path <select value={path} onChange={e => setPath(e.target.value as HistoryPathId)}>{data.paths.map(p => <option key={p.id} value={p.id}>{p.title}</option>)}</select></label>
-          <label>Plan <select value={plan} onChange={e => setPlan(e.target.value as 'normal' | 'accelerated')}><option value="normal">Normal (all published units)</option><option value="accelerated">Accelerated (flagged subset)</option></select></label>
-          <label>Hours/week <input type="number" min={1} max={40} value={weeklyHours} onChange={e => setWeeklyHours(Math.max(1, Number(e.target.value) || 1))} /></label>
-          <label>Missed weeks <input type="number" min={0} max={52} value={missedWeeks} onChange={e => setMissedWeeks(Math.max(0, Number(e.target.value) || 0))} /></label>
+          <label className="sf-label">Path <select className="sf-select" value={path} onChange={e => setPath(e.target.value as HistoryPathId)}>{data.paths.map(p => <option key={p.id} value={p.id}>{p.title}</option>)}</select></label>
+          <label className="sf-label">Plan <select className="sf-select" value={plan} onChange={e => setPlan(e.target.value as 'normal' | 'accelerated')}><option value="normal">Normal (all published units)</option><option value="accelerated">Accelerated (flagged subset)</option></select></label>
+          <label className="sf-label">Hours/week <input className="sf-input" type="number" min={1} max={40} value={weeklyHours} onChange={e => setWeeklyHours(Math.max(1, Number(e.target.value) || 1))} /></label>
+          <label className="sf-label">Missed weeks <input className="sf-input" type="number" min={0} max={52} value={missedWeeks} onChange={e => setMissedWeeks(Math.max(0, Number(e.target.value) || 0))} /></label>
         </div>
         <p>{data.paths.find(p => p.id === path)?.blurb} Scheduling is path-relative: position comes from the selected path, plan, and weekly hours; missed weeks shift the projected finish ({finishWeeks} weeks) and never drop units silently. Accelerated covers {counts.accelerated} published units ({counts.acceleratedHours}h) of {counts.units} ({counts.hours}h); skipped units remain as reference.</p>
-        <ol className="history-schedule">{schedule.slice(0, 30).map(s => <li key={s.unit.id}>Week {s.startWeek}{s.endWeek !== s.startWeek ? `–${s.endWeek}` : ''}: <Link href={unitHref(s.unit)}>{s.unit.title}</Link> <span className="history-meta">({s.unit.hours}h · {unitStatus(ctx, s.unit)})</span></li>)}</ol>
-        {schedule.length > 30 ? <p className="history-meta">First 30 of {schedule.length} scheduled units shown; full order is the section list below.</p> : null}
+        <SectionUnitsDetails label="Scheduled units" count={Math.min(30, schedule.length)}>
+          <ol className="history-schedule">{schedule.slice(0, 30).map(s => <li key={s.unit.id}>Week {s.startWeek}{s.endWeek !== s.startWeek ? `–${s.endWeek}` : ''}: <Link href={unitHref(s.unit)}>{s.unit.title}</Link> <span className="history-meta">({s.unit.hours}h · {unitStatus(ctx, s.unit)})</span></li>)}</ol>
+          {schedule.length > 30 ? <p className="history-meta">First 30 of {schedule.length} scheduled units shown; full order is the section list below.</p> : null}
+        </SectionUnitsDetails>
       </section>
       <section aria-labelledby="history-sections">
         <h2 id="history-sections">Sections</h2>
@@ -110,7 +114,7 @@ export function HistoryHome({ homeHref, data }: { homeHref: string; data: Histor
           const present = section.units
           return <article key={section.id} className="history-card"><h3>{section.title}</h3><p>{section.blurb}</p>
             <p className="history-meta">{present.length} of {section.plannedUnits} units published{present.length ? ` · ${present.filter(u => u.accelerated).length} accelerated` : ''}</p>
-            {present.length ? <ul>{present.map(u => <li key={u.id}><Link href={unitHref(u)}>{u.title}</Link> <span className="history-meta">{u.dateRange} · {u.hours}h{u.accelerated ? ' · accelerated' : ''} · {unitStatus(ctx, u)}</span></li>)}</ul> : <p className="history-meta">In preparation.</p>}
+            {present.length ? <SectionUnitsDetails label={`Units in ${section.title}`} count={present.length}><ul>{present.map(u => <li key={u.id}><Link href={unitHref(u)}>{u.title}</Link> <span className="history-meta">{u.dateRange} · {u.hours}h{u.accelerated ? ' · accelerated' : ''} · {unitStatus(ctx, u)}</span></li>)}</ul></SectionUnitsDetails> : <p className="history-meta">In preparation.</p>}
           </article>
         })}</div>
       </section>
@@ -134,12 +138,12 @@ export function HistoryModulePage({ module: unit, homeHref, nav }: { module: His
       <p>{unit.summary}</p>
       <SyncNotice error={error} />
       <p className="history-actions">
-        <Link href={`${unitHref(unit)}/cards`}>Flashcards ({unit.cards.length})</Link> · <Link href={`${unitHref(unit)}/quiz`}>Quiz ({unit.quiz.length})</Link> · <Link href={`${unitHref(unit)}/practice`}>Practice ({unit.prompts.length})</Link>
+        <Link className="sf-pill" href={`${unitHref(unit)}/cards`}>Cards ({unit.cards.length})</Link> · <Link className="sf-pill" href={`${unitHref(unit)}/quiz`}>Quiz ({unit.quiz.length})</Link> · <Link className="sf-pill" href={`${unitHref(unit)}/practice`}>Practice ({unit.prompts.length})</Link>
       </p>
       <p className="history-controls">
-        <button type="button" onClick={() => setStatus('in-progress')}>Mark in progress</button>
-        <button type="button" onClick={() => setStatus('done')}>Mark completed</button>
-        <button type="button" onClick={() => setStatus('not-started')}>Reset status</button>
+        <button type="button" className="sf-pill" onClick={() => setStatus('in-progress')}>Mark in progress</button>
+        <button type="button" className="sf-pill sf-pill-primary" onClick={() => setStatus('done')}>Mark completed</button>
+        <button type="button" className="sf-pill" onClick={() => setStatus('not-started')}>Reset status</button>
       </p>
       <section aria-labelledby="history-entry"><h2 id="history-entry">Start here</h2>
         <p>{e.invitation}</p><p>{e.whyItMatters}</p>
@@ -170,43 +174,29 @@ export function HistoryModulePage({ module: unit, homeHref, nav }: { module: His
 }
 
 /* ------------------------------- Cards / SRS ------------------------------- */
+/** Card session on the shared SrsDeck (SM-2 Again/Hard/Good/Easy,
+ * Again requeues, snapshot queue): gradeCard payload, introduced-
+ * today counting, card meta, empty and finished actions unchanged. */
 function SrsSession({ initialCards, ctx, cardMeta, empty, finishedActions }: { initialCards: HistoryCard[]; ctx: SectionContext | null; cardMeta: (card: HistoryCard, position: string) => ReactNode; empty: ReactNode; finishedActions: (restart: () => void) => ReactNode }) {
-  const [initial] = useState<HistoryCard[]>(() => initialCards)
-  const [session, setSession] = useState<HistoryCard[]>(() => initial)
-  const [total, setTotal] = useState(() => initial.length)
-  const [doneCount, setDoneCount] = useState(0)
-  const [revealed, setRevealed] = useState(false)
-  const gradedRows = useRef(new Map<string, { ease: number; interval_days: number; repetitions: number; due_at: string }>())
-  const card = session[0]
-  const grade = (quality: number) => {
-    if (!card) return
-    const now = Date.now()
-    const row = gradedRows.current.get(card.id) ?? ctx?.state.cards.find(c => c.card_id === card.id) ?? null
-    const wasNew = !row
-    const next = gradeCardSm2(row ? { card_id: card.id, ...row } : null, quality, now)
-    gradedRows.current.set(card.id, { ease: next.ease, interval_days: next.intervalDays, repetitions: next.repetitions, due_at: next.dueAt })
-    if (wasNew) { const key = introducedTodayKey(SECTION, now); try { localStorage.setItem(key, String((Number(localStorage.getItem(key) ?? 0) || 0) + 1)) } catch {} }
-    if (ctx) void ctx.post({ type: 'gradeCard', cardId: card.id, ease: next.ease, intervalDays: next.intervalDays, repetitions: next.repetitions, dueAt: next.dueAt }, { reload: false })
-    setRevealed(false)
-    setSession(prev => quality === 0 ? [...prev.slice(1), card] : prev.slice(1))
-    if (quality === 0) setTotal(n => n + 1); else setDoneCount(n => n + 1)
-  }
-  const restart = () => { setSession(initial); setTotal(initial.length); setDoneCount(0); setRevealed(false) }
-  if (initial.length === 0) return <>{empty}</>
-  if (!card) return <article className="history-card" data-card-id="end"><p className="history-meta">Deck complete</p><h2>{doneCount} cards reviewed</h2><p className="history-actions">{finishedActions(restart)}</p></article>
+  const byId = new Map(initialCards.map(c => [c.id, c]))
   return (
-    <article className="history-card history-flashcard" data-card-id={card.id}>
-      <p className="history-meta">{cardMeta(card, `Card ${doneCount + 1} of ${total}`)}</p>
-      <h2>{card.front}</h2>
-      {revealed ? <><p>{card.back}<CitationLine item={card} /></p>
-        <p className="history-actions">
-          <button type="button" onClick={() => grade(0)}>Again</button>
-          <button type="button" onClick={() => grade(3)}>Hard</button>
-          <button type="button" onClick={() => grade(4)}>Good</button>
-          <button type="button" onClick={() => grade(5)}>Easy</button>
-        </p></>
-        : <p className="history-actions"><button type="button" onClick={() => setRevealed(true)}>Show answer</button></p>}
-    </article>
+    <SrsDeck
+      heading={null}
+      cards={initialCards.map(card => ({
+        id: card.id,
+        front: card.front,
+        back: card.back,
+        footer: <CitationLine item={card} />,
+      }))}
+      getRow={card => ctx?.state.cards.find(c => c.card_id === card.id)}
+      onGrade={({ card, next, wasNew }) => {
+        if (wasNew) { const key = introducedTodayKey(SECTION, Date.now()); try { localStorage.setItem(key, String((Number(localStorage.getItem(key) ?? 0) || 0) + 1)) } catch {} }
+        if (ctx) void ctx.post({ type: 'gradeCard', cardId: card.id, ease: next.ease, intervalDays: next.intervalDays, repetitions: next.repetitions, dueAt: next.dueAt }, { reload: false })
+      }}
+      cardMeta={(card, position) => cardMeta(byId.get(card.id) ?? (card as HistoryCard), position)}
+      empty={empty}
+      finishedActions={({ restart }) => finishedActions(restart)}
+    />
   )
 }
 export function HistoryCards({ module: unit, homeHref }: { module: HistoryUnit; homeHref: string }) {
@@ -214,7 +204,7 @@ export function HistoryCards({ module: unit, homeHref }: { module: HistoryUnit; 
   return <Shell homeHref={homeHref}><p className="history-eyebrow">Flashcards</p><h1>{unit.title}</h1><SyncNotice error={error} />
     <SrsSession initialCards={unit.cards} ctx={ctx} cardMeta={(_c, pos) => pos}
       empty={<p>No cards for this unit yet.</p>}
-      finishedActions={restart => <><button type="button" onClick={restart}>Review again</button> <Link href={`${unitHref(unit)}/quiz`}>Take the quiz</Link> <Link href={unitHref(unit)}>Back to unit</Link></>} />
+      finishedActions={restart => <><button type="button" className="sf-pill sf-pill-primary" onClick={restart}>Review again</button> <Link className="sf-pill" href={`${unitHref(unit)}/quiz`}>Take the quiz</Link> <Link className="sf-pill" href={unitHref(unit)}>Back to unit</Link></>} />
   </Shell>
 }
 function reviewQueue(ctx: SectionContext | null, nowMs: number, pool: HistoryCard[]) {
@@ -235,11 +225,11 @@ export function HistoryReview({ homeHref, data }: { homeHref: string; data: Hist
   return <Shell homeHref={homeHref}><p className="history-eyebrow">Keep it fresh</p><h1>Cards to review</h1><SyncNotice error={error} />
     {!ctx || !review ? <p role="status">Loading your review queue…</p> : <>
       <p className="history-meta" role="status">{review.queue.dueReviews} to review · {review.queue.newIncluded} new today{review.queue.newHeldBack > 0 ? ` (${review.queue.newHeldBack} new held back by the daily cap)` : ''} · {review.counts.newCards} new in total · {review.pool.length} cards across {data.unitCount} units</p>
-      <p><label>New cards/day <select value={review.cap} onChange={e => { void ctx.post({ type: 'setSetting', key: `${SECTION}.newCardsPerDay`, value: e.target.value }).then(() => setSessionKey(k => k + 1)) }}>{[5, 10, 20, 40].map(n => <option key={n} value={n}>{n}</option>)}<option value={0}>No cap</option></select></label> <span className="history-meta">Reviews are never capped.</span></p>
+      <p><label className="sf-label">New cards/day <select className="sf-select" value={review.cap} onChange={e => { void ctx.post({ type: 'setSetting', key: `${SECTION}.newCardsPerDay`, value: e.target.value }).then(() => setSessionKey(k => k + 1)) }}>{[5, 10, 20, 40].map(n => <option key={n} value={n}>{n}</option>)}<option value={0}>No cap</option></select></label> <span className="history-meta">Reviews are never capped.</span></p>
       <SrsSession key={sessionKey} initialCards={review.queue.queue as HistoryCard[]} ctx={ctx}
         cardMeta={(card, pos) => { const u = unitById.get(card.unitId); return <>{pos}{u ? <> · <Link href={unitHref(u)}>{u.title}</Link></> : null}</> }}
         empty={<article className="history-card"><h2>Queue empty</h2><p>Nothing due right now.</p><p><Link href={homeHref}>Back to units</Link></p></article>}
-        finishedActions={() => <><button type="button" onClick={() => { void ctx.reload().then(() => { setNow(Date.now()); setSessionKey(k => k + 1) }) }}>Check for more due</button> <Link href={homeHref}>Back to units</Link></>} />
+        finishedActions={() => <><button type="button" className="sf-pill sf-pill-primary" onClick={() => { void ctx.reload().then(() => { setNow(Date.now()); setSessionKey(k => k + 1) }) }}>Check for more due</button> <Link className="sf-pill" href={homeHref}>Back to units</Link></>} />
     </>}
   </Shell>
 }
@@ -249,41 +239,40 @@ export function HistoryReview({ homeHref, data }: { homeHref: string; data: Hist
  * refresh/Back survives; completion records once per finished run. */
 export function HistoryQuiz({ module: unit, homeHref }: { module: HistoryUnit; homeHref: string }) {
   const { ctx, error } = useHistoryState()
-  const storageKey = `history-quiz-session:${unit.id}`
-  const [position, setPosition] = useState(0)
-  const [picked, setPicked] = useState<number | null>(null)
-  const [answers, setAnswers] = useState<Array<number | null>>([])
-  const [restored, setRestored] = useState(false)
-  const recordedRef = useRef(false)
+  // Completion records once per finished run; if progress state has
+  // not loaded when the quiz finishes, the record waits for it
+  // (the bespoke panel recorded from an effect once ctx arrived).
+  const pendingRef = useRef<{ score: number; total: number } | null>(null)
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from browser storage
-    try { const raw = localStorage.getItem(storageKey); if (raw) { const s = JSON.parse(raw) as { position: number; answers: Array<number | null> }; setPosition(Math.min(s.position, unit.quiz.length)); setAnswers(s.answers ?? []) } } catch {}
-    setRestored(true)
-  }, [storageKey, unit.quiz.length])
-  useEffect(() => { if (restored) try { localStorage.setItem(storageKey, JSON.stringify({ position, answers })) } catch {} }, [restored, storageKey, position, answers])
-  const finished = position >= unit.quiz.length
-  const item = finished ? null : unit.quiz[position]
-  const score = answers.reduce<number>((n, a, i) => n + (a === unit.quiz[i]?.correct ? 1 : 0), 0)
-  useEffect(() => {
-    if (!finished || !ctx || recordedRef.current || answers.length < unit.quiz.length) return
-    recordedRef.current = true
-    void ctx.post({ type: 'recordQuiz', scope: unit.id, score, total: unit.quiz.length }, { reload: false })
-  }, [finished, ctx, score, unit.id, unit.quiz.length, answers.length])
-  const retake = () => { recordedRef.current = false; setPosition(0); setPicked(null); setAnswers([]); try { localStorage.removeItem(storageKey) } catch {} }
+    if (ctx && pendingRef.current) {
+      const pending = pendingRef.current
+      pendingRef.current = null
+      void ctx.post({ type: 'recordQuiz', scope: unit.id, score: pending.score, total: pending.total }, { reload: false })
+    }
+  }, [ctx, unit.id])
   return <Shell homeHref={homeHref}><p className="history-eyebrow">Check yourself</p><h1>{unit.title}</h1><SyncNotice error={error} />
-    {finished ? <article className="history-card"><p className="history-meta">Quiz complete</p><h2>{score}/{unit.quiz.length}</h2>
-      <p>{score === unit.quiz.length ? 'Clean sweep — now practise arguing from the evidence.' : 'Re-read the short answer, then try again. Retakes are allowed; attempted and mastered stay distinct in your progress.'}</p>
-      <p className="history-actions"><button type="button" onClick={retake}>Retake quiz</button> <Link href={`${unitHref(unit)}/practice`}>Practice</Link> <Link href={unitHref(unit)}>Back to unit</Link></p></article>
-    : item ? <article className="history-card history-quiz-item" data-quiz-id={item.id}>
-      <p className="history-meta">Question {position + 1} of {unit.quiz.length}</p>
-      <h2 className="history-question">{item.question}</h2>
-      <div className="history-quiz-options">{item.options.map((option, i) => {
-        const cls = picked === null ? '' : i === item.correct ? ' correct' : i === picked ? ' wrong' : ''
-        return <button key={i} type="button" className={`history-quiz-option${cls}`} aria-pressed={picked === i} disabled={picked !== null} onClick={() => { setPicked(i); setAnswers(prev => { const next = [...prev]; next[position] = i; return next }) }}>{option}</button>
-      })}</div>
-      {picked !== null ? <><p role="status">{picked === item.correct ? 'Correct. ' : 'Not quite. '}{item.explanation}<CitationLine item={item} /></p>
-        <p className="history-actions"><button type="button" onClick={() => { setPicked(null); setPosition(p => p + 1) }}>{position + 1 === unit.quiz.length ? 'See score' : 'Next question'}</button></p></> : null}
-    </article> : null}
+    <QuizPanel
+      heading={null}
+      storageKey={`history-quiz-session:${unit.id}`}
+      questions={unit.quiz.map(item => ({
+        id: item.id,
+        question: item.question,
+        options: item.options,
+        answer: item.correct,
+        why: item.explanation,
+        footer: <CitationLine item={item} />,
+      }))}
+      onComplete={(score, total) => {
+        if (ctx) void ctx.post({ type: 'recordQuiz', scope: unit.id, score, total }, { reload: false })
+        else pendingRef.current = { score, total }
+      }}
+      finishedActions={({ score, total, retake }) => <>
+        <p>{score === total ? 'Clean sweep — now practise arguing from the evidence.' : 'Re-read the short answer, then try again. Retakes are allowed; attempted and mastered stay distinct in your progress.'}</p>
+        <button type="button" className="sf-pill sf-pill-primary" onClick={retake}>Retake quiz</button>
+        <Link className="sf-pill" href={`${unitHref(unit)}/practice`}>Practice</Link>
+        <Link className="sf-pill" href={unitHref(unit)}>Back to unit</Link>
+      </>}
+    />
   </Shell>
 }
 

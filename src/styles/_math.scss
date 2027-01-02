@@ -39,7 +39,7 @@
 
   h1 {
     margin: 0.25rem 0 0.5rem;
-    font-size: clamp(1.75rem, 5vw, 2.75rem);
+    font-size: var(--h1-study);
   }
 
   p {
@@ -107,33 +107,6 @@
 .math-next {
   font-family: $font-meta;
   font-size: 0.875rem;
-}
-
-.math-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  align-items: center;
-  margin: 0.75rem 0;
-}
-
-.math-button {
-  border: 1px solid $accent;
-  background: $accent;
-  color: $on-accent;
-  border-radius: $pill;
-  padding: 0.45rem 1rem;
-  font-weight: 600;
-
-  &:disabled {
-    opacity: 0.45;
-    cursor: not-allowed;
-  }
-}
-
-.math-button-ghost {
-  background: transparent;
-  color: $accent;
 }
 
 // KaTeX: display formulas scroll horizontally in place; inline
@@ -335,62 +308,6 @@
     margin-top: 0.5rem;
     color: $dim;
   }
-}
-
-.math-flashcard {
-  display: block;
-  width: 100%;
-  text-align: left;
-  border: 1px solid $border;
-  border-radius: $radius;
-  background: $surface;
-  color: $text;
-  padding: $card-pad;
-  min-height: 9rem;
-
-  .math-meta {
-    display: block;
-    margin-top: 1rem;
-  }
-}
-
-.math-quiz-item {
-  border: 1px solid $border;
-  border-radius: $radius-sm;
-  background: $surface;
-  padding: $card-pad;
-  margin: 0 0 1rem;
-
-  legend {
-    font-weight: 600;
-    padding: 0 0.25rem;
-  }
-}
-
-.math-quiz-option {
-  display: flex;
-  gap: 0.6rem;
-  align-items: baseline;
-  padding: 0.45rem 0.6rem;
-  border-radius: $radius-sm;
-  cursor: pointer;
-
-  input {
-    flex: none;
-  }
-}
-
-.math-quiz-correct {
-  background: $teal-bg;
-}
-
-.math-quiz-wrong {
-  background: $red-bg;
-}
-
-.math-quiz-explanation {
-  margin: 0.5rem 0 0;
-  max-width: 72ch;
 }
 
 .math-practice-item {

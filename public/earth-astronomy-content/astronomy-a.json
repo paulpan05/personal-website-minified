@@ -770,7 +770,7 @@
     },
     {
      "sourceId": "openstax-astronomy-2e",
-     "note": "Plain-entry readability floor."
+     "note": "Introductory treatment."
     },
     {
      "sourceId": "iau-codata",
@@ -2580,7 +2580,7 @@
        ]
       },
       {
-       "text": "Doppler shifts measure radial velocities from metres per second for exoplanet hosts to large fractions of light speed for quasars. A shift of 1 nm at 500 nm means 600 km/s. Because the fractional shift delta lambda / lambda is the same for every line, the shift in nanometres grows with wavelength. Binary star orbits and galaxy rotation enter through this relation — the relativistic form at high speed — because they are peculiar velocities, motion through space. Cosmological redshift is different: it is not a velocity through space but the stretching of wavelength by expansion, 1+z = a_observed/a_emitted, the ratio of cosmic scale factors between emission and observation; the two add for a galaxy with both recession and peculiar motion, and only at low redshift does the cosmological part approximate a Doppler shift.",
+       "text": "Doppler shifts measure radial velocities from metres per second for exoplanet hosts to large fractions of light speed for relativistic quasar outflows and jets — not for the systemic redshift of quasars themselves, which is cosmological. A shift of 1 nm at 500 nm means 600 km/s. Because the fractional shift delta lambda / lambda is the same for every line, the shift in nanometres grows with wavelength. Binary star orbits and galaxy rotation enter through this relation — the relativistic form at high speed — because they are peculiar velocities, motion through space. Cosmological redshift is different: it is not a velocity through space but the stretching of wavelength by expansion, 1+z = a_observed/a_emitted, the ratio of cosmic scale factors between emission and observation; for a galaxy with both cosmological redshift and peculiar motion the factors multiply, 1+z_observed = (1+z_cosmological)(1+z_peculiar); simple addition of the two redshifts neglects the cross term and is only an approximation when both shifts are small. Only at low redshift does the cosmological part approximate a Doppler shift.",
        "claimIds": [
         "C06",
         "C07"
@@ -2671,7 +2671,7 @@
     },
     {
      "id": "limits",
-     "title": "Limits: real sources are not ideal blackbodies",
+     "title": "Limits: opacity, dust, redshift degeneracies, non-equilibrium",
      "bullets": [
       {
        "text": "Stellar atmospheres have wavelength-dependent opacity (how strongly matter blocks light at each wavelength), so different wavelengths escape from different depths and temperatures. The observed spectrum is a superposition, not a single Planck curve; colour temperature (from a spectral ratio), effective temperature (from total flux), and excitation temperature (from atomic level populations) differ measurably. Model atmospheres, the next unit's subject, replace the blackbody shortcut when percent accuracy matters.",
@@ -2984,7 +2984,7 @@
     },
     {
      "id": "q4",
-     "question": "A line shifted from 500 to 501 nm implies velocity near:",
+     "question": "A purely kinematic (Doppler) line shift from 500 to 501 nm implies velocity near:",
      "options": [
       "600 km/s",
       "60 km/s",
@@ -3047,7 +3047,7 @@
     },
     {
      "id": "q7",
-     "question": "A compact radio source shows brightness temperature above 1e11 K, far above any plausible thermal gas temperature in it. This indicates:",
+     "question": "A compact radio source shows brightness temperature above 1e11 K. Comparing brightness temperature with plausible kinetic temperatures, this indicates:",
      "options": [
       "Cold dust cloud emission",
       "A perfect blackbody source",
@@ -4861,11 +4861,11 @@
    "entry": {
     "invitation": "A bigger telescope gathers more light, but faint-object astronomy is a fight against noise, not just darkness.",
     "whyItMatters": "Every observation proposal, survey design, and non-detection claim rests on a noise budget. Getting it right separates a detection from a wish.",
-    "shortAnswer": "A telescope collects photons at a rate proportional to its collecting area and the source flux, reduced by atmospheric transmission, mirror reflectivity, instrument throughput, and detector quantum efficiency. Those source photons arrive randomly, so counting them carries Poisson noise equal to the square root of the count. The sky itself glows, from airglow, zodiacal light (sunlight scattered by interplanetary dust), and thermal emission, adding background photons in every pixel whose Poisson noise often dominates for faint sources. Detectors add read noise per pixel per readout and dark current that grows with exposure time and temperature. Signal-to-noise ratio is source counts divided by the square root of all variance terms: source, sky, dark, and read noise squared summed over pixels. In the background-limited regime signal-to-noise grows as telescope diameter times square root of exposure time; 2× the diameter equals 4× the exposure time. Resolution, field of view, and spectral coverage trade against sensitivity, so instrument design is budget allocation under physics constraints.",
+    "shortAnswer": "A telescope collects photons at a rate proportional to its collecting area and the source flux, reduced by atmospheric transmission, mirror reflectivity, instrument throughput, and detector quantum efficiency. Those source photons arrive randomly, so counting them carries Poisson noise equal to the square root of the count. The sky itself glows, from airglow, zodiacal light (sunlight scattered by interplanetary dust), and thermal emission, adding background photons in every pixel whose Poisson noise often dominates for faint sources. Detectors add read noise per pixel per readout and dark current that grows with exposure time and temperature. Signal-to-noise ratio is source counts divided by the square root of all variance terms: source, sky, dark, and read noise squared summed over pixels. In the background-limited regime, for a fixed angular aperture and fixed throughput and conditions, signal-to-noise grows as telescope diameter times square root of exposure time; 2× the diameter then equals 4× the exposure time. A diffraction-limited extraction, whose aperture shrinks as diameter grows, can instead scale as diameter squared times square root of time. Resolution, field of view, and spectral coverage trade against sensitivity, so instrument design is budget allocation under physics constraints.",
     "canSay": [
      "Signal counts scale with area, throughput, quantum efficiency, time.",
      "Poisson noise is square root of counts for source and sky alike.",
-     "Background-limited signal-to-noise scales as diameter times root time.",
+     "Background-limited signal-to-noise scales as diameter times root time at fixed angular aperture; diffraction-limited extraction can gain another factor of diameter.",
      "Read noise and dark current add variance per pixel."
     ],
     "shouldNotClaim": [
@@ -4890,7 +4890,7 @@
     },
     {
      "id": "C04",
-     "claim": "Background-limited SNR scales as D sqrt(t); source-limited SNR scales as D sqrt(t) with different constants, read-noise-limited as D^2 t."
+     "claim": "Background-limited SNR scales as D sqrt(t) at fixed angular aperture and throughput, and can scale as D^2 sqrt(t) for diffraction-limited extraction; source-limited SNR scales as D sqrt(t) with different constants, read-noise-limited as D^2 t."
     },
     {
      "id": "C05",
@@ -4951,7 +4951,7 @@
        ]
       },
       {
-       "text": "Detector terms enter differently. Read noise, a few electrons rms in modern devices, adds variance per pixel per read independent of exposure time, favouring long exposures and pixel binning. Dark current accumulates with time and roughly doubles every six to seven degrees Celsius, favouring cooling. Optimal strategy balances these against saturation and cosmic rays.",
+       "text": "Detector terms enter differently. Read noise, a few electrons rms in modern devices, adds variance per pixel per read independent of exposure time, favouring long exposures and on-detector pixel binning, which reads combined charge once; software binning after readout does not remove read noise already incurred. Dark current accumulates with time and roughly doubles every six to seven degrees Celsius, favouring cooling. Optimal strategy balances these against saturation and cosmic rays.",
        "claimIds": [
         "C03"
        ],
@@ -4963,7 +4963,7 @@
        ]
       },
       {
-       "text": "Signal-to-noise regimes follow which variance dominates. Source-limited: SNR grows as sqrt(S). Background-limited: SNR proportional to S over sqrt(B), scaling as diameter times sqrt(time). Read-noise-limited: SNR proportional to S itself, scaling as D squared times t, so aperture is doubly precious. Naming the regime is the first step of any feasibility claim.",
+       "text": "Signal-to-noise regimes follow which variance dominates. Source-limited: SNR grows as sqrt(S). Background-limited: SNR proportional to S over sqrt(B), scaling as diameter times sqrt(time) when the angular aperture, throughput and conditions are held fixed; if the extraction aperture is diffraction-limited and shrinks with diameter, the sky in the aperture falls and scaling can approach diameter squared times sqrt(time). Read-noise-limited: SNR proportional to S itself, scaling as D squared times t, so aperture is doubly precious. Naming the regime is the first step of any feasibility claim.",
        "claimIds": [
         "C04",
         "C03"
@@ -5022,7 +5022,7 @@
        ]
       },
       {
-       "text": "Bright-source precision hits systematics, not photons. Flat-field errors, shutter timing, nonlinearity, and atmospheric scintillation floor single-star ground-based photometry near a tenth of a percent, about one millimagnitude. Differential ensemble methods, which average many comparison stars, can improve on that single-star floor and reach millimagnitude precision, and below it in favourable cases, while stable space photometry reaches tens of parts per million over suitable timescales. Claims below the demonstrated systematic floor need the budget shown, not just photon counts.",
+       "text": "Bright-source precision hits systematics, not photons. Flat-field errors, shutter timing, nonlinearity, and atmospheric scintillation floor single-star ground-based photometry in the range of a tenth of a percent to a percent, roughly one to ten millimagnitudes depending on conditions and calibration. Differential ensemble methods, which average many comparison stars, can improve on that single-star floor and reach about millimagnitude precision, and below it in favourable cases, while stable space photometry reaches tens of parts per million over suitable timescales. Claims below the demonstrated systematic floor need the budget shown, not just photon counts.",
        "claimIds": [
         "C09"
        ],
@@ -5455,7 +5455,7 @@
      "id": "q6",
      "question": "Read noise favours which strategy?",
      "options": [
-      "Longer exposures, binning",
+      "Longer exposures, on-detector binning",
       "Higher detector temperature",
       "Many very short exposures",
       "Much smaller pixels"
@@ -6461,7 +6461,7 @@
    "entry": {
     "invitation": "Astronomers still measure brightness on a scale invented in antiquity, now made precise: magnitudes, where smaller means brighter.",
     "whyItMatters": "Photometry is the workhorse measurement: light curves, colour-magnitude diagrams, and distance moduli all start here. Its traps, extinction and calibration, bias everything downstream if ignored.",
-    "shortAnswer": "Magnitude difference is −2.5 × log10(flux ratio), so 5 magnitudes equal a factor of 100 in flux. Apparent magnitude measures flux received; absolute magnitude is the apparent magnitude a source would have at 10 parsecs, converting brightness into luminosity. Their difference, the distance modulus, grows as 5 × log10(distance / 10 pc). Real measurements happen through filters, so magnitude belongs to a bandpass: U, B, V, or modern survey filters, calibrated against standard stars. Colour is a difference of magnitudes in two bands, a crude spectral slope and temperature indicator. Dust between us and the source absorbs and scatters blue light more than red, causing extinction, total dimming, and reddening, colour shift. Observed colour mixes intrinsic colour with reddening; separating them, using known intrinsic colours, infrared bands where extinction is small, or colour-colour diagrams, is essential before colour means temperature or distance modulus means distance.",
+    "shortAnswer": "Magnitude difference is −2.5 × log10(flux ratio), so 5 magnitudes equal a factor of 100 in flux. Apparent magnitude measures flux received; absolute magnitude is the apparent magnitude a source would have at 10 parsecs, converting brightness into luminosity. Their difference, the observed distance modulus m − M, equals 5 × log10(distance / 10 pc) + A, with A the extinction in the same band. Real measurements happen through filters, so magnitude belongs to a bandpass: U, B, V, or modern survey filters, calibrated against standard stars. Colour is a difference of magnitudes in two bands, a crude spectral slope and temperature indicator. Dust between us and the source absorbs and scatters blue light more than red, causing extinction, total dimming, and reddening, colour shift. Observed colour mixes intrinsic colour with reddening; separating them, using known intrinsic colours, infrared bands where extinction is small, or colour-colour diagrams, is essential before colour means temperature or distance modulus means distance.",
     "canSay": [
      "5 magnitudes equal a factor of 100 in flux.",
      "Absolute magnitude is apparent magnitude at 10 parsecs.",
@@ -6510,7 +6510,7 @@
     },
     {
      "id": "C09",
-     "claim": "Surface brightness is distance-independent for resolved sources in Euclidean space, dimming as (1+z)^4 cosmologically."
+     "claim": "Bolometric surface brightness is distance-independent for resolved sources in Euclidean space, dimming as (1+z)^4 cosmologically."
     },
     {
      "id": "C10",
@@ -6553,7 +6553,7 @@
        ]
       },
       {
-       "text": "Absolute magnitude removes distance: M equals m minus five log(d over ten parsecs). Sun at ten parsecs would shine at V magnitude four point eight three, a modest naked-eye star. Luminosity ratios follow magnitude differences with same Pogson factor, and bolometric magnitude sums all wavelengths using bolometric correction.",
+       "text": "Absolute magnitude removes distance and extinction together: in any one band, M equals m minus five log(d over ten parsecs) minus A, where A is the extinction in that same band; the shorter form without A holds only for an already extinction-corrected apparent magnitude. Sun at ten parsecs would shine at V magnitude four point eight three, a modest naked-eye star. Luminosity ratios follow magnitude differences with same Pogson factor, and bolometric magnitude sums all wavelengths using bolometric correction.",
        "claimIds": [
         "C03",
         "C08"
@@ -6633,7 +6633,7 @@
        ]
       },
       {
-       "text": "Photometric calibration chains reach millimagnitude repeatability in surveys using overlapping fields, standard stars, and atmospheric monitoring. Residual zero-point errors of one to two percent, zero point zero one to zero point zero two magnitudes, often dominate bright-star error budgets, while the faint end is photon and sky noise from the noise budget of AS07.",
+       "text": "Photometric calibration chains in well-run surveys reach millimagnitude repeatability using overlapping fields, standard stars, and atmospheric monitoring — a survey-operations result that introductory magnitude treatments describe only in outline, so the figure should be read as best-practice performance, not a property of photometry itself. Residual zero-point errors of one to two percent, zero point zero one to zero point zero two magnitudes, often dominate bright-star error budgets, while the faint end is photon and sky noise from the noise budget of AS07.",
        "claimIds": [
         "C07"
        ],
@@ -6663,7 +6663,7 @@
        ]
       },
       {
-       "text": "Error propagation is logarithmic: fractional distance error about zero point four six times modulus error in magnitudes. Modulus uncertainty of 0.1 magnitude gives about 4.6 percent distance error; 0.5 magnitude gives about 26 percent (exact factor 10^(0.5/5), above the linear approximation). Quoting distances without modulus error budget, including M calibration and extinction, hides the dominant terms.",
+       "text": "Error propagation is logarithmic: fractional distance error about zero point four six times modulus error in magnitudes. Modulus uncertainty of 0.1 magnitude gives about 4.6 percent distance error; a symmetric ±0.5 magnitude uncertainty gives about +26 percent and −21 percent in distance (exact factors 10^(±0.5/5)), an asymmetry the linear approximation hides. Quoting distances without modulus error budget, including M calibration and extinction, hides the dominant terms.",
        "claimIds": [
         "C02"
        ],
@@ -6687,7 +6687,7 @@
        ]
       },
       {
-       "text": "Surface brightness conservation surprises intuition: resolved galaxy surface brightness, magnitudes per square arcsecond, is independent of distance locally because flux and solid angle both fall as distance squared. Cosmological redshift dims it as (one plus z) to fourth, ten log(1+z) magnitudes, a test of expanding universe and a selection effect against high-redshift extended sources.",
+       "text": "Surface brightness conservation surprises intuition: resolved galaxy surface brightness, magnitudes per square arcsecond, is independent of distance locally because flux and solid angle both fall as distance squared. Cosmological redshift dims bolometric surface brightness as (one plus z) to the fourth, ten log(1+z) magnitudes — the bolometric law; a fixed observed band samples different rest wavelengths and dims differently — a test of expanding universe and a selection effect against high-redshift extended sources.",
        "claimIds": [
         "C09"
        ],
@@ -6746,7 +6746,7 @@
        ]
       },
       {
-       "text": "Frontier photometry, time-domain surveys alerting on transients, must calibrate in real time against references with different seeing and background. Difference imaging subtracts static sky to find variable flux; artefacts near bright stars mimic transients. Injection tests measure completeness and false rate, the discriminating evidence behind any transient rate claim.",
+       "text": "Frontier photometry, time-domain surveys alerting on transients, must calibrate in real time against references with different seeing and background. Difference imaging subtracts static sky to find variable flux; artefacts near bright stars mimic transients. Injection-recovery tests measure completeness; the false-positive rate needs complementary controls such as negative-image and blank-field tests, and together they are the discriminating evidence behind any transient rate claim.",
        "claimIds": [
         "C07"
        ],

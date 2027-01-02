@@ -15,6 +15,13 @@
     overflow-wrap: anywhere;
   }
 
+  // Section/unit h1s sit outside .literature-header; same
+  // Study-form H1 standard as the home header.
+  h1 {
+    margin: 0.25rem 0 0.5rem;
+    font-size: var(--h1-study);
+  }
+
   button {
     font: inherit;
     cursor: pointer;
@@ -35,7 +42,7 @@
 
   h1 {
     margin: 0.25rem 0 0.5rem;
-    font-size: clamp(1.75rem, 5vw, 2.75rem);
+    font-size: var(--h1-study);
   }
 }
 
@@ -141,19 +148,6 @@
   .literature-option-wrong {
     opacity: 0.65;
     text-decoration: line-through;
-  }
-}
-
-.literature-chapters {
-  list-style: none;
-  padding: 0;
-
-  button {
-    background: none;
-    border: none;
-    color: inherit;
-    padding: 0.25rem 0;
-    text-align: left;
   }
 }
 

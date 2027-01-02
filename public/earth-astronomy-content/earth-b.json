@@ -1686,7 +1686,7 @@
        ]
       },
       {
-       "text": "Silica content organizes chemistry: felsic rocks exceed about sixty-five weight percent silica, intermediate rocks span fifty-two to sixty-five, mafic rocks forty-five to fifty-two, and ultramafic rocks below forty-five. Silica governs melt viscosity and mineralogy together, linking classification to eruption behaviour examined in later units.",
+       "text": "Silica content organizes chemistry into approximate teaching categories: felsic rocks exceed about sixty-five weight percent silica, intermediate rocks span fifty-two to sixty-five, mafic rocks forty-five to fifty-two, and ultrabasic rocks fall below forty-five. That chemical scale is not the same as modal mineral classification: ultramafic names a rock dominated by olivine and pyroxene with little feldspar, whatever its exact silica percentage, so an ultramafic rock need not be ultrabasic and the two labels must not be interchanged. Silica governs melt viscosity and mineralogy together, linking classification to eruption behaviour examined in later units.",
        "claimIds": [
         "C04"
        ],
@@ -1755,7 +1755,7 @@
        ]
       },
       {
-       "text": "Columnar joints polygonally fracture cooling lava flows and shallow intrusions as contraction stresses organize into hexagonal columns perpendicular to cooling surfaces, spectacularly at the Giant's Causeway and Devils Tower. Column diameter correlates with cooling rate, narrower where cooling was faster, giving a field-measurable thermal indicator.",
+       "text": "Columnar joints polygonally fracture cooling lava flows and shallow intrusions as contraction stresses organize into hexagonal columns whose axes lie perpendicular to cooling surfaces, the longitudinal joint planes running along each column, spectacularly at the Giant's Causeway and Devils Tower. Column diameter correlates with cooling rate, narrower where cooling was faster, giving a field-measurable thermal indicator.",
        "claimIds": [
         "C09"
        ],
@@ -1767,7 +1767,7 @@
        ]
       },
       {
-       "text": "Contacts order events and conditions: chilled fine margins against baked, recrystallized host rock prove intrusion into cooler solid rock, xenoliths sample wall rock and deeper levels, and contact aureoles of metamorphosed host map the thermal footprint. Flow tops, by contrast, oxidize, vesiculate, and weather before burial by the next flow.",
+       "text": "Contacts order events and conditions: chilled fine margins against baked, recrystallized host rock show emplacement against cooler solid material, but alone they do not prove intrusion — a lava flow can chill against and bake the substrate beneath it. Intrusion is established by the contact geometry as a whole: cross-cutting relations, chilled and baked margins above as well as below the body, xenoliths sampling wall rock and deeper levels, and contact aureoles of metamorphosed host mapping the thermal footprint. Flow tops, by contrast, oxidize, vesiculate, and weather before burial by the next flow.",
        "claimIds": [
         "C10"
        ],
@@ -1869,14 +1869,14 @@
    "code": null,
    "practice": {
     "title": "Name the rocks",
-    "prompt": "Specimen A: coarse crystals of quartz, pink feldspar, and biotite, grains 5 mm. Specimen B: black, fine-grained, olivine and pyroxene phenocrysts, vesicles. Specimen C: large plagioclase phenocrysts in fine grey groundmass. Name each, give intrusive or volcanic, and justify.",
+    "prompt": "Specimen A: coarse crystals of quartz, pink feldspar, and biotite, grains 5 mm. Specimen B: black, fine-grained, olivine and pyroxene phenocrysts, vesicles. Specimen C: large plagioclase phenocrysts in fine grey groundmass. Name each as far as the evidence allows, give intrusive or volcanic, justify, and state what extra evidence would firm up any tentative name.",
     "checker": {
      "type": "rubric"
     },
     "rubric": [
      "Names A granite, plutonic, from coarse felsic mineralogy.",
      "Names B basalt, volcanic, from mafic phenocrysts, fine grain, vesicles.",
-     "Names C porphyritic andesite, two-stage cooling.",
+     "Names C porphyritic, two-stage cooling; andesite only tentative from texture and plagioclase alone — mineral proportions or chemistry needed to distinguish it from porphyritic basalt or dacite.",
      "Uses texture plus mineralogy, not colour alone."
     ],
     "solution": "A is granite: phaneritic texture and quartz-feldspar-biotite mineralogy, slow subsurface cooling. B is basalt: aphanitic mafic lava with olivine-pyroxene phenocrysts and vesicles. C is porphyritic andesite: phenocrysts grew at depth, groundmass froze rapidly after eruption."
@@ -1997,7 +1997,7 @@
     {
      "id": "k9",
      "front": "Columnar joints form by what?",
-     "back": "Contraction fracturing perpendicular to cooling surfaces in flows and sills.",
+     "back": "Contraction fracturing in flows and sills; column axes perpendicular to cooling surfaces, joint planes along the columns.",
      "claimIds": [
       "C09"
      ],
@@ -2091,13 +2091,13 @@
      "id": "q4",
      "question": "A tabular intrusion parallel to bedding is a:",
      "options": [
-      "Dike cutting across strata",
-      "Volcanic neck conduit",
-      "Sill parallel to bedding",
-      "Batholith composite pluton"
+      "Dike",
+      "Volcanic neck",
+      "Sill",
+      "Batholith"
      ],
      "answerIndex": 2,
-     "explanation": "Sills spread along layering planes.",
+     "explanation": "A sill is the tabular intrusion emplaced parallel to bedding; dikes cut across layering.",
      "claimIds": [
       "C06"
      ],
@@ -2131,7 +2131,7 @@
     },
     {
      "id": "q6",
-     "question": "Columnar joints orient perpendicular to:",
+     "question": "Column axes in columnar jointing generally orient perpendicular to:",
      "options": [
       "Regional stress direction",
       "Bedding in host strata",
@@ -2139,7 +2139,7 @@
       "Cooling surfaces of flows"
      ],
      "answerIndex": 3,
-     "explanation": "Contraction columns grow from cooling surfaces.",
+     "explanation": "Column axes grow perpendicular to cooling surfaces; the longitudinal joint planes run along the columns.",
      "claimIds": [
       "C09"
      ],
@@ -3156,10 +3156,10 @@
    "sections": [
     {
      "id": "mechanism",
-     "title": "Mechanism: separation makes evolution",
+     "title": "Mechanism: crystal separation, partitioning, assimilation",
      "bullets": [
       {
-       "text": "In fractional crystallization, crystals are physically separated from melt by settling, flotation, filter pressing, or growth on chamber walls, so they no longer re-equilibrate fully. Removing olivine and pyroxene, typically 40 to 50 weight percent silica, from basalt near 50 weight percent drives residual liquid toward andesite and rhyolite compositions.",
+       "text": "In fractional crystallization, crystals are physically separated from melt by settling, flotation, filter pressing, or growth on chamber walls, so they no longer re-equilibrate fully. Olivine is silica-poor, near 40 weight percent silica, so removing it from basalt near 50 weight percent raises the residual liquid silica share; many pyroxenes, by contrast, exceed 50 weight percent silica, and removing a phase richer in silica than the liquid would lower, not raise, liquid silica. Whether residual liquid moves toward andesite and rhyolite therefore follows from mass balance over the complete crystallizing assemblage — olivine, pyroxene, plagioclase and oxides in their actual proportions and mineral-specific compositions — together with alkali enrichment as magnesium, iron, calcium and nickel are stripped out.",
        "claimIds": [
         "C01"
        ],
@@ -3183,7 +3183,7 @@
        ]
       },
       {
-       "text": "Bowen's reaction series captures the cooling order olivine, pyroxene, amphibole, biotite on one branch and calcium-rich to sodium-rich plagioclase on the other, ending with potassium feldspar, muscovite and quartz. It is a useful map for dry, low-pressure basaltic systems, not a law when water, pressure, or alkalinity change phase stability.",
+       "text": "Bowen's reaction series captures the cooling order olivine, pyroxene, amphibole, biotite on one branch and calcium-rich to sodium-rich plagioclase on the other, ending with potassium feldspar, muscovite and quartz. It is an idealized framework, not a law: amphibole, biotite and muscovite in the sequence are hydrous minerals, so that full sequence cannot crystallize from a genuinely dry system. Dry, low-pressure basaltic fractionation follows the anhydrous part of the series (olivine, pyroxene, plagioclase, oxides); hydrous magmas follow different paths in which amphibole and micas appear and plagioclase is suppressed, and pressure or alkalinity likewise change phase stability.",
        "claimIds": [
         "C03"
        ],
@@ -3295,7 +3295,7 @@
        ]
       },
       {
-       "text": "Mixing is linear in concentration space but curved in ratio-ratio plots, because denominators change as end members blend. A 50:50 mix of basalt at 50 weight percent silica and rhyolite at 75 weight percent gives 62.5 weight percent silica only if masses are equal and no crystals are added or removed during blending.",
+       "text": "Mixing is linear in concentration space and generally curved in ratio-ratio plots, because denominators change as end members blend — though ratio-ratio mixing can be linear when the ratios share a denominator or the denominator concentrations vary proportionally. A 50:50 mix of basalt at 50 weight percent silica and rhyolite at 75 weight percent gives 62.5 weight percent silica only if masses are equal and no crystals are added or removed during blending.",
        "claimIds": [
         "C04"
        ],
@@ -3307,7 +3307,7 @@
        ]
       },
       {
-       "text": "Diffusion chronometry uses element gradients in crystals: with diffusivities near $10^{-16}$ to $10^{-20}$ square metres per second at magmatic temperatures, zoning over tens of micrometres can relax in years to millennia, depending on the element and temperature. Those times date the last recharge or heating event, not necessarily the total lifetime of the magmatic system.",
+       "text": "Diffusion chronometry uses element gradients in crystals: with diffusivities for some element-mineral systems near $10^{-16}$ to $10^{-20}$ square metres per second at magmatic temperatures (values are system- and temperature-specific), zoning over tens of micrometres can relax in years to millennia, depending on the element and temperature. Those times constrain elapsed time since an identifiable compositional or thermal disturbance, conditional on the assumed thermal history and initial profile; interpreting that disturbance as a recharge or heating event takes additional evidence, and the time is not necessarily the total lifetime of the magmatic system.",
        "claimIds": [
         "C11"
        ],
@@ -3555,7 +3555,7 @@
     {
      "id": "k10",
      "front": "What does diffusion chronometry date?",
-     "back": "Time since a zoning gradient was created, often the last recharge/heating, not total chamber lifetime.",
+     "back": "Elapsed time since a zoning gradient was disturbed, conditional on thermal history and initial profile; not total chamber lifetime, and a recharge event needs extra evidence.",
      "claimIds": [
       "C11"
      ],
@@ -3722,13 +3722,13 @@
      "id": "q8",
      "question": "Diffusion profiles in crystals primarily constrain:",
      "options": [
-      "Last heating timing",
+      "Time since a thermal/compositional disturbance",
       "Eruption column height",
       "Mantle source age",
       "Plate velocity rate"
      ],
      "answerIndex": 0,
-     "explanation": "Gradient relaxation dates recent thermal/compositional disturbance.",
+     "explanation": "Gradient relaxation constrains time since a disturbance, given an assumed thermal history and initial profile.",
      "claimIds": [
       "C11"
      ],
@@ -3841,7 +3841,7 @@
    "sources": [
     {
      "sourceId": "earle-physical-geology-2e",
-     "note": "Open entry spine for crystallization and textures"
+     "note": "Introductory treatment of crystallization, textures and igneous rock classification"
     },
     {
      "sourceId": "marshak-earth-7e",
@@ -3850,6 +3850,10 @@
     {
      "sourceId": "langmuir-broecker-habitable",
      "note": "Crust formation and reservoir-scale differentiation context"
+    },
+    {
+     "sourceId": "philpotts-ague-2009",
+     "note": "Specialist petrology: mineral compositions, partition coefficients, olivine-melt iron-magnesium exchange, diffusion chronometry assumptions"
     }
    ],
    "datedFacts": [
@@ -6288,7 +6292,7 @@
    "entry": {
     "invitation": "A schist glittering with garnet was once mud on a sea floor. Its minerals are a thermometer and pressure gauge combined.",
     "whyItMatters": "Metamorphic rocks are the main record of mountain building, subduction and crustal thickening. Reading their pressure-temperature paths reconstructs vanished orogens and the thermal state of deep crust.",
-    "shortAnswer": "When a rock is buried, heated, or infiltrated by fluid, its minerals may no longer be the stable assemblage, so reactions grow new minerals better suited to the new conditions. Which minerals appear depends on bulk composition (the rock's overall chemistry) as well as pressure and temperature: a mudstone (a pelite, meaning a mud-rich rock) grows garnet, staurolite and kyanite as grade, the intensity of metamorphism, rises, while a basalt becomes greenschist, amphibolite, or eclogite. Metamorphic facies group assemblages formed under similar conditions, and index minerals map grade across a region. Thermobarometry uses element partitioning (how elements divide between coexisting minerals) and net-transfer reactions (reactions that move material between minerals as pressure or temperature changes) to estimate peak pressure and temperature, often to within about fifty degrees and one kilobar when equilibrium held, a pressure unit where one kilobar corresponds to roughly 3.6 kilometres of burial. Zoned garnets, large crystals called porphyroblasts, and their inclusion trails preserve earlier stages, letting geologists reconstruct a pressure-temperature-time path rather than a single point. Fluids catalyse reactions and carry elements, so dry rocks can preserve metastable assemblages (mineral sets persisting outside their stability field because reaction is too slow) far from equilibrium. The path shape, clockwise for collisional burial then exhumation, distinguishes tectonic settings. Combined with radiometric ages on metamorphic minerals, those paths become a timed record of burial, heating and return to the surface.",
+    "shortAnswer": "When a rock is buried, heated, or infiltrated by fluid, its minerals may no longer be the stable assemblage, so reactions grow new minerals better suited to the new conditions. Which minerals appear depends on bulk composition (the rock's overall chemistry) as well as pressure and temperature: a mudstone (a pelite, meaning a mud-rich rock) grows garnet, staurolite and kyanite as grade, the intensity of metamorphism, rises, while a basalt becomes greenschist, amphibolite, or eclogite. Metamorphic facies group assemblages formed under similar conditions, and index minerals map grade across a region. Thermobarometry uses element partitioning (how elements divide between coexisting minerals) and net-transfer reactions (reactions that move material between minerals as pressure or temperature changes) to estimate peak pressure and temperature, often to within about fifty degrees and one kilobar when equilibrium held; one kilobar corresponds to roughly 3.6 kilometres of burial. Zoned garnets, large crystals called porphyroblasts, and their inclusion trails preserve earlier stages, letting geologists reconstruct a pressure-temperature-time path rather than a single point. Fluids catalyse reactions and carry elements, so dry rocks can preserve metastable assemblages (mineral sets persisting outside their stability field because reaction is too slow) far from equilibrium. Path shape, clockwise for collisional burial then exhumation, favours some tectonic interpretations over others without uniquely identifying a setting. Combined with radiometric ages on metamorphic minerals, those paths become a timed record of burial, heating and return to the surface.",
     "canSay": [
      "Mineral assemblages constrain pressure-temperature conditions for a given bulk composition.",
      "Zoned porphyroblasts preserve path history, not only peak conditions.",
@@ -6361,7 +6365,7 @@
      "title": "Mechanism: reactions to new conditions",
      "bullets": [
       {
-       "text": "Heating a mudstone drives dehydration reactions: chlorite and muscovite break down to biotite, then garnet, staurolite, kyanite and finally sillimanite plus melt at temperatures from roughly 400 to above 700 degrees Celsius. Each index mineral zone mapped in the field marks where its reaction was crossed.",
+       "text": "Heating a mudstone drives dehydration reactions. The classic Barrovian index-mineral succession in pelites runs chlorite, biotite, garnet, staurolite, kyanite and finally sillimanite plus melt as temperature rises from roughly 400 to above 700 degrees Celsius, but it is illustrative, not one universal reaction sequence: individual reactions depend on bulk composition and pressure, and the kyanite-to-sillimanite step is itself a polymorphic transformation of Al2SiO5. Each index mineral zone mapped in the field marks where its reaction was crossed in that composition.",
        "claimIds": [
         "C01"
        ],
@@ -6427,7 +6431,7 @@
        ]
       },
       {
-       "text": "Subduction zones refrigerate the slab: blueschist facies assemblages with glaucophane form at 8 to 15 kilobars but only 300 to 500 degrees Celsius, a gradient below 10 degrees per kilometre. Their presence in ancient belts is strong evidence for past subduction, not merely deep burial.",
+       "text": "The slab enters cold and descends faster than it can warm, so burial outpaces heating and the slab cools its surroundings: blueschist facies assemblages with glaucophane form at paired conditions such as 12 kilobars and 420 degrees Celsius, an average gradient near 9 degrees per kilometre, within a broader 8 to 15 kilobar and 300 to 500 degree range whose extremes do not pair to that gradient. Their presence in ancient belts is strong evidence for past subduction, not merely deep burial.",
        "claimIds": [
         "C04"
        ],
@@ -6455,7 +6459,7 @@
        ]
       },
       {
-       "text": "Ultrahigh-pressure rocks containing coesite or diamond prove continental crust was subducted beyond 90 to 120 kilometres and returned to the surface. Their survival requires rapid exhumation, commonly inferred at millimetres to centimetres per year, before retrograde reactions erased the high-pressure record.",
+       "text": "Ultrahigh-pressure rocks containing coesite or diamond establish that the host rock reached extreme pressure, equivalent to burial beyond roughly 90 to 120 kilometres, and returned to the surface; that the protolith was continental crust needs additional evidence from composition, associated units and field relations. Preservation is favoured by rapid exhumation, commonly inferred at millimetres to centimetres per year, but can also result from encapsulation in strong host minerals such as garnet or zircon, dryness, and sluggish reaction kinetics that let coesite or diamond survive metastably during slower return.",
        "claimIds": [
         "C04"
        ],
@@ -6501,7 +6505,7 @@
        ]
       },
       {
-       "text": "On a pressure-temperature diagram with pressure increasing upward, clockwise paths (burial to peak pressure before peak temperature, then decompression with cooling) typify collisional thickening where thermal relaxation lags burial. Anticlockwise paths, heating before burial, suggest magmatic underplating (magma added beneath the crust) or arc settings, so path shape discriminates tectonic scenarios that peak conditions alone cannot.",
+       "text": "On a pressure-temperature diagram with pressure increasing upward, clockwise paths (burial to peak pressure before peak temperature, then decompression with cooling) typify collisional thickening where thermal relaxation lags burial. Anticlockwise paths, heating before burial, suggest magmatic underplating (magma added beneath the crust) or arc settings, so path shape helps discriminate tectonic scenarios that peak conditions alone cannot, without uniquely identifying one setting.",
        "claimIds": [
         "C08"
        ],
@@ -6575,7 +6579,7 @@
        ]
       },
       {
-       "text": "Partial melting begins near 650 to 750 degrees Celsius in wet pelites, producing migmatites with leucosome (crystallised melt segregations) and restite (the residual solid left after melt forms or escapes). Melt extraction weakens crust dramatically and feeds granites, linking metamorphic grade to crustal rheology and orogenic collapse at the highest grades.",
+       "text": "Partial melting begins near 650 to 750 degrees Celsius in wet pelites, producing migmatites with leucosome (crystallised melt segregations) and restite (the residual solid left after melt forms or escapes). Interconnected melt retained in the rock weakens crust dramatically, because even a few percent of melt along grain boundaries drops viscosity and strength; extracting that melt feeds granites but can leave a stronger, dehydrated refractory residue behind. Producing, retaining and removing melt therefore have different mechanical effects, linking metamorphic grade to crustal rheology and orogenic collapse at the highest grades.",
        "claimIds": [
         "C13"
        ],
@@ -6608,8 +6612,8 @@
      "title": "Clockwise P-T-t path",
      "kind": "profile",
      "spec": "x: temperature 300-800 C; y: pressure 0-15 kbar increasing upward (state this convention on the axis; with this convention the loop runs clockwise); loop burial, heating to peak T after peak P, decompression-cooling; time ticks in Ma along path; garnet core/rim points",
-     "caption": "Path shape, not peak point alone, identifies collisional burial and exhumation.",
-     "alt": "Schematic profile figure — Clockwise P-T-t path: Path shape, not peak point alone, identifies collisional burial and exhumation.",
+     "caption": "Path shape, not peak point alone, favours collisional burial and exhumation over alternatives.",
+     "alt": "Schematic profile figure — Clockwise P-T-t path: Path shape, not peak point alone, favours collisional burial and exhumation over alternatives.",
      "labels": {
       "x": "Temperature (°C)",
       "y": "Pressure (kbar, increasing upward)",
@@ -6629,7 +6633,7 @@
     "rubric": [
      "Depth near 44 km",
      "Gradient near 9 C/km",
-     "Identifies subduction refrigeration",
+     "Identifies cold-slab subduction (burial outpacing heating)",
      "Contrasts Barrovian collision gradient"
     ],
     "solution": "Depth=P/(rho g)=1.2e9/(2800*9.81)=43.7 km. Gradient=(420-15)/43.7=9.3 C/km, far below Barrovian 25 C/km, indicating cold subduction rather than thickened-crust equilibration."
@@ -6751,8 +6755,8 @@
     },
     {
      "id": "k9",
-     "front": "Coesite/diamond in crustal rocks proves?",
-     "back": "Subduction beyond ~90-120 km and rapid return.",
+     "front": "Coesite/diamond in a rock establishes what?",
+     "back": "Extreme pressure (burial beyond ~90-120 km) and return; continental provenance and exhumation rate need separate evidence, and encapsulation, dryness or slow kinetics can aid preservation.",
      "claimIds": [
       "C04",
       "C11"
@@ -6804,7 +6808,7 @@
       "Ocean floor spreading"
      ],
      "answerIndex": 2,
-     "explanation": "High P at low T requires refrigerated slab.",
+     "explanation": "High P at low T requires a cold slab buried faster than it can warm.",
      "claimIds": [
       "C04"
      ],
@@ -6842,12 +6846,12 @@
      "question": "Eclogite density is high because:",
      "options": [
       "Quartz dominates rock",
-      "Garnet-omphacite pack",
+      "Garnet and omphacite are dense high-pressure minerals",
       "Water fills pores",
       "Crystals are large"
      ],
      "answerIndex": 1,
-     "explanation": "Dense high-pressure minerals replace plagioclase assemblages.",
+     "explanation": "The garnet-omphacite assemblage is dense because high pressure favours compact mineral structures over plagioclase-bearing ones.",
      "claimIds": [
       "C02",
       "C04"
@@ -6884,7 +6888,7 @@
      "id": "q5",
      "question": "Dry granulite preserves assemblages because:",
      "options": [
-      "Temperature is too low for reaction",
+      "Minerals melt before they can react",
       "Reactions stall kinetically",
       "Minerals recrystallise to glass",
       "Pressure suppresses all diffusion"

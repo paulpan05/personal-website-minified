@@ -812,7 +812,7 @@
    "entry": {
     "invitation": "Rain falling on granite is, very slowly, regulating Earth's climate. This unit traces how dissolving rock, burying carbon, and recycling nutrients keep the planet habitable over billions of years.",
     "whyItMatters": "Element cycles explain why Earth has stayed within liquid-water temperatures despite a brightening Sun, why oxygen accumulated, and what limits ocean productivity. They also set the timescale on which the Earth system can absorb perturbations — fast for some cycles, glacially slow for carbon.",
-    "shortAnswer": "Volcanoes and metamorphism release carbon dioxide; silicate weathering consumes it. Rainwater charged with carbon dioxide forms weak acid that dissolves calcium and magnesium silicates, delivering alkalinity (acid-neutralising capacity, carried mainly as bicarbonate) and dissolved carbon to rivers and ocean, where carbonate precipitation and burial lock carbon into limestone. Net, each mole of silicate weathered and buried removes about one mole of carbon dioxide. Weathering rates rise with temperature, rainfall, and fresh mineral surface, so a warmer climate weathers faster and draws carbon dioxide down — a negative feedback operating over roughly one hundred thousand to a million years. Organic carbon burial additionally releases oxygen, while pyrite burial and oxidation couple sulfur and oxygen budgets. Phosphorus, supplied only by rock weathering, limits productivity on geologic timescales; nitrogen is fixed from the air by biology and lightning and returned to inert N₂ by denitrification (microbes converting nitrate back to nitrogen gas). These cycles share reservoirs and rate-limiting steps, so perturbing one — by uplift, glaciation, or rapid fossil carbon release — propagates through the others at speeds set by reservoir sizes.",
+    "shortAnswer": "Volcanoes and metamorphism release carbon dioxide; silicate weathering consumes it. Rainwater charged with carbon dioxide forms weak acid that dissolves calcium and magnesium silicates, delivering alkalinity (acid-neutralising capacity, carried mainly as bicarbonate) and dissolved carbon to rivers and ocean, where carbonate precipitation and burial lock carbon into limestone. Net, each mole of calcium metasilicate (CaSiO3) weathered and buried as carbonate removes about one mole of carbon dioxide — one mole per mole of divalent cation buried; the stoichiometry depends on mineral composition, so magnesium olivine, Mg2SiO4, can consume two carbon dioxide equivalents per mole through weathering and subsequent carbonate burial. Weathering rates rise with temperature, rainfall, and fresh mineral surface, so a warmer climate weathers faster and draws carbon dioxide down — a negative feedback operating over roughly one hundred thousand to a million years. Organic carbon burial additionally releases oxygen, while pyrite burial and oxidation couple sulfur and oxygen budgets. Phosphorus, supplied only by rock weathering, limits productivity on geologic timescales; nitrogen is fixed from the air by biology and lightning and returned to inert N₂ by denitrification (microbes converting nitrate back to nitrogen gas). These cycles share reservoirs and rate-limiting steps, so perturbing one — by uplift, glaciation, or rapid fossil carbon release — propagates through the others at speeds set by reservoir sizes.",
     "canSay": [
      "Silicate weathering plus carbonate burial is a net carbon dioxide sink balancing volcanic outgassing.",
      "The weathering feedback stabilises climate but operates over 10⁵-year timescales, far slower than human emissions.",
@@ -878,7 +878,7 @@
      "title": "The silicate-weathering thermostat",
      "bullets": [
       {
-       "text": "Carbon dioxide dissolved in rain forms carbonic acid that attacks calcium silicate minerals, schematically CaSiO3 plus two CO2 plus water yielding dissolved calcium, two bicarbonate ions, and silica. Rivers carry the alkalinity, the acid-neutralising capacity held mainly in bicarbonate ions, to the ocean, where carbonate precipitation returns one CO2 and buries CaCO3. Net removal is about one mole of CO2 per mole of silicate weathered and buried.",
+       "text": "Carbon dioxide dissolved in rain forms carbonic acid that attacks calcium silicate minerals, schematically CaSiO3 plus two CO2 plus water yielding dissolved calcium, two bicarbonate ions, and silica. Rivers carry the alkalinity, the acid-neutralising capacity held mainly in bicarbonate ions, to the ocean, where carbonate precipitation returns one CO2 and buries CaCO3. Net removal is about one mole of CO2 per mole of CaSiO3 weathered and buried as carbonate — per mole of divalent cation, not per mole of any silicate: Mg2SiO4 carries two divalent cations and can net two CO2 equivalents.",
        "claimIds": [
         "C01"
        ],
@@ -957,7 +957,7 @@
        ]
       },
       {
-       "text": "Phosphorus enters the ocean only from rock weathering and dust, with a residence time near tens of thousands of years, and is removed by burial. Because nitrogen can be fixed from the vast atmospheric reservoir but phosphorus has no such gas phase, phosphorus supply limits total productivity and organic carbon burial on geologic timescales — a control knob linking uplift and weathering to oxygen.",
+       "text": "The ultimate geological supply of phosphorus is rock weathering; it reaches the ocean immediately through rivers, atmospheric dust deposition and, in the modern world, human inputs such as fertiliser runoff and sewage, with a residence time near tens of thousands of years, and is removed by burial. The long-term limitation argument concerns that geological supply, not the delivery pathway. Because nitrogen can be fixed from the vast atmospheric reservoir but phosphorus has no such gas phase, phosphorus supply limits total productivity and organic carbon burial on geologic timescales — a control knob linking uplift and weathering to oxygen.",
        "claimIds": [
         "C08"
        ],
@@ -987,7 +987,7 @@
      "title": "Residence times, budgets, and feedback strength",
      "bullets": [
       {
-       "text": "Residence time — reservoir divided by through-flux — orders the cycles: atmospheric carbon dioxide turns over in years against gross exchange but its geologic removal takes about one hundred thousand years; ocean phosphorus resides tens of thousands of years; sodium in the ocean, tens of millions. Perturbations shorter than the residence time accumulate; longer ones are buffered.",
+       "text": "Residence time — reservoir divided by through-flux — orders the cycles: atmospheric carbon dioxide turns over in years against gross exchange but its geologic removal takes about one hundred thousand years; ocean phosphorus resides tens of thousands of years; sodium in the ocean, tens of millions. Residence time alone does not decide the response: how fast a reservoir adjusts depends on how its sources and sinks change as the reservoir grows or shrinks. Residence time approximates adjustment time only under stated assumptions, such as a sink proportional to reservoir size; a fixed sink or a saturating one gives a different response.",
        "claimIds": [
         "C11"
        ],
@@ -1133,8 +1133,8 @@
    "code": {
     "language": "python",
     "title": "Single-box model of the weathering thermostat",
-    "code": "# Simplified box model: atmospheric CO2 vs weathering feedback\n# (ocean buffering omitted, so the pace is illustrative, not a forecast)\n# dC/dt = outgassing - weathering, weathering scales with (C/C0)^beta\nC = 560.0        # ppm, doubled preindustrial starting point\nC0 = 280.0\noutgas = 0.10    # GtC/yr geologic source, in ppm-equivalent units below\nk = 0.10         # weathering at C0 balances outgassing\nbeta = 0.5       # weathering sensitivity to CO2 (via temperature/runoff)\ndt = 1000.0     # years per step; 1 ppm ~ 2.12 GtC in atmosphere\nfor step in range(201):\n    if step % 50 == 0:\n        print(f'year {step*1000:6d}: CO2 = {C:6.1f} ppm')\n    weathering = k * (C / C0) ** beta\n    C += (outgas - weathering) / 2.12 * dt\nprint(f'Final CO2 after 200 kyr: {C:.1f} ppm (equilibrium 280)')",
-    "explanation": "Starting from doubled carbon dioxide (560 ppm), weathering exceeds outgassing and draws CO₂ back toward the 280 ppm equilibrium: about 284 ppm after 50,000 years and essentially 280 ppm by 100,000 years in this single-box model. Its near-equilibrium adjustment time is about 12,000 years, roughly ten times shorter than the 10⁵–10⁶-year adjustment taught in the sections, because the model omits ocean buffering: the ocean holds far more carbon than the atmosphere, so in reality each increment of drawdown must also drain that much larger reservoir, stretching the approach. The feedback is reliable but slow, and slower than this simplified model suggests."
+    "code": "# Simplified box model: atmospheric CO2 vs weathering feedback\n# (ocean buffering omitted, so the pace is illustrative, not a forecast)\n# dC/dt = outgassing - weathering, weathering scales with (C/C0)^beta\nC = 560.0        # ppm, doubled preindustrial starting point\nC0 = 280.0\noutgas = 0.10    # GtC/yr geologic source, in ppm-equivalent units below\nk = 0.10         # weathering at C0 balances outgassing\nbeta = 0.5       # weathering sensitivity to CO2 (via temperature/runoff)\ndt = 1000.0     # years per step; 1 ppm ~ 2.12 GtC in atmosphere\nfor step in range(200):\n    if step % 50 == 0:\n        print(f'year {step*1000:6d}: CO2 = {C:6.1f} ppm')\n    weathering = k * (C / C0) ** beta\n    C += (outgas - weathering) / 2.12 * dt\nprint(f'Final CO2 after 200 kyr: {C:.1f} ppm (equilibrium 280)')",
+    "explanation": "Starting from doubled carbon dioxide (560 ppm), weathering exceeds outgassing and draws CO₂ back toward the 280 ppm equilibrium: about 284 ppm after 50,000 years and essentially 280 ppm by 100,000 years in this single-box model. Its near-equilibrium adjustment time is about 12,000 years, roughly an order of magnitude shorter than the lower end of the 10⁵–10⁶-year adjustment taught in the sections, and up to about eighty times shorter than its upper end, because the model omits ocean buffering: the ocean holds far more carbon than the atmosphere, so in reality each increment of drawdown must also drain that much larger reservoir, stretching the approach. The feedback is reliable but slow, and slower than this simplified model suggests."
    },
    "practice": {
     "title": "Residence time and feedback response from stated budgets",
@@ -1298,15 +1298,15 @@
    "quiz": [
     {
      "id": "q1",
-     "question": "Silicate weathering followed by carbonate burial nets approximately:",
+     "question": "Calcium-metasilicate (CaSiO3) weathering followed by carbonate burial nets approximately:",
      "options": [
-      "Two moles of CO₂ removed per mole of silicate",
-      "One mole of CO₂ removed per mole of silicate",
+      "Two moles of CO₂ removed per mole of CaSiO3",
+      "One mole of CO₂ removed per mole of CaSiO3",
       "No net change in atmospheric CO₂ over time",
-      "One mole of CO₂ released per mole of silicate"
+      "One mole of CO₂ released per mole of CaSiO3"
      ],
      "answerIndex": 1,
-     "explanation": "Precipitation returns one of the two CO₂ consumed in dissolution.",
+     "explanation": "Dissolution consumes two CO₂ per CaSiO3; precipitation returns one, netting one removed per divalent cation buried.",
      "claimIds": [
       "C01"
      ],
@@ -2548,7 +2548,7 @@
      "title": "Venus and Mars: the near-Earth experiments",
      "bullets": [
       {
-       "text": "Radar mapping shows Venus covered mostly by volcanic plains, shield volcanoes, and coronae — circular tectonic-volcanic structures hundreds of kilometres across — with only about a thousand impact craters, randomly distributed and few degraded. That pattern implies most of the surface is a few hundred million years old and was resurfaced, whether catastrophically or steadily remains argued. The deformed tessera highlands are an exception that may preserve older crust, so 'no ancient terrain' overstates the case.",
+       "text": "Radar mapping shows Venus covered mostly by volcanic plains, shield volcanoes, and coronae — circular tectonic-volcanic structures hundreds of kilometres across — with only about a thousand impact craters, randomly distributed and few degraded. That pattern implies most of the surface is a few hundred million years old and was resurfaced, whether catastrophically or steadily remains argued. The deformed tessera highlands are an exception that may preserve older crust, so the resurfacing was not necessarily total.",
        "claimIds": [
         "C04"
        ],
@@ -2560,7 +2560,7 @@
        ]
       },
       {
-       "text": "Venus's atmosphere, about ninety-two bar of carbon dioxide with surface temperature near 464 °C, records runaway greenhouse evolution and water loss: its deuterium enrichment shows hydrogen escaped to space. Whether Venus ever had oceans, and for how long, is an open question that shapes how Earth-like starting conditions are judged.",
+       "text": "Venus's atmosphere, about ninety-two bar total surface pressure of which about 96.5 percent by volume is carbon dioxide, with surface temperature near 464 °C, records runaway greenhouse evolution and water loss: its deuterium enrichment shows hydrogen escaped to space. Whether Venus ever had oceans, and for how long, is an open question that shapes how Earth-like starting conditions are judged.",
        "claimIds": [
         "C05",
         "C11"
@@ -2734,8 +2734,8 @@
      "title": "Surface age and resurfacing comparison",
      "kind": "timeline",
      "spec": "Timeline chart, x-axis time from 4.5 billion years ago to present, one row per body (Moon, Mercury, Mars, Venus, Earth). Bars show main volcanic resurfacing intervals and crater-retention age of typical terrain: Moon maria 3.9-3.1 Ga, Mercury plains ~3.8 Ga, Mars highlands >3.7 Ga with young Tharsis flows, Venus surface ~0.3-0.8 Ga, Earth oceanic crust <0.2 Ga with continental nuclei to 4.0 Ga. Log or broken axis declared if used; linear preferred.",
-     "caption": "Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and Earth's ocean floor is younger than 200 million years.",
-     "alt": "Schematic timeline figure — Surface age and resurfacing comparison: Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and Earth's ocean floor is younger than 200 million years.",
+     "caption": "Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and nearly all surviving Earth ocean floor is younger than 200 million years, allowing for older interpreted remnants.",
+     "alt": "Schematic timeline figure — Surface age and resurfacing comparison: Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and nearly all surviving Earth ocean floor is younger than 200 million years, allowing for older interpreted remnants.",
      "labels": {
       "x": "Time (billion years ago to present)",
       "y": "Body: Moon, Mercury, Mars, Venus, Earth",
@@ -2747,7 +2747,7 @@
    "codeNaReason": "Identification and interpretation unit: comparative planetary geology from remote-sensing evidence; computation is not the method.",
    "practice": {
     "title": "Interpreting planetary surface evidence",
-    "prompt": "You are given these given observations. Body A: heavily cratered highlands, valley networks and a delta in an ancient crater lake, hydrated clays, thin carbon dioxide atmosphere near 0.006 bar, giant shield volcano. Body B: radar-smooth volcanic plains, about one thousand randomly distributed craters, coronae, atmosphere near 92 bar carbon dioxide, surface near 464 °C, no plate boundaries detected. Body C: basalt plains filling impact basins dated by samples at 3.9–3.1 billion years, no atmosphere, ancient cratered highlands. (a) Identify each body. (b) For each, state its tectonic regime and one line of evidence. (c) Order the three by typical surface age, oldest to youngest, allowing two to be judged comparable where their age ranges overlap, with reasoning. (d) State one major uncertainty in your interpretation.",
+    "prompt": "You are given these observations. Body A: heavily cratered highlands, valley networks and a delta in an ancient crater lake, hydrated clays, thin carbon dioxide atmosphere near 0.006 bar, giant shield volcano. Body B: radar-smooth volcanic plains, about one thousand randomly distributed craters, coronae, atmosphere near 92 bar total pressure, mostly carbon dioxide, surface near 464 °C, no plate boundaries detected. Body C: basalt plains filling impact basins dated by samples at 3.9–3.1 billion years, no atmosphere, ancient cratered highlands. (a) Identify each body. (b) For each, state its tectonic regime and one line of evidence. (c) Order the three by typical surface age, oldest to youngest, allowing two to be judged comparable where their age ranges overlap, with reasoning. (d) State one major uncertainty in your interpretation.",
     "checker": {
      "type": "rubric"
     },
@@ -2757,7 +2757,7 @@
      "Surface-age ordering justified by crater density and sample or model ages, with Moon and Mars allowed as comparable and Venus youngest",
      "A genuine uncertainty named, such as crater-chronology transfer or Venus resurfacing style"
     ],
-    "solution": "A is Mars: channels, delta, clays, thin CO2 air, Olympus Mons. B is Venus: radar plains, coronae, 92 bar CO2, 464 °C, young crater population. C is the Moon: dated maria basalts in impact basins, airless. Regimes: Mars stagnant lid with stationary plume volcanism; Venus stagnant lid with widespread volcanic resurfacing, no plate recycling; Moon one-plate body, volcanism ended billions of years ago. Typical surface age oldest to youngest: Moon highlands/maria and Mars highlands are ancient (over 3.5 Ga), Venus youngest at a few hundred million years; between Moon and Mars, lunar maria at 3.9–3.1 Ga versus Martian highlands older than about 3.7 Ga are comparable within uncertainty. Uncertainty: crater-count ages transferred between bodies depend on impactor-flux models, and Venus resurfacing may have been gradual rather than catastrophic."
+    "solution": "A is Mars: channels, delta, clays, thin CO2 air, Olympus Mons. B is Venus: radar plains, coronae, 92 bar total pressure, mostly CO2, 464 °C, young crater population. C is the Moon: dated maria basalts in impact basins, airless. Regimes: Mars stagnant lid with stationary plume volcanism; Venus stagnant lid with widespread volcanic resurfacing, no plate recycling; Moon one-plate body, volcanism ended billions of years ago. Typical surface age oldest to youngest: Moon highlands/maria and Mars highlands are ancient (over 3.5 Ga), Venus youngest at a few hundred million years; between Moon and Mars, lunar maria at 3.9–3.1 Ga versus Martian highlands older than about 3.7 Ga are comparable within uncertainty. Uncertainty: crater-count ages transferred between bodies depend on impactor-flux models, and Venus resurfacing may have been gradual rather than catastrophic."
    },
    "cards": [
     {

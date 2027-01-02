@@ -509,11 +509,11 @@
    "entry": {
     "invitation": "A traveller meets tiny people and talking horses; a young man tours a violent world insisting all is well.",
     "whyItMatters": "Swift and Voltaire show how irony can attack power when plain statement is risky. They also test readers: laugh too comfortably and you may be the target.",
-    "shortAnswer": "Satire argues by indirection. Jonathan Swift's Gulliver's Travels (1726) sends a plain, literal-minded traveller to societies that mirror Britain at different scales: tiny Lilliputians with huge pride, giants who expose Gulliver's smallness, and rational horses beside brutish Yahoos. His 'A Modest Proposal' (1729) adopts the calm voice of an economic projector, a pamphleteer proposing schemes for improvement, to recommend an atrocity, forcing readers to hear how policy language dehumanises the poor. Voltaire's Candide (1759) moves faster: disaster follows disaster while the philosopher Pangloss repeats that all is for the best. The comedy is the argument. By letting a false idea survive every refutation, Voltaire shows optimism as a refusal to look. Both writers make the reader complete the judgment — and risk missing it. That shared demand on the reader is why both books still feel dangerous rather than merely clever.",
+    "shortAnswer": "Satire argues by indirection. Jonathan Swift's Gulliver's Travels (1726) sends a plain, literal-minded traveller to societies that mirror Britain at different scales: tiny Lilliputians with huge pride, giants who expose Gulliver's smallness, and rational horses beside brutish Yahoos. His 'A Modest Proposal' (1729) adopts the calm voice of an economic projector, a pamphleteer proposing schemes for improvement, to recommend an atrocity, forcing readers to hear how policy language dehumanises the poor. Voltaire's Candide (1759) moves faster: disaster follows disaster, and the philosopher Pangloss's claim that all is for the best is hanged with him at the Lisbon auto-da-fé in chapter 6, doubted openly by Candide, and then resumed largely unchanged when Pangloss reappears near the end. The comedy is the argument. By letting a false idea outlive its refutation — and its spokesman — Voltaire shows optimism as a refusal to look. Both writers make the reader complete the judgment — and risk missing it. That shared demand on the reader is why both books still feel dangerous rather than merely clever.",
     "canSay": [
      "Gulliver's voyages use scale and reversal to defamiliarise British institutions.",
      "'A Modest Proposal' attacks projector logic by following it to an atrocious conclusion.",
-     "Candide tests Pangloss's optimism, the claim that all is for the best, by piling up disasters he must explain away."
+     "Candide tests Pangloss's optimism, the claim that all is for the best, against disasters that silence Pangloss himself for most of the tale."
     ],
     "shouldNotClaim": [
      "Swift simply hated humanity and meant every voyage literally.",
@@ -523,14 +523,14 @@
    },
    "primary": {
     "work": "Jonathan Swift, Gulliver's Travels (Books I, II, IV) and 'A Modest Proposal'; Voltaire, Candide",
-    "edition": "Swift via Standard Ebooks; Candide in the public-domain Smollett-tradition translation via Project Gutenberg (attribution to Tobias Smollett is traditional and disputed); modern translations are in copyright and quoted only briefly if at all",
-    "translator": "Tobias Smollett tradition (Candide, attribution disputed); Swift wrote in English",
+    "edition": "Swift via Standard Ebooks; Candide in the anonymous English translation published in the Modern Library edition (Boni and Liveright, New York, 1918; introduction by Philip Littell) via Project Gutenberg no. 19942 — that edition names no translator, and none should be supplied for it; modern translations are in copyright and quoted only briefly if at all",
+    "translator": "Anonymous translator (Candide, Modern Library edition, 1918; no translator named in that edition); Swift wrote in English",
     "rights": "public-domain",
     "excerpt": {
      "text": "My father had a small estate in Nottinghamshire; I was the third of five sons.",
      "attribution": "Jonathan Swift, Gulliver's Travels (1726), opening"
     },
-    "readingNote": "Read the excerpt, then Gulliver Books I, II, IV, 'A Modest Proposal', and Candide complete. Swift and the named Candide translation are openly available at Standard Ebooks and Project Gutenberg; compare a modern Candide translation only in brief quotation."
+    "readingNote": "Read the excerpt, then Gulliver Books I, II, IV, 'A Modest Proposal', and Candide complete. Swift is openly available at Standard Ebooks and Candide in the anonymous 1918 Modern Library translation at Project Gutenberg (no. 19942); compare a modern Candide translation only in brief quotation, naming its translator."
    },
    "sections": [
     {
@@ -542,11 +542,11 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-swift",
-         "locator": "essays on Swift, Ireland, and party politics"
+         "locator": "David Oakleaf, ch. 2, 'Politics and history'; Carole Fabricant, ch. 3, 'Swift the Irishman'"
         },
         {
          "sourceId": "cambridge-voltaire",
-         "locator": "essays on Voltaire, toleration, and the conte philosophique"
+         "locator": "Olivier Ferret, ch. 11, 'Voltaire: pamphlets and polemic'; John Renwick, ch. 12, 'Voltaire and the politics of toleration'"
         }
        ]
       },
@@ -555,7 +555,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-swift",
-         "locator": "essays on Swift's satire and the genres it inhabits"
+         "locator": "Michael F. Suarez, ch. 6, 'Swift's satire and parody'; J. Paul Hunter, ch. 12, 'Gulliver's Travels and the later writings'"
         }
        ]
       },
@@ -564,7 +564,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-voltaire",
-         "locator": "essays on Candide, optimism, and the Lisbon earthquake"
+         "locator": "Philip Stewart, ch. 8, 'Candide'"
         }
        ]
       }
@@ -593,11 +593,11 @@
        ]
       },
       {
-       "text": "Pangloss repeats his formula after each catastrophe, so repetition itself becomes the refutation.",
+       "text": "Pangloss states his formula in chapter 1 and is still defending it amid the Lisbon earthquake in chapter 5, but in chapter 6 he is hanged at the auto-da-fé and Candide openly doubts it: 'If this is the best of possible worlds, what then are the others?' Pangloss is then absent for most of the tale, and the formula's return, largely unchanged, when he reappears in chapters 28 and 30 is the refutation — repetition after refutation, not repetition after every catastrophe.",
        "sourceRefs": [
         {
          "sourceId": "swift-voltaire-texts",
-         "locator": "Candide, chapters 1-6 and chapter 30 (the garden)"
+         "locator": "Candide, chapters 1, 5–6, 28 and 30"
         }
        ]
       }
@@ -630,7 +630,7 @@
        "sourceRefs": [
         {
          "sourceId": "swift-voltaire-texts",
-         "locator": "Candide, chapters 1-6 and chapter 30 (the garden)"
+         "locator": "Candide, chapters 1–30 (episodic sequence)"
         }
        ]
       }
@@ -645,7 +645,7 @@
        "sourceRefs": [
         {
          "sourceId": "rawson-swift",
-         "locator": "chapters on Gulliver's Travels and Swift's satiric energies"
+         "locator": "Introduction; ch. 1, 'Indians and Irish', section 'Utopians, Tupinamba, Houyhnhnms, Yahoos'"
         }
        ]
       },
@@ -654,20 +654,20 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-swift",
-         "locator": "essays on Gulliver's Travels, Book IV, and the Houyhnhnm debate"
+         "locator": "J. Paul Hunter, ch. 12, 'Gulliver's Travels and the later writings'"
         },
         {
          "sourceId": "rawson-swift",
-         "locator": "chapters on Gulliver's Travels and Swift's satiric energies"
+         "locator": "ch. 1, 'Indians and Irish', section 'Utopians, Tupinamba, Houyhnhnms, Yahoos'; ch. 4, 'God, Gulliver, and Genocide'"
         }
        ]
       },
       {
-       "text": "Essays in The Cambridge Companion to Voltaire, the volume Nicholas Cronk edited, present Candide as a conte philosophique, a philosophical tale built to test a philosophy against experience.",
+       "text": "Gianni Iotti, on Voltaire as storyteller, and Philip Stewart, on Candide, present the tale as a conte philosophique, a philosophical tale built to test a philosophy against experience.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-voltaire",
-         "locator": "essays on Candide as conte philosophique"
+         "locator": "Gianni Iotti, ch. 7, 'Voltaire as storyteller'; Philip Stewart, ch. 8, 'Candide'"
         }
        ]
       }
@@ -682,7 +682,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-swift",
-         "locator": "essays on Swift's irony and its reception"
+         "locator": "Michael F. Suarez, ch. 6, 'Swift's satire and parody'"
         }
        ]
       },
@@ -691,7 +691,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-swift",
-         "locator": "essays on Gulliver's Travels, Book III, and the projectors"
+         "locator": "J. Paul Hunter, ch. 12, 'Gulliver's Travels and the later writings'"
         }
        ]
       }
@@ -724,8 +724,8 @@
    "sources": [
     {
      "id": "swift-voltaire-texts",
-     "title": "Gulliver's Travels; A Modest Proposal; Candide",
-     "author": "Jonathan Swift; Voltaire (trans. Smollett tradition)",
+     "title": "Gulliver's Travels; A Modest Proposal; Candide (anonymous English translation, Modern Library edition, 1918)",
+     "author": "Jonathan Swift; Voltaire (Candide trans. anonymous, Modern Library, 1918)",
      "publisher": "Standard Ebooks / Project Gutenberg",
      "kind": "primary-text"
     },
@@ -777,22 +777,22 @@
     {
      "id": "ER2-C3",
      "front": "What does Pangloss keep claiming?",
-     "back": "That all is for the best in the best of all possible worlds, whatever happens.",
+     "back": "That all is for the best in the best of all possible worlds. He is hanged in chapter 6 and absent for most of the tale, yet resumes the claim largely unchanged when he reappears in chapters 28 and 30.",
      "sourceRefs": [
       {
        "sourceId": "swift-voltaire-texts",
-       "locator": "Candide, chapters 1-6 and chapter 30 (the garden)"
+       "locator": "Candide, chapters 1, 5–6, 28 and 30"
       }
      ]
     },
     {
      "id": "ER2-C4",
      "front": "Why does Candide end with gardening?",
-     "back": "'We must cultivate our garden' turns from metaphysical slogans to limited, practical work.",
+     "back": "In the assigned anonymous 1918 translation Candide says 'we must cultivate our garden' and closes with 'let us cultivate our garden': a turn from metaphysical slogans to limited, practical work.",
      "sourceRefs": [
       {
        "sourceId": "swift-voltaire-texts",
-       "locator": "Candide, chapters 1-6 and chapter 30 (the garden)"
+       "locator": "Candide, chapter 30 (the garden)"
       }
      ]
     },
@@ -848,11 +848,11 @@
       "A reliable guide whose advice saves Candide"
      ],
      "correct": 1,
-     "explanation": "His formula survives every disaster unchanged, which is the joke and argument.",
+     "explanation": "His formula is refuted by experience, silenced when he is hanged in chapter 6, and resumed largely unchanged on his late return — which is the joke and the argument.",
      "sourceRefs": [
       {
        "sourceId": "swift-voltaire-texts",
-       "locator": "Candide, chapters 1-6 and chapter 30 (the garden)"
+       "locator": "Candide, chapters 1, 5–6, 28 and 30"
       }
      ]
     },
@@ -862,7 +862,7 @@
      "options": [
       "A sermon on the vanity of human wishes",
       "A romance of knights, quests and marvels",
-      "Travel memoir by a plain-spoken sailor",
+      "Travel memoir by a plain-spoken ship's surgeon turned traveller",
       "A legal contract between rival merchants"
      ],
      "correct": 2,
@@ -888,25 +888,25 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-swift",
-       "locator": "essays on Gulliver's Travels, Book IV, and the Houyhnhnm debate"
+       "locator": "J. Paul Hunter, ch. 12, 'Gulliver's Travels and the later writings'"
       }
      ]
     },
     {
      "id": "ER2-Q5",
-     "question": "Candide was sharpened by debate after which event?",
+     "question": "Which event of 1755, after which Voltaire joined the debate over providence and suffering, sharpened Candide?",
      "options": [
       "The rebuilding of Paris under Haussmann",
       "The publication of Pamela in London",
-      "The Lisbon earthquake that shook debates over providence",
+      "The Lisbon earthquake",
       "The Seven Years' War and its colonial campaigns"
      ],
      "correct": 2,
-     "explanation": "1755 Lisbon intensified questions about suffering and optimism.",
+     "explanation": "The Lisbon earthquake of 1 November 1755 intensified questions about suffering and optimism, which Voltaire took up before Candide (1759). The Seven Years' War, which began in 1756, also forms part of the tale's context, but it is not the 1755 event asked for.",
      "sourceRefs": [
       {
        "sourceId": "cambridge-voltaire",
-       "locator": "essays on Candide, optimism, and the Lisbon earthquake"
+       "locator": "Philip Stewart, ch. 8, 'Candide'"
       }
      ]
     },
@@ -924,7 +924,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-swift",
-       "locator": "essays on Gulliver's Travels, Book IV, and the Houyhnhnm debate"
+       "locator": "J. Paul Hunter, ch. 12, 'Gulliver's Travels and the later writings'"
       }
      ]
     }
@@ -972,8 +972,8 @@
     ],
     "modelAnswer": {
      "claim": "Both writers withhold direct verdict: Swift lends his page to voices that condemn themselves, Voltaire lends his plot to a slogan experience refutes. The argument completes only in a reader who notices the gap.",
-     "evidence": "The projector's sums in 'A Modest Proposal' are internally tidy and morally obscene; in Candide chapters 5-6, Pangloss's formula survives the Lisbon earthquake and the auto-da-fé unchanged. In each scene consistency itself is the indictment.",
-     "counter": "A counter-reading stresses pleasure: readers may enjoy Swift's energy or Voltaire's speed without judging anything. That risk is real and part of the form; satire that cannot be misread would be a sermon, not satire."
+     "evidence": "The projector's sums in 'A Modest Proposal' are internally tidy and morally obscene; in Candide chapters 5–6 Pangloss is hanged at the auto-da-fé after the Lisbon earthquake and Candide openly doubts the formula, yet Pangloss resumes it largely unchanged when he reappears in chapters 28 and 30. In each case consistency itself, surviving refutation, is the indictment.",
+     "counter": "A counter-reading, of the kind Claude Rawson's stress on satiric energy invites, stresses pleasure: readers may enjoy Swift's energy or Voltaire's speed without judging anything. That risk is real and part of the form; satire that cannot be misread would be a sermon, not satire."
     },
     "sourceRefs": [
      {
@@ -982,7 +982,11 @@
      },
      {
       "sourceId": "swift-voltaire-texts",
-      "locator": "Candide, chapters 5-6 and chapter 30 (the garden)"
+      "locator": "Candide, chapters 5–6, 28 and 30"
+     },
+     {
+      "sourceId": "rawson-swift",
+      "locator": "Introduction"
      }
     ]
    }
@@ -1500,7 +1504,7 @@
    "entry": {
     "invitation": "A walk remembered, a mariner cursed, an urn that outlasts its lovers, a wind asked to scatter a poet's words.",
     "whyItMatters": "Romantic poets claimed imagination as a way of knowing, not decoration. That claim still shapes how we talk about nature, childhood, and art — and its failures are part of the lesson.",
-    "shortAnswer": "British Romantic poetry argues that imagination knows things analysis misses. Wordsworth, revisiting the Wye in 'Tintern Abbey' (1798), finds memory layering present perception: nature remembered, in Wordsworth's phrase felt in the blood, steadies the mind. Coleridge distinguishes imagination, which unifies, from fancy, which merely recombines, and dramatises guilt and blessing in 'The Rime of the Ancient Mariner'. Keats, dying young, tests beauty against mortality in odes where an urn's stillness both consoles and mocks. Shelley asks the west wind to carry his words like leaves, turning the poet into prophet and victim at once. The cost is visible too: solitude, opium, early death, and a self that may be projecting onto nature what it claims to find there. Reading them slowly, aloud where possible, lets sound and syntax carry part of that argument.",
+    "shortAnswer": "British Romantic poetry argues that imagination knows things analysis misses. Wordsworth, revisiting the Wye in 'Tintern Abbey' (1798), finds memory layering present perception: nature remembered, in Wordsworth's phrase felt in the blood, steadies the mind. Coleridge distinguishes imagination, which unifies, from fancy, which merely recombines, and dramatises guilt and blessing in 'The Rime of the Ancient Mariner'. Keats tests beauty against mortality in odes where an urn's stillness can seem to console and to mock at once. Shelley asks the west wind to carry his words like leaves: the poet wants to be a prophet scattering words, yet also a leaf-like thing scattered and spent by the force he invokes. The poems register strain — solitude, guilt, mortality, and a self that may be projecting onto nature what it claims to find there. Biographical facts such as Coleridge's opium use or Keats's early death from illness belong to their lives and histories; they are not shown to be a price exacted by imagination. Reading slowly, aloud where possible, lets sound and syntax carry part of the argument.",
     "canSay": [
      "Wordsworth treats memory as a moral and perceptual power, not mere recall.",
      "Coleridge separates imagination (unifying) from fancy (recombining).",
@@ -1513,15 +1517,15 @@
     "sixtySeconds": "Wordsworth trusts memory, Coleridge theorises imagination, Keats interrogates beauty, Shelley prophesies through nature. Each claims knowledge reason alone cannot give. Each also shows the self that might be deceiving itself."
    },
    "primary": {
-    "work": "Wordsworth, 'Tintern Abbey', Preface to Lyrical Ballads (1802) and The Prelude, Book I; Coleridge, 'Kubla Khan', 'The Rime of the Ancient Mariner' and Biographia Literaria, chapter 13; Keats, 'Ode on a Grecian Urn', 'Ode to a Nightingale' and letter to George and Tom Keats (21 December 1817); Shelley, 'Ode to the West Wind' and A Defence of Poetry (closing paragraphs)",
+    "work": "Wordsworth, 'Tintern Abbey', Preface to Lyrical Ballads (1800, expanded 1802) and The Prelude, Book I; Coleridge, 'Kubla Khan', 'The Rime of the Ancient Mariner' and Biographia Literaria, chapter 13; Keats, 'Ode on a Grecian Urn', 'Ode to a Nightingale' and letter to George and Tom Keats (21 December 1817); Shelley, 'Ode to the West Wind' and A Defence of Poetry (closing paragraphs)",
     "edition": "Public-domain texts via Standard Ebooks, Project Gutenberg, and Romantic Circles (University of Maryland)",
     "translator": null,
     "rights": "public-domain",
     "excerpt": {
-     "text": "Five years have passed; five summers, with the length / Of five long winters! and again I hear / These waters, rolling from their mountain-springs / With a soft inland murmur.",
-     "attribution": "William Wordsworth, 'Lines Composed a Few Miles above Tintern Abbey' (1798), opening"
+     "text": "Five years have passed; five summers, with the length / Of five long winters! and again I hear / These waters, rolling from their mountain-springs / With a sweet inland murmur.",
+     "attribution": "William Wordsworth, 'Lines Composed a Few Miles above Tintern Abbey', opening, as printed in Lyrical Ballads (1798); later editions revise 'sweet' to 'soft'"
     },
-    "readingNote": "Read the excerpt aloud, then 'Tintern Abbey', 'The Rime of the Ancient Mariner', Keats's two odes named in the work list and Shelley's 'Ode to the West Wind' slowly, one ode at a time, with Wordsworth's Preface and Coleridge's Biographia Literaria chapter 13 beside them. All named texts are public domain and openly available at Standard Ebooks, Project Gutenberg, and Romantic Circles."
+    "readingNote": "Read the excerpt aloud, then 'Tintern Abbey', 'The Rime of the Ancient Mariner', Keats's two odes named in the work list and Shelley's 'Ode to the West Wind' slowly, one ode at a time, with Wordsworth's Preface and Coleridge's Biographia Literaria chapter 13 beside them. Use public-domain editions via Standard Ebooks, Project Gutenberg, or Romantic Circles, checking which textual version an edition prints."
    },
    "sections": [
     {
@@ -1538,11 +1542,15 @@
        ]
       },
       {
-       "text": "Lyrical Ballads (1798) announced a programme: common life and language, feeling recollected and examined.",
+       "text": "Lyrical Ballads (1798) carried only a short Advertisement presenting the poems as experiments in the language of conversation. Wordsworth's fuller programme — incidents from common life, a selection of language really used, and feeling recollected in tranquillity — came in the Preface added in 1800 and expanded in 1802.",
        "sourceRefs": [
         {
+         "sourceId": "romantic-poems",
+         "locator": "Wordsworth, Advertisement to Lyrical Ballads (1798) and Preface (1800, expanded 1802)"
+        },
+        {
          "sourceId": "cambridge-british-romanticism",
-         "locator": "essays on Wordsworth, Coleridge, and Lyrical Ballads (1798)"
+         "locator": "essays on Wordsworth, Coleridge, and Lyrical Ballads"
         }
        ]
       },
@@ -1599,7 +1607,15 @@
        "sourceRefs": [
         {
          "sourceId": "romantic-poems",
+         "locator": "Shelley, 'Ode to the West Wind'"
+        },
+        {
+         "sourceId": "romantic-poems",
          "locator": "Keats, 'Ode on a Grecian Urn'"
+        },
+        {
+         "sourceId": "romantic-poems",
+         "locator": "Keats, 'Ode to a Nightingale'"
         }
        ]
       },
@@ -1688,7 +1704,7 @@
    "diagram": {
     "kind": "compare",
     "title": "Four imaginations",
-    "caption": "A shared claim — imagination knows — takes four different forms and costs.",
+    "caption": "A shared claim — imagination knows — takes four different forms, each with its own built-in doubt.",
     "items": [
      {
       "label": "Wordsworth",
@@ -1700,7 +1716,7 @@
      },
      {
       "label": "Keats",
-      "detail": "Beauty consoles and mocks a mortal beholder."
+      "detail": "Beauty can seem to console a mortal beholder, and to mock that consolation."
      },
      {
       "label": "Shelley",
@@ -1760,7 +1776,7 @@
      "sourceRefs": [
       {
        "sourceId": "romantic-poems",
-       "locator": "Wordsworth, Preface to Lyrical Ballads (1802)"
+       "locator": "Wordsworth, Preface to Lyrical Ballads (1800, expanded 1802)"
       }
      ]
     },
@@ -1782,7 +1798,11 @@
      "sourceRefs": [
       {
        "sourceId": "romantic-poems",
-       "locator": "Keats, 'Ode on a Grecian Urn'"
+       "locator": "Shelley, 'Ode to the West Wind'"
+      },
+      {
+       "sourceId": "romantic-poems",
+       "locator": "Keats, 'Ode on a Grecian Urn' and 'Ode to a Nightingale'"
       }
      ]
     },
@@ -1859,7 +1879,7 @@
     },
     {
      "id": "ER4-Q3",
-     "question": "Keats's Grecian urn consoles because it:",
+     "question": "In one common reading, Keats's Grecian urn consoles the speaker chiefly because it:",
      "options": [
       "Answers the questions the speaker asks it",
       "Outlasts mortal lovers and their fading joys",
@@ -1867,7 +1887,7 @@
       "Settles beauty and truth as a proved identity"
      ],
      "correct": 1,
-     "explanation": "Permanence consoles and, in the same gesture, mocks mortality.",
+     "explanation": "On that reading, the urn's permanence consoles — and, in the same gesture, mocks mortality. Other readings hear coldness or mockery more than consolation, so consolation is an interpretation to argue for, not the poem's settled verdict.",
      "sourceRefs": [
       {
        "sourceId": "romantic-poems",
@@ -1979,11 +1999,15 @@
     "sourceRefs": [
      {
       "sourceId": "romantic-poems",
+      "locator": "Wordsworth, 'Lines Composed a Few Miles above Tintern Abbey' (1798)"
+     },
+     {
+      "sourceId": "romantic-poems",
       "locator": "Keats, 'Ode on a Grecian Urn'"
      },
      {
-      "sourceId": "cambridge-british-romanticism",
-      "locator": "essays on Romantic theories of imagination"
+      "sourceId": "mcgann-romantic-ideology",
+      "locator": "introduction and opening argument on Romantic ideology and displacement"
      }
     ]
    }

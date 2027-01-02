@@ -1,0 +1,462 @@
+@use 'tokens' as *;
+
+// Shared Study-form pill system (UI parity, Jan 2, 2027): the same
+// control set Study renders via `.study-page button` / `.study-tabs`
+// / `.study-flashcard` / `.study-quiz` in _study.scss, lifted to
+// surface-neutral `sf-` classes so domain surfaces (FaithTech,
+// History, Life, Literature, …) render identical controls instead
+// of browser-default buttons/inputs. Tokens only, no palette or
+// typeface values. Components: src/components/StudyForm/StudyForm.tsx.
+
+// Secondary control: bordered pill (button or link).
+.sf-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  cursor: pointer;
+  background-color: $surface;
+  color: $text;
+  border: 1px solid $border;
+  border-radius: $pill;
+  padding: 0.4375rem 1rem;
+  min-height: 36px;
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease,
+    border-color 0.15s ease;
+
+  &:hover:not(:disabled) {
+    background-color: $surface2;
+  }
+
+  &:disabled {
+    cursor: default;
+    opacity: 0.75;
+  }
+
+  &:visited {
+    color: $text;
+  }
+}
+
+// Primary / active control: solid accent pill.
+.sf-pill-primary,
+.sf-pill-active {
+  background-color: $accent;
+  border-color: $accent;
+  color: $on-accent;
+
+  &:hover:not(:disabled) {
+    background-color: $accent;
+    color: $on-accent;
+  }
+
+  &:visited {
+    color: $on-accent;
+  }
+}
+
+// Semantic grade ends, as Study's Again/Easy pills.
+.sf-pill-again {
+  background-color: $red-bg;
+  border-color: transparent;
+  color: $red;
+}
+
+.sf-pill-easy {
+  background-color: $teal-bg;
+  border-color: transparent;
+  color: $teal;
+}
+
+// Module tabs: pill row, solid accent when active (Study form).
+.sf-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: $section-gap 0;
+
+  .sf-pill {
+    padding: 0.5rem 1.125rem;
+    min-height: 40px;
+  }
+}
+
+.sf-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.sf-meta {
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
+}
+
+// Flashcards: large flat surface, as Study's .study-flashcard.
+.sf-flashcard {
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: 1.75rem $card-pad;
+  margin-top: 1rem;
+
+  .sf-card-front {
+    font-size: 1.25rem;
+    line-height: 1.5;
+    max-width: 60ch;
+  }
+
+  .sf-card-back {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid $border;
+    line-height: 1.7;
+    max-width: 65ch;
+  }
+
+  .sf-pill-primary {
+    margin-top: 1.25rem;
+  }
+}
+
+// Quiz: option rows with correct/wrong semantic states.
+.sf-quiz {
+  margin-top: 1rem;
+}
+
+.sf-quiz-question {
+  font-size: 1.125rem;
+  max-width: 65ch;
+}
+
+.sf-quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  max-width: 40rem;
+
+  .sf-quiz-option {
+    width: 100%;
+    justify-content: flex-start;
+    text-align: left;
+    border-radius: $radius;
+    padding: 0.75rem 1.125rem;
+    min-height: 44px;
+  }
+
+  .sf-option-correct {
+    background-color: $teal-bg;
+    border-color: $teal;
+    color: $teal;
+    opacity: 1;
+  }
+
+  .sf-option-wrong {
+    background-color: $red-bg;
+    border-color: $red;
+    color: $red;
+    opacity: 1;
+  }
+}
+
+.sf-feedback {
+  border-radius: $radius;
+  padding: 0.875rem $card-pad;
+  margin-top: 1rem;
+  max-width: 65ch;
+  line-height: 1.7;
+}
+
+.sf-feedback-correct {
+  background-color: $teal-bg;
+  color: $teal;
+}
+
+.sf-feedback-wrong {
+  background-color: $amber-bg;
+  color: $amber;
+}
+
+// Practice: attempt field, rubric rows, model panel.
+.sf-field {
+  display: block;
+  margin-top: 1rem;
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $dim;
+}
+
+.sf-textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  font-family: $font-ui;
+  font-size: 0.9375rem;
+  letter-spacing: normal;
+  text-transform: none;
+  background-color: $surface;
+  color: $text;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: 0.75rem 1rem;
+  margin-top: 0.5rem;
+}
+
+.sf-option-row {
+  display: block;
+  margin: 0.4rem 0;
+
+  input[type='checkbox'],
+  input[type='radio'] {
+    accent-color: $accent;
+    width: 1.125em;
+    height: 1.125em;
+    vertical-align: middle;
+  }
+}
+
+.sf-model {
+  border: 1px solid $border;
+  border-radius: $radius;
+  background-color: $surface;
+  padding: $card-pad;
+  margin-top: 1rem;
+}
+
+// Pill form inputs (search / select / number), as Study's plan bar.
+.sf-input,
+.sf-select {
+  font: inherit;
+  background-color: $surface;
+  color: $text;
+  border: 1px solid $border;
+  border-radius: $pill;
+  padding: 0.375rem 0.875rem;
+  min-height: 36px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.sf-input[type='number'] {
+  width: 5.5rem;
+}
+
+.sf-label {
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $dim;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+// Rubric practice (RubricPractice.tsx): the same card/group/criterion
+// layout Study renders via descendant `.study-study …` rules in
+// _study.scss, lifted to surface-neutral classes so Physics and
+// Apologetics practice render identically outside `.study-page`.
+// Buttons/inputs/selects/textareas use the sf-pill system above.
+.sf-rubric-detail {
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-top: 1.5rem;
+  overflow-wrap: anywhere;
+
+  h2,
+  h3 {
+    font-size: 1.375rem;
+  }
+
+  p {
+    margin-top: 0.75rem;
+    line-height: 1.7;
+  }
+
+  ul {
+    margin-top: 0.5rem;
+    padding-left: 1.375rem;
+    line-height: 1.7;
+    max-width: 70ch;
+  }
+}
+
+.sf-rubric-timer {
+  font-family: $font-meta;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.sf-rubric-group {
+  border-top: 1px solid $border;
+  padding: 0.75rem 0;
+}
+
+.sf-rubric-criterion {
+  display: flex;
+  gap: 0.625rem;
+  align-items: flex-start;
+  padding: 0.5rem 0;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+
+  input {
+    margin-top: 0.25rem;
+    flex: none;
+  }
+}
+
+.sf-rubric-gate {
+  color: $red;
+  white-space: nowrap;
+}
+
+.sf-rubric-guidance {
+  display: block;
+  color: $dim;
+  font-size: 0.9375rem;
+  margin-top: 0.125rem;
+}
+
+.sf-rubric-model {
+  background-color: $teal-bg;
+  border-radius: $radius-sm;
+  padding: 0.625rem 1rem;
+  margin: 0.5rem 0;
+  overflow-x: auto;
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+}
+
+.sf-rubric-your-answer {
+  background-color: $surface2;
+  border-radius: $radius-sm;
+  padding: 0.625rem 1rem;
+  margin: 0.5rem 0;
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  p {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
+
+.sf-code-block {
+  font-family: $font-meta;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  background-color: $surface2;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  padding: 0.875rem 1rem;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.sf-rubric-history-item {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+// Prompt list rows (RubricPromptList), as Study's practice list.
+.sf-rubric-list {
+  list-style: none;
+  padding: 0;
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+
+  li {
+    padding: 0.625rem $card-pad;
+    color: $dim;
+  }
+
+  li + li {
+    border-top: 1px solid $border;
+  }
+}
+
+// Home unit lists (UI convergence): section cards on surface homes
+// fold their unit list into a native <details>; the summary is the
+// Study pill control, full-width inside the card, with a chevron
+// that rotates open. Search/plan/continue stay outside it.
+// Component: src/components/StudyForm/HomeUnits.tsx.
+.sf-unit-details {
+  margin-top: 0.75rem;
+
+  > summary {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    list-style: none;
+    background-color: $surface;
+    color: $text;
+    border: 1px solid $border;
+    border-radius: $pill;
+    padding: 0.4375rem 1rem;
+    min-height: 36px;
+    box-sizing: border-box;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      content: '▸';
+      margin-left: auto;
+      color: $dim;
+      transition: transform 0.15s ease;
+    }
+
+    &:hover {
+      background-color: $surface2;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $accent;
+      outline-offset: 2px;
+    }
+
+    > span:first-child {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .sf-meta {
+      flex-shrink: 0;
+    }
+  }
+
+  &[open] > summary::after {
+    transform: rotate(90deg);
+  }
+}

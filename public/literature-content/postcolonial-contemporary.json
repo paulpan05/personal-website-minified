@@ -588,7 +588,7 @@
   {
    "code": "CW2",
    "slug": "rushdie-midnights-children",
-   "title": "Rushdie: *Midnight's Children* and the Nation",
+   "title": "Rushdie: Midnight's Children and the Nation",
    "question": "How does Saleem's unreliable, pickle-jar narration both found and fracture the Indian national story?",
    "prereqs": [
     "CW1",
@@ -599,7 +599,7 @@
    "entry": {
     "invitation": "Saleem Sinai is born at the exact moment India becomes independent, and he insists his life and the nation's are handcuffed together. The novel then spends hundreds of pages showing why that claim cannot be trusted straight.",
     "whyItMatters": "Midnight's Children changed what an English-language novel about India could sound like and how national history could be told. It is also a training ground for reading unreliable narration, where errors are evidence, not accidents.",
-    "shortAnswer": "Salman Rushdie's Midnight's Children is narrated by Saleem Sinai, born at midnight on 15 August 1947, the moment of Indian independence, and swapped at birth with another baby, Shiva. Saleem claims a telepathic link to the other children born in that first hour and treats his body and family as a map of the new nation, through Partition, wars, and the Emergency of the 1970s. He tells the story to Padma, a listener who interrupts and doubts him, and he preserves his chapters like pickles in jars, admitting that memory selects, flavours, and sometimes falsifies. The narration therefore founds a national story and fractures it at once: the nation appears as something narrated into being by a fallible, self-interested teller, not as a fact the novel simply reports.",
+    "shortAnswer": "Salman Rushdie's Midnight's Children is narrated by Saleem Sinai, born at midnight on 15 August 1947, the moment of Indian independence, and swapped at birth with another baby, Shiva. The family history he tells reaches back to his grandfather Aadam Aziz in Kashmir in 1915, and his narration runs past the Emergency of 1975–77 to the frame in which, approaching his thirty-first birthday, he tells the story to Padma. Saleem claims a telepathic link to the other children born in that first hour and treats his body and family as a map of the new nation, through Partition, wars, and the Emergency. Padma interrupts and doubts him, and he preserves his chapters like pickles in jars, admitting that memory selects, flavours, and sometimes falsifies. The narration therefore founds a national story and fractures it at once: the nation appears as something narrated into being by a fallible, self-interested teller, not as a fact the novel simply reports.",
     "canSay": [
      "Saleem's birth at independence makes his body a deliberate, unstable symbol of the Indian nation.",
      "Padma's interruptions and the pickle-jar chapters mark the narration as constructed, not transparent.",
@@ -625,11 +625,11 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "India became independent and was partitioned in August 1947; the novel runs from that midnight through the wars with Pakistan and China to the Emergency declared in 1975.",
+       "text": "India became independent and was partitioned in August 1947, but the novel's chronology is wider than that midnight: the family history begins with Aadam Aziz in Kashmir in 1915, runs through Partition, the wars with China and Pakistan, and the Emergency declared in 1975, and ends in a narration frame after the Emergency, as Saleem approaches his thirty-first birthday.",
        "sourceRefs": [
         {
          "sourceId": "rushdie-midnights",
-         "locator": "Book One, Saleem's birth at midnight, 15 August 1947, and the baby-swap narration to Padma"
+         "locator": "Book One, ch. 1, 'The Perforated Sheet' (Kashmir, 1915); Saleem's birth at midnight, 15 August 1947; closing chapters and the narration frame"
         }
        ]
       },
@@ -658,7 +658,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "The opening sentences pile subordinate clauses and self-corrections, so the narrator's authority is performed and undermined in the same breath.",
+       "text": "The opening works by short, broken-off restarts and self-corrections — Saleem begins, retracts, and begins again — so the narrator's authority is performed and undermined in the same breath, before the long, accumulating sentences of the family saga take over.",
        "sourceRefs": [
         {
          "sourceId": "rushdie-midnights",
@@ -704,7 +704,7 @@
        "sourceRefs": [
         {
          "sourceId": "afzal-khan-indo-english",
-         "locator": "chapter on Rushdie and the Indo-English novel, on genre mixing and English in postcolonial India"
+         "locator": "ch. 4, 'Salman Rushdie: The Debunking of Myth' (pp. 143–176)"
         }
        ]
       },
@@ -728,7 +728,7 @@
        "sourceRefs": [
         {
          "sourceId": "brennan-rushdie",
-         "locator": "chapter on Rushdie, cosmopolitanism and myths of the nation"
+         "locator": "ch. 4, 'The National Longing for Form'; ch. 1, 'National Fictions, Fictional Nations'"
         }
        ]
       },
@@ -737,16 +737,16 @@
        "sourceRefs": [
         {
          "sourceId": "afzal-khan-indo-english",
-         "locator": "chapter on Rushdie and the Indo-English novel, on genre mixing and English in postcolonial India"
+         "locator": "Introduction; ch. 4, 'Salman Rushdie: The Debunking of Myth' (pp. 143–176)"
         }
        ]
       },
       {
-       "text": "Priyamvada Gopal situates Indian writing in a longer history of radical politics, refusing to let 1947 or 1981 stand as absolute beginnings.",
+       "text": "Priyamvada Gopal situates Indian writing in a longer history of radical politics: the Progressive Writers Association and the writers around it were arguing about gender, nation, and form through the transition to independence, so 1947 is no absolute beginning for politically engaged Indian writing. Applying that longer history to Rushdie's 1981 novel is this module's inference, not a claim Gopal's book makes about 1981.",
        "sourceRefs": [
         {
          "sourceId": "gopal-literary-radicalism",
-         "locator": "introduction and chapters on literary radicalism before independence"
+         "locator": "Introduction (pp. 1–12); ch. 1, 'The critical spirit: decolonisation and the Progressive Writers Association' (pp. 13–38)"
         }
        ]
       }
@@ -761,16 +761,16 @@
        "sourceRefs": [
         {
          "sourceId": "afzal-khan-indo-english",
-         "locator": "chapter on Rushdie and the Indo-English novel, on genre mixing and English in postcolonial India"
+         "locator": "ch. 4, 'Salman Rushdie: The Debunking of Myth' (pp. 143–176)"
         }
        ]
       },
       {
-       "text": "Celebrating the book's linguistic energy can slide into treating one exported novel as the voice of a subcontinent.",
+       "text": "Timothy Brennan's caution about cosmopolitan writing for Western readers and markets applies to the novel's reception: celebrating its linguistic energy can slide into treating one exported, prize-winning novel as the voice of a subcontinent.",
        "sourceRefs": [
         {
-         "sourceId": "rushdie-midnights",
-         "locator": "Book One, Aadam Aziz and the Bombay family saga framing Saleem's partial map of India"
+         "sourceId": "brennan-rushdie",
+         "locator": "ch. 1, 'National Fictions, Fictional Nations'; ch. 2, 'Anti-Colonial Liberalism'; ch. 4, 'The National Longing for Form'"
         }
        ]
       },
@@ -779,7 +779,7 @@
        "sourceRefs": [
         {
          "sourceId": "rushdie-midnights",
-         "locator": "Saleem's admitted chronological errors, including the Gandhi assassination misdating, in the frame narration"
+         "locator": "Book Two, Saleem's rereading admission that Gandhi's assassination occurs on the wrong date in his pages"
         }
        ]
       }
@@ -789,11 +789,19 @@
    "diagram": {
     "kind": "timeline",
     "title": "Saleem against the national chronology",
-    "caption": "Public dates on the left; Saleem's personal version, with its divergences, on the right.",
+    "caption": "Documented dates against Saleem's personal version: the Gandhi row is the documented divergence, admitted by Saleem himself.",
     "items": [
+     {
+      "label": "1915",
+      "detail": "Aadam Aziz in Kashmir; the family history Saleem inherits begins decades before independence."
+     },
      {
       "label": "1947",
       "detail": "Independence and Partition; Saleem and Shiva are born and swapped."
+     },
+     {
+      "label": "1948 — divergence",
+      "detail": "Documented: Gandhi assassinated 30 January 1948. Saleem's narration places the assassination on the wrong date; rereading, he admits the error and leaves it uncorrected."
      },
      {
       "label": "1956-62",
@@ -808,8 +816,8 @@
       "detail": "The Emergency; the midnight children are hunted and sterilised."
      },
      {
-      "label": "Narration",
-      "detail": "Saleem pickles the story for Padma, admitting selection and error."
+      "label": "Narration frame",
+      "detail": "After the Emergency, approaching his thirty-first birthday, Saleem pickles the story for Padma, admitting selection and error."
      }
     ]
    },
@@ -855,6 +863,13 @@
      "title": "Booker Prize records for Midnight's Children (1981 and anniversary awards)",
      "publisher": "thebookerprizes.com",
      "kind": "primary-text"
+    },
+    {
+     "id": "gandhi-smriti",
+     "title": "Mahatma Gandhi: assassination at Birla House (now Gandhi Smriti), 30 January 1948",
+     "author": "Gandhi Smriti and Darshan Samiti, Government of India",
+     "publisher": "gandhismriti.gov.in",
+     "kind": "reference"
     }
    ],
    "cards": [
@@ -920,7 +935,7 @@
      "sourceRefs": [
       {
        "sourceId": "brennan-rushdie",
-       "locator": "chapter on Rushdie, cosmopolitanism and myths of the nation"
+       "locator": "ch. 4, 'The National Longing for Form'; ch. 1, 'National Fictions, Fictional Nations'"
       }
      ]
     }
@@ -966,7 +981,7 @@
      "id": "CW2-Q3",
      "question": "Padma's function in the narration is chiefly to do what?",
      "options": [
-      "Translate his story into another language, for Padma",
+      "Authenticate his story for an English-language publisher",
       "Confirm his dates, against the official record",
       "Supply documents, correcting his memory",
       "Doubt, interrupt, and demand plain telling"
@@ -1022,15 +1037,15 @@
      "options": [
       "Reading novels for their political content",
       "Using English-language sources as evidence",
-      "Treating 1947 or 1981 as absolute beginnings",
+      "Treating 1947 as an absolute beginning for radical Indian writing",
       "Comparing Indian writing with other traditions"
      ],
      "correct": 2,
-     "explanation": "She traces radical writing well before independence and Rushdie.",
+     "explanation": "Gopal traces Progressive Writers Association radicalism through the transition to independence, well before and across 1947; she makes no claim that 1981 was such a beginning.",
      "sourceRefs": [
       {
        "sourceId": "gopal-literary-radicalism",
-       "locator": "introduction and chapters on literary radicalism before independence"
+       "locator": "Introduction (pp. 1–12); ch. 1, 'The critical spirit: decolonisation and the Progressive Writers Association' (pp. 13–38)"
       }
      ]
     }
@@ -1078,13 +1093,17 @@
     ],
     "modelAnswer": {
      "claim": "Saleem's misdating of Gandhi's assassination, which he notices on rereading, leaves uncorrected, and worries over, is not carelessness but the novel's argument that national memory is pickled by whoever tells it.",
-     "evidence": "Gandhi was assassinated on 30 January 1948; Saleem places the killing on the wrong day; noticing the error, he refuses to correct it, insisting that in his India Gandhi will continue to die at the wrong time. Saleem flags that memory selects and flavours, Padma challenges his digressions, and the error enlarges his own centrality: even a national trauma is rearranged around his birth and family.",
+     "evidence": "The documented date is independent of the novel: Gandhi was assassinated on 30 January 1948 at Birla House in New Delhi, as the Gandhi Smriti memorial records. Saleem's narration places the assassination on the wrong date; noticing the error on rereading, he refuses to correct it, insisting that ‘in my India, Gandhi will continue to die at the wrong time’. Saleem flags that memory selects and flavours, Padma challenges his digressions, and the error enlarges his own centrality: even a national trauma is rearranged around his birth and family.",
      "counter": "A counter-reading could call the error simple unreliability; that reading must still explain why the novel advertises the error instead of hiding it."
     },
     "sourceRefs": [
      {
       "sourceId": "rushdie-midnights",
-      "locator": "Saleem's admitted, uncorrected misdating of Gandhi's assassination, in the narration to Padma"
+      "locator": "Book Two, Saleem's admitted, uncorrected misdating of Gandhi's assassination, in the narration to Padma"
+     },
+     {
+      "sourceId": "gandhi-smriti",
+      "locator": "assassination of Mahatma Gandhi, 30 January 1948, Birla House, New Delhi"
      }
     ]
    }
@@ -5207,7 +5226,7 @@
    "code": "CW11",
    "slug": "translated-fiction-prizes-publishing",
    "title": "Translated Fiction, Prizes & Publishing",
-   "question": "How do translation, prizes (Booker International, Nobel), and publishing economics decide which books become \"world literature\"?",
+   "question": "How do translation, prizes (International Booker, Nobel), and publishing economics decide which books become \"world literature\"?",
    "prereqs": [
     "CW1",
     "CW6"
@@ -5215,19 +5234,19 @@
    "hours": 7,
    "accelerated": true,
    "entry": {
-    "invitation": "A Korean novel about a woman who stops eating meat won the Booker International Prize, shared between author and translator. Behind that headline sits a whole economy of agents, translators, and consecrating institutions.",
+    "invitation": "A Korean novel about a woman who stops eating meat won the International Booker Prize, shared between author and translator. Behind that headline sits a whole economy of agents and translators, and of institutions that consecrate — that publicly certify some books as important and worth reading.",
     "whyItMatters": "Most books called world literature reached readers through translation and prize gates that favour some languages and styles. Understanding those gates turns vague talk of global taste into checkable claims about institutions.",
-    "shortAnswer": "Han Kang's The Vegetarian, translated from Korean by Deborah Smith, tells of Yeong-hye, whose refusal of meat unsettles her husband, her brother-in-law, and her sister, each of whom narrates a part of the book. In 2016 it won the Man Booker International Prize, shared equally between author and translator, a rare public recognition that the English book is Smith's work too. Lawrence Venuti argues translators are usually made invisible by a fluent style that hides translation itself, and he advocates foreignising strategies that keep difference visible. Emily Apter warns that world literature can flatten untranslatable difference, Pascale Casanova maps Paris and other capitals as consecrating centres, and Rebecca Walkowitz studies books born translated. Prizes, agents, and publishing economics decide much of what travels.",
+    "shortAnswer": "Han Kang's The Vegetarian, translated from Korean by Deborah Smith, tells of Yeong-hye, whose refusal of meat unsettles her family. Her husband narrates the first part in the first person; the second and third parts use third-person narration focalized through her brother-in-law and her sister In-hye — we perceive through them, but they do not speak as 'I' narrators — while Yeong-hye's own voice surfaces in dream passages. In 2016 it won the Man Booker International Prize (now the International Booker Prize), shared equally between author and translator, a rare public recognition that the English book is Smith's work too. Lawrence Venuti argues translators are usually made invisible by a fluent style that hides translation itself, and he advocates foreignising strategies that keep difference visible. Emily Apter warns that world literature can flatten untranslatable difference, Pascale Casanova maps Paris and other capitals as consecrating centres that certify some writers as important, and Rebecca Walkowitz studies books born translated. Prizes, agents, and publishing economics decide much of what travels.",
     "canSay": [
-     "The Booker International win recognised translator Deborah Smith alongside Han Kang.",
+     "The International Booker Prize win recognised translator Deborah Smith alongside Han Kang.",
      "Venuti argues fluent translation hides the translator and domesticates foreign difference.",
      "Casanova and Apter map the unequal institutions behind 'world literature'."
     ],
     "shouldNotClaim": [
      "Do not cite translation statistics without a scholarly source and stated methodology.",
-     "Do not treat prize success as proof of either quality or betrayal of the original."
+     "Do not treat prize success as proof of either quality or betrayal of the original. Do not call the brother-in-law and sister first-person narrators: their parts are third-person, focalized through them."
     ],
-    "sixtySeconds": "The Vegetarian reached the world through Deborah Smith's translation and a prize shared with its translator. Venuti asks why translators are usually invisible, and Apter and Casanova map the unequal gates of world literature. What travels is decided by institutions as much as by books."
+    "sixtySeconds": "The Vegetarian reached the world through Deborah Smith's translation and a prize shared with its translator, its story told by a first-person husband and then in third person focalized through brother-in-law and sister. Venuti asks why translators are usually invisible, and Apter and Casanova map the unequal gates of world literature. What travels is decided by institutions as much as by books."
    },
    "primary": {
     "work": "Han Kang, The Vegetarian (2007) as case study; Lawrence Venuti, The Translator's Invisibility (1995/2018)",
@@ -5243,7 +5262,7 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "The Man Booker International Prize, in its post-2016 form, rewards a single translated book and shares the award between author and translator.",
+       "text": "From the 2016 award itself — not merely after it — the prize then called the Man Booker International Prize (now the International Booker Prize) has rewarded a single translated book annually and shared the award between author and translator.",
        "sourceRefs": [
         {
          "sourceId": "prize-citations-cw11",
@@ -5261,7 +5280,7 @@
        ]
       },
       {
-       "text": "Han Kang later received the Nobel Prize in Literature in 2024, extending the case study in consecration.",
+       "text": "Han Kang later received the Nobel Prize in Literature in 2024, extending the case study in consecration, the public certification of a writer as important.",
        "sourceRefs": [
         {
          "sourceId": "prize-citations-cw11",
@@ -5276,11 +5295,11 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Yeong-hye barely narrates; husband, brother-in-law, and sister tell her story, so refusal is seen through the people it disturbs.",
+       "text": "Yeong-hye's own voice surfaces mainly in dream passages. Her husband narrates part one in the first person; parts two and three use third-person narration focalized through her brother-in-law and her sister In-hye, so who speaks and who perceives differ, and her refusal is seen through the people it disturbs.",
        "sourceRefs": [
         {
          "sourceId": "han-vegetarian",
-         "locator": "the three parts narrated by Yeong-hye's husband, brother-in-law and sister, in Smith's translation"
+         "locator": "part one, the husband's first-person narration and Yeong-hye's dream passages; parts two and three, third-person narration focalized through the brother-in-law and sister In-hye, in Smith's translation"
         }
        ]
       },
@@ -5293,7 +5312,7 @@
         },
         {
          "sourceId": "han-vegetarian",
-         "locator": "the three parts narrated by Yeong-hye's husband, brother-in-law and sister, in Smith's translation"
+         "locator": "part one, the husband's first-person narration and Yeong-hye's dream passages; parts two and three, third-person narration focalized through the brother-in-law and sister In-hye, in Smith's translation"
         }
        ]
       },
@@ -5313,7 +5332,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "The publishing flow runs original, agent, translator, publisher, prize, syllabus, with value added or lost at each gate.",
+       "text": "The publishing flow runs original, agent, translator, publisher, prize, and then readers and institutions such as schools and universities, with value added or lost at each gate; whether a given book reaches syllabuses is a separate claim needing its own evidence.",
        "sourceRefs": [
         {
          "sourceId": "casanova-world-republic",
@@ -5355,7 +5374,7 @@
        ]
       },
       {
-       "text": "Pascale Casanova maps a world republic of letters with consecrating capitals and unequal literary capital.",
+       "text": "Pascale Casanova maps a world republic of letters with capitals that consecrate — publicly certify — some writers, and unequal literary capital.",
        "sourceRefs": [
         {
          "sourceId": "casanova-world-republic",
@@ -5427,11 +5446,11 @@
      },
      {
       "label": "Publisher and prize",
-      "detail": "Portobello and Hogarth publish in English; the Booker International consecrates author and translator."
+      "detail": "Portobello and Hogarth publish in English; the International Booker Prize consecrates author and translator."
      },
      {
       "label": "Syllabus and canon",
-      "detail": "Teaching fixes the travelled book as world literature."
+      "detail": "Teaching can fix the travelled book as world literature; adoption must be documented, not assumed from a prize."
      }
     ]
    },
@@ -5474,7 +5493,7 @@
     {
      "id": "prize-citations-cw11",
      "author": "Booker Prize Foundation; Swedish Academy",
-     "title": "International Booker Prize 2016 (The Vegetarian) and Nobel Prize in Literature 2024 (Han Kang) records",
+     "title": "Man Booker International Prize 2016, now the International Booker Prize (The Vegetarian), and Nobel Prize in Literature 2024 (Han Kang) records",
      "publisher": "thebookerprizes.com; nobelprize.org",
      "kind": "primary-text"
     }
@@ -5483,7 +5502,7 @@
     {
      "id": "CW11-C1",
      "front": "Who translated The Vegetarian?",
-     "back": "Deborah Smith, who shared the Booker International Prize with Han Kang.",
+     "back": "Deborah Smith, who shared the 2016 prize — then the Man Booker International Prize, now the International Booker Prize — with Han Kang.",
      "sourceRefs": [
       {
        "sourceId": "prize-citations-cw11",
@@ -5493,12 +5512,12 @@
     },
     {
      "id": "CW11-C2",
-     "front": "Who narrates The Vegetarian's three parts?",
-     "back": "Yeong-hye's husband, brother-in-law, and sister, not Yeong-hye herself.",
+     "front": "How is The Vegetarian narrated across its three parts?",
+     "back": "Part one is the husband's first-person narration, with Yeong-hye's voice in dream passages. Parts two and three are third-person narration focalized through her brother-in-law and her sister In-hye, who perceive but do not narrate as 'I'.",
      "sourceRefs": [
       {
        "sourceId": "han-vegetarian",
-       "locator": "the three parts narrated by Yeong-hye's husband, brother-in-law and sister, in Smith's translation"
+       "locator": "part one, the husband's first-person narration and Yeong-hye's dream passages; parts two and three, third-person narration focalized through the brother-in-law and sister In-hye, in Smith's translation"
       }
      ]
     },
@@ -5538,7 +5557,7 @@
     {
      "id": "CW11-C6",
      "front": "What does Casanova map?",
-     "back": "A world republic of letters with unequal consecrating capitals.",
+     "back": "A world republic of letters with unequal capitals that consecrate, or publicly certify, some writers.",
      "sourceRefs": [
       {
        "sourceId": "casanova-world-republic",
@@ -5550,7 +5569,7 @@
    "quiz": [
     {
      "id": "CW11-Q1",
-     "question": "The 2016 Booker International Prize for The Vegetarian was shared between whom?",
+     "question": "The 2016 prize for The Vegetarian — then the Man Booker International Prize, now the International Booker Prize — was shared between whom?",
      "options": [
       "Han Kang and the prize's judging panel",
       "Han Kang and her Korean publisher together",
@@ -5568,19 +5587,19 @@
     },
     {
      "id": "CW11-Q2",
-     "question": "Yeong-hye's story is narrated chiefly by whom?",
+     "question": "Which description of The Vegetarian's narration is accurate?",
      "options": [
-      "Yeong-hye herself, in diary entries",
-      "A psychiatrist, treating her in hospital",
-      "An omniscient narrator, above the family",
-      "Her husband, brother-in-law, and sister"
+      "Yeong-hye narrates all three parts herself, in diary entries written in hospital",
+      "An omniscient narrator moves freely among all the family's thoughts in every one of the three parts",
+      "Husband, brother-in-law, and sister each take a part as first-person narrator",
+      "Husband first-person; then third-person focalized through brother-in-law and sister"
      ],
      "correct": 3,
-     "explanation": "Her refusal is seen through those it disturbs.",
+     "explanation": "Who speaks and who perceives differ: the husband narrates part one in the first person, parts two and three are third-person focalized through the brother-in-law and sister In-hye, and Yeong-hye's own voice surfaces in dream passages.",
      "sourceRefs": [
       {
        "sourceId": "han-vegetarian",
-       "locator": "the three parts narrated by Yeong-hye's husband, brother-in-law and sister, in Smith's translation"
+       "locator": "part one, the husband's first-person narration and Yeong-hye's dream passages; parts two and three, third-person narration focalized through the brother-in-law and sister In-hye, in Smith's translation"
       }
      ]
     },
@@ -5640,15 +5659,15 @@
     },
     {
      "id": "CW11-Q6",
-     "question": "Statistics about translation in this module must be what?",
+     "question": "A claim that translated fiction is a small share of Anglophone publishing is checkable only if it states what?",
      "options": [
-      "Set aside in favour of anecdote and memoir",
-      "Taken from publisher publicity material",
-      "Estimated from bestseller lists and prize shortlists",
-      "Sourced from scholarship with methodology stated"
+      "The total number of translated titles in one prize year, with no denominator",
+      "A comparison of raw title counts between two markets of very different sizes",
+      "The share of translated titles on bestseller lists over a single season",
+      "The population counted, the period, and how 'translated' was defined"
      ],
      "correct": 3,
-     "explanation": "Methodology is part of the evidence.",
+     "explanation": "Without a denominator, period, and definition, percentages from different studies cannot be compared; Venuti's discussion is a starting point, not a timeless figure.",
      "sourceRefs": [
       {
        "sourceId": "venuti-invisibility",
@@ -5669,8 +5688,8 @@
      },
      {
       "id": "evidence",
-      "label": "Textual evidence",
-      "placeholder": "Cite specific scenes, forms, or passages and say what they show."
+      "label": "Documentary evidence",
+      "placeholder": "For each gate, name the document or record — original edition, copyright page, prize record — and say what it shows was filtered or added."
      },
      {
       "id": "counter",
@@ -5687,9 +5706,9 @@
      },
      {
       "section": "evidence",
-      "criterion": "Specific textual evidence, accurately described and interpreted",
+      "criterion": "Documentary evidence for at least four gates, accurately described",
       "points": 4,
-      "guidance": "Full points for named scenes or formal features tied explicitly to the claim; brief attributed quotation only."
+      "guidance": "Full points when each gate is tied to a named record — original edition, translation, English editions, prize record — and the filtering or added value is stated; textual close reading alone does not satisfy this criterion."
      },
      {
       "section": "counter",
@@ -5700,8 +5719,8 @@
     ],
     "modelAnswer": {
      "claim": "The Vegetarian became world literature through gates that added value at translation and prize stages, not by travelling unaided.",
-     "evidence": "Four gates are documentable: Korean publication by Changbi in 2007 filtered the book to a home readership; Deborah Smith's English translation remade its sentences and added a translator's name to its reception; the Portobello (2015) and Hogarth (2016) English editions filtered it through Anglophone marketing; and the shared 2016 International Booker Prize consecrated author and translator together before syllabuses, a fifth gate, followed.",
-     "counter": "Gate analysis should not deny the book's force; gates explain reach, not the whole of merit."
+     "evidence": "Four gates are documentable from records: Korean publication by Changbi in 2007, shown on the copyright page, filtered the book to a home readership; Deborah Smith's English translation remade its sentences and added a translator's name to its reception; the Portobello (2015) and Hogarth (2016) English editions filtered it through Anglophone publishing; and the shared 2016 prize — then the Man Booker International Prize, now the International Booker Prize — consecrated author and translator together. No syllabus gate is claimed here: teaching adoption would need separate documentary evidence, which the copyright pages and prize record do not supply.",
+     "counter": "A rival reading says the gates merely register merit already present, and that readers found the book because it is good. That explains part of its reception, but not why this Korean novel, in Smith's English, reached Anglophone readers when translation into English is selective. Gates explain reach, not the whole of merit."
     },
     "sourceRefs": [
      {

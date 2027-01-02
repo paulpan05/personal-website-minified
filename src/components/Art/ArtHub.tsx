@@ -125,7 +125,10 @@ export async function ArtHub({ homeHref }: { homeHref: string }) {
             <p>
               The {counts.acceleratedUnits} marked units, about{' '}
               {hoursLabel(counts.acceleratedHours)}. The load-bearing
-              units of each section, for a faster first pass.
+              units of each section, for a faster first pass. The route
+              is prerequisite-closed: every unit-level prerequisite of a
+              marked unit is marked too; a section-level prerequisite
+              means that section&rsquo;s marked units as background.
             </p>
           </div>
         </div>

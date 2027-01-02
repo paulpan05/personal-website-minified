@@ -12,8 +12,9 @@ signed-out, noindex, sign-in only for progress.
 - Home `/` on literature hosts (preview `/literature` on dev hosts):
   sections, Normal/Accelerated plans with hours derived from module
   loads. Section index `/literature/<section>`, module
-  `/literature/<section>/<slug>` with Read / Flashcards / Quiz /
-  Practice / Lecture tabs (`?tab=` deep link). Unit routes keep the
+  `/literature/<section>/<slug>` with Learn / Cards / Quiz /
+  Practice tabs (`?tab=` deep link; lecture player inside Learn,
+  legacy `?tab=lecture` maps to Learn). Unit routes keep the
   `/literature/*` prefix on every serving host (static segment, like
   Apologetics) so they never collide with Etch's `/<topic>/<lesson>`
   dynamic route.

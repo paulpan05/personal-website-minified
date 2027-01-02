@@ -14,9 +14,9 @@
    "hours": 6,
    "accelerated": true,
    "entry": {
-    "invitation": "Three short programmatic texts disagree about what new writing should do, and that disagreement is the lesson.",
+    "invitation": "Three European programme texts disagree about what new writing should do, and a 1918 Chinese story tests whether their label travels — that disagreement is the lesson.",
     "whyItMatters": "Every later module uses the word modernism. If the label is used carelessly, writers outside Europe and North America get treated as copies of a Western original. This module gives you tests for using the word responsibly.",
-    "shortAnswer": "Modernism is best treated not as one movement with one style, but as a family of responses to modernity: cities, empire, new media, mass war, and rapid social change. A manifesto is a public declaration of artistic intent, often deliberately exaggerated. Marinetti's Futurism celebrates speed and machinery and attacks museums. Pound's Imagist programme demands direct treatment, economy, and musical phrasing. Woolf argues that fiction should follow consciousness rather than external plot machinery. These programmes conflict, so no single checklist defines them all. Susan Stanford Friedman therefore proposes a planetary frame that can include writing from many regions and periods, while other scholars keep a narrower period definition. The practical rule is to name the place, date, language, and institutions involved before applying the label.",
+    "shortAnswer": "Modernism is best treated not as one movement with one style, but as a family of responses to modernity: cities, empire, new media, mass war, and rapid social change. A manifesto is a public declaration of artistic intent, often deliberately exaggerated. Marinetti's Futurism celebrates speed and machinery and attacks museums. Pound's Imagist programme, stated in 1913 and restated in A Retrospect (1918), demands direct treatment, economy, and musical phrasing. Woolf's essay Modern Fiction — a critical essay, not a manifesto — argues that fiction should follow consciousness rather than external plot machinery. These programmes conflict, so no single checklist defines them all. Nor were they the whole story: Lu Xun's Diary of a Madman (1918), written for the New Culture journal New Youth, frames a vernacular diary inside a classical-Chinese preface and reads China's tradition as cannibalism — a modern break made under different institutions and in a different language politics. Susan Stanford Friedman therefore proposes a planetary frame that can include writing from many regions and periods, while David James and Urmila Seshagiri defend a temporally bounded, historically specific modernism of the late nineteenth to mid-twentieth century. The practical rule is to name the place, date, language, and institutions involved before applying the label.",
     "canSay": [
      "Modernist programmes conflict with one another, so modernism is not one style.",
      "Manifestos are arguments and advertisements, not neutral descriptions of practice.",
@@ -26,18 +26,18 @@
      "Do not claim every experimental text from 1900 to 1945 belongs to one movement.",
      "Do not treat non-Western modernisms as belated copies of Paris or London."
     ],
-    "sixtySeconds": "Modernism names many responses to modern life, not one style. Futurists praised speed, Imagists praised economy, and Woolf followed consciousness. Use the label only with a place, a date, and evidence."
+    "sixtySeconds": "Modernism names many responses to modern life, not one style. Futurists praised speed, Imagists praised economy, Woolf followed consciousness, and Lu Xun broke classical literary Chinese from inside a classical frame. Use the label only with a place, a date, a language, and evidence."
    },
    "primary": {
-    "work": "Marinetti, Founding Manifesto of Futurism (1909); Ezra Pound, A Retrospect (1918, restating the 1913 Imagist principles); Virginia Woolf, Modern Fiction (1919 as 'Modern Novels'; revised 1925)",
-    "edition": "Marinetti in R. W. Flint's translation, in Futurist Manifestos, ed. Umbro Apollonio (Viking Press); Pound, A Retrospect (1918); Woolf, The Common Reader (1925) text",
-    "translator": "R. W. Flint (Marinetti); Pound and Woolf write in English",
+    "work": "Marinetti, Founding Manifesto of Futurism (1909); Ezra Pound, 'A Few Don'ts' (1913) and A Retrospect (1918); Virginia Woolf, Modern Fiction (1919 as 'Modern Novels'; revised 1925); Lu Xun, Diary of a Madman (1918) as the non-European test case",
+    "edition": "Marinetti in R. W. Flint's translation, in Futurist Manifestos, ed. Umbro Apollonio (Viking Press); Pound, A Retrospect in Pavannes and Divisions (Knopf, 1918); Woolf, The Common Reader (1925) text; Lu Xun in Diary of a Madman and Other Stories, trans. William A. Lyell (University of Hawai'i Press, 1990)",
+    "translator": "R. W. Flint (Marinetti); William A. Lyell (Lu Xun); Pound and Woolf write in English",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "Life is not a series of gig lamps symmetrically arranged; life is a luminous halo, a semi-transparent envelope surrounding us from the beginning of consciousness to the end.",
      "attribution": "Virginia Woolf, Modern Fiction (1925), public domain in the United States and under life-plus-70 terms (Woolf died in 1941). The module as a whole is brief-quote only because Flint's Marinetti translation is in copyright."
     },
-    "readingNote": "Read the three programmatic texts complete — Marinetti's manifesto, Pound's A Retrospect, and Woolf's Modern Fiction — and list what each attacks and praises. Pound and Woolf are openly readable in public-domain collections in the United States; Marinetti is read in R. W. Flint's translation, which is in copyright and quoted only briefly; the 1909 Italian and French originals are public domain. Check local status before quoting at length outside those terms."
+    "readingNote": "Read the three European programme texts complete — Marinetti's manifesto, Pound's A Retrospect, and Woolf's Modern Fiction — and list what each attacks and praises; then read Lu Xun's Diary of a Madman in Lyell's translation, noting the classical-Chinese preface that frames the vernacular diary. Pound and Woolf are openly readable in public-domain collections in the United States; Marinetti is read in R. W. Flint's translation and Lu Xun in Lyell's, both in copyright and quoted only briefly; the 1909 Italian and French originals are public domain. Check local status before quoting at length outside those terms."
    },
    "sections": [
     {
@@ -49,7 +49,7 @@
        "sourceRefs": [
         {
          "sourceId": "friedman-planetary",
-         "locator": "introduction, on planetary modernisms and multiple modernities"
+         "locator": "Introduction; ch. 1, 'Definitional Excursions'"
         }
        ]
       },
@@ -58,7 +58,7 @@
        "sourceRefs": [
         {
          "sourceId": "wollaeger-eatough-global",
-         "locator": "editors' introduction, on global modernisms by region, medium, and institution"
+         "locator": "Mark Wollaeger, Introduction (p. 3)"
         }
        ]
       },
@@ -67,7 +67,7 @@
        "sourceRefs": [
         {
          "sourceId": "mao-walkowitz-bad",
-         "locator": "editors' introduction, on abrasive and reactionary modernisms"
+         "locator": "Introduction, 'Modernisms Bad and New' (pp. 1–18)"
         }
        ]
       }
@@ -87,11 +87,11 @@
        ]
       },
       {
-       "text": "Pound's programme in A Retrospect insists on direct treatment of the thing, no word that does not contribute, and rhythm composed like music.",
+       "text": "Pound's programme, first stated with the Imagist principles in 1913 and restated in A Retrospect (1918), insists on direct treatment of the thing, no word that does not contribute, and rhythm composed like music.",
        "sourceRefs": [
         {
          "sourceId": "pound-prim",
-         "locator": "A Retrospect, Imagist principles"
+         "locator": "A Retrospect (1918), opening restatement of the three principles agreed in 1912 and printed in Poetry, March 1913"
         }
        ]
       },
@@ -103,6 +103,19 @@
          "locator": "Founding Manifesto of Futurism"
         }
        ]
+      },
+      {
+       "text": "Lu Xun's Diary of a Madman (1918) opens with a decorous preface in classical Chinese that pronounces the diarist cured, then switches to vernacular diary entries that read China's moral tradition as cannibalism. The break with the old literary language is thus staged inside its frame — a negotiation with tradition and New Culture language reform, not an imitation of a European programme.",
+       "sourceRefs": [
+        {
+         "sourceId": "lu-xun-diary",
+         "locator": "‘Diary of a Madman’, classical-Chinese preface and vernacular diary entries"
+        },
+        {
+         "sourceId": "wollaeger-eatough-global",
+         "locator": "ch. 6, Eric Hayot, 'Chinese Modernism, Mimetic Desire, and European Time'; ch. 7, Xudong Zhang, on Lu Xun's Ah Q"
+        }
+       ]
       }
      ]
     },
@@ -111,7 +124,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "The manifesto form performs its argument: numbered claims, commands, and insults enact the break with the past that the text announces.",
+       "text": "The forms differ and the difference matters: Marinetti's manifesto performs its argument in numbered claims and commands, Pound's A Retrospect looks back and codifies principles, and Woolf's Modern Fiction is a critical essay, not a manifesto at all.",
        "sourceRefs": [
         {
          "sourceId": "marinetti-prim",
@@ -137,7 +150,7 @@
        "sourceRefs": [
         {
          "sourceId": "wollaeger-eatough-global",
-         "locator": "editors' introduction, on global modernisms by region, medium, and institution"
+         "locator": "Mark Wollaeger, Introduction (p. 3)"
         }
        ]
       }
@@ -152,16 +165,16 @@
        "sourceRefs": [
         {
          "sourceId": "friedman-planetary",
-         "locator": "introduction, on planetary modernisms and multiple modernities"
+         "locator": "ch. 2, 'Planetarity'; ch. 5, 'Modernity's Modernisms: Aesthetic Scale and Pre-1500 Modernisms'"
         }
        ]
       },
       {
-       "text": "Mark Wollaeger and Matt Eatough's Oxford Handbook treats global modernisms in the plural, organised by region, medium, and institution.",
+       "text": "Mark Wollaeger and Matt Eatough's Oxford Handbook treats global modernisms in the plural, organised by region, medium, and institution — including Eric Hayot on Chinese modernism and European time and Xudong Zhang rereading Lu Xun's Ah Q — so non-European cases are evidence, not decoration.",
        "sourceRefs": [
         {
          "sourceId": "wollaeger-eatough-global",
-         "locator": "editors' introduction, on global modernisms by region, medium, and institution"
+         "locator": "Mark Wollaeger, Introduction (p. 3); ch. 6, Eric Hayot, 'Chinese Modernism, Mimetic Desire, and European Time'; ch. 7, Xudong Zhang, 'The Will to Allegory and the Origin of Chinese Modernism'"
         }
        ]
       },
@@ -170,7 +183,7 @@
        "sourceRefs": [
         {
          "sourceId": "mao-walkowitz-bad",
-         "locator": "editors' introduction, on abrasive and reactionary modernisms"
+         "locator": "Introduction, 'Modernisms Bad and New' (pp. 1–18)"
         }
        ]
       }
@@ -181,11 +194,11 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "A very wide definition risks making modernism mean any writing that responds to change, which explains little.",
+       "text": "A very wide definition risks making modernism mean any writing that responds to change, which explains little; James and Seshagiri argue the term has become connotative rather than denotative and press for a temporally bounded, formally precise understanding.",
        "sourceRefs": [
         {
-         "sourceId": "friedman-planetary",
-         "locator": "introduction, on planetary modernisms and multiple modernities"
+         "sourceId": "james-seshagiri",
+         "locator": "'Metamodernism: Narratives of Continuity and Revolution', PMLA 129.1 (2014), pp. 87–88"
         }
        ]
       },
@@ -193,17 +206,21 @@
        "text": "A very narrow definition protects precision but can re-centre Europe and treat other regions as derivative.",
        "sourceRefs": [
         {
-         "sourceId": "wollaeger-eatough-global",
-         "locator": "editors' introduction, on global modernisms by region, medium, and institution"
+         "sourceId": "friedman-planetary",
+         "locator": "ch. 2, 'Planetarity'"
         }
        ]
       },
       {
-       "text": "Friedman's planetary frame and a narrower 1900–1945 period definition remain rival answers, not a settled boundary; each module must state which it is using.",
+       "text": "Friedman's planetary frame and James and Seshagiri's bounded definition — modernism as historically conditioned clusters of achievement between the late nineteenth and mid-twentieth centuries — remain rival answers, not a settled boundary; each use must state which it is following and why.",
        "sourceRefs": [
         {
          "sourceId": "friedman-planetary",
-         "locator": "introduction, on planetary modernisms and multiple modernities"
+         "locator": "Introduction; ch. 1, 'Definitional Excursions'"
+        },
+        {
+         "sourceId": "james-seshagiri",
+         "locator": "'Metamodernism: Narratives of Continuity and Revolution', PMLA 129.1 (2014), pp. 87–100"
         }
        ]
       }
@@ -212,16 +229,20 @@
    ],
    "diagram": {
     "kind": "timeline",
-    "title": "Modernist programmes, 1909-1925, and two models",
-    "caption": "Manifestos conflict; models differ in how widely they draw the boundary.",
+    "title": "Modernist programmes, 1909–1925, a Chinese test case, and two models",
+    "caption": "Programmes conflict and travel unevenly; models differ in how widely they draw the boundary.",
     "items": [
      {
       "label": "1909 Futurism",
       "detail": "Marinetti: speed, machinery, rupture"
      },
      {
-      "label": "1918 Imagism",
-      "detail": "Pound: economy, direct treatment"
+      "label": "1913/1918 Imagism",
+      "detail": "Pound: principles stated 1913, restated in A Retrospect (1918); economy, direct treatment"
+     },
+     {
+      "label": "1918 Lu Xun",
+      "detail": "Diary of a Madman: classical-Chinese preface, vernacular diary; New Culture China"
      },
      {
       "label": "1919/1925 Woolf",
@@ -270,7 +291,7 @@
      "id": "pound-prim",
      "title": "A Retrospect",
      "author": "Ezra Pound",
-     "publisher": "Poetry magazine / Pavannes and Divagations (1918)",
+     "publisher": "Pavannes and Divisions (Knopf, 1918); 'A Few Don'ts' in Poetry, March 1913",
      "kind": "primary-text"
     },
     {
@@ -279,6 +300,20 @@
      "author": "F. T. Marinetti, trans. R. W. Flint",
      "publisher": "in Futurist Manifestos, ed. Umbro Apollonio (Viking Press)",
      "kind": "primary-text"
+    },
+    {
+     "id": "lu-xun-diary",
+     "title": "Diary of a Madman and Other Stories",
+     "author": "Lu Xun, trans. William A. Lyell",
+     "publisher": "University of Hawai'i Press (1990)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "james-seshagiri",
+     "title": "Metamodernism: Narratives of Continuity and Revolution",
+     "author": "David James and Urmila Seshagiri",
+     "publisher": "PMLA 129.1 (2014), pp. 87–100",
+     "kind": "paper"
     }
    ],
    "cards": [
@@ -293,7 +328,7 @@
       },
       {
        "sourceId": "pound-prim",
-       "locator": "A Retrospect (1918), Imagist principles"
+       "locator": "A Retrospect (1918), opening restatement of the 1913 principles"
       }
      ]
     },
@@ -315,7 +350,7 @@
      "sourceRefs": [
       {
        "sourceId": "pound-prim",
-       "locator": "A Retrospect, Imagist principles"
+       "locator": "A Retrospect (1918), opening restatement of the 1913 principles"
       }
      ]
     },
@@ -326,7 +361,7 @@
      "sourceRefs": [
       {
        "sourceId": "friedman-planetary",
-       "locator": "introduction, on planetary modernisms and multiple modernities"
+       "locator": "ch. 2, 'Planetarity'"
       }
      ]
     },
@@ -337,7 +372,7 @@
      "sourceRefs": [
       {
        "sourceId": "friedman-planetary",
-       "locator": "introduction, on planetary modernisms and multiple modernities"
+       "locator": "Introduction; ch. 2, 'Planetarity'"
       }
      ]
     },
@@ -348,7 +383,7 @@
      "sourceRefs": [
       {
        "sourceId": "mao-walkowitz-bad",
-       "locator": "editors' introduction, on abrasive and reactionary modernisms"
+       "locator": "Introduction, 'Modernisms Bad and New' (pp. 1–18)"
       }
      ]
     }
@@ -374,7 +409,7 @@
     },
     {
      "id": "GM1-Q2",
-     "question": "Which claim best fits the three manifestos read together?",
+     "question": "Which claim best fits the three European programme texts — Marinetti's manifesto, Pound's A Retrospect, and Woolf's essay — read together?",
      "options": [
       "They share one style and one politics across Europe",
       "They reject experiment with literary form",
@@ -412,7 +447,7 @@
      "sourceRefs": [
       {
        "sourceId": "friedman-planetary",
-       "locator": "introduction, on planetary modernisms and multiple modernities"
+       "locator": "ch. 2, 'Planetarity'"
       }
      ]
     },
@@ -452,7 +487,7 @@
      "sourceRefs": [
       {
        "sourceId": "pound-prim",
-       "locator": "A Retrospect, Imagist principles"
+       "locator": "A Retrospect (1918), opening restatement of the 1913 principles"
       }
      ]
     },
@@ -470,7 +505,7 @@
      "sourceRefs": [
       {
        "sourceId": "friedman-planetary",
-       "locator": "introduction, on planetary modernisms and multiple modernities"
+       "locator": "Introduction; ch. 2, 'Planetarity'"
       }
      ]
     }
@@ -478,7 +513,7 @@
    "practice": {
     "id": "GM1-P1",
     "title": "Test the label",
-    "prompt": "Take one manifesto claim and test it against the practice of a writer from a different region named in this section. State whether modernism helps or distorts, and why.",
+    "prompt": "Take one European programme claim from this module and test it against Lu Xun's Diary of a Madman (1918), named and read in this module. State whether calling both modernism helps or distorts, and why.",
     "answerSections": [
      {
       "id": "claim",
@@ -517,9 +552,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Tested on one claim, modernism distorts more than it helps: Woolf's claim that life is ‘a luminous halo’ rather than ‘a series of gig lamps symmetrically arranged’ does not describe Lu Xun's 1918 Diary of a Madman, whose vernacular satire answers New Culture language reform and a tradition read as cannibalism, not Edwardian plot machinery.",
-     "evidence": "Woolf's gig-lamps claim is aimed at English materialist novelists and their arranged incidents. Lu Xun, named in this section's Asia module, breaks with classical literary Chinese for baihua diary satire under different institutions — New Culture journals and language reform — so the shared label survives only as ‘response to modernity’, specified by place, date, language, and institution.",
-     "counter": "Friedman's planetary frame risks stretching the term until any response to change counts, as a narrower 1900–1945 period definition warns. The label therefore earns its keep only case by case, with the local negotiation named."
+     "claim": "Tested on one claim, modernism distorts more than it helps unless it is specified locally: Woolf's claim that life is ‘a luminous halo’ rather than ‘a series of gig lamps symmetrically arranged’ does not describe Lu Xun's Diary of a Madman (1918), whose satire answers New Culture language reform and a tradition read as cannibalism, not Edwardian plot machinery.",
+     "evidence": "Woolf's gig-lamps claim is aimed at English materialist novelists and their arranged incidents. Lu Xun's story, in Lyell's translation, opens with a classical-Chinese preface that frames and pathologises the diarist, then switches to vernacular entries; the formal break is inseparable from the language politics of New Youth and the New Culture movement. The shared label therefore survives only as ‘response to modernity’, specified by place, date, language, and institution — as Hayot's and Zhang's handbook chapters on Chinese modernism and Lu Xun also insist.",
+     "counter": "Friedman's planetary frame risks stretching the term until any response to change counts; James and Seshagiri press that objection into a bounded, late-nineteenth-to-mid-twentieth-century definition. The label earns its keep only case by case, with the local negotiation named and the definition in use stated."
     },
     "sourceRefs": [
      {
@@ -527,8 +562,20 @@
       "locator": "Modern Fiction, gig-lamps passage"
      },
      {
+      "sourceId": "lu-xun-diary",
+      "locator": "‘Diary of a Madman’, classical-Chinese preface and vernacular diary entries"
+     },
+     {
+      "sourceId": "wollaeger-eatough-global",
+      "locator": "ch. 6, Eric Hayot, 'Chinese Modernism, Mimetic Desire, and European Time'; ch. 7, Xudong Zhang, on Lu Xun"
+     },
+     {
       "sourceId": "friedman-planetary",
-      "locator": "introduction, on planetary modernisms and multiple modernities"
+      "locator": "ch. 2, 'Planetarity'"
+     },
+     {
+      "sourceId": "james-seshagiri",
+      "locator": "'Metamodernism: Narratives of Continuity and Revolution', PMLA 129.1 (2014), pp. 87–100"
      }
     ]
    }
@@ -3070,7 +3117,7 @@
    "code": "GM7",
    "slug": "mann-german-modernism",
    "title": "Mann & German Modernism",
-   "question": "How do Mann, Döblin, and Musil each narrate the crisis of bourgeois Europe — irony, montage, or essayism?",
+   "question": "How do Mann, Döblin, and Musil each narrate the crisis of bourgeois Europe — the middle-class order of property, respectability, and disciplined selfhood — through irony, montage, or essayism?",
    "prereqs": [
     "GM1",
     "GM5"
@@ -3078,19 +3125,19 @@
    "hours": 8,
    "accelerated": false,
    "entry": {
-    "invitation": "Three German-language novelists watch bourgeois Europe fail, in three different forms.",
+    "invitation": "Three German-language novelists watch bourgeois Europe — its middle-class world of property, respectability, and disciplined selfhood — come apart, in three different forms.",
     "whyItMatters": "German modernism is not one style. Mann's irony, Döblin's montage, and Musil's essayism are rival answers to the same crisis, and comparing them prevents a single-story account of modernism.",
-    "shortAnswer": "Montage means cutting together unlike materials, such as headlines, songs, and street speech, without smoothing the joins. Essayism means letting a novel think in essay-like passages that test ideas rather than only showing scenes. In Death in Venice, Thomas Mann's writer Aschenbach, devoted to discipline, pursues beauty in a cholera-stricken city and dies, narrated with irony that judges and sympathises at once. Alfred Döblin's Berlin Alexanderplatz cuts Franz Biberkopf's story together with advertisements, weather reports, and biblical echoes, so the city speaks in fragments. Robert Musil's The Man Without Qualities follows Ulrich, who treats life as an experiment in possibilities, while essay passages analyse an empire drifting toward war. Irony, montage, and essayism thus narrate one crisis three ways. Each form makes a different kind of knowledge possible.",
+    "shortAnswer": "Bourgeois here means the propertied, respectable middle-class order and its ideal of disciplined selfhood. Montage means cutting together unlike materials, such as headlines, songs, and street speech, without smoothing the joins. Essayism means letting a novel think in essay-like passages that test ideas rather than only showing scenes. In Death in Venice (1912), Thomas Mann's writer Aschenbach, devoted to discipline, becomes obsessed with Tadzio, a Polish boy of about fourteen, in cholera-stricken Venice and dies, narrated with irony that judges and sympathises at once. Alfred Döblin's Berlin Alexanderplatz (1929) cuts Franz Biberkopf's story together with advertisements, weather reports, and biblical echoes, so Weimar Berlin speaks in fragments. Robert Musil's The Man Without Qualities (first volume 1930, set in 1913 Vienna) follows Ulrich, who treats life as an experiment in possibilities, while essay passages analyse a Habsburg empire — ended in 1918 — drifting toward war. Irony, montage, and essayism thus narrate one crisis three ways.",
     "canSay": [
-     "Mann narrates Aschenbach with irony that judges and sympathises.",
+     "Mann narrates Aschenbach's obsession with Tadzio, a boy of about fourteen, with irony that judges and sympathises.",
      "Döblin's montage lets Berlin speak in cut-together fragments.",
      "Musil's essayism tests ideas about an empire drifting to war."
     ],
     "shouldNotClaim": [
-     "Do not treat the three as one German style with minor variations.",
+     "Do not treat the three as one German style with minor variations. Do not collapse writing, publication, and setting dates, or describe Aschenbach's obsession without naming Tadzio as a boy.",
      "Do not treat excerpted Döblin and Musil as evidence at full scale; both novels work by accumulation over hundreds of pages."
     ],
-    "sixtySeconds": "Mann uses irony, Döblin cuts the city into montage, Musil thinks in essays inside the novel. One bourgeois crisis, three rival forms. Comparing them blocks any single story of modernism."
+    "sixtySeconds": "Mann uses irony, Döblin cuts the city into montage, Musil thinks in essays inside the novel. One bourgeois crisis — property, respectability, and disciplined selfhood under strain — three rival forms. Comparing them blocks any single story of modernism."
    },
    "primary": {
     "work": "Thomas Mann, Death in Venice (1912), complete; Alfred Döblin, Berlin Alexanderplatz (1929), Book One; Robert Musil, The Man Without Qualities (1930), Part One, chapters 1–4",
@@ -3106,11 +3153,15 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Mann wrote before the First World War, Döblin and Musil after it, in a Weimar and late-Habsburg world of inflation, parties, and approaching catastrophe.",
+       "text": "The three assigned works belong to different moments, and writing date, publication date, and depicted period must not be collapsed. Mann's Death in Venice appeared in 1912, before the First World War. Döblin's Berlin Alexanderplatz appeared in 1929, in Weimar Germany. The first volume of Musil's The Man Without Qualities appeared in 1930, though it is set in 1913 Vienna, in the Habsburg empire that ended in 1918.",
        "sourceRefs": [
         {
          "sourceId": "mann-doblin-musil",
          "locator": "Death in Venice (1912); Berlin Alexanderplatz, Book One (1929); The Man Without Qualities, Part One (1930)"
+        },
+        {
+         "sourceId": "payne-musil",
+         "locator": "on Musil's novel of possibility and essayism, set in 1913 Vienna and published from 1930"
         }
        ]
       },
@@ -3139,7 +3190,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Aschenbach's disciplined routine and Venetian pursuit are narrated in elevated style that exposes his self-deception.",
+       "text": "Aschenbach's disciplined routine and his obsession with Tadzio, a Polish boy of about fourteen, are narrated in elevated style that exposes his self-deception and the desire he dresses as aesthetic contemplation; naming Tadzio's age keeps the ethical stakes of that desire in view.",
        "sourceRefs": [
         {
          "sourceId": "mann-doblin-musil",
@@ -3172,7 +3223,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Mann's irony works through free indirect elevation: the narrator's diction both honours and undermines Aschenbach.",
+       "text": "Mann's irony works through free indirect elevation: the narrator's diction both honours and undermines Aschenbach's account of his desire for the boy Tadzio.",
        "sourceRefs": [
         {
          "sourceId": "mann-doblin-musil",
@@ -3247,8 +3298,20 @@
        ]
       },
       {
-       "text": "Irony, montage, and essayism are dominant modes, not exclusive ones; each writer uses the others' tools.",
+       "text": "Irony, montage, and essayism are dominant modes, not exclusive ones: Mann also uses essay-like reflection, Döblin ironic narration, and Musil scene and dialogue alongside essay, so each writer uses the others' tools.",
        "sourceRefs": [
+        {
+         "sourceId": "mann-doblin-musil",
+         "locator": "Death in Venice; Berlin Alexanderplatz, Book One; The Man Without Qualities, Part One, chapters 1–4"
+        },
+        {
+         "sourceId": "reed-mann",
+         "locator": "on Mann's uses of Goethe, Schopenhauer, and tradition"
+        },
+        {
+         "sourceId": "midgley-weimar",
+         "locator": "introduction and Döblin discussion, on critical realism in Weimar writing"
+        },
         {
          "sourceId": "payne-musil",
          "locator": "on Musil's novel of possibility and essayism"
@@ -3274,7 +3337,7 @@
     "items": [
      {
       "label": "Mann: irony",
-      "detail": "Elevated narration judges Aschenbach"
+      "detail": "Elevated narration judges Aschenbach's obsession with the boy Tadzio"
      },
      {
       "label": "Döblin: montage",
@@ -3350,7 +3413,7 @@
     {
      "id": "GM7-C3",
      "front": "How does Mann's irony work?",
-     "back": "Elevated narration that honours Aschenbach's diction while undermining his self-deception.",
+     "back": "Elevated narration that honours Aschenbach's diction while undermining his self-deception about his desire for Tadzio, a boy of about fourteen.",
      "sourceRefs": [
       {
        "sourceId": "mann-doblin-musil",
@@ -3360,8 +3423,8 @@
     },
     {
      "id": "GM7-C4",
-     "front": "Where and when is Musil's novel set?",
-     "back": "Vienna in 1913, an empire readers knew would fall.",
+     "front": "Where and when is Musil's novel set, and when was it published?",
+     "back": "Set in Vienna in 1913, in the Habsburg empire that ended in 1918; the first volume was published in 1930.",
      "sourceRefs": [
       {
        "sourceId": "mann-doblin-musil",
@@ -3439,7 +3502,7 @@
       "Lets Aschenbach narrate in the first person throughout"
      ],
      "correct": 1,
-     "explanation": "Elevation and judgement operate together.",
+     "explanation": "Elevation and judgement operate together, including around Aschenbach's desire for the boy Tadzio, which he dresses as aesthetic contemplation.",
      "sourceRefs": [
       {
        "sourceId": "mann-doblin-musil",
@@ -3487,17 +3550,29 @@
      "id": "GM7-Q6",
      "question": "A limit of the three-mode chart is that each writer also does what?",
      "options": [
-      "Writes in one exclusive mode throughout a career",
-      "Rejects the novel form for manifesto and essay",
-      "Avoids cities as settings for the fiction",
-      "Uses the others’ tools as well"
+      "Confines the dominant mode to the opening chapters only",
+      "Uses the dominant mode only for city description, never for character",
+      "Abandons narration for manifesto whenever the crisis sharpens",
+      "Uses the other two modes as well, in subordinate roles"
      ],
      "correct": 3,
-     "explanation": "Modes are dominant, not exclusive.",
+     "explanation": "Modes are dominant, not exclusive: Mann also reflects essayistically, Döblin narrates ironically, and Musil writes scene and dialogue alongside essay.",
      "sourceRefs": [
       {
        "sourceId": "mann-doblin-musil",
        "locator": "Death in Venice; Berlin Alexanderplatz, Book One; The Man Without Qualities, Part One, chapters 1–4"
+      },
+      {
+       "sourceId": "reed-mann",
+       "locator": "on Mann's uses of Goethe, Schopenhauer, and tradition"
+      },
+      {
+       "sourceId": "midgley-weimar",
+       "locator": "introduction and Döblin discussion, on critical realism in Weimar writing"
+      },
+      {
+       "sourceId": "payne-musil",
+       "locator": "on Musil's novel of possibility and essayism"
       }
      ]
     }
@@ -3505,7 +3580,7 @@
    "practice": {
     "id": "GM7-P1",
     "title": "Compare one page each",
-    "prompt": "Take one page from each writer. Argue how form diagnoses the bourgeois crisis differently in each case.",
+    "prompt": "Take one page-length passage from each writer, identified by chapter or scene and by translator and edition. Argue how form diagnoses the bourgeois crisis differently in each case.",
     "answerSections": [
      {
       "id": "claim",
@@ -3515,7 +3590,7 @@
      {
       "id": "evidence",
       "label": "Textual evidence",
-      "placeholder": "Quote briefly or paraphrase closely, naming edition and translator where relevant."
+      "placeholder": "Identify each passage by work, chapter or scene, translator, and edition (page numbers vary by printing); quote briefly or paraphrase closely."
      },
      {
       "id": "counter",
@@ -3534,7 +3609,7 @@
       "section": "evidence",
       "criterion": "Evidence is accurate, brief in quotation, and tied to the claim",
       "points": 4,
-      "guidance": "Check edition and translator are named for translated work."
+      "guidance": "Check edition and translator are named for translated work and each passage is locatable by chapter or scene, not by page number alone."
      },
      {
       "section": "counter",
@@ -3545,13 +3620,17 @@
     ],
     "modelAnswer": {
      "claim": "Irony exposes self-deception in Mann, montage overwhelms the individual in Döblin, and essayism suspends fixed qualities in Musil.",
-     "evidence": "Three pages, three diagnoses. A page of Death in Venice honours Aschenbach's diction while undermining him, so discipline is exposed from inside. A page of Berlin Alexanderplatz Book One cuts Biberkopf's release against headlines, songs, and scripture, so the city overwhelms individual resolve. A page of The Man Without Qualities Part One, chapter 4, lets Ulrich's sense of possibility turn character into hypothesis. Person and system stand in three different relations.",
-     "counter": "Single pages exaggerate differences that accumulation over hundreds of pages softens, and Midgley's Weimar frame fits Döblin better than the pre-war Mann or the Viennese Musil. The three modes are dominant, not exclusive."
+     "evidence": "In Michael Henry Heim's translation (Harper Perennial), the closing beach passage of Death in Venice (chapter 5) keeps elevated diction around Aschenbach watching Tadzio, the boy of about fourteen, so discipline's collapse is exposed from inside the style that sustained it. In Michael Hofmann's translation (NYRB Classics), the opening of Berlin Alexanderplatz Book One — Biberkopf's release from Tegel prison — is cut against street noise, advertisements, and biblical echoes, so Weimar Berlin overwhelms individual resolve. In Sophie Wilkins's translation (Knopf), The Man Without Qualities Part One, chapter 4, turns Ulrich's sense of possibility into essayistic hypothesis, suspending fixed character. Person and system stand in three different relations. Page numbers are not cited because they vary by printing; chapter, scene, translator, and edition locate each passage in any copy.",
+     "counter": "Single passages exaggerate differences that accumulation over hundreds of pages softens, and Midgley's Weimar frame fits Döblin's 1929 Berlin better than Mann's pre-war 1912 Venice or Musil's 1913 Vienna published in 1930. The three modes are dominant, not exclusive."
     },
     "sourceRefs": [
      {
       "sourceId": "mann-doblin-musil",
-      "locator": "Death in Venice, Berlin Alexanderplatz Book One, and The Man Without Qualities Part One, chapters 1–4"
+      "locator": "Death in Venice ch. 5 in Heim's translation; Berlin Alexanderplatz Book One opening in Hofmann's translation; The Man Without Qualities Part One, ch. 4, in Wilkins's translation"
+     },
+     {
+      "sourceId": "midgley-weimar",
+      "locator": "introduction and Döblin discussion, on critical realism in Weimar writing"
      },
      {
       "sourceId": "payne-musil",

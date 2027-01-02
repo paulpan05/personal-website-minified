@@ -146,7 +146,7 @@
        ]
       },
       {
-       "text": "The water snow line matters most because oxygen is the third most abundant element, so freezing water can raise the solid surface density by a factor of roughly three to four. That jump helps explain why giant-planet cores could grow beyond a few astronomical units while inner embryos stayed comparatively starved of solid material.",
+       "text": "The water snow line matters most because oxygen is the third most abundant element, so freezing water can raise the solid surface density by a factor of roughly three to four in standard composition models — a model assumption set by the assumed elemental abundances and how much oxygen is locked in rock and carbon monoxide, not a universal constant. That jump helps explain why giant-planet cores could grow beyond a few astronomical units while inner embryos stayed comparatively starved of solid material.",
        "claimIds": [
         "C04"
        ],
@@ -158,7 +158,7 @@
        ]
       },
       {
-       "text": "Meteorites preserve this gradient in miniature: inner-disk chondrites are dry and oxidised or reduced in patterns tied to formation temperature, while carbonaceous chondrites carry hydrated minerals and organic matter from colder regions. Isotopic reservoirs, such as the distinct chromium and titanium signatures of inner and outer Solar System material, show the reservoirs stayed partly separated for millions of years.",
+       "text": "Meteorites preserve this gradient in miniature: inner-disk chondrites are dry and oxidised or reduced in patterns tied to formation temperature, while carbonaceous chondrites carry hydrated minerals and organic matter from colder regions. Isotopic reservoirs, such as the distinct chromium and titanium signatures of inner and outer Solar System material, show the reservoirs stayed partly separated for millions of years — a constraint from meteorite isotope studies published after the cited 2015 textbook treatment, so the textbook supplies background and the separation timescale rests on that later research literature.",
        "claimIds": [
         "C02",
         "C03"
@@ -171,7 +171,7 @@
        ]
       },
       {
-       "text": "Direct images of disks around young stars show rings and gaps at tens of astronomical units, and molecular line emission traces snow-line locations chemically, for example through carbon monoxide depletion inside its freeze-out radius. These observations confirm disks are structured and chemically zoned, though ring origins remain debated between planet-carved gaps and dust-trapping pressure bumps.",
+       "text": "Direct images of disks around young stars show rings and gaps at tens of astronomical units, and molecular line emission traces snow-line locations chemically, for example through gas-phase carbon monoxide depletion outside the CO snow line, where the cold midplane freezes CO onto grains; warmer surface layers above that midplane can keep CO in the gas and still emit, so line maps must separate vertical layers before a freeze-out radius is read off. These observations confirm disks are structured and chemically zoned, though ring origins remain debated between planet-carved gaps and dust-trapping pressure bumps.",
        "claimIds": [
         "C02"
        ],
@@ -225,7 +225,7 @@
        ]
       },
       {
-       "text": "Infrared surveys of young clusters show the fraction of stars with warm inner-disk excess falling from most stars at 1 million years to roughly 10 percent by 10 million years, implying typical gas-disk lifetimes of about 3 to 10 million years with wide scatter. Giant planets must capture their hydrogen envelopes inside that window, a hard deadline for core growth models.",
+       "text": "Infrared surveys of young clusters show the fraction of stars with warm inner-disk excess falling from most stars at 1 million years to roughly 10 percent by 10 million years, Infrared excess primarily traces warm inner dust, so that decline is a proxy for gas-rich disk survival rather than a direct gas measurement; used as such a proxy, and checked against direct gas tracers where available, it implies typical gas-rich disk lifetimes of about 3 to 10 million years with wide scatter. Giant planets must capture their hydrogen envelopes inside that window, a hard deadline for core growth models.",
        "claimIds": [
         "C08"
        ],
@@ -267,7 +267,7 @@
        ]
       },
       {
-       "text": "Turbulence strength, parametrised by the dimensionless alpha, is measured in some disks to be very low, below 0.001 in outer regions, while planet formation models often assumed 0.01. Weak turbulence helps dust settle and clump but slows viscous evolution, so how disks actually accrete, possibly through magnetised winds, remains an active research question.",
+       "text": "Turbulence strength, parametrised by the dimensionless alpha, is constrained in some disks to be very low, below 0.001 in outer regions in line-broadening and dust-settling studies published after the cited 2015 textbook, while planet formation models often assumed 0.01. Weak turbulence helps dust settle and clump but slows viscous evolution, so how disks actually accrete, possibly through magnetised winds, remains an active research question.",
        "claimIds": [
         "C01"
        ],
@@ -596,7 +596,7 @@
       "The orbital period of embedded planets"
      ],
      "answerIndex": 2,
-     "explanation": "The declining fraction of stars with disk excess versus cluster age gives lifetimes of a few million years.",
+     "explanation": "Infrared excess traces warm dust and serves as a proxy for gas-rich disk survival; its declining fraction versus cluster age gives lifetimes of a few million years.",
      "claimIds": [
       "C08"
      ],
@@ -744,7 +744,7 @@
     },
     {
      "sourceId": "lissauer-depater-2019",
-     "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+     "note": "Advanced planetary-science treatment; mission and dynamics background through its 2019 publication."
     },
     {
      "sourceId": "openstax-astronomy-2e",
@@ -757,13 +757,13 @@
    ],
    "datedFacts": [
     {
-     "fact": "Typical gas-rich disk lifetimes of about 3-10 million years inferred from infrared-excess fractions in young clusters",
+     "fact": "Typical gas-rich disk lifetimes of about 3-10 million years inferred from infrared-excess fractions (a warm-dust proxy for gas-rich survival) in young clusters",
      "asOf": "2019",
      "sourceId": "lissauer-depater-2019"
     }
    ],
    "code": null,
-   "codeNaReason": "The quantitative work here is a hand hand calculation of condensation ordering and disk solid mass, in the practice problem; the diagrams carry the geometry and scaling."
+   "codeNaReason": "The quantitative work here is a hand calculation of condensation ordering and disk solid mass, in the practice problem; the diagrams carry the geometry and scaling."
   },
   {
    "id": "AS14",
@@ -1512,7 +1512,7 @@
     },
     {
      "sourceId": "lissauer-depater-2019",
-     "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+     "note": "Advanced planetary-science treatment; mission and dynamics background through its 2019 publication."
     },
     {
      "sourceId": "ryden-peterson",
@@ -2277,7 +2277,7 @@
    "sources": [
     {
      "sourceId": "lissauer-depater-2019",
-     "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+     "note": "Advanced planetary-science treatment; mission and dynamics background through its 2019 publication."
     },
     {
      "sourceId": "depater-lissauer-2e",
@@ -3829,7 +3829,7 @@
     },
     {
      "sourceId": "lissauer-depater-2019",
-     "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+     "note": "Advanced planetary-science treatment; mission and dynamics background through its 2019 publication."
     },
     {
      "sourceId": "openstax-astronomy-2e",
@@ -3853,7 +3853,7 @@
     }
    ],
    "code": null,
-   "codeNaReason": "The quantitative work here is a hand hand scale-height and greenhouse estimate in the practice problem; the diagrams carry the geometry and scaling."
+   "codeNaReason": "The quantitative work here is a hand scale-height and greenhouse estimate in the practice problem; the diagrams carry the geometry and scaling."
   },
   {
    "id": "AS18",
@@ -3872,10 +3872,10 @@
    "summary": "The Moon most plausibly formed from debris of a Mars-sized impactor striking early Earth. Tides have since transferred angular momentum from Earth's spin to the Moon's orbit, lengthening the day and pushing the Moon outward.",
    "entry": {
     "invitation": "The Moon is unusually large for a planet Earth's size, and its rocks are strikingly similar to Earth's mantle.",
-    "whyItMatters": "A giant impact explains both facts at once. Ever since, tides have been slowing Earth's rotation and driving the Moon away, a process still measurable today.",
-    "shortAnswer": "About 4.5 billion years ago, a Mars-sized body, often called Theia, struck the proto-Earth. Debris from the impact, mostly silicate mantle material from both bodies, formed a disk around Earth that accreted into the Moon within years to millennia in many models, depending on disk state. This explains the Moon's small iron core, its volatile depletion, and isotopic similarities to Earth, though exact mixing remains debated. The young Moon orbited much closer, raising enormous tides. Tidal friction dissipates Earth's rotational energy as heat while conserving total angular momentum, so Earth's day lengthens and the Moon recedes, currently at 3.8 centimetres per year measured by lunar laser ranging. Fossil and sedimentary records show days near 22 hours several hundred million years ago. Lunar geology, from ancient highlands to basaltic maria, preserves early Solar System history that Earth's recycling erased. The Moon also remains the best-dated surface in the inner Solar System, so its impact history, tidal record, and magma-ocean crust anchor interpretations of Mars, Mercury, and asteroids whose samples we mostly do not have.",
+    "whyItMatters": "A giant impact is the leading explanation for both facts, though the isotope similarity below is a real difficulty for simple versions of it. Ever since, tides have been slowing Earth's rotation and driving the Moon away, a process still measurable today.",
+    "shortAnswer": "About 4.5 billion years ago, a Mars-sized body, often called Theia, struck the proto-Earth. Debris from the impact, mostly silicate mantle material from both bodies, formed a disk around Earth that accreted into the Moon within years to millennia in many models, depending on disk state. This accounts well for the Moon's small iron core and its volatile depletion. The isotopic similarity to Earth is not explained by the bare impact: it is a real difficulty for simple versions and constrains competing impact and mixing models, as below. The young Moon orbited much closer, raising enormous tides. Tidal friction dissipates Earth's rotational energy as heat while conserving total angular momentum, so Earth's day lengthens and the Moon recedes, currently at 3.8 centimetres per year measured by lunar laser ranging. Fossil and sedimentary records show days near 22 hours several hundred million years ago. Lunar geology, from ancient highlands to basaltic maria, preserves early Solar System history that Earth's recycling erased. The Moon also remains the best-dated surface in the inner Solar System, so its impact history, tidal record, and magma-ocean crust anchor interpretations of Mars, Mercury, and asteroids whose samples we mostly do not have.",
     "canSay": [
-     "A giant impact best explains the Moon's size, small core, and Earth-like isotopes.",
+     "A giant impact accounts well for the Moon's size and small core; the Earth-like isotopes constrain which impact and mixing models can work.",
      "Tidal friction transfers angular momentum from Earth's spin to the Moon's orbit.",
      "The Moon currently recedes at 3.8 centimetres per year.",
      "Lunar surfaces preserve early Solar System history lost on Earth."
@@ -3959,7 +3959,7 @@
        ]
       },
       {
-       "text": "Isotopes pose the sharpest test: lunar oxygen, titanium, and chromium isotope ratios match Earth's almost exactly, whereas Mars and meteorites differ measurably. Either the impactor coincidentally resembled Earth, or impact vapour mixed Earth and impactor material thoroughly before the Moon condensed; high-energy impact models with a synestia, a vaporised rotating structure, aim to achieve that mixing.",
+       "text": "Isotopes pose the sharpest test: lunar oxygen, titanium, and chromium isotope ratios match Earth's almost exactly, whereas Mars and meteorites differ measurably. Possible explanations include an impactor that happened to resemble Earth, thorough mixing of Earth and impactor material in impact vapour before the Moon condensed, and models that produce predominantly terrestrial disk material; high-energy impact models with a synestia, a vaporised rotating structure, aim to achieve that mixing. These are candidate explanations, not an exhaustive dichotomy.",
        "claimIds": [
         "C02"
        ],
@@ -4001,7 +4001,7 @@
        ]
       },
       {
-       "text": "Energy is dissipated as heat, mostly in shallow seas, but angular momentum is conserved in the Earth-Moon system apart from solar tides. As Earth loses spin angular momentum, the Moon gains orbital angular momentum: the tidal component lengthens the day by roughly 2.3 milliseconds per century, partly offset by other effects so the observed net rate is about 1.7 to 1.8 milliseconds per century, and the Moon recedes 3.8 centimetres per year, measured by laser ranging to Apollo retroreflectors.",
+       "text": "Energy is dissipated as heat, mostly in shallow seas, but angular momentum is conserved in the Earth-Moon system apart from solar tides. As Earth loses spin angular momentum, the Moon gains orbital angular momentum: the tidal component lengthens the day by roughly 2.3 milliseconds per century, partly offset by other effects — notably postglacial isostatic adjustment, as formerly ice-loaded crust rebounds and mass moves closer to the rotation axis, reducing Earth's moment of inertia and spinning Earth up — so the observed net rate is about 1.7 to 1.8 milliseconds per century, and the Moon recedes 3.8 centimetres per year, measured by laser ranging to Apollo retroreflectors.",
        "claimIds": [
         "C04"
        ],
@@ -4043,7 +4043,7 @@
      "title": "Lunar geology as archive",
      "bullets": [
       {
-       "text": "The bright highlands are anorthosite, plagioclase-rich rock floated to the surface of a global magma ocean as it crystallised about 4.4 billion years ago. The dark maria are basalt lava floods filling impact basins mostly between 3.9 and 3.1 billion years ago, with younger flows continuing to about 2 billion years ago, after the heavy bombardment waned, which is why maria are far less cratered.",
+       "text": "The bright highlands are anorthosite, plagioclase-rich rock floated to the surface of a global magma ocean as it crystallised about 4.4 billion years ago. The dark maria are basalt lava floods filling impact basins mostly between 3.9 and 3.1 billion years ago, with younger flows continuing to about 2 billion years ago — Chang'e-5 returned basalt clasts dated at 2.03 billion years (Li et al. 2021), confirming sample ages far younger than the Apollo and Luna basalts — which is why maria are far less cratered.",
        "claimIds": [
         "C07"
        ],
@@ -4051,6 +4051,10 @@
         {
          "sourceId": "depater-lissauer-2e",
          "locator": "ch. on lunar highlands and maria"
+        },
+        {
+         "sourceId": "li-2021-change5",
+         "locator": "Nature 600, 54-58 (2021): basalt age 2,030 ± 4 Ma"
         }
        ]
       },
@@ -4109,7 +4113,7 @@
        ]
       },
       {
-       "text": "Past tidal dissipation is the weak link in Earth-Moon history: ocean basin shapes and resonances control friction, and present dissipation, dominated by specific seas, may be unusually high. Extrapolating today's 3.8 centimetres per year backward at a constant rate gives a separation time of about 384,400 kilometres divided by 3.8 centimetres per year, roughly 10 billion years, which contradicts nothing. The classic paradox comes from holding the dissipation parameters, not the rate, constant: because tidal torque rises steeply as separation shrinks, that model brings the Moon close to Earth only about 1.5 billion years ago. Geology therefore requires lower average past dissipation, set by ocean geometry, even though the torque law itself favours faster early evolution.",
+       "text": "Past tidal dissipation is the weak link in Earth-Moon history: ocean basin shapes and resonances control friction, and present dissipation, dominated by specific seas, may be unusually high. Extrapolating today's 3.8 centimetres per year backward at a constant rate gives a separation time of about 384,400 kilometres divided by 3.8 centimetres per year, roughly 10 billion years to zero separation — but that arithmetic does not reconstruct the formation orbit: at that rate the Moon would still have been about 213,400 kilometres away 4.5 billion years ago, far outside the close formation distance described earlier, so constant recession fails as a history even though it avoids a young Moon. The classic paradox comes from holding the dissipation parameters, not the rate, constant: because tidal torque rises steeply as separation shrinks, that model brings the Moon close to Earth only about 1.5 billion years ago. Geology therefore requires a lower average past effective dissipation factor — the tidal coupling efficiency, often parametrised as k2/Q, relative to holding present-day parameters constant — set by ocean geometry. That is a statement about coupling efficiency, not about total dissipated power: stronger past tidal forcing at closer separation could still have dissipated much more heat even with less efficient coupling.",
        "claimIds": [
         "C05"
        ],
@@ -4134,7 +4138,7 @@
        ]
       },
       {
-       "text": "The Moon's influence on Earth's climate stability, often invoked through stabilising axial tilt obliquity, is model-dependent: simulations without a large moon find obliquity variations that are larger but not always catastrophic. Claims that complex life requires a large moon go beyond what current dynamics establishes.",
+       "text": "The Moon's influence on Earth's climate stability, often invoked through stabilising axial tilt (obliquity), is model-dependent: simulations without a large moon find obliquity variations that are larger but not always catastrophic. Claims that complex life requires a large moon go beyond what current dynamics establishes.",
        "claimIds": [
         "C10"
        ],
@@ -4153,7 +4157,7 @@
      "id": "d1",
      "title": "Earth-Moon angular momentum exchange",
      "kind": "budget",
-     "spec": "Two-panel budget: left, spin angular momentum of Earth and orbital angular momentum of Moon in units of 10^34 kg m^2/s, computed with Earth's present moment of inertia and neglecting solar tides and lunar spin: early (Moon at 5 Earth radii, orbital 0.83, spin 2.64, day about 5.3 hours, total 3.47) and present (60 Earth radii, orbital 2.89, spin 0.59, 24-hour day, total 3.48), with total conserved line; right, schematic recession rate in cm/yr versus lunar distance in Earth radii (log-log) for constant dissipation parameters, marking present 3.8 cm/yr at 60 Earth radii and annotating that lower past ocean dissipation kept the real rate below this curve.",
+     "spec": "Two-panel budget: left, spin angular momentum of Earth and orbital angular momentum of Moon in units of 10^34 kg m^2/s, computed with Earth's present moment of inertia and neglecting solar tides and lunar spin: early (Moon at 5 Earth radii, orbital 0.83, spin 2.64, day about 5.3 hours, total 3.47) and present (60 Earth radii, orbital 2.89, spin 0.59, 24-hour day, total 3.48), with total conserved line; right, schematic recession rate in cm/yr versus lunar distance in Earth radii (log-log) for constant dissipation parameters, marking present 3.8 cm/yr at 60 Earth radii and annotating that a lower past effective dissipation factor (k2/Q) kept the real rate below this curve.",
      "caption": "Tides move angular momentum from Earth's spin to the Moon's orbit; early evolution was far faster. Schematic figure with illustrative values, not a measured dataset.",
      "alt": "Schematic budget figure — Earth-Moon angular momentum exchange: Tides move angular momentum from Earth's spin to the Moon's orbit; early evolution was far faster.",
      "labels": {
@@ -4166,13 +4170,13 @@
      "id": "d2",
      "title": "Lunar surface ages: highlands versus maria",
      "kind": "map",
-     "spec": "Schematic near-side map with crater density shading: highlands labelled about 4.4 Gyr anorthosite, maria 3.9-3.1 Gyr basalt, major basins outlined; side bar of crater density versus age calibration points from Apollo sample sites with error bars.",
+     "spec": "Schematic near-side map with crater density shading: highlands labelled about 4.4 Gyr anorthosite, maria main floods 3.9-3.1 Gyr basalt with youngest sampled basalt about 2.03 Gyr, major basins outlined; side bar of crater density versus age calibration points from Apollo sample sites with error bars.",
      "caption": "Crater density calibrated by samples dates lunar terrains and anchors inner Solar System chronology. Schematic figure with illustrative values, not a measured dataset.",
      "alt": "Schematic map figure — Lunar surface ages: highlands versus maria: Crater density calibrated by samples dates lunar terrains and anchors inner Solar System chronology.",
      "labels": {
       "parts": [
        "Highlands: 4.4 Gyr anorthosite",
-       "Maria: 3.9–3.1 Gyr basalt",
+       "Maria: main floods 3.9–3.1 Gyr, youngest sampled basalt about 2.03 Gyr",
        "Major impact basins",
        "Crater-density age calibration"
       ]
@@ -4192,14 +4196,14 @@
      "Recession over 100 Myr computed with unit conversion",
      "Day lengthening over 100 Myr computed in seconds, tidal component distinguished from observed net rate",
      "Constant-rate backward time computed near 10 billion years, not 1.4 billion",
-     "Close-approach paradox attributed to constant dissipation parameters plus steep torque scaling, resolved by lower past ocean dissipation"
+     "Close-approach paradox attributed to constant dissipation parameters plus steep torque scaling, resolved by a lower past effective dissipation factor (k2/Q) from ocean geometry"
     ],
-    "solution": "(a) 3.8 cm/yr x 10^8 yr = 3.8x10^8 cm = 3,800 km, about 1 percent of the present distance. (b) 2.3 ms per century x 10^6 centuries = 2,300 s, about 38 minutes longer day after 100 Myr at the tidal rate; the observed net rate, about 1.7 to 1.8 ms per century, is smaller because other effects, including post-glacial rebound changing Earth's moment of inertia, partly offset tidal braking. (c) Constant-rate backward extrapolation takes 384,400 km / 3.8 cm/yr, about 1.0x10^10 years, so it does not contradict a 4.5-billion-year-old Moon. The roughly 1.5-billion-year figure comes from holding tidal dissipation parameters constant: torque scales roughly as separation to the minus sixth power, so recession accelerates sharply backward in time. That model conflicts with lunar age and geological day-length records, so average past dissipation, controlled by ocean basin geometry and resonances, must have been lower than today's."
+    "solution": "(a) 3.8 cm/yr x 10^8 yr = 3.8x10^8 cm = 3,800 km, about 1 percent of the present distance. (b) 2.3 ms per century x 10^6 centuries = 2,300 s, about 38 minutes longer day after 100 Myr at the tidal rate; the observed net rate, about 1.7 to 1.8 ms per century, is smaller because other effects, including post-glacial rebound changing Earth's moment of inertia, partly offset tidal braking. (c) Constant-rate backward extrapolation takes 384,400 km / 3.8 cm/yr, about 1.0x10^10 years, but it leaves the Moon about 213,400 km away 4.5 billion years ago, so constant recession does not reconstruct the close formation orbit. The roughly 1.5-billion-year figure comes from holding tidal dissipation parameters constant: torque scales roughly as separation to the minus sixth power, so recession accelerates sharply backward in time. That model conflicts with lunar age and geological day-length records, so the average past effective dissipation factor (k2/Q), controlled by ocean basin geometry and resonances, must have been lower than the constant-present-parameter model assumes; total dissipated power could still have been larger under stronger past forcing."
    },
    "cards": [
     {
      "id": "k1",
-     "front": "What is the Moon's long-term tidal future, and how firm is the obliquity-stabilisation claim?",
+     "front": "How do day length and lunar distance evolve long-term, and how firm is the obliquity-stabilisation claim?",
      "back": "Tides keep lengthening the day and lunar distance, limited by solar tides and the Sun's evolution; obliquity stabilisation by the Moon is model-dependent, not established as a requirement for complex life.",
      "claimIds": [
       "C10"
@@ -4326,7 +4330,7 @@
     {
      "id": "k10",
      "front": "Why does the classic close-Moon extrapolation fail, and what does constant-rate extrapolation actually give?",
-     "back": "Constant rate gives about 10 billion years to zero separation. The roughly 1.5 Gyr close approach assumes constant dissipation parameters while torque rises as separation^-6; lower past ocean dissipation resolves the paradox.",
+     "back": "Constant rate gives about 10 billion years to zero separation, but leaves the Moon near 213,400 km away 4.5 Gyr ago, so it fails to reconstruct close formation. The roughly 1.5 Gyr close approach instead assumes constant dissipation parameters while torque rises as separation^-6; a lower past effective dissipation factor (k2/Q) resolves the paradox.",
      "claimIds": [
       "C05"
      ],
@@ -4404,15 +4408,15 @@
     },
     {
      "id": "q4",
-     "question": "Earth-Moon isotopic near-identity implies the impact must have:",
+     "question": "Which set contains the proposed explanations for Earth-Moon isotopic near-identity discussed in the reading?",
      "options": [
-      "Involved no impactor material at all",
-      "Mixed Earth and impactor material thoroughly, or the impactor was Earth-like",
-      "Occurred after the Moon fully formed",
-      "Left the Moon volatile-rich"
+      "No impactor material in the disk, a volatile-rich disk, or late lunar capture",
+      "Thorough mixing, an Earth-like impactor, or a mostly terrestrial disk",
+      "Formation before the impact, no mixing at all, or a metal-rich disk",
+      "A volatile-rich unmixed disk, capture of a twin, or fission of the core"
      ],
      "answerIndex": 1,
-     "explanation": "Thorough vapour-phase mixing, or a coincidentally Earth-like impactor, is required; neither alone is proven.",
+     "explanation": "Candidate explanations include thorough vapour-phase mixing, a coincidentally Earth-like impactor, and a disk made predominantly of terrestrial material; these are not an exhaustive dichotomy and none alone is proven.",
      "claimIds": [
       "C02"
      ],
@@ -4446,7 +4450,7 @@
     },
     {
      "id": "q6",
-     "question": "Tidal rhythmites indicating roughly 400 days per year in the past show that:",
+     "question": "Tidal rhythmites indicating roughly 400 days per year in the past indicate:",
      "options": [
       "Shorter days, near 22 hours",
       "Earth's orbit around the Sun was shorter",
@@ -4488,15 +4492,15 @@
     },
     {
      "id": "q8",
-     "question": "Holding today's tidal dissipation parameters constant backward in time conflicts with lunar age because:",
+     "question": "Holding today's tidal dissipation parameters constant backward in time conflicts with lunar age because it predicts:",
      "options": [
-      "Laser ranging measurements of recession are inaccurate",
-      "The Moon formed only about 1.5 billion years ago",
-      "Angular momentum is not conserved in the Earth-Moon system",
-      "Past average dissipation was lower than today's"
+      "Laser ranging recession measurements are inaccurate",
+      "A close Earth-Moon approach only about 1.5 billion years ago",
+      "Angular momentum is not conserved in the system",
+      "The Moon formed at its present distance from Earth"
      ],
-     "answerIndex": 3,
-     "explanation": "Constant-rate extrapolation gives about 10 billion years; the paradox needs constant dissipation parameters plus torque scaling roughly as separation^-6, resolved by weaker past ocean friction.",
+     "answerIndex": 1,
+     "explanation": "Constant-rate extrapolation gives about 10 billion years to zero separation but leaves the Moon about 213,400 km away 4.5 billion years ago, inconsistent with close formation; the 1.5-billion-year paradox needs constant dissipation parameters plus torque scaling roughly as separation^-6, resolved by a lower past effective dissipation factor (k2/Q) from ocean geometry, not necessarily lower total dissipated power.",
      "claimIds": [
       "C05"
      ],
@@ -4602,7 +4606,7 @@
     },
     {
      "sourceId": "lissauer-depater-2019",
-     "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+     "note": "Advanced planetary-science treatment; mission and dynamics background through its 2019 publication."
     },
     {
      "sourceId": "openstax-astronomy-2e",
@@ -4611,6 +4615,10 @@
     {
      "sourceId": "carroll-ostlie-2e",
      "note": "General astrophysics background for definitions and order-of-magnitude checks"
+    },
+    {
+     "sourceId": "li-2021-change5",
+     "note": "Chang'e-5 basalt lead-lead age near 2.03 billion years."
     }
    ],
    "datedFacts": [
@@ -4623,10 +4631,15 @@
      "fact": "Apollo missions returned about 382 kilograms of lunar samples anchoring crater chronology",
      "asOf": "2022",
      "sourceId": "openstax-astronomy-2e"
+    },
+    {
+     "fact": "Chang'e-5 basalt clasts returned in 2020 date to 2.03 billion years, the youngest radiometric crystallization age reported for lunar basalts at publication",
+     "asOf": "2021",
+     "sourceId": "li-2021-change5"
     }
    ],
    "code": null,
-   "codeNaReason": "The quantitative work here is a hand hand angular-momentum and recession calculation in the practice problem; the diagrams carry the geometry and scaling."
+   "codeNaReason": "The quantitative work here is a hand calculation of lunar recession, day length and their extrapolation in the practice problem; the diagrams carry the geometry and scaling."
   },
   {
    "id": "AS19",
@@ -5378,7 +5391,7 @@
     },
     {
      "sourceId": "lissauer-depater-2019",
-     "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+     "note": "Advanced planetary-science treatment; mission and dynamics background through its 2019 publication."
     },
     {
      "sourceId": "openstax-astronomy-2e",
@@ -5402,7 +5415,7 @@
     }
    ],
    "code": null,
-   "codeNaReason": "The quantitative work here is a hand hand internal-heat estimate in the practice problem; the diagrams carry the geometry and scaling."
+   "codeNaReason": "The quantitative work here is a hand internal-heat estimate in the practice problem; the diagrams carry the geometry and scaling."
   },
   {
    "id": "AS20",
@@ -6151,7 +6164,7 @@
     },
     {
      "sourceId": "lissauer-depater-2019",
-     "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+     "note": "Advanced planetary-science treatment; mission and dynamics background through its 2019 publication."
     },
     {
      "sourceId": "openstax-astronomy-2e",
@@ -6170,7 +6183,7 @@
     }
    ],
    "code": null,
-   "codeNaReason": "The quantitative work here is a hand hand mass-radius degeneracy exercise in the practice problem; the diagrams carry the geometry and scaling."
+   "codeNaReason": "The quantitative work here is a hand mass-radius degeneracy exercise in the practice problem; the diagrams carry the geometry and scaling."
   },
   {
    "id": "AS21",
@@ -6925,7 +6938,7 @@
     },
     {
      "sourceId": "lissauer-depater-2019",
-     "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+     "note": "Advanced planetary-science treatment; mission and dynamics background through its 2019 publication."
     },
     {
      "sourceId": "carroll-ostlie-2e",
@@ -7724,7 +7737,7 @@
     },
     {
      "sourceId": "lissauer-depater-2019",
-     "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+     "note": "Advanced planetary-science treatment; mission and dynamics background through its 2019 publication."
     },
     {
      "sourceId": "openstax-astronomy-2e",
@@ -8504,7 +8517,7 @@
     },
     {
      "sourceId": "lissauer-depater-2019",
-     "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+     "note": "Advanced planetary-science treatment; mission and dynamics background through its 2019 publication."
     },
     {
      "sourceId": "openstax-astronomy-2e",
@@ -8523,7 +8536,7 @@
     }
    ],
    "code": null,
-   "codeNaReason": "The quantitative work here is a hand hand atmospheric-escape and volatile-budget calculation in the practice problem; the diagrams carry the geometry and scaling."
+   "codeNaReason": "The quantitative work here is a hand atmospheric-escape and volatile-budget calculation in the practice problem; the diagrams carry the geometry and scaling."
   },
   {
    "id": "AS24",
@@ -8660,7 +8673,7 @@
      "title": "Comets: activity and origin",
      "bullets": [
       {
-       "text": "A comet nucleus, kilometres across of ice and dust, is inert in the outer system; inside roughly 3 astronomical units solar heating sublimates water ice, releasing gas and dust into a coma. Solar radiation pressure pushes dust into a curved tail, while the solar wind shapes a straight ion tail pointing away from the Sun, not behind the direction of motion.",
+       "text": "A comet nucleus, kilometres across of ice and dust, shows little water-driven activity in the outer system; inside roughly 3 astronomical units solar heating sublimates water ice strongly, releasing gas and dust into a coma. More volatile ices are not bound by that limit: carbon monoxide and other supervolatiles can sustain activity much farther from the Sun. Solar radiation pressure pushes dust into a curved tail, while the solar wind shapes a straight ion tail pointing away from the Sun, not behind the direction of motion.",
        "claimIds": [
         "C08"
        ],
@@ -8751,7 +8764,7 @@
        ]
       },
       {
-       "text": "Near-Earth asteroid flux matters practically: surveys as of the early 2020s were largely complete for kilometre-scale objects, with none known on impact trajectories this century, while completeness falls steeply below about 140 metres. Hazard statements must specify size threshold and completeness, not claim blanket safety.",
+       "text": "Near-Earth asteroid flux matters practically: as of February 2023 the kilometre-scale near-Earth catalog was about 95 percent complete, and impact-monitoring analyses found none of those objects an impact threat over the next 100 years, while completeness falls steeply below about 140 metres. Hazard statements must specify size threshold and completeness, not claim blanket safety.",
        "claimIds": [
         "C10"
        ],
@@ -8759,6 +8772,10 @@
         {
          "sourceId": "lissauer-depater-2019",
          "locator": "ch. on survey selection effects and debiasing"
+        },
+        {
+         "sourceId": "neo-km-hazard-2023",
+         "locator": "catalog about 95% complete as of 2023-02-08; no km-sized impact threat in next 100 years"
         }
        ]
       }
@@ -8781,7 +8798,7 @@
        ]
       },
       {
-       "text": "Interstellar objects such as 1I/'Oumuamua in 2017 and 2I/Borisov in 2019 show planetesimals are ejected from other systems too, but two objects cannot define a population. Their properties, Borisov comet-like, 'Oumuamua anomalous, caution against extrapolating Solar System small-body categories universally.",
+       "text": "Interstellar objects such as 1I/'Oumuamua in 2017, 2I/Borisov in 2019 and 3I/ATLAS, discovered in 2025, show planetesimals are ejected from other systems too, but three objects still cannot define a population. Their properties, Borisov comet-like, 'Oumuamua anomalous, caution against extrapolating Solar System small-body categories universally.",
        "claimIds": [
         "C10"
        ],
@@ -8789,6 +8806,10 @@
         {
          "sourceId": "lissauer-depater-2019",
          "locator": "ch. on survey selection effects and debiasing"
+        },
+        {
+         "sourceId": "seligman-3iatlas-2025",
+         "locator": "3I/ATLAS discovered 2025-07-01, third interstellar object"
         }
        ]
       },
@@ -9052,7 +9073,7 @@
     },
     {
      "id": "q3",
-     "question": "Plutinos record Neptune's history because resonance capture required:",
+     "question": "In the standard sweeping-resonance migration model, Plutinos record Neptune's history because resonance capture involved:",
      "options": [
       "Neptune forming beyond 50 au",
       "Outward Neptune migration",
@@ -9060,7 +9081,7 @@
       "Jupiter crossing Neptune's orbit during instability"
      ],
      "answerIndex": 1,
-     "explanation": "Resonance sweeping during migration captured Plutinos.",
+     "explanation": "In that model, resonance sweeping during outward migration captured Plutinos; scattering and temporary capture can also populate resonances, so the question tests the migration model, not a unique pathway.",
      "claimIds": [
       "C06"
      ],
@@ -9159,13 +9180,13 @@
      "id": "q8",
      "question": "The asteroid belt's tiny total mass shows it is:",
      "options": [
-      "A depleted leftover, not a failed planet's worth of material",
+      "A depleted leftover of planetesimals",
       "A planet that exploded recently",
       "Mostly hidden dark matter",
       "Younger than the Kuiper belt"
      ],
      "answerIndex": 0,
-     "explanation": "Only a few times 10^-4 Earth masses remain after resonant depletion.",
+     "explanation": "Only a few times 10^-4 Earth masses remain today; that present mass alone does not say how much primordial material was removed, which needs a formation and depletion model.",
      "claimIds": [
       "C01"
      ],
@@ -9271,7 +9292,7 @@
     },
     {
      "sourceId": "lissauer-depater-2019",
-     "note": "Advanced planetary-science treatment; supports post-2015 mission and dynamics results cited here"
+     "note": "Advanced planetary-science treatment; mission and dynamics background through its 2019 publication."
     },
     {
      "sourceId": "openstax-astronomy-2e",
@@ -9280,18 +9301,26 @@
     {
      "sourceId": "carroll-ostlie-2e",
      "note": "General astrophysics background for definitions and order-of-magnitude checks"
+    },
+    {
+     "sourceId": "neo-km-hazard-2023",
+     "note": "Kilometre-scale near-Earth catalog completeness and 100-year impact monitoring"
+    },
+    {
+     "sourceId": "seligman-3iatlas-2025",
+     "note": "Discovery and preliminary characterization of 3I/ATLAS, the third interstellar object (2025)"
     }
    ],
    "datedFacts": [
     {
-     "fact": "Surveys were largely complete for kilometre-scale near-Earth asteroids, with none known on impact trajectories this century; completeness falls steeply below about 140 metres",
-     "asOf": "2022",
-     "sourceId": "openstax-astronomy-2e"
+     "fact": "Kilometre-scale near-Earth catalog about 95 percent complete as of February 2023, with no known kilometre-scale impact threat over the next 100 years in monitoring analyses; completeness falls steeply below about 140 metres",
+     "asOf": "2023",
+     "sourceId": "neo-km-hazard-2023"
     },
     {
-     "fact": "Two interstellar objects, 1I/'Oumuamua in 2017 and 2I/Borisov in 2019, had been observed",
-     "asOf": "2019",
-     "sourceId": "lissauer-depater-2019"
+     "fact": "Three interstellar objects had been observed: 1I/'Oumuamua in 2017, 2I/Borisov in 2019, and 3I/ATLAS in 2025",
+     "asOf": "2025",
+     "sourceId": "seligman-3iatlas-2025"
     }
    ],
    "code": {

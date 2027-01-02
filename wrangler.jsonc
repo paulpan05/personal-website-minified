@@ -31,20 +31,16 @@
 		"APOLOGETICS_GOOGLE_CLIENT_ID": "1084910595152-j0grf1v82jte9i57pko6ededchseo02d.apps.googleusercontent.com",
 		"ART_GOOGLE_CLIENT_ID": "1009395662102-9jsscei34b3ceju1f4od92c57q77sc9t.apps.googleusercontent.com",
 		"BIOLOGY_GOOGLE_CLIENT_ID": "840290238342-cb06vsp12m1vql7vgfi8brfpftffc595.apps.googleusercontent.com",
-		// Practical Life own Google project. Dashboard var name is
-		// PRACTICAL_LIFE_* (below); the code reads LIFE_GOOGLE_CLIENT_ID
-		// (src/lib/study/auth.ts), so both names carry the same client
-		// ID until they are unified (same pattern as ECON/ECONOMICS).
-		// Secret stays dashboard-only; SSO inert until both are set.
+		// Practical Life own Google project; canonical var name is
+		// LIFE_* (registry authEnvPrefix). Secret stays
+		// dashboard-only; SSO inert until both are set.
 		"LIFE_GOOGLE_CLIENT_ID": "416487010042-hmeb96g8qbi3i05d3pqvgfkcp4e6mi3u.apps.googleusercontent.com",
 		"CF_ACCESS_TEAM_DOMAIN": "https://paulpan.cloudflareaccess.com",
 		"CHEMISTRY_GOOGLE_CLIENT_ID": "1025883478679-bts5n0drkjo1itiaiv526ke1pdmen38m.apps.googleusercontent.com",
 		"COOKING_GOOGLE_CLIENT_ID": "830424649655-57o4h68g081g64bv7eq77822fh27r9ff.apps.googleusercontent.com",
 		"EARTH_ASTRONOMY_GOOGLE_CLIENT_ID": "368019525512-4n7ki3uv1hp77a6830elh886b9a93b11.apps.googleusercontent.com",
-		"ECONOMICS_GOOGLE_CLIENT_ID": "431812823578-jsic050qf6k6u6p76cvr3fut7pcpfccj.apps.googleusercontent.com",
-		// Dashboard var name is ECONOMICS_*; the code reads
-		// ECON_GOOGLE_CLIENT_ID (src/lib/study/auth.ts), so both
-		// names carry the same client ID until they are unified.
+		// Economics & Finance own Google project; canonical var
+		// name is ECON_* (registry authEnvPrefix).
 		"ECON_GOOGLE_CLIENT_ID": "431812823578-jsic050qf6k6u6p76cvr3fut7pcpfccj.apps.googleusercontent.com",
 		"ETCH_GOOGLE_CLIENT_ID": "543804312073-js7b43ui34hpnui5fvuh911qa1vtdjag.apps.googleusercontent.com",
 		"FAITHTECH_GOOGLE_CLIENT_ID": "234916853476-usvql5dabttvd8h225hpebl4ij0isnh5.apps.googleusercontent.com",
@@ -55,14 +51,13 @@
 		"MATH_GOOGLE_CLIENT_ID": "1013352433453-p7j92c5q8j7jb3meidoai82p3n07ujvk.apps.googleusercontent.com",
 		"PHILOSOPHY_GOOGLE_CLIENT_ID": "607827040794-19fi4dt4bqtqfdqdkeqr50r37jtrubce.apps.googleusercontent.com",
 		"PHYSICS_GOOGLE_CLIENT_ID": "49640734106-mtjfgkqvt4e232up17ok43vuc63rt3fv.apps.googleusercontent.com",
-		"PRACTICAL_LIFE_GOOGLE_CLIENT_ID": "416487010042-hmeb96g8qbi3i05d3pqvgfkcp4e6mi3u.apps.googleusercontent.com",
 		"TRAVEL_ACCESS_AUDS": "ba3759a50498bfffd0dd21520e52b211b275c9eecb9c9112db3a68d242e6b00a",
 		"TRAVEL_AUTH_PROVIDER": "access"
 	},
 	"assets": {
 		"binding": "ASSETS",
 		"directory": ".open-next/assets",
-		// Externalized section corpora (physics, biology, geography, history, art, literature, earth-astronomy, faithtech, math, economics, etch, writing, apologetics, study) ship as
+		// Externalized section corpora (physics, biology, geography, history, art, literature, earth-astronomy, faithtech, math, economics, etch, writing, apologetics, study, life-data) ship as
 		// static assets and are loaded server-side via the ASSETS
 		// binding (keeping them out of the Worker bundle); run
 		// the Worker first so the raw JSON is never served
@@ -82,7 +77,8 @@
 			"/etch-content/*",
 			"/writing-content/*",
 			"/apologetics-content/*",
-			"/study-content/*"
+			"/study-content/*",
+			"/life-data/*"
 		],
 		// Required by OpenNext when run_worker_first is set;
 		// public files serve at their exact path only.

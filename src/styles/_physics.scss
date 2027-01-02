@@ -17,28 +17,6 @@
   h2 {
     margin-block: 0.75rem;
   }
-
-  button {
-    font: inherit;
-    min-height: 2.75rem;
-    padding: 0.5rem 1rem;
-    border: 1px solid $border;
-    border-radius: $pill;
-    background: $surface;
-    color: $text;
-    cursor: pointer;
-
-    &.active {
-      background: $accent;
-      color: $on-accent;
-      border-color: $accent;
-    }
-
-    &:disabled {
-      opacity: 0.55;
-      cursor: not-allowed;
-    }
-  }
 }
 
 .physics-header {
@@ -47,6 +25,11 @@
   border-radius: $radius;
   padding: $card-pad;
   margin-block: $section-gap;
+
+  h1 {
+    margin: 0.25rem 0 0.5rem;
+    font-size: var(--h1-study);
+  }
 }
 
 .physics-eyebrow {
@@ -109,22 +92,8 @@
   padding: $card-pad;
 }
 
-.physics-plan-toggle,
-.physics-grade-row,
-.physics-unit-progress {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  align-items: center;
-  margin-block: $gutter;
-}
-
 .physics-progress-line {
   font-family: $font-meta;
-}
-
-.physics-continue {
-  font-weight: 700;
 }
 
 .physics-section-list,
@@ -189,14 +158,6 @@
   color: $dim;
   font-size: 0.9rem;
   overflow-wrap: anywhere;
-}
-
-.physics-check-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: $gutter;
-  list-style: none;
-  padding: 0;
 }
 
 .physics-prev-next {
@@ -289,25 +250,20 @@
 .physics-diagram-note {
   fill: $text;
   font-family: $font-meta;
+  font-size: 12px;
 }
 
-.physics-diagram-spec {
-  margin-top: 0.5rem;
-  color: $dim;
-
-  summary {
-    cursor: pointer;
-    font-family: $font-meta;
-    font-size: 0.85rem;
-  }
+.physics-diagram-axis-label {
+  fill: $text;
+  font-family: $font-meta;
+  font-size: 12px;
+  stroke: none;
 }
 
-// Cards / quiz / practice
-.physics-card-question,
-.physics-card-answer,
-.physics-quiz-question,
-.physics-practice-prompt,
-.physics-practice-solution {
+// Practice prompt box (code exercise + rubric prompt) and code.
+// Cards/quiz/rubric markup is the shared Study-form system
+// (_study-form.scss); no surface-local control CSS remains.
+.physics-practice-prompt {
   border: 1px solid $border;
   border-radius: $radius;
   background: $surface;
@@ -317,66 +273,14 @@
   overflow-wrap: anywhere;
 }
 
-.physics-card-answer {
-  border-inline-start: 4px solid $teal;
-}
-
-.physics-quiz-list {
-  list-style: none;
-  padding: 0;
-  display: grid;
-  gap: $section-gap;
-}
-
-.physics-quiz-options {
-  display: grid;
-  gap: 0.5rem;
+.physics-practice-code {
   margin-block: $gutter;
 
-  button {
-    text-align: start;
-    border-radius: $radius-sm;
-    overflow-x: auto;
-
-    &.chosen {
-      border-color: $accent;
-      background: $surface2;
-    }
-
-    &.correct {
-      border-color: $teal;
-      background: $teal-bg;
-    }
-
-    &.wrong {
-      border-color: $red;
-      background: $red-bg;
-    }
+  summary {
+    cursor: pointer;
+    font-family: $font-meta;
+    font-size: 0.85rem;
   }
-}
-
-.physics-quiz-feedback {
-  border-inline-start: 4px solid $teal;
-  padding-inline-start: $card-pad;
-  overflow-x: auto;
-}
-
-.physics-answer-label {
-  display: block;
-  font-weight: 700;
-  margin-block: $gutter 0.35rem;
-}
-
-.physics-answer,
-.physics-code {
-  width: 100%;
-  box-sizing: border-box;
-  border: 1px solid $border;
-  border-radius: $radius-sm;
-  background: $surface;
-  color: $text;
-  padding: 0.75rem;
-  font: inherit;
 }
 
 .physics-code,
@@ -390,50 +294,6 @@
   border-radius: $radius-sm;
   background: $surface2;
   padding: $card-pad;
-}
-
-.physics-rubric {
-  list-style: none;
-  padding: 0;
-  display: grid;
-  gap: 0.5rem;
-
-  label {
-    display: block;
-    border: 1px solid $border;
-    border-radius: $radius-sm;
-    background: $surface;
-    padding: 0.65rem 0.85rem;
-    cursor: pointer;
-    overflow-wrap: anywhere;
-  }
-
-  input {
-    margin-inline-end: 0.5rem;
-    min-width: 1.1rem;
-    min-height: 1.1rem;
-  }
-}
-
-.physics-self-check {
-  display: block;
-  margin-block: $gutter;
-  cursor: pointer;
-
-  input {
-    margin-inline-end: 0.5rem;
-    min-width: 1.1rem;
-    min-height: 1.1rem;
-  }
-}
-
-.physics-code-expected {
-  border: 1px solid $border;
-  border-radius: $radius-sm;
-  background: $surface;
-  padding: $card-pad;
-  overflow-x: auto;
-  overflow-wrap: anywhere;
 }
 
 // Reference tables
@@ -467,11 +327,4 @@
 .physics-numeric {
   font-family: $font-meta;
   white-space: nowrap;
-}
-
-.physics-nav,
-.physics-footer {
-  .site-wordmark {
-    font-weight: 800;
-  }
 }

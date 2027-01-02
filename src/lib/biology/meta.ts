@@ -10,7 +10,7 @@ export const BIOLOGY_SAMPLE_FIXTURE = false
 
 export const BIOLOGY_CONTENT_PIN: ContentPin = {
  "surface": "biology",
- "version": "bce4561b14ee0dec",
+ "version": "4bedfd07a8095945",
  "counts": {
   "sections": 8,
   "units": 234,
@@ -19,43 +19,43 @@ export const BIOLOGY_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "development": {
-   "sha256": "f0b118465f457b8b6971c39b6a5152bf2de773803f0a46cce58653bf89a1fc29",
-   "bytes": 471722,
+   "sha256": "a52bfe47c26c83ce68a4cee23ab2fca71ffa1d5acd98ed13cc60c77a0f5a89ff",
+   "bytes": 602929,
    "units": 22
   },
   "evolution-ecology": {
-   "sha256": "3519ea5a77a857f5269c35f4367d55e66d4658af8bc5bfad30a3449db585b462",
-   "bytes": 851510,
+   "sha256": "032c21b6ab58282fd973d8eb01f9d2edf9722e4e790746b59e4d44c2713fd2f0",
+   "bytes": 1081749,
    "units": 33
   },
   "foundations": {
-   "sha256": "4ffc6ee3f93e468ea4c8265654e0f9681c3ed42d1e485a502559ff1d77a518ba",
-   "bytes": 492647,
+   "sha256": "763d65f3d2aeae82a550faf079c7551227ff10d8cf9d33ac3279c609614e8d38",
+   "bytes": 609458,
    "units": 22
   },
   "genetics": {
-   "sha256": "89a47c1fc34af36b4ab2c5b48c20aad2749cae8e36094274e45ba2d126935d81",
-   "bytes": 784475,
+   "sha256": "0779cd6cf5f2a2ff1b0257ae5c8c2419412426d6f5d22e40ad0bd7778704c5b4",
+   "bytes": 953226,
    "units": 34
   },
   "micro-immuno": {
-   "sha256": "896f36f6673f9ed57a6e1f4e013ea01c6af12fedb216da8387866f300c50df17",
-   "bytes": 723215,
+   "sha256": "788dab9ab84a41062bc0cab02441bafd9455ed9c8b030b53771c5eec448fc929",
+   "bytes": 889967,
    "units": 31
   },
   "molecular-cell": {
-   "sha256": "6a0a310f77c67ca3448e42735636cfadde8d0859e14aae11f9750b1d4a9556c3",
-   "bytes": 805838,
+   "sha256": "785dfea4e09e686d64a3df081d67aaa178e28a565524a44e9f9c83f58184db88",
+   "bytes": 1033287,
    "units": 33
   },
   "neuroscience": {
-   "sha256": "60cfd405c614f6457dfcf89255e29e062d406a206aa9ed35e5d84a03df8011cc",
-   "bytes": 645736,
+   "sha256": "e8cea176946ee3396fdbac96b12e205b014968cccd7765cb871654cb455463f1",
+   "bytes": 779440,
    "units": 24
   },
   "physiology": {
-   "sha256": "cc0f914e9794c65795a316228c09148473b4ccc4d4f0b6812e2a65cc5882e198",
-   "bytes": 968593,
+   "sha256": "fb8766999568e139b7fbe3f63b44d85078ea94248bce7f9bb1cd70978fa6fb9f",
+   "bytes": 1157878,
    "units": 35
   }
  }
@@ -82,7 +82,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-cleavage-fate",
@@ -93,7 +93,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-differentiation-reprogramming",
@@ -104,18 +104,18 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-evo-devo",
   "sectionId": "development",
   "title": "Evo-devo interface: deep homology, heterochrony, developmental constraint & novelty",
-  "summary": "Evolutionary developmental biology shows that conserved gene toolkits are redeployed across phyla (deep homology), timing shifts reshape bodies (heterochrony), and developmental architecture channels variation. Shared genes imply shared ancestry of mechanisms, not automatically homology of structures.",
+  "summary": "Evolutionary developmental biology shows that conserved gene toolkits are redeployed across phyla (deep homology), timing shifts reshape bodies (heterochrony), and developmental architecture channels variation. Shared genes imply shared ancestry of the factors themselves; ancestry of a particular regulatory deployment and homology of structures each need further phylogenetic and functional evidence.",
   "hours": 3,
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-fertilization",
@@ -126,7 +126,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-gametogenesis",
@@ -137,7 +137,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-gastrulation",
@@ -148,7 +148,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-gut-endoderm",
@@ -159,7 +159,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-heart",
@@ -170,7 +170,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-limb",
@@ -181,7 +181,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-morphogens",
@@ -203,7 +203,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-neurulation",
@@ -214,7 +214,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-organogenesis",
@@ -225,7 +225,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-organoids-models",
@@ -236,7 +236,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-plant-embryo-meristem",
@@ -247,7 +247,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-plant-hormones",
@@ -269,7 +269,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "dev-reproduction-endocrine",
@@ -286,7 +286,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "id": "dev-segmentation-hox",
   "sectionId": "development",
   "title": "Segmentation, somites and Hox patterning: clock-and-wavefront, collinearity",
-  "summary": "Vertebrate somites form by a segmentation clock oscillating in presomitic mesoderm, gated by a moving wavefront of FGF/Wnt versus retinoic acid. Hox genes, expressed in collinear order, assign segment identity. Insects solve segmentation differently, by simultaneous patterning of a syncytium.",
+  "summary": "Vertebrate somites form by a segmentation clock oscillating in presomitic mesoderm, gated by a moving wavefront of FGF/Wnt versus retinoic acid. Hox genes, expressed in collinear order, assign segment identity. Drosophila solves segmentation differently, by simultaneous hierarchical patterning of a syncytium; many other insects instead add segments sequentially from a posterior growth zone.",
   "hours": 3.5,
   "core": true,
   "cards": 9,
@@ -313,7 +313,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "behavioral-ecology-foraging",
@@ -390,7 +390,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "conservation-viability",
@@ -423,7 +423,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "evidence-common-descent",
@@ -434,7 +434,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "history-of-life-fossils",
@@ -445,7 +445,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "macroevolution-radiations-extinctions",
@@ -511,7 +511,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "phylogenetics-reading-trees",
@@ -522,7 +522,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "phylogenomics-comparative",
@@ -621,7 +621,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "social-evolution-cooperation",
@@ -649,7 +649,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "id": "structural-prediction-confidence",
   "sectionId": "evolution-ecology",
   "title": "Structural prediction and confidence: coevolution inputs, pLDDT and PAE, validation, and limits",
-  "summary": "AlphaFold-class predictors, developed by DeepMind and reported by Jumper and colleagues, infer structure from multiple alignments and learned patterns, reporting per-residue confidence (pLDDT) and pairwise alignment error (PAE). Confidence metrics, not the coordinates alone, decide what a prediction can be used for.",
+  "summary": "AlphaFold-class predictors, developed by DeepMind and reported by Jumper and colleagues, infer structure from multiple alignments and learned patterns, reporting per-residue confidence (pLDDT) and predicted aligned error (PAE). Confidence metrics, not the coordinates alone, decide what a prediction can be used for.",
   "hours": 3,
   "core": false,
   "cards": 9,
@@ -665,7 +665,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "atoms-bonds-interactions",
@@ -676,7 +676,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "carbon-functional-groups",
@@ -687,13 +687,13 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "diffusion-osmosis-gradients",
   "sectionId": "foundations",
   "title": "Diffusion, osmosis & electrochemical gradients: transport without motors",
-  "summary": "Diffusion spreads molecules down concentration gradients through random motion, with times growing as distance squared. Osmosis moves water toward higher solute concentration, and combined chemical plus electrical gradients set the driving force on ions across membranes.",
+  "summary": "Diffusion spreads molecules down concentration gradients through random motion, with times growing as distance squared. Osmosis moves water toward higher effective solute concentration, and combined chemical plus electrical gradients set the driving force on ions across membranes.",
   "hours": 3.5,
   "core": true,
   "cards": 9,
@@ -709,7 +709,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "graphs-models-functions",
@@ -731,7 +731,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "kinetics-catalysis",
@@ -753,18 +753,18 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "macromolecules-polymers",
   "sectionId": "foundations",
   "title": "Macromolecules: polymerization, hydrolysis & the four molecular classes",
-  "summary": "Carbohydrates, lipids, proteins, and nucleic acids are assembled from monomers, mostly by dehydration synthesis and broken down by hydrolysis. Sequence and linkage geometry create diversity far beyond monomer counts, while lipids, though not true polymers, self-assemble through hydrophobic effects into membranes and stores.",
+  "summary": "Carbohydrates, lipids, proteins, and nucleic acids are assembled from monomers, mostly by polymerization and broken down by hydrolysis. Sequence and linkage geometry create diversity far beyond monomer counts, while lipids, though not true polymers, self-assemble through hydrophobic effects into membranes and stores.",
   "hours": 3.5,
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "measurement-assays",
@@ -775,7 +775,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "microscopy-imaging",
@@ -797,7 +797,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "probability-distributions",
@@ -819,13 +819,13 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "regression-confounding",
   "sectionId": "foundations",
   "title": "Regression, correlation & confounding: adjustment, colliders & causal diagrams",
-  "summary": "Regression estimates how an outcome changes with a predictor, but causal interpretation depends on what else is in the model. Confounders must be adjusted for, mediators usually must not, and colliders must never be conditioned on; causal diagrams make these choices explicit before fitting.",
+  "summary": "Regression estimates how an outcome changes with a predictor, but causal interpretation depends on what else is in the model. Adjustment is path-specific: whether to condition on a third variable depends on the causal graph and the target effect. Blocking a confounding path helps; conditioning on a mediator changes the estimand from total to direct effect; conditioning on a collider can open a spurious path, although some designs condition on colliders deliberately with the induced association accounted for. Causal diagrams make these choices explicit before fitting.",
   "hours": 3.5,
   "core": false,
   "cards": 9,
@@ -852,7 +852,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "sampling-estimation",
@@ -885,7 +885,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "units-measurement-uncertainty",
@@ -896,7 +896,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "water-solutions-acids-bases",
@@ -907,7 +907,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen01-mendelian-inheritance-probability",
@@ -918,7 +918,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen02-meiosis-recombination-linkage",
@@ -940,7 +940,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen04-chromosome-variation-aneuploidy",
@@ -951,7 +951,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen05-pedigrees-penetrance-risk-inference",
@@ -978,13 +978,13 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
  {
   "id": "gen07-genome-organization-gene-structure",
   "sectionId": "genetics",
-  "title": "Genome organization & gene structure: genome size, repeats, gene anatomy, central dogma and its exceptions",
-  "summary": "Genomes vary enormously in size mostly through repetitive DNA, not gene number. Eukaryotic genes are split into exons and introns with regulatory flanks. Information usually flows DNA to RNA to protein, with named exceptions including reverse transcription and RNA editing.",
+  "title": "Genome organization & gene structure: genome size, repeats, gene anatomy, central dogma and departures from the simplified pathway",
+  "summary": "Genomes vary enormously in size mostly through repetitive DNA, not gene number. Eukaryotic genes are split into exons and introns with regulatory flanks. Information usually flows DNA to RNA to protein, with departures from the simplified DNA to RNA to protein pathway, such as reverse transcription and RNA editing, which do not violate Crick's prohibition on protein sequence information flowing back into nucleic acid.",
   "hours": 3,
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen08-dna-replication",
@@ -995,7 +995,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen09-dna-damage-repair-mutation",
@@ -1017,7 +1017,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen11-rna-processing-alternative-splicing",
@@ -1050,7 +1050,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen14-translation-genetic-code-targeting",
@@ -1072,7 +1072,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen16-histone-marks-dna-methylation",
@@ -1083,7 +1083,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen17-3d-genome-enhancer-communication",
@@ -1105,7 +1105,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen19-human-genome-variation-reference",
@@ -1160,7 +1160,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen24-monogenic-disease-mechanisms",
@@ -1171,7 +1171,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 8,
   "quiz": 6,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen25-cancer-genetics-somatic-evolution",
@@ -1182,7 +1182,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 8,
   "quiz": 6,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen26-recombinant-dna-concepts",
@@ -1193,13 +1193,13 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 8,
   "quiz": 6,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen27-sequencing-technologies",
   "sectionId": "genetics",
   "title": "Sequencing technologies: Sanger, short-read and long-read principles, error models, coverage",
-  "summary": "Sanger sequencing reads one molecule at a time with chain-terminating nucleotides; short-read platforms sequence millions of fragments in parallel with low per-base error; long-read platforms read single molecules over kilobases with different error structure. Coverage depth, read length, and error model jointly determine what questions a dataset can answer.",
+  "summary": "Sanger sequencing reads an ensemble of template copies through a population of chain-terminated fragments, one template sequence per reaction; short-read platforms sequence millions of fragments in parallel with low per-base error; long-read platforms read single molecules over kilobases with different error structure. Coverage depth, read length, and error model jointly determine what questions a dataset can answer.",
   "hours": 3.5,
   "core": true,
   "cards": 8,
@@ -1254,7 +1254,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "id": "gen32-synthetic-biology-biomanufacturing",
   "sectionId": "genetics",
   "title": "Synthetic biology & biomanufacturing concepts: genetic circuits, chassis comparison, scale-up constraints",
-  "summary": "Synthetic biology designs genetic circuits from characterized parts: sensors, logic, memory, and actuators composed in a chassis organism. Circuit behavior is dynamical, burdened by resource competition and evolution. Biomanufacturing adds scale-up constraints: yield, rate, titer, downstream processing, and stability over generations.",
+  "summary": "Synthetic biology designs genetic circuits from characterized parts: sensors, logic, memory, and actuators composed in a chassis organism. Circuit behavior is dynamical, burdened by resource competition and evolution. Biomanufacturing adds scale-up constraints: yield, rate, titer, downstream processing, and producer-fraction change over generations.",
   "hours": 3,
   "core": false,
   "cards": 8,
@@ -1270,7 +1270,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 8,
   "quiz": 6,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gen34-ethics-governance-genetic-information",
@@ -1281,7 +1281,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 8,
   "quiz": 6,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "antimicrobial-resistance",
@@ -1303,7 +1303,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "autoimmunity-hypersensitivity",
@@ -1314,7 +1314,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "b-cells-antibodies",
@@ -1325,18 +1325,18 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "bacterial-cell-envelope",
   "sectionId": "micro-immuno",
   "title": "Bacterial cell biology: envelope, appendages, and division",
-  "summary": "Bacteria build a cytoplasmic membrane, a peptidoglycan wall, and in Gram-negative cells an outer membrane, producing two envelope architectures with different permeability and surface chemistry. Appendages for movement and attachment, plus a division machinery that constricts the cell, complete a structure whose logic predicts how perturbations act.",
+  "summary": "Most bacteria build a cytoplasmic membrane and a peptidoglycan wall (some are wall-less), and Gram-negative cells add an outer membrane, producing two envelope architectures with different permeability and surface chemistry. Appendages for movement and attachment, plus a division machinery that constricts the cell, complete a structure whose logic predicts how perturbations act.",
   "hours": 3,
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "bacterial-gene-regulation-quorum",
@@ -1347,7 +1347,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "biofilms-microbial-communities",
@@ -1358,7 +1358,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "complement-interferon-effectors",
@@ -1369,7 +1369,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "epidemiology-measures-inference",
@@ -1380,7 +1380,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "fungi-biology",
@@ -1391,7 +1391,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "germinal-centers-memory",
@@ -1402,7 +1402,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "horizontal-gene-transfer",
@@ -1413,7 +1413,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "host-microbiome-interactions",
@@ -1424,7 +1424,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "host-pathogen-coevolution",
@@ -1435,7 +1435,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "innate-barriers-cells",
@@ -1446,7 +1446,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "innate-sensing-inflammation",
@@ -1457,7 +1457,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "lymphoid-tissues-antigen-presentation",
@@ -1468,7 +1468,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "microbial-growth-kinetics",
@@ -1490,7 +1490,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "microbial-world-germ-theory",
@@ -1501,7 +1501,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "microbiome-measurement-causality",
@@ -1523,7 +1523,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "receptor-diversity-clonal-selection",
@@ -1534,7 +1534,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "symbiosis-host-microbe",
@@ -1545,7 +1545,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "t-cells-mhc",
@@ -1556,7 +1556,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "tolerance-regulation",
@@ -1567,7 +1567,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "transmission-models-outbreak-inference",
@@ -1589,7 +1589,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "viral-evolution-emergence",
@@ -1600,7 +1600,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "viral-replication-strategies",
@@ -1611,7 +1611,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "virus-structure-baltimore",
@@ -1622,7 +1622,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc02-protein-structure-folding",
@@ -1633,7 +1633,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc03-binding-allostery",
@@ -1677,7 +1677,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc07-membrane-structure",
@@ -1688,7 +1688,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc08-membrane-transport",
@@ -1710,7 +1710,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc10-organelles-compartmentalization",
@@ -1721,7 +1721,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc11-cytoskeleton-motors",
@@ -1754,7 +1754,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc14-citric-acid-cycle",
@@ -1765,7 +1765,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc15-oxidative-phosphorylation",
@@ -1798,7 +1798,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc18-metabolic-integration-regulation",
@@ -1831,7 +1831,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc21-kinase-cascades-growth-signaling",
@@ -1864,7 +1864,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc24-cell-cycle-control",
@@ -1886,29 +1886,29 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc26-dna-damage-checkpoints",
   "sectionId": "molecular-cell",
   "title": "DNA-damage response and checkpoints: sensing damage, arrest, repair-pathway choice",
-  "summary": "Damage sensors activate kinase cascades that arrest the cycle, stabilize replication forks, and bias repair toward pathways available in that phase. Repair chemistry belongs to the genetics track; here the focus is control logic.",
+  "summary": "Damage sensors activate kinase cascades that arrest the cycle, stabilize replication forks, and bias repair toward pathways available in that phase. Here the focus is control logic: sensing, arrest, and pathway choice; repair chemistry itself is treated with DNA replication and repair.",
   "hours": 3,
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc27-cell-death",
   "sectionId": "molecular-cell",
   "title": "Cell death: apoptosis machinery, survival signaling, necrosis distinctions, clearance",
-  "summary": "Apoptosis is a regulated protease cascade gated by mitochondrial permeabilization and survival signals, ending in packaged fragments that phagocytes clear. Necrotic and necroptotic deaths differ in membrane integrity, inflammation, and regulation.",
+  "summary": "Apoptosis is a regulated protease cascade gated by mitochondrial permeabilization and survival signals, ending in packaged fragments that phagocytes clear. Apoptosis preserves membrane containment and is cleared quietly; necrotic outcomes rupture the membrane and spill contents, and necroptosis is the regulated, RIPK/MLKL-driven form of that rupture.",
   "hours": 3,
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc28-cancer-control-failure",
@@ -1930,7 +1930,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc30-polarity-migration",
@@ -1952,7 +1952,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "mc32-quantitative-cell-scales",
@@ -2007,7 +2007,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "attention-working-memory",
@@ -2018,7 +2018,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "brain-disorders-neurodegeneration",
@@ -2029,7 +2029,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "brain-disorders-psychiatric",
@@ -2040,7 +2040,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "consciousness-open-question",
@@ -2051,7 +2051,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "emotion-stress",
@@ -2062,7 +2062,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "hearing-balance",
@@ -2073,7 +2073,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "language-social-cognition",
@@ -2084,7 +2084,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "learning-memory-systems",
@@ -2095,7 +2095,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "measuring-manipulating-circuits",
@@ -2106,7 +2106,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "membrane-potential",
@@ -2128,7 +2128,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "motor-systems",
@@ -2139,7 +2139,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "nervous-system-development",
@@ -2150,7 +2150,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "neural-circuits-coding",
@@ -2172,7 +2172,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "neurotransmitters-modulators",
@@ -2183,7 +2183,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "sleep-circadian",
@@ -2227,7 +2227,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "touch-pain-proprioception",
@@ -2238,7 +2238,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "vision-transduction",
@@ -2249,7 +2249,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "autonomic-neuroendocrine-integration",
@@ -2260,7 +2260,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "blood-gas-transport-acid-base",
@@ -2271,18 +2271,18 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "body-fluids-compartments-transport",
   "sectionId": "physiology",
   "title": "Body fluids and compartments: osmosis, tonicity, epithelial transport",
-  "summary": "Body water divides into intracellular and extracellular compartments separated by membranes that pass water freely but restrict solutes. Osmolality sets water distribution, sodium salts dominate extracellular osmolality, and epithelial transport couples ion pumps to water movement.",
+  "summary": "Body water divides into intracellular and extracellular compartments separated by membranes that pass water freely but restrict solutes. Effective osmolality (tonicity) of solutes that cannot cross the membrane in question sets water distribution, against any opposing hydrostatic pressure; sodium salts dominate extracellular effective osmolality, and epithelial transport couples ion pumps to water movement.",
   "hours": 3,
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "bone-remodeling-calcium",
@@ -2293,7 +2293,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "cardiac-cycle-cardiac-output",
@@ -2315,7 +2315,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "circadian-sleep-physiology",
@@ -2337,7 +2337,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "comparative-respiratory-circulatory-design",
@@ -2381,7 +2381,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "exercise-physiology-integration",
@@ -2392,7 +2392,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "gastrointestinal-motility-secretion",
@@ -2403,7 +2403,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "glomerular-filtration-clearance",
@@ -2414,7 +2414,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "glucose-homeostasis-pancreas",
@@ -2425,7 +2425,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "hemostasis-erythropoiesis",
@@ -2436,7 +2436,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "homeostasis-feedback-control",
@@ -2458,7 +2458,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "microcirculation-fluid-exchange",
@@ -2469,7 +2469,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "motor-units-locomotion",
@@ -2480,7 +2480,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "nutrient-absorption-liver-integration",
@@ -2491,7 +2491,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "phloem-source-sink-nutrition",
@@ -2502,7 +2502,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "photosynthesis-in-situ",
@@ -2524,7 +2524,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "plant-water-relations-xylem",
@@ -2535,7 +2535,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "potassium-acid-base-renal-endocrine",
@@ -2546,7 +2546,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "respiratory-control-hypoxia",
@@ -2557,7 +2557,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "skeletal-muscle-contraction",
@@ -2579,7 +2579,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "thermoregulation-heat-balance",
@@ -2601,7 +2601,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": false,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "tubular-transport-sodium-water",
@@ -2623,7 +2623,7 @@ export const BIOLOGY_UNIT_META: BiologyUnitMeta[] = [
   "core": true,
   "cards": 9,
   "quiz": 7,
-  "hasCode": false
+  "hasCode": true
  },
  {
   "id": "ventilation-gas-exchange",

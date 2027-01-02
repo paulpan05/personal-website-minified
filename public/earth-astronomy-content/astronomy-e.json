@@ -3144,30 +3144,30 @@
    "question": "What defines a black hole, and how does falling gas turn gravity into light and jets?",
    "summary": "Black holes are regions bounded by an event horizon, described by mass, spin, and charge in general-relativistic solutions. Accreting gas converts gravitational potential energy to radiation with efficiency set by spin, and magnetised outflows launch relativistic jets.",
    "entry": {
-    "invitation": "A black hole is gravity's endpoint: mass compressed inside its Schwarzschild radius, a boundary no signal can cross outward.",
+    "invitation": "A black hole is gravity's endpoint: mass compressed inside its event horizon — the Schwarzschild radius for a non-rotating, uncharged hole, a different radius for a spinning Kerr hole — a boundary no signal can cross outward.",
     "whyItMatters": "Black holes power the most luminous objects in the universe through accretion, and merger ringdown and horizon-scale imaging can test general relativity. The relativistic solutions are stated here; their consequences are the subject.",
-    "shortAnswer": "A black hole forms when mass is compressed within its Schwarzschild radius, about 3 kilometres per solar mass, inside which no outward causal path exists in the general-relativistic description. The Schwarzschild solution describes a non-rotating hole; the Kerr solution adds spin, dragging spacetime around and moving the innermost stable orbit inward. Remarkably, mass, spin, and charge specify the exterior completely. Gas spiralling inward through an accretion disk converts gravitational energy to heat and radiation: falling to the innermost stable orbit of a non-rotating hole releases about 6 percent of rest-mass energy, and up to 42 percent in the ideal maximal-spin limit, far above fusion's 0.7 percent. Radiation pressure caps steady luminosity near the Eddington limit, proportional to mass. Magnetic fields threading the disk and hole launch collimated jets, some moving near light speed, carrying energy far beyond the hole's immediate surroundings. Stellar-mass holes form from collapsing massive stars, while supermassive holes of millions to billions of solar masses occupy most large galaxy centres.",
+    "shortAnswer": "A black hole forms when mass is compressed within its event horizon, inside which no outward causal path exists in the general-relativistic description. For a non-rotating, uncharged hole that horizon is the Schwarzschild radius, about 3 kilometres per solar mass; the Kerr solution adds spin, dragging spacetime around, giving a different horizon radius, and moving the innermost stable prograde orbit inward (retrograde orbits sit farther out). Remarkably, for a stationary, isolated classical black hole, mass, spin, and charge specify the exterior completely. Gas spiralling inward through an accretion disk converts gravitational energy to heat and radiation: falling to the innermost stable orbit of a non-rotating hole releases about 6 percent of rest-mass energy, and up to 42 percent for prograde orbits in the ideal maximal-spin thin-disk limit, far above fusion's 0.7 percent; retrograde disks have larger innermost stable orbits and lower efficiencies. Radiation pressure caps steady luminosity near the Eddington limit, proportional to mass. Magnetic fields threading the disk and hole launch collimated jets, some moving near light speed, carrying energy far beyond the hole's immediate surroundings. Stellar-mass holes form from collapsing massive stars, while supermassive holes of millions to billions of solar masses occupy most large galaxy centres.",
     "canSay": [
-     "Schwarzschild radius is about 3 km per solar mass; the horizon is a causal boundary, not a surface.",
-     "Accretion efficiency ranges from about 6 percent to 42 percent in the ideal maximal-spin limit, depending on spin.",
+     "Schwarzschild radius, the horizon of a non-rotating hole, is about 3 km per solar mass; a Kerr horizon radius differs, and either horizon is a null hypersurface, a causal boundary with no material surface.",
+     "Accretion efficiency ranges from about 6 percent to 42 percent for prograde orbits in the ideal maximal-spin thin-disk limit; retrograde disks are less efficient.",
      "Eddington luminosity scales linearly with mass and caps steady spherical accretion.",
-     "Kerr spin moves the innermost stable orbit and enables jet power extraction."
+     "Kerr spin moves the innermost stable prograde orbit inward and the retrograde orbit outward, and enables jet power extraction."
     ],
     "shouldNotClaim": [
-     "Do not picture the horizon as a material surface or the singularity as an observed object.",
-     "Do not claim spin measurements are direct; they are model-dependent inferences from spectra or reflections.",
-     "Do not exceed the Eddington limit in steady models without addressing radiation pressure and geometry."
+     "That the horizon is a material surface or the singularity an observed object.",
+     "That spin measurements are direct readouts rather than model-dependent inferences.",
+     "That steady models can exceed the Eddington limit without addressing radiation pressure and geometry."
     ],
     "whereThisLands": "General relativity supplies the stage, mass and spin; accretion physics supplies the light, and magnetic fields supply the jets."
    },
    "claims": [
     {
      "id": "C01",
-     "claim": "The Schwarzschild radius scales as 3 kilometres per solar mass and bounds a causal horizon."
+     "claim": "The Schwarzschild radius, about 3 kilometres per solar mass, is the horizon radius of a non-rotating, uncharged hole; a Kerr horizon radius differs."
     },
     {
      "id": "C02",
-     "claim": "Kerr spin drags inertial frames and moves the innermost stable circular orbit from 6 toward 1 gravitational radius in the ideal maximal-spin limit."
+     "claim": "Kerr spin drags inertial frames and moves the innermost stable prograde circular orbit from 6 toward 1 gravitational radius in the ideal maximal-spin limit; retrograde orbits move outward."
     },
     {
      "id": "C03",
@@ -3175,7 +3175,7 @@
     },
     {
      "id": "C04",
-     "claim": "Accretion efficiency is about 6 percent for Schwarzschild and up to 42 percent for maximal Kerr spin."
+     "claim": "Accretion efficiency is about 6 percent for Schwarzschild and up to 42 percent for prograde orbits at maximal Kerr spin in the ideal thin-disk limit."
     },
     {
      "id": "C05",
@@ -3208,7 +3208,7 @@
      "title": "Mechanism",
      "bullets": [
       {
-       "text": "Compress mass enough and escape becomes impossible. The Schwarzschild radius, 2GM/c^2, is about 3 kilometres for one solar mass and 3 x 10^6 kilometres for a million-solar-mass hole. Inside it, all paths in the relativistic geometry lead inward; the boundary is the event horizon.",
+       "text": "Compress mass enough and escape becomes impossible. For a non-rotating, uncharged hole the event horizon sits at the Schwarzschild radius, 2GM/c^2, about 3 kilometres for one solar mass and 3 x 10^6 kilometres for a million-solar-mass hole; a spinning Kerr hole has a different horizon radius. Inside the horizon, all future-directed causal paths in the relativistic geometry lead inward.",
        "claimIds": [
         "C01"
        ],
@@ -3220,7 +3220,7 @@
        ]
       },
       {
-       "text": "The horizon is not a surface. A falling observer crosses it without local drama for a large hole, where tidal forces at crossing are gentle; for a 10 solar-mass hole they are lethal well outside. What cannot happen is a signal returning to the outside universe, which is why interiors are inference, not observation.",
+       "text": "The horizon is not a material surface; geometrically it is a null hypersurface. A falling observer crosses it without local drama for a large hole, where tidal forces at crossing are gentle; for a 10 solar-mass hole they are lethal well outside. What cannot happen is a signal returning to the outside universe, which is why interiors are inference, not observation.",
        "claimIds": [
         "C01"
        ],
@@ -3244,7 +3244,7 @@
        ]
       },
       {
-       "text": "Orbits have an inner edge. Stable circular orbits end at the innermost stable circular orbit, 6 gravitational radii for a non-rotating hole, approaching 1 gravitational radius in the ideal maximal prograde-spin limit; any lower spin leaves it farther out. Gas inside that radius plunges, radiating little, so the edge sets disk temperature and efficiency.",
+       "text": "Orbits have an inner edge. Stable circular orbits end at the innermost stable circular orbit, 6 gravitational radii for a non-rotating hole, approaching 1 gravitational radius in the ideal maximal prograde-spin limit; any lower spin leaves it farther out, and retrograde orbits have larger innermost stable radii, out to 9 gravitational radii at maximal spin. Gas inside that radius plunges, radiating little, so the edge sets disk temperature and efficiency.",
        "claimIds": [
         "C02"
        ],
@@ -3259,10 +3259,10 @@
     },
     {
      "id": "evidence",
-     "title": "Evidence",
+     "title": "Accretion: efficiency, Eddington limit, disk temperature",
      "bullets": [
       {
-       "text": "Accretion is the universe's best engine. Gas spiralling to the innermost stable orbit of a Schwarzschild hole releases about 6 percent of its rest-mass energy; around an ideal maximally spinning Kerr hole, up to 42 percent; lower spin gives less. Fusion manages 0.7 percent. This efficiency explains quasars shining across billions of light years.",
+       "text": "Accretion is the universe's best engine. Gas spiralling to the innermost stable orbit of a Schwarzschild hole releases about 6 percent of its rest-mass energy; for prograde orbits around an ideal maximally spinning Kerr hole in the thin-disk limit, up to 42 percent; lower spin gives less, and retrograde disks, with larger innermost stable orbits, release less still. Fusion manages 0.7 percent. This efficiency explains quasars shining across billions of light years.",
        "claimIds": [
         "C04"
        ],
@@ -3286,14 +3286,18 @@
        ]
       },
       {
-       "text": "A thin disk radiates locally like a blackbody, hotter at smaller radii, temperature falling as radius to the minus 3/4. Around a 10 solar-mass hole the inner disk reaches 10^7 kelvin and emits X-rays; around a supermassive hole the same physics peaks in ultraviolet light. Size sets temperature.",
+       "text": "A thin disk radiates locally like a blackbody, hotter at smaller radii, with temperature falling approximately as radius to the minus 3/4 away from the inner boundary; the profile turns over near the innermost stable orbit under zero-torque boundary conditions and its normalisation rises with accretion rate. Radii here are in gravitational radii, GM/c^2. Around a 10 solar-mass hole the inner disk reaches 10^7 kelvin and emits X-rays; around a supermassive hole the same physics peaks in ultraviolet light. At comparable dimensionless accretion rate (Eddington fraction) and spin, size sets temperature, scaling as mass to the minus one-quarter.",
        "claimIds": [
         "C06"
        ],
        "sourceRefs": [
         {
          "sourceId": "rybicki-lightman",
-         "locator": "ch. on accretion-powered radiation processes"
+         "locator": "radiative processes in hot accreting plasma; thin-disk temperature law from Shakura & Sunyaev (1973)"
+        },
+        {
+         "sourceId": "shakura-sunyaev-1973",
+         "locator": "thin-disk temperature profile, zero-torque inner boundary"
         }
        ]
       },
@@ -3314,7 +3318,7 @@
     },
     {
      "id": "quantitative-reading",
-     "title": "Quantitative reading",
+     "title": "Jets, populations, and horizon-scale imaging",
      "bullets": [
       {
        "text": "Jets are magnetic. Fields threading the disk fling plasma outward centrifugally; fields threading the spinning hole itself extract rotational energy electromagnetically, the Blandford-Znajek mechanism. Jet power can rival or exceed disk luminosity, and relativistic beaming makes approaching jets appear far brighter than receding ones.",
@@ -3353,14 +3357,18 @@
        ]
       },
       {
-       "text": "Shadows would image the geometry. Horizon-scale radio interferometry aims to resolve ring-like emission around supermassive holes, with a predicted size set by Kerr geometry at the independently measured mass. The bright ring would be hot plasma lensed around the shadow, not the horizon surface itself, so plasma modelling is part of any test.",
+       "text": "Horizon-scale imaging has resolved the shadow region. The Event Horizon Telescope published a ring-like image of M87* in 2019, a bright asymmetric ring about 42 microarcseconds across around a central brightness depression, and of Sagittarius A* in 2022, a ring about 52 microarcseconds across. What was resolved is hot plasma emission lensed around the shadow, not the horizon surface itself, and the ring sizes match the Kerr-geometry prediction at the independently measured masses within uncertainties, so plasma modelling remains part of any test.",
        "claimIds": [
         "C08"
        ],
        "sourceRefs": [
         {
-         "sourceId": "carroll-ostlie-2e",
-         "locator": "ch. on black holes and accretion"
+         "sourceId": "eht-2019-m87",
+         "locator": "ApJL 875, L1 (2019): M87* ring 42 ± 3 microarcseconds"
+        },
+        {
+         "sourceId": "eht-2022-sgra",
+         "locator": "ApJL 930, L12 (2022): Sgr A* ring 51.8 ± 2.3 microarcseconds"
         }
        ]
       }
@@ -3371,14 +3379,14 @@
      "title": "Limits and frontier",
      "bullets": [
       {
-       "text": "Gravitational waves weigh mergers. Binary black hole coalescences ring down at frequencies set by final mass and spin, testing whether remnants match Kerr geometry. Mergers detected since 2015 are consistent with this picture within measurement precision, with deviations constrained rather than assumed absent.",
+       "text": "Gravitational waves weigh mergers. Binary black hole coalescences ring down at frequencies set by final mass and spin, testing whether remnants match Kerr geometry. Mergers detected since 2015, catalogued through GWTC-3 and tested by the LIGO, Virgo and KAGRA collaborations, are consistent with this picture within measurement precision, with deviations constrained rather than assumed absent.",
        "claimIds": [
         "C08"
        ],
        "sourceRefs": [
         {
-         "sourceId": "carroll-ostlie-2e",
-         "locator": "ch. on black holes and accretion"
+         "sourceId": "ligo-virgo-kagra-gwtc3-gr",
+         "locator": "GWTC-3 tests of general relativity, incl. inspiral-merger-ringdown consistency"
         }
        ]
       },
@@ -3427,13 +3435,13 @@
      "id": "d1",
      "title": "Accretion disk temperature profile",
      "kind": "plot",
-     "spec": "Log-log plot: x = radius 1 to 1000 gravitational radii, y = disk temperature normalised to inner-edge value. Two schematic series, each normalised at its inner edge: T/T_inner = (r/r_ISCO)^-3/4, with ISCO at 6 radii (Schwarzschild) and approaching 1 radius (ideal maximal Kerr); annotate that at fixed Eddington fraction inner temperature scales as M^-1/4, so stellar-mass disks peak in X-rays and supermassive disks in ultraviolet.",
-     "caption": "Smaller holes run hotter disks; spin moves the inner edge and raises efficiency. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Accretion disk temperature profile: Smaller holes run hotter disks; spin moves the inner edge and raises efficiency.",
+     "spec": "Log-log plot: x = radius 1 to 1000 gravitational radii, y = disk temperature normalised to its maximum value T_max for each series (finite normalisation; under the standard zero-torque inner-boundary prescription the local effective temperature tends to zero at the inner edge, so it cannot be normalised there). Two schematic zero-torque thin-disk series peaking just outside their inner edges: ISCO at 6 radii (Schwarzschild) and approaching 1 radius (ideal maximal prograde Kerr), falling as r^-3/4 well outside the edge; annotate that at fixed Eddington fraction and comparable spin the peak temperature scales as M^-1/4, so stellar-mass disks peak in X-rays and supermassive disks in ultraviolet.",
+     "caption": "Smaller holes run hotter disks at fixed Eddington fraction; prograde spin moves the inner edge inward and raises thin-disk efficiency, retrograde spin moves it outward and lowers efficiency. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Accretion disk temperature profile: Smaller holes run hotter disks at fixed Eddington fraction; prograde spin moves the inner edge inward and raises thin-disk efficiency, retrograde spin moves it outward and lowers efficiency.",
      "labels": {
       "x": "Radius (gravitational radii, log scale)",
-      "y": "Disk temperature relative to inner edge (log scale)",
-      "series": "Non-spinning hole, inner edge at 6 radii; maximally spinning hole near 1 radius"
+      "y": "Disk temperature relative to maximum (log scale)",
+      "series": "Non-spinning hole, inner edge at 6 radii; ideal maximal prograde spin, inner edge near 1 radius"
      }
     },
     {
@@ -3452,7 +3460,7 @@
    ],
    "practice": {
     "title": "Eddington luminosity",
-    "prompt": "Compute the Eddington luminosity in erg per second for a 10 solar-mass black hole, using L_Edd = 1.26 x 10^38 (M/Msun) erg/s. State the accretion efficiency advantage over fusion in the ideal maximal-spin limit.",
+    "prompt": "Compute the Eddington luminosity in erg per second for a 10 solar-mass black hole, using L_Edd = 1.26 x 10^38 (M/Msun) erg/s. State the prograde accretion efficiency advantage over fusion in the ideal maximal-spin thin-disk limit.",
     "checker": {
      "type": "numeric",
      "expected": 1.26e+39,
@@ -3462,10 +3470,10 @@
     "rubric": [
      "Applies linear mass scaling",
      "Obtains 1.26 x 10^39 erg/s",
-     "Compares 42 percent ideal maximal-Kerr efficiency with 0.7 percent fusion",
+     "Compares 42 percent ideal prograde maximal-Kerr thin-disk efficiency with 0.7 percent fusion",
      "Notes Eddington assumes steady, roughly spherical flow"
     ],
-    "solution": "L_Edd = 1.26 x 10^38 x 10 = 1.26 x 10^39 erg/s. Ideal maximal-Kerr accretion converts up to 42 percent of rest mass to energy versus fusion's 0.7 percent, a factor of about 60. Disks and beaming can bend the Eddington cap."
+    "solution": "L_Edd = 1.26 x 10^38 x 10 = 1.26 x 10^39 erg/s. Ideal prograde maximal-Kerr thin-disk accretion converts up to 42 percent of rest mass to energy versus fusion's 0.7 percent, a factor of about 60; retrograde disks convert less. Disks and beaming can bend the Eddington cap."
    },
    "cards": [
     {
@@ -3485,7 +3493,7 @@
     {
      "id": "k2",
      "front": "What does Kerr spin change?",
-     "back": "Frame dragging, ergosphere, and ISCO moving from 6 toward 1 gravitational radius.",
+     "back": "Frame dragging, ergosphere, prograde ISCO moving from 6 toward 1 gravitational radius, retrograde ISCO outward.",
      "claimIds": [
       "C02"
      ],
@@ -3499,7 +3507,7 @@
     {
      "id": "k3",
      "front": "Accretion efficiency range?",
-     "back": "About 6 percent Schwarzschild to 42 percent maximal Kerr, versus 0.7 percent fusion.",
+     "back": "About 6 percent Schwarzschild to 42 percent for prograde maximal Kerr in the ideal thin-disk limit, versus 0.7 percent fusion; retrograde disks release less.",
      "claimIds": [
       "C04"
      ],
@@ -3527,14 +3535,14 @@
     {
      "id": "k5",
      "front": "Disk temperature profile?",
-     "back": "T falls as radius to the minus 3/4; smaller holes have hotter inner disks.",
+     "back": "T falls roughly as radius to the minus 3/4 away from the inner boundary, normalisation rising with accretion rate; smaller holes have hotter inner disks.",
      "claimIds": [
       "C06"
      ],
      "sourceRefs": [
       {
        "sourceId": "rybicki-lightman",
-       "locator": "ch. on accretion-powered radiation processes"
+       "locator": "radiative processes in hot accreting plasma; thin-disk temperature law from Shakura & Sunyaev (1973)"
       }
      ]
     },
@@ -3555,7 +3563,7 @@
     {
      "id": "k7",
      "front": "No-hair statement in one line?",
-     "back": "Mass, spin, and charge specify the classical exterior completely.",
+     "back": "For a stationary, isolated classical black hole, mass, spin, and charge specify the exterior completely.",
      "claimIds": [
       "C03"
      ],
@@ -3582,15 +3590,19 @@
     },
     {
      "id": "k9",
-     "front": "What would an imaged ring show?",
-     "back": "Hot plasma lensed around the shadow, with size predicted by Kerr geometry.",
+     "front": "What did the imaged rings show?",
+     "back": "M87* (2019) and Sagittarius A* (2022) show bright plasma rings around a central depression, sizes matching Kerr geometry at the measured masses.",
      "claimIds": [
       "C08"
      ],
      "sourceRefs": [
       {
-       "sourceId": "carroll-ostlie-2e",
-       "locator": "ch. on black holes and accretion"
+       "sourceId": "eht-2019-m87",
+       "locator": "ApJL 875, L1 (2019): M87* ring"
+      },
+      {
+       "sourceId": "eht-2022-sgra",
+       "locator": "ApJL 930, L12 (2022): Sgr A* ring"
       }
      ]
     },
@@ -3633,7 +3645,7 @@
     },
     {
      "id": "q2",
-     "question": "Gas reaching the ISCO of an ideal maximally spinning hole can release:",
+     "question": "Gas on a prograde orbit reaching the ISCO of an ideal maximally spinning hole in the thin-disk limit can release:",
      "options": [
       "0.7 percent of rest-mass energy",
       "about 6 percent of rest-mass energy",
@@ -3690,7 +3702,7 @@
      "sourceRefs": [
       {
        "sourceId": "rybicki-lightman",
-       "locator": "ch. on accretion-powered radiation processes"
+       "locator": "radiative processes in hot accreting plasma; thin-disk temperature law from Shakura & Sunyaev (1973)"
       }
      ]
     },
@@ -3720,7 +3732,7 @@
      "question": "Relativistic beaming makes the approaching jet appear:",
      "options": [
       "dimmer and redder than the receding jet",
-      "identical to the receding jet always",
+      "identical in brightness to the receding jet",
       "brighter and bluer than the receding jet",
       "invisible at all radio wavelengths"
      ],
@@ -3882,13 +3894,34 @@
     {
      "sourceId": "openstax-astronomy-2e",
      "note": "Plain-entry horizon and Schwarzschild radius."
+    },
+    {
+     "sourceId": "eht-2019-m87",
+     "note": "M87* horizon-scale ring imaging (2019)."
+    },
+    {
+     "sourceId": "eht-2022-sgra",
+     "note": "Sagittarius A* horizon-scale ring imaging (2022)."
+    },
+    {
+     "sourceId": "ligo-virgo-kagra-gwtc3-gr",
+     "note": "Merger detections and inspiral-merger-ringdown consistency tests."
+    },
+    {
+     "sourceId": "shakura-sunyaev-1973",
+     "note": "Standard thin accretion disk model: radial temperature law and inner-boundary behaviour"
     }
    ],
    "datedFacts": [
     {
-     "fact": "Binary black hole mergers detected since 2015; ringdown consistency stated without event counts",
-     "asOf": "2017",
-     "sourceId": "carroll-ostlie-2e"
+     "fact": "Event Horizon Telescope published horizon-scale ring imaging of M87* in 2019 and of Sagittarius A* in 2022",
+     "asOf": "2022",
+     "sourceId": "eht-2022-sgra"
+    },
+    {
+     "fact": "Binary black hole mergers have been detected since 2015; GWTC-3 inspiral-merger-ringdown consistency tests found remnant mass and spin from inspiral and post-inspiral parts in agreement with general relativity",
+     "asOf": "2021",
+     "sourceId": "ligo-virgo-kagra-gwtc3-gr"
     }
    ],
    "code": null,

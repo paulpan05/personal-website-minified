@@ -14,6 +14,7 @@ import {
   isFaithTechHost,
   isLifeHost,
   isPhysicsHost,
+  notLiveSurfaceForHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -21,6 +22,8 @@ import {
 } from '@/lib/study/hosts'
 
 export function surfaceNameForHost(host: string): string | null {
+  const notLive = notLiveSurfaceForHost(host)
+  if (notLive) return notLive.label
   if (isCookingHost(host)) return 'Cooking'
   if (isEtchHost(host)) return 'Etch'
   if (isWritingHost(host)) return 'Writing'
@@ -67,6 +70,7 @@ export function surfaceNotFoundMetadata(host: string): Metadata {
 export function SurfaceNotFound({ host }: { host: string }) {
   const cooking = isCookingHost(host)
   const writing = isWritingHost(host)
+  const notLive = notLiveSurfaceForHost(host)
   const parent = parentSiteForHost(host)
   return (
     <main
@@ -76,19 +80,25 @@ export function SurfaceNotFound({ host }: { host: string }) {
         className={cooking ? 'cooking-header' : writing ? 'writing-header' : undefined}
       >
         {writing ? <p className="writing-eyebrow">404</p> : null}
-        <h1>Page not found</h1>
+        <h1>{notLive ? `${notLive.label} is not live yet` : 'Page not found'}</h1>
         <p>
-          {cooking
-            ? 'That recipe or page does not exist here.'
-            : 'That page does not exist. It may have been renamed, or the link may be mistyped.'}
+          {notLive
+            ? 'This site has not launched. Nothing is published here yet.'
+            : cooking
+              ? 'That recipe or page does not exist here.'
+              : 'That page does not exist. It may have been renamed, or the link may be mistyped.'}
         </p>
         <p className={cooking ? 'cooking-header-actions' : undefined}>
-          <Link
-            className={cooking ? 'cooking-button cooking-button-primary' : undefined}
-            href="/"
-          >
-            {cooking ? 'Browse recipes' : 'Go to the home page'}
-          </Link>{' '}
+          {notLive ? null : (
+            <>
+              <Link
+                className={cooking ? 'cooking-button cooking-button-primary' : undefined}
+                href="/"
+              >
+                {cooking ? 'Browse recipes' : 'Go to the home page'}
+              </Link>{' '}
+            </>
+          )}
           <a className={cooking ? 'cooking-button' : undefined} href={parent.href}>
             {parent.hubLabel}
           </a>

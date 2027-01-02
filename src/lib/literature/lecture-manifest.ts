@@ -155,144 +155,140 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "form-genre-mode",
   "code": "LF2",
-  "sourceHash": "809f2804fd7c9bedb9fa26a16e8b2027",
+  "sourceHash": "9b17e4d8aefa50b556d742882b38fb84",
   "short": {
-   "durationSec": 511,
-   "bytes": 11001065,
+   "durationSec": 599,
+   "bytes": 13074917,
    "slides": 12,
-   "words": 1101,
+   "words": 1226,
    "chapters": [
     {
-     "title": "Labels are reading instructions",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Shape, kind, manner",
-     "startSec": 41
+     "title": "The short answer",
+     "startSec": 25
     },
     {
-     "title": "Families, not boxes",
-     "startSec": 85
+     "title": "What you can say, and what not to claim",
+     "startSec": 99
     },
     {
-     "title": "Aristotle's definition",
-     "startSec": 127
+     "title": "The primary text",
+     "startSec": 139
     },
     {
-     "title": "Three short poems",
-     "startSec": 168
+     "title": "A passage to read closely",
+     "startSec": 247
     },
     {
-     "title": "Sorting decides reading",
-     "startSec": 213
+     "title": "Context and stakes",
+     "startSec": 280
     },
     {
-     "title": "Levels and social practice",
-     "startSec": 253
+     "title": "Close reading",
+     "startSec": 318
     },
     {
-     "title": "Trait clusters overlap",
-     "startSec": 294
+     "title": "Form and structure",
+     "startSec": 356
     },
     {
-     "title": "Frow and Halliwell",
-     "startSec": 337
+     "title": "Genre as family resemblance",
+     "startSec": 410
     },
     {
-     "title": "Exporting labels",
-     "startSec": 382
+     "title": "How it has been read",
+     "startSec": 456
     },
     {
-     "title": "What you can and cannot claim",
-     "startSec": 426
+     "title": "Limits and open questions",
+     "startSec": 503
     },
     {
      "title": "Sources",
-     "startSec": 468
+     "startSec": 574
     }
    ]
   },
   "deep": {
-   "durationSec": 1101,
-   "bytes": 23201397,
-   "slides": 19,
-   "words": 2390,
+   "durationSec": 644,
+   "bytes": 14697821,
+   "slides": 18,
+   "words": 1326,
    "chapters": [
     {
-     "title": "Labels are reading instructions",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Shape, kind, manner",
-     "startSec": 54
+     "title": "The short answer",
+     "startSec": 23
     },
     {
-     "title": "Families, not boxes",
-     "startSec": 112
+     "title": "The short answer (continued)",
+     "startSec": 81
     },
     {
-     "title": "Aristotle's definition",
-     "startSec": 168
+     "title": "What you can say, and what not to claim",
+     "startSec": 99
     },
     {
-     "title": "Three short poems",
-     "startSec": 228
+     "title": "The primary text",
+     "startSec": 137
     },
     {
-     "title": "Two genre theories",
-     "startSec": 291
+     "title": "A passage to read closely",
+     "startSec": 244
     },
     {
-     "title": "Sorting decides reading",
-     "startSec": 347
+     "title": "Context and stakes",
+     "startSec": 277
     },
     {
-     "title": "The sonnet's turn",
-     "startSec": 401
+     "title": "Context and stakes (continued)",
+     "startSec": 314
     },
     {
-     "title": "Ghazal logic, haiku limits",
+     "title": "Close reading",
+     "startSec": 329
+    },
+    {
+     "title": "Close reading (continued)",
+     "startSec": 366
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 383
+    },
+    {
+     "title": "Form and structure (continued)",
+     "startSec": 439
+    },
+    {
+     "title": "Genre as family resemblance",
      "startSec": 456
     },
     {
-     "title": "Levels and social practice",
-     "startSec": 513
+     "title": "How it has been read",
+     "startSec": 503
     },
     {
-     "title": "Hybridity is normal",
-     "startSec": 569
+     "title": "How it has been read (continued)",
+     "startSec": 532
     },
     {
-     "title": "Trait clusters overlap",
-     "startSec": 624
+     "title": "Limits and open questions",
+     "startSec": 551
     },
     {
-     "title": "Fowler against essences",
-     "startSec": 683
-    },
-    {
-     "title": "Frow and Halliwell",
-     "startSec": 740
-    },
-    {
-     "title": "Exporting labels",
-     "startSec": 799
-    },
-    {
-     "title": "The uneven archive",
-     "startSec": 856
-    },
-    {
-     "title": "Practice walk-through",
-     "startSec": 910
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 985
+     "title": "Limits and open questions (continued)",
+     "startSec": 585
     },
     {
      "title": "Sources",
-     "startSec": 1043
+     "startSec": 621
     }
    ]
   }
@@ -1569,148 +1565,128 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "research-citation-literature",
   "code": "LF12",
-  "sourceHash": "f4bada267369b4c795a648b2a524683d",
+  "sourceHash": "6ea601c51c57627a05b0614b54299231",
   "short": {
-   "durationSec": 602,
-   "bytes": 13032132,
-   "slides": 12,
-   "words": 1215,
+   "durationSec": 501,
+   "bytes": 11395034,
+   "slides": 11,
+   "words": 980,
    "chapters": [
     {
-     "title": "Checkable, or it is opinion",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Four habits",
-     "startSec": 46
+     "title": "The short answer",
+     "startSec": 23
     },
     {
-     "title": "Austen in a critical edition",
-     "startSec": 101
+     "title": "What you can say, and what not to claim",
+     "startSec": 112
     },
     {
-     "title": "Systems encode values",
-     "startSec": 151
+     "title": "The primary text",
+     "startSec": 144
     },
     {
-     "title": "Locate, then interpret",
-     "startSec": 206
+     "title": "Context and stakes",
+     "startSec": 226
     },
     {
-     "title": "A researchable question",
-     "startSec": 261
+     "title": "Close reading",
+     "startSec": 262
     },
     {
-     "title": "Search, then chase citations",
-     "startSec": 305
+     "title": "Form and structure",
+     "startSec": 296
     },
     {
      "title": "Argument anatomy",
-     "startSec": 353
+     "startSec": 334
     },
     {
-     "title": "Core elements or notes",
-     "startSec": 401
+     "title": "How it has been read",
+     "startSec": 371
     },
     {
-     "title": "Limits of thoroughness",
-     "startSec": 454
+     "title": "Limits and open questions",
+     "startSec": 419
     },
     {
-     "title": "What we can say",
-     "startSec": 507
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 554
+     "title": "Sources",
+     "startSec": 476
     }
    ]
   },
   "deep": {
-   "durationSec": 1154,
-   "bytes": 24735919,
-   "slides": 20,
-   "words": 2434,
+   "durationSec": 544,
+   "bytes": 12619831,
+   "slides": 16,
+   "words": 1069,
    "chapters": [
     {
-     "title": "Checkable, or it is opinion",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Four habits",
-     "startSec": 53
+     "title": "The short answer",
+     "startSec": 22
     },
     {
-     "title": "Where the record lives",
-     "startSec": 111
+     "title": "What you can say, and what not to claim",
+     "startSec": 112
     },
     {
-     "title": "Austen in a critical edition",
-     "startSec": 170
+     "title": "The primary text",
+     "startSec": 143
     },
     {
-     "title": "Systems encode values",
-     "startSec": 231
+     "title": "Context and stakes",
+     "startSec": 224
     },
     {
-     "title": "Infrastructure has bias",
-     "startSec": 300
+     "title": "Context and stakes (continued)",
+     "startSec": 260
     },
     {
-     "title": "Locate, then interpret",
-     "startSec": 356
+     "title": "Close reading",
+     "startSec": 272
     },
     {
-     "title": "Documents with provenance",
-     "startSec": 412
+     "title": "Close reading (continued)",
+     "startSec": 305
     },
     {
-     "title": "An editor's canon in miniature",
-     "startSec": 463
+     "title": "Form and structure",
+     "startSec": 321
     },
     {
-     "title": "A researchable question",
-     "startSec": 518
-    },
-    {
-     "title": "Search, then chase citations",
-     "startSec": 569
-    },
-    {
-     "title": "Notes that keep categories apart",
-     "startSec": 622
+     "title": "Form and structure (continued)",
+     "startSec": 359
     },
     {
      "title": "Argument anatomy",
-     "startSec": 677
+     "startSec": 377
     },
     {
-     "title": "Core elements as template",
-     "startSec": 736
+     "title": "How it has been read",
+     "startSec": 413
     },
     {
-     "title": "Notes, archives, infrastructures",
-     "startSec": 793
+     "title": "How it has been read (continued)",
+     "startSec": 448
     },
     {
-     "title": "Limits of thoroughness",
-     "startSec": 850
+     "title": "Limits and open questions",
+     "startSec": 462
     },
     {
-     "title": "Uneven access, honest limits",
-     "startSec": 915
+     "title": "Limits and open questions (continued)",
+     "startSec": 504
     },
     {
-     "title": "Practice: bibliography exercise",
-     "startSec": 973
-    },
-    {
-     "title": "What we can say",
-     "startSec": 1044
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 1096
+     "title": "Sources",
+     "startSec": 519
     }
    ]
   }
@@ -1855,140 +1831,136 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "formalism-new-criticism",
   "code": "LT2",
-  "sourceHash": "bdcc1ae1a33fb2e8546be1159971480a",
+  "sourceHash": "62bd9667631bf7fca8c18edc718b2a8a",
   "short": {
-   "durationSec": 564,
-   "bytes": 12155671,
+   "durationSec": 560,
+   "bytes": 12606641,
    "slides": 12,
-   "words": 1199,
+   "words": 1137,
    "chapters": [
     {
-     "title": "The made object itself",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Estrangement and paradox",
-     "startSec": 40
+     "title": "The short answer",
+     "startSec": 28
     },
     {
-     "title": "The assigned texts",
-     "startSec": 92
+     "title": "What you can say, and what not to claim",
+     "startSec": 110
     },
     {
-     "title": "Keats's closing lines",
-     "startSec": 132
+     "title": "The primary text",
+     "startSec": 157
     },
     {
-     "title": "Two movements, one reaction",
-     "startSec": 174
+     "title": "A passage to read closely",
+     "startSec": 241
     },
     {
-     "title": "Testing Brooks and Shklovsky",
-     "startSec": 229
+     "title": "Context and stakes",
+     "startSec": 255
     },
     {
-     "title": "Form as content",
-     "startSec": 280
+     "title": "Close reading",
+     "startSec": 297
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 331
     },
     {
      "title": "Defamiliarization",
-     "startSec": 326
+     "startSec": 375
     },
     {
-     "title": "Defenders and critics",
-     "startSec": 376
+     "title": "How it has been read",
+     "startSec": 413
     },
     {
-     "title": "Blind by design",
-     "startSec": 425
-    },
-    {
-     "title": "Claims that hold",
-     "startSec": 474
+     "title": "Limits and open questions",
+     "startSec": 475
     },
     {
      "title": "Sources",
-     "startSec": 524
+     "startSec": 536
     }
    ]
   },
   "deep": {
-   "durationSec": 962,
-   "bytes": 20634095,
-   "slides": 18,
-   "words": 2105,
+   "durationSec": 616,
+   "bytes": 14045852,
+   "slides": 17,
+   "words": 1242,
    "chapters": [
     {
-     "title": "The made object itself",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Estrangement and paradox",
-     "startSec": 49
+     "title": "The short answer",
+     "startSec": 28
     },
     {
-     "title": "The assigned texts",
-     "startSec": 110
+     "title": "What you can say, and what not to claim",
+     "startSec": 109
     },
     {
-     "title": "Keats's closing lines",
-     "startSec": 156
+     "title": "The primary text",
+     "startSec": 155
     },
     {
-     "title": "Two movements, one reaction",
-     "startSec": 205
+     "title": "A passage to read closely",
+     "startSec": 239
     },
     {
-     "title": "Literariness as a question",
-     "startSec": 266
+     "title": "Context and stakes",
+     "startSec": 254
     },
     {
-     "title": "Testing Brooks and Shklovsky",
-     "startSec": 315
+     "title": "Context and stakes (continued)",
+     "startSec": 295
     },
     {
-     "title": "Three devices, closely",
+     "title": "Close reading",
+     "startSec": 323
+    },
+    {
+     "title": "Close reading (continued)",
+     "startSec": 359
+    },
+    {
+     "title": "Form and structure",
      "startSec": 373
     },
     {
-     "title": "Form as content",
-     "startSec": 425
-    },
-    {
-     "title": "The two fallacies",
-     "startSec": 480
+     "title": "Form and structure (continued)",
+     "startSec": 418
     },
     {
      "title": "Defamiliarization",
-     "startSec": 527
+     "startSec": 430
     },
     {
-     "title": "Defenders and critics",
-     "startSec": 593
+     "title": "How it has been read",
+     "startSec": 468
     },
     {
-     "title": "The historicist objection",
-     "startSec": 651
+     "title": "How it has been read (continued)",
+     "startSec": 514
     },
     {
-     "title": "Blind by design",
-     "startSec": 702
+     "title": "Limits and open questions",
+     "startSec": 528
     },
     {
-     "title": "Ingenuity versus structure",
-     "startSec": 761
-    },
-    {
-     "title": "Claims that hold",
-     "startSec": 809
-    },
-    {
-     "title": "Practice: paraphrase, then resist",
-     "startSec": 866
+     "title": "Limits and open questions (continued)",
+     "startSec": 573
     },
     {
      "title": "Sources",
-     "startSec": 914
+     "startSec": 591
     }
    ]
   }
@@ -3100,144 +3072,140 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "narratology",
   "code": "LT11",
-  "sourceHash": "178cc5aea0d5a462bcd0abe7427a6b85",
+  "sourceHash": "fd310e450a2dd19421c3ae0b45e3bcd6",
   "short": {
-   "durationSec": 601,
-   "bytes": 12767135,
+   "durationSec": 449,
+   "bytes": 10249550,
    "slides": 12,
-   "words": 1224,
+   "words": 852,
    "chapters": [
     {
-     "title": "The grammar of stories",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 44
+     "startSec": 25
     },
     {
-     "title": "Theory and test chapter",
-     "startSec": 104
+     "title": "What you can say, and what not to claim",
+     "startSec": 111
     },
     {
-     "title": "A truth universally acknowledged",
-     "startSec": 150
+     "title": "The primary text",
+     "startSec": 142
     },
     {
-     "title": "From formalism to cognition",
-     "startSec": 192
+     "title": "A passage to read closely",
+     "startSec": 215
     },
     {
-     "title": "Voice against perception",
-     "startSec": 244
+     "title": "Context and stakes",
+     "startSec": 231
     },
     {
-     "title": "The telling's architecture",
-     "startSec": 292
+     "title": "Close reading",
+     "startSec": 264
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 291
+    },
+    {
+     "title": "Genette's toolkit",
+     "startSec": 317
+    },
+    {
+     "title": "How it has been read",
+     "startSec": 355
+    },
+    {
+     "title": "Limits and open questions",
+     "startSec": 390
+    },
+    {
+     "title": "Sources",
+     "startSec": 431
+    }
+   ]
+  },
+  "deep": {
+   "durationSec": 481,
+   "bytes": 11260642,
+   "slides": 18,
+   "words": 921,
+   "chapters": [
+    {
+     "title": "Introduction",
+     "startSec": 0
+    },
+    {
+     "title": "The short answer",
+     "startSec": 25
+    },
+    {
+     "title": "The short answer (continued)",
+     "startSec": 96
+    },
+    {
+     "title": "What you can say, and what not to claim",
+     "startSec": 113
+    },
+    {
+     "title": "The primary text",
+     "startSec": 143
+    },
+    {
+     "title": "A passage to read closely",
+     "startSec": 213
+    },
+    {
+     "title": "Context and stakes",
+     "startSec": 228
+    },
+    {
+     "title": "Context and stakes (continued)",
+     "startSec": 261
+    },
+    {
+     "title": "Close reading",
+     "startSec": 272
+    },
+    {
+     "title": "Close reading (continued)",
+     "startSec": 300
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 312
+    },
+    {
+     "title": "Form and structure (continued)",
+     "startSec": 336
     },
     {
      "title": "Genette's toolkit",
      "startSec": 351
     },
     {
-     "title": "Companion, rhetoric, experientiality",
-     "startSec": 405
+     "title": "How it has been read",
+     "startSec": 386
     },
     {
-     "title": "Limits of the method",
-     "startSec": 459
+     "title": "How it has been read (continued)",
+     "startSec": 409
     },
     {
-     "title": "What you can claim",
-     "startSec": 501
+     "title": "Limits and open questions",
+     "startSec": 422
     },
     {
-     "title": "Sources",
-     "startSec": 543
-    }
-   ]
-  },
-  "deep": {
-   "durationSec": 1139,
-   "bytes": 24296658,
-   "slides": 19,
-   "words": 2398,
-   "chapters": [
-    {
-     "title": "The grammar of stories",
-     "startSec": 0
-    },
-    {
-     "title": "The short answer",
-     "startSec": 62
-    },
-    {
-     "title": "Theory and test chapter",
-     "startSec": 127
-    },
-    {
-     "title": "A truth universally acknowledged",
-     "startSec": 187
-    },
-    {
-     "title": "Roots in formalism",
-     "startSec": 245
-    },
-    {
-     "title": "Bal and the turns after",
-     "startSec": 305
-    },
-    {
-     "title": "Voice against perception",
-     "startSec": 364
-    },
-    {
-     "title": "Order and what it withholds",
-     "startSec": 419
-    },
-    {
-     "title": "Duration and significance",
-     "startSec": 472
-    },
-    {
-     "title": "The telling's architecture",
-     "startSec": 534
-    },
-    {
-     "title": "Free indirect discourse and levels",
-     "startSec": 591
-    },
-    {
-     "title": "Genette's toolkit",
-     "startSec": 656
-    },
-    {
-     "title": "Survey and rhetoric",
-     "startSec": 719
-    },
-    {
-     "title": "Experientiality against plot",
-     "startSec": 777
-    },
-    {
-     "title": "Blind spots",
-     "startSec": 833
-    },
-    {
-     "title": "Terms across cultures",
-     "startSec": 898
-    },
-    {
-     "title": "Practice: one chapter, full toolkit",
-     "startSec": 954
-    },
-    {
-     "title": "What you can claim",
-     "startSec": 1019
+     "title": "Limits and open questions (continued)",
+     "startSec": 447
     },
     {
      "title": "Sources",
-     "startSec": 1076
+     "startSec": 463
     }
    ]
   }
@@ -3668,144 +3636,124 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "gilgamesh-mesopotamia",
   "code": "AW1",
-  "sourceHash": "8f2eaf729401a07340ae309747117afb",
+  "sourceHash": "48498dae1b6c3b8ad0e9998b09de9f48",
   "short": {
-   "durationSec": 474,
-   "bytes": 10330193,
+   "durationSec": 442,
+   "bytes": 10071834,
    "slides": 11,
-   "words": 1056,
+   "words": 946,
    "chapters": [
     {
-     "title": "A king who cannot defeat death",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "From tyrant to mourner",
-     "startSec": 40
+     "title": "The short answer",
+     "startSec": 23
     },
     {
-     "title": "Reading the tablets",
-     "startSec": 79
+     "title": "What you can say, and what not to claim",
+     "startSec": 95
     },
     {
-     "title": "Clay, scribes, and a city",
-     "startSec": 126
+     "title": "The primary text",
+     "startSec": 133
     },
     {
-     "title": "Praise that cuts both ways",
-     "startSec": 172
+     "title": "Context and stakes",
+     "startSec": 207
     },
     {
-     "title": "Episodes inside a frame",
-     "startSec": 220
+     "title": "Close reading",
+     "startSec": 252
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 282
     },
     {
      "title": "Quest and answer",
-     "startSec": 264
+     "startSec": 318
     },
     {
-     "title": "Shaped poem or wider shelf",
-     "startSec": 305
+     "title": "How it has been read",
+     "startSec": 345
     },
     {
-     "title": "Broken tablets, open ending",
-     "startSec": 349
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 391
+     "title": "Limits and open questions",
+     "startSec": 388
     },
     {
      "title": "Sources",
-     "startSec": 434
+     "startSec": 421
     }
    ]
   },
   "deep": {
-   "durationSec": 935,
-   "bytes": 20255141,
-   "slides": 20,
-   "words": 2139,
+   "durationSec": 508,
+   "bytes": 11748912,
+   "slides": 15,
+   "words": 1077,
    "chapters": [
     {
-     "title": "A king who cannot defeat death",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Tyrant, friend, monsters",
-     "startSec": 43
+     "title": "The short answer",
+     "startSec": 23
     },
     {
-     "title": "Grief, quest, and walls",
-     "startSec": 85
+     "title": "What you can say, and what not to claim",
+     "startSec": 99
     },
     {
-     "title": "Reading the tablets",
-     "startSec": 128
+     "title": "The primary text",
+     "startSec": 138
     },
     {
-     "title": "Clay, scribes, and revision",
-     "startSec": 179
+     "title": "Context and stakes",
+     "startSec": 208
     },
     {
-     "title": "Uruk and the flood tradition",
-     "startSec": 228
+     "title": "Context and stakes (continued)",
+     "startSec": 253
     },
     {
-     "title": "Praise that cuts both ways",
-     "startSec": 277
+     "title": "Close reading",
+     "startSec": 274
     },
     {
-     "title": "Enkidu civilised, Gilgamesh wild",
-     "startSec": 320
+     "title": "Close reading (continued)",
+     "startSec": 303
     },
     {
-     "title": "Repetition becomes mourning",
-     "startSec": 367
+     "title": "Form and structure",
+     "startSec": 319
     },
     {
-     "title": "Episodes and the frame",
-     "startSec": 414
-    },
-    {
-     "title": "Dialogue as argument",
-     "startSec": 458
+     "title": "Form and structure (continued)",
+     "startSec": 355
     },
     {
      "title": "Quest and answer",
-     "startSec": 503
+     "startSec": 384
     },
     {
-     "title": "George: a shaped poem",
-     "startSec": 547
+     "title": "How it has been read",
+     "startSec": 409
     },
     {
-     "title": "Foster, George, and Genesis",
-     "startSec": 591
+     "title": "How it has been read (continued)",
+     "startSec": 439
     },
     {
-     "title": "Broken tablets",
-     "startSec": 641
-    },
-    {
-     "title": "An ending that stays open",
-     "startSec": 687
-    },
-    {
-     "title": "The poem in sixty seconds",
-     "startSec": 730
-    },
-    {
-     "title": "Practice: two answers to death",
-     "startSec": 789
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 842
+     "title": "Limits and open questions",
+     "startSec": 454
     },
     {
      "title": "Sources",
-     "startSec": 888
+     "startSec": 488
     }
    ]
   }
@@ -3813,144 +3761,124 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "egyptian-literature",
   "code": "AW2",
-  "sourceHash": "05ea964442e60735f3e150357c4ca0cf",
+  "sourceHash": "27bfb256be943fe6bd6c1742f49cf2b4",
   "short": {
-   "durationSec": 493,
-   "bytes": 10752239,
+   "durationSec": 378,
+   "bytes": 8770464,
    "slides": 11,
-   "words": 1056,
+   "words": 769,
    "chapters": [
     {
-     "title": "Tombs, temples, and tales",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Speech, home, and maat",
-     "startSec": 44
+     "title": "The short answer",
+     "startSec": 25
     },
     {
-     "title": "Reading Lichtheim",
-     "startSec": 88
+     "title": "What you can say, and what not to claim",
+     "startSec": 91
     },
     {
-     "title": "Survival is evidence of use",
-     "startSec": 130
+     "title": "The primary text",
+     "startSec": 121
     },
     {
-     "title": "Gaps, delay, and catalogues",
-     "startSec": 178
+     "title": "Context and stakes",
+     "startSec": 165
     },
     {
-     "title": "Parallelism and embedded speech",
-     "startSec": 220
+     "title": "Close reading",
+     "startSec": 195
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 232
     },
     {
      "title": "Genre and setting",
-     "startSec": 267
+     "startSec": 259
     },
     {
-     "title": "Scribal culture or shaped shelf",
-     "startSec": 310
+     "title": "How it has been read",
+     "startSec": 281
     },
     {
-     "title": "Dates, authors, and translation",
-     "startSec": 360
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 408
+     "title": "Limits and open questions",
+     "startSec": 336
     },
     {
      "title": "Sources",
-     "startSec": 449
+     "startSec": 359
     }
    ]
   },
   "deep": {
-   "durationSec": 951,
-   "bytes": 20563576,
-   "slides": 20,
-   "words": 2146,
+   "durationSec": 420,
+   "bytes": 9989898,
+   "slides": 15,
+   "words": 856,
    "chapters": [
     {
-     "title": "Tombs, temples, and tales",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Two tales of speech and home",
-     "startSec": 43
+     "title": "The short answer",
+     "startSec": 24
     },
     {
-     "title": "Hymns, maat, and remembrance",
-     "startSec": 88
+     "title": "What you can say, and what not to claim",
+     "startSec": 90
     },
     {
-     "title": "Reading Lichtheim",
-     "startSec": 133
+     "title": "The primary text",
+     "startSec": 118
     },
     {
-     "title": "Survival is evidence of use",
-     "startSec": 179
+     "title": "Context and stakes",
+     "startSec": 162
     },
     {
-     "title": "Maat links sun and sentence",
-     "startSec": 226
+     "title": "Context and stakes (continued)",
+     "startSec": 192
     },
     {
-     "title": "Sinuhe and the unexplained flight",
-     "startSec": 270
+     "title": "Close reading",
+     "startSec": 206
     },
     {
-     "title": "The Peasant: delay as form",
-     "startSec": 313
+     "title": "Close reading (continued)",
+     "startSec": 244
     },
     {
-     "title": "Hymns: catalogues that perform order",
-     "startSec": 359
+     "title": "Form and structure",
+     "startSec": 262
     },
     {
-     "title": "Verse, lineation, and the translator",
-     "startSec": 405
-    },
-    {
-     "title": "Frames, petitions, and maxims",
-     "startSec": 450
+     "title": "Form and structure (continued)",
+     "startSec": 287
     },
     {
      "title": "Genre and setting",
-     "startSec": 499
+     "startSec": 299
     },
     {
-     "title": "Parkinson: a scribal culture thinking",
-     "startSec": 547
+     "title": "How it has been read",
+     "startSec": 319
     },
     {
-     "title": "Lichtheim's shelf, Sinuhe's readers",
-     "startSec": 594
+     "title": "How it has been read (continued)",
+     "startSec": 350
     },
     {
-     "title": "Dates and authorship",
-     "startSec": 642
-    },
-    {
-     "title": "Translation and the word maat",
-     "startSec": 688
-    },
-    {
-     "title": "The literature in sixty seconds",
-     "startSec": 735
-    },
-    {
-     "title": "Practice: speech that works",
-     "startSec": 803
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 858
+     "title": "Limits and open questions",
+     "startSec": 378
     },
     {
      "title": "Sources",
-     "startSec": 905
+     "startSec": 401
     }
    ]
   }
@@ -6033,136 +5961,132 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "sanskrit-drama-poetics",
   "code": "SA4",
-  "sourceHash": "130db75c46676cc82f9860a079d4fd59",
+  "sourceHash": "b8d5177587f8f531486d7f3d0a2c8105",
   "short": {
-   "durationSec": 500,
-   "bytes": 10914850,
+   "durationSec": 389,
+   "bytes": 8915251,
    "slides": 11,
-   "words": 1025,
+   "words": 779,
    "chapters": [
     {
-     "title": "Kalidasa and rasa",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 40
+     "startSec": 24
     },
     {
-     "title": "Primary texts and translators",
-     "startSec": 90
-    },
-    {
-     "title": "Court audiences and stage languages",
+     "title": "What you can say, and what not to claim",
      "startSec": 130
     },
     {
-     "title": "Hermitage, rejection, recognition",
-     "startSec": 180
+     "title": "The primary text",
+     "startSec": 164
     },
     {
-     "title": "Prologue, jester, verse pauses",
-     "startSec": 230
+     "title": "Context and stakes",
+     "startSec": 220
+    },
+    {
+     "title": "Close reading",
+     "startSec": 241
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 264
     },
     {
      "title": "From presented emotion to rasa",
-     "startSec": 279
+     "startSec": 285
     },
     {
-     "title": "Debated production, systematic tradition",
-     "startSec": 327
+     "title": "How it has been read",
+     "startSec": 315
     },
     {
-     "title": "Reconstruction, lists, translation",
-     "startSec": 375
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 419
+     "title": "Limits and open questions",
+     "startSec": 346
     },
     {
      "title": "Sources",
-     "startSec": 462
+     "startSec": 372
     }
    ]
   },
   "deep": {
-   "durationSec": 1046,
-   "bytes": 22372390,
-   "slides": 18,
-   "words": 2226,
+   "durationSec": 425,
+   "bytes": 10208657,
+   "slides": 17,
+   "words": 834,
    "chapters": [
     {
-     "title": "Kalidasa and rasa",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 49
+     "startSec": 24
     },
     {
-     "title": "Primary texts and translators",
-     "startSec": 105
+     "title": "The short answer (continued)",
+     "startSec": 96
     },
     {
-     "title": "Cultivated audiences",
-     "startSec": 151
+     "title": "What you can say, and what not to claim",
+     "startSec": 129
     },
     {
-     "title": "Hierarchy in sound",
-     "startSec": 212
+     "title": "The primary text",
+     "startSec": 162
     },
     {
-     "title": "Nature carries the feeling",
-     "startSec": 275
+     "title": "Context and stakes",
+     "startSec": 224
     },
     {
-     "title": "The audience remembers",
-     "startSec": 335
+     "title": "Context and stakes (continued)",
+     "startSec": 245
     },
     {
-     "title": "Memory returns as knowledge",
-     "startSec": 394
+     "title": "Close reading",
+     "startSec": 254
     },
     {
-     "title": "Prologue and jester",
-     "startSec": 460
+     "title": "Close reading (continued)",
+     "startSec": 277
     },
     {
-     "title": "Verse pauses are the purpose",
-     "startSec": 519
+     "title": "Form and structure",
+     "startSec": 289
+    },
+    {
+     "title": "Form and structure (continued)",
+     "startSec": 309
     },
     {
      "title": "From presented emotion to rasa",
-     "startSec": 580
+     "startSec": 316
     },
     {
-     "title": "Commentators debating rasa",
-     "startSec": 636
+     "title": "How it has been read",
+     "startSec": 348
     },
     {
-     "title": "A systematic tradition; theatre of memory",
-     "startSec": 696
+     "title": "How it has been read (continued)",
+     "startSec": 371
     },
     {
-     "title": "Staging and enumeration limits",
-     "startSec": 757
+     "title": "Limits and open questions",
+     "startSec": 380
     },
     {
-     "title": "Translation flattens register",
-     "startSec": 812
-    },
-    {
-     "title": "Practice: tasting sorrow",
-     "startSec": 874
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 941
+     "title": "Limits and open questions (continued)",
+     "startSec": 399
     },
     {
      "title": "Sources",
-     "startSec": 994
+     "startSec": 407
     }
    ]
   }
@@ -6452,136 +6376,128 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "urdu-ghazal-persianate",
   "code": "SA7",
-  "sourceHash": "725cd3ca439402684afae15d85554bc6",
+  "sourceHash": "049e9c2dc956c691c383a1c6c0aa458f",
   "short": {
-   "durationSec": 530,
-   "bytes": 11395880,
+   "durationSec": 419,
+   "bytes": 9713640,
    "slides": 11,
-   "words": 1132,
+   "words": 876,
    "chapters": [
     {
-     "title": "Two-line rooms",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 47
+     "startSec": 28
     },
     {
-     "title": "The poems we read",
-     "startSec": 95
+     "title": "What you can say, and what not to claim",
+     "startSec": 105
     },
     {
-     "title": "A culture of mixture",
-     "startSec": 143
+     "title": "The primary text",
+     "startSec": 139
     },
     {
-     "title": "Complaint, then question",
-     "startSec": 194
+     "title": "Context and stakes",
+     "startSec": 214
     },
     {
-     "title": "Expectation and turn",
-     "startSec": 243
+     "title": "Close reading",
+     "startSec": 234
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 261
     },
     {
      "title": "Ghazal anatomy",
-     "startSec": 288
+     "startSec": 286
     },
     {
-     "title": "Two ways of reading",
-     "startSec": 336
+     "title": "How it has been read",
+     "startSec": 314
     },
     {
-     "title": "Ambiguity is deliberate",
-     "startSec": 386
+     "title": "Limits and open questions",
+     "startSec": 350
     },
     {
-     "title": "What we can say",
-     "startSec": 434
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 482
+     "title": "Sources",
+     "startSec": 383
     }
    ]
   },
   "deep": {
-   "durationSec": 1052,
-   "bytes": 22406195,
-   "slides": 18,
-   "words": 2319,
+   "durationSec": 452,
+   "bytes": 10718359,
+   "slides": 16,
+   "words": 939,
    "chapters": [
     {
-     "title": "Two-line rooms",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 61
+     "startSec": 30
     },
     {
-     "title": "The poems we read",
-     "startSec": 133
+     "title": "What you can say, and what not to claim",
+     "startSec": 108
     },
     {
-     "title": "Persian, Arabic, Indic",
-     "startSec": 192
+     "title": "The primary text",
+     "startSec": 146
     },
     {
-     "title": "The mushaira audience",
-     "startSec": 253
+     "title": "Context and stakes",
+     "startSec": 221
     },
     {
-     "title": "Ghalib's turn",
-     "startSec": 310
+     "title": "Context and stakes (continued)",
+     "startSec": 240
     },
     {
-     "title": "Mir's ruined house",
-     "startSec": 363
+     "title": "Close reading",
+     "startSec": 249
     },
     {
-     "title": "Wine against the preacher",
-     "startSec": 419
+     "title": "Close reading (continued)",
+     "startSec": 275
     },
     {
-     "title": "Couplets that travel alone",
-     "startSec": 477
+     "title": "Form and structure",
+     "startSec": 284
     },
     {
-     "title": "Expectation, fulfilled and surprised",
-     "startSec": 535
+     "title": "Form and structure (continued)",
+     "startSec": 307
     },
     {
      "title": "Ghazal anatomy",
-     "startSec": 587
+     "startSec": 321
     },
     {
-     "title": "Reading through Urdu's own terms",
-     "startSec": 642
+     "title": "How it has been read",
+     "startSec": 350
     },
     {
-     "title": "Import, or local making?",
-     "startSec": 699
+     "title": "How it has been read (continued)",
+     "startSec": 368
     },
     {
-     "title": "Do not fix the beloved",
-     "startSec": 758
+     "title": "Limits and open questions",
+     "startSec": 384
     },
     {
-     "title": "Translation and the canon",
-     "startSec": 812
+     "title": "Limits and open questions (continued)",
+     "startSec": 408
     },
     {
-     "title": "Practice: several beloveds",
-     "startSec": 867
-    },
-    {
-     "title": "What we can say",
-     "startSec": 936
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 993
+     "title": "Sources",
+     "startSec": 416
     }
    ]
   }
@@ -7395,140 +7311,140 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "chu-ci-qu-yuan",
   "code": "CN2",
-  "sourceHash": "5b10392638561493d9eb15aa7b4d9e5c",
+  "sourceHash": "be413c0f4423910354848f0b4fdde7f3",
   "short": {
-   "durationSec": 543,
-   "bytes": 11738185,
-   "slides": 12,
-   "words": 1159,
+   "durationSec": 430,
+   "bytes": 9909003,
+   "slides": 13,
+   "words": 904,
    "chapters": [
     {
-     "title": "The loyal exile",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 41
+     "startSec": 27
     },
     {
-     "title": "Reading Hawkes's translation",
-     "startSec": 88
+     "title": "The short answer (continued)",
+     "startSec": 102
     },
     {
-     "title": "The long road, searching",
-     "startSec": 133
+     "title": "What you can say, and what not to claim",
+     "startSec": 143
     },
     {
-     "title": "Context: Chu in the south",
-     "startSec": 180
+     "title": "The primary text",
+     "startSec": 174
     },
     {
-     "title": "Close reading: fragrance",
-     "startSec": 231
+     "title": "A passage to read closely",
+     "startSec": 228
     },
     {
-     "title": "Form: the sao style",
-     "startSec": 275
+     "title": "Context and stakes",
+     "startSec": 258
     },
     {
-     "title": "The journey structure",
-     "startSec": 323
+     "title": "Close reading",
+     "startSec": 277
     },
     {
-     "title": "Rival readings",
-     "startSec": 370
+     "title": "Form and structure",
+     "startSec": 309
     },
     {
-     "title": "Limits: authorship and translation",
+     "title": "Li Sao journey structure",
+     "startSec": 328
+    },
+    {
+     "title": "How it has been read",
+     "startSec": 360
+    },
+    {
+     "title": "Limits and open questions",
+     "startSec": 392
+    },
+    {
+     "title": "Sources",
      "startSec": 416
-    },
-    {
-     "title": "What you can say",
-     "startSec": 458
-    },
-    {
-     "title": "Sources and next reading",
-     "startSec": 500
     }
    ]
   },
   "deep": {
-   "durationSec": 1012,
-   "bytes": 21409695,
-   "slides": 18,
-   "words": 2197,
+   "durationSec": 463,
+   "bytes": 10833740,
+   "slides": 17,
+   "words": 975,
    "chapters": [
     {
-     "title": "The loyal exile",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 55
+     "startSec": 26
     },
     {
-     "title": "Reading Hawkes's translation",
-     "startSec": 112
+     "title": "The short answer (continued)",
+     "startSec": 95
     },
     {
-     "title": "The long road, searching",
-     "startSec": 167
+     "title": "What you can say, and what not to claim",
+     "startSec": 140
     },
     {
-     "title": "Context: Chu in the south",
-     "startSec": 226
+     "title": "The primary text",
+     "startSec": 170
     },
     {
-     "title": "Sima Qian fixes the story",
-     "startSec": 287
+     "title": "A passage to read closely",
+     "startSec": 224
     },
     {
-     "title": "Close reading: fragrance",
-     "startSec": 347
+     "title": "Context and stakes",
+     "startSec": 256
     },
     {
-     "title": "Self-examination inside complaint",
-     "startSec": 403
+     "title": "Context and stakes (continued)",
+     "startSec": 275
     },
     {
-     "title": "Form: the sao style",
-     "startSec": 456
+     "title": "Close reading",
+     "startSec": 293
     },
     {
-     "title": "Moral botany",
-     "startSec": 514
+     "title": "Close reading (continued)",
+     "startSec": 326
     },
     {
-     "title": "The journey structure",
-     "startSec": 570
+     "title": "Form and structure",
+     "startSec": 334
     },
     {
-     "title": "Rival readings",
-     "startSec": 629
+     "title": "Form and structure (continued)",
+     "startSec": 352
     },
     {
-     "title": "Origin or afterlife?",
-     "startSec": 685
+     "title": "Li Sao journey structure",
+     "startSec": 361
     },
     {
-     "title": "Limits: authorship and translation",
-     "startSec": 739
+     "title": "How it has been read",
+     "startSec": 392
     },
     {
-     "title": "What translation decides",
-     "startSec": 789
+     "title": "How it has been read (continued)",
+     "startSec": 415
     },
     {
-     "title": "Practice: purity and rejection",
-     "startSec": 842
+     "title": "Limits and open questions",
+     "startSec": 424
     },
     {
-     "title": "What you can say",
-     "startSec": 906
-    },
-    {
-     "title": "Sources and next reading",
-     "startSec": 957
+     "title": "Sources",
+     "startSec": 450
     }
    ]
   }
@@ -8656,140 +8572,128 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "republican-women-eileen-chang",
   "code": "CN11",
-  "sourceHash": "e384cc18ca5a59e4e3c41a5e1f101564",
+  "sourceHash": "8e5e8b57e361d73905f4087fb3279d4b",
   "short": {
-   "durationSec": 478,
-   "bytes": 10574830,
+   "durationSec": 389,
+   "bytes": 8918692,
    "slides": 11,
-   "words": 1008,
+   "words": 818,
    "chapters": [
     {
-     "title": "Modernity moves indoors",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "The new woman, and the bill",
-     "startSec": 46
+     "title": "The short answer",
+     "startSec": 39
     },
     {
-     "title": "Chang, Ding Ling, Xiao Hong",
-     "startSec": 89
+     "title": "What you can say, and what not to claim",
+     "startSec": 129
     },
     {
-     "title": "Promise against property and war",
-     "startSec": 123
+     "title": "The primary text",
+     "startSec": 152
     },
     {
-     "title": "Sophia, a fallen city, Qiqiao",
-     "startSec": 169
+     "title": "Context and stakes",
+     "startSec": 241
     },
     {
-     "title": "Diary, surfaces, village memory",
-     "startSec": 214
+     "title": "Close reading",
+     "startSec": 258
     },
     {
-     "title": "Promise against lived costs",
-     "startSec": 259
+     "title": "Form and structure",
+     "startSec": 275
     },
     {
-     "title": "Symbols, categories, domestic culture",
-     "startSec": 304
+     "title": "New woman, lived costs",
+     "startSec": 291
     },
     {
-     "title": "Canonisation and translation",
-     "startSec": 350
+     "title": "How it has been read",
+     "startSec": 316
     },
     {
-     "title": "Claims you can defend",
-     "startSec": 393
+     "title": "Limits and open questions",
+     "startSec": 337
     },
     {
      "title": "Sources",
-     "startSec": 444
+     "startSec": 361
     }
    ]
   },
   "deep": {
-   "durationSec": 1005,
-   "bytes": 21559905,
-   "slides": 19,
-   "words": 2115,
+   "durationSec": 433,
+   "bytes": 10228926,
+   "slides": 16,
+   "words": 882,
    "chapters": [
     {
-     "title": "Modernity moves indoors",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "The new woman, and the bill",
-     "startSec": 56
+     "title": "The short answer",
+     "startSec": 39
     },
     {
-     "title": "Chang, Ding Ling, Xiao Hong",
-     "startSec": 119
+     "title": "The short answer (continued)",
+     "startSec": 110
     },
     {
-     "title": "Ideals meet property",
-     "startSec": 176
+     "title": "What you can say, and what not to claim",
+     "startSec": 131
     },
     {
-     "title": "Occupied Shanghai, displaced writers",
-     "startSec": 232
+     "title": "The primary text",
+     "startSec": 155
     },
     {
-     "title": "Desire without a lesson",
-     "startSec": 281
+     "title": "Context and stakes",
+     "startSec": 253
     },
     {
-     "title": "Marriage priced by a falling city",
-     "startSec": 335
+     "title": "Context and stakes (continued)",
+     "startSec": 270
     },
     {
-     "title": "Village, body, endurance",
-     "startSec": 391
+     "title": "Close reading",
+     "startSec": 282
     },
     {
-     "title": "Interiority claimed",
-     "startSec": 445
+     "title": "Close reading (continued)",
+     "startSec": 299
     },
     {
-     "title": "Surfaces and episodes",
-     "startSec": 496
+     "title": "Form and structure",
+     "startSec": 307
     },
     {
-     "title": "Promise against lived costs",
-     "startSec": 551
+     "title": "Form and structure (continued)",
+     "startSec": 322
     },
     {
-     "title": "Against symbol-making",
-     "startSec": 602
+     "title": "New woman, lived costs",
+     "startSec": 333
     },
     {
-     "title": "Chang in wartime Shanghai",
-     "startSec": 652
+     "title": "How it has been read",
+     "startSec": 358
     },
     {
-     "title": "Canonisation can eclipse",
-     "startSec": 706
+     "title": "How it has been read (continued)",
+     "startSec": 374
     },
     {
-     "title": "Wording and its translators",
-     "startSec": 758
-    },
-    {
-     "title": "Three registers, one promise",
-     "startSec": 808
-    },
-    {
-     "title": "Modernity indoors",
-     "startSec": 862
-    },
-    {
-     "title": "Claims you can defend",
-     "startSec": 912
+     "title": "Limits and open questions",
+     "startSec": 380
     },
     {
      "title": "Sources",
-     "startSec": 962
+     "startSec": 406
     }
    ]
   }
@@ -9204,136 +9108,128 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "manyoshu-early-poetry",
   "code": "JK1",
-  "sourceHash": "7b9792212d3ccc38a5bb8f3695267b5f",
+  "sourceHash": "5a6d4692f6110ecd08c8d5a3972e34bd",
   "short": {
-   "durationSec": 490,
-   "bytes": 10611305,
+   "durationSec": 482,
+   "bytes": 10969308,
    "slides": 11,
-   "words": 1052,
+   "words": 954,
    "chapters": [
     {
-     "title": "Ten thousand leaves, many voices",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "An anthology of breadth",
-     "startSec": 44
+     "title": "The short answer",
+     "startSec": 43
     },
     {
-     "title": "Levy and Cranston",
-     "startSec": 90
+     "title": "What you can say, and what not to claim",
+     "startSec": 153
     },
     {
-     "title": "A court building a written culture",
-     "startSec": 134
+     "title": "The primary text",
+     "startSec": 204
     },
     {
-     "title": "Images that speak indirectly",
-     "startSec": 176
+     "title": "Context and stakes",
+     "startSec": 275
     },
     {
-     "title": "Tanka, choka, pillow words",
-     "startSec": 222
+     "title": "Close reading",
+     "startSec": 307
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 346
     },
     {
      "title": "From sound-writing to anthology",
-     "startSec": 271
+     "startSec": 379
     },
     {
-     "title": "Freshness, craft, compilation",
-     "startSec": 321
+     "title": "How it has been read",
+     "startSec": 407
     },
     {
-     "title": "Uncertain names, chosen translations",
-     "startSec": 363
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 406
+     "title": "Limits and open questions",
+     "startSec": 438
     },
     {
      "title": "Sources",
-     "startSec": 449
+     "startSec": 463
     }
    ]
   },
   "deep": {
-   "durationSec": 1008,
-   "bytes": 21362510,
-   "slides": 18,
-   "words": 2176,
+   "durationSec": 512,
+   "bytes": 11877205,
+   "slides": 16,
+   "words": 1014,
    "chapters": [
     {
-     "title": "Ten thousand leaves, many voices",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "An anthology of breadth",
-     "startSec": 51
+     "title": "The short answer",
+     "startSec": 41
     },
     {
-     "title": "Levy and Cranston",
-     "startSec": 124
+     "title": "The short answer (continued)",
+     "startSec": 108
     },
     {
-     "title": "A court building a written culture",
-     "startSec": 178
+     "title": "What you can say, and what not to claim",
+     "startSec": 150
     },
     {
-     "title": "Order as editorial argument",
-     "startSec": 239
+     "title": "The primary text",
+     "startSec": 198
     },
     {
-     "title": "Landscape speaking indirectly",
-     "startSec": 298
+     "title": "Context and stakes",
+     "startSec": 272
     },
     {
-     "title": "Place names and distance",
-     "startSec": 359
+     "title": "Context and stakes (continued)",
+     "startSec": 304
     },
     {
-     "title": "Rank and grief together",
-     "startSec": 409
+     "title": "Close reading",
+     "startSec": 316
     },
     {
-     "title": "Tanka and choka",
-     "startSec": 468
+     "title": "Close reading (continued)",
+     "startSec": 355
     },
     {
-     "title": "Man'yogana and pillow words",
-     "startSec": 520
+     "title": "Form and structure",
+     "startSec": 364
+    },
+    {
+     "title": "Form and structure (continued)",
+     "startSec": 395
     },
     {
      "title": "From sound-writing to anthology",
-     "startSec": 582
+     "startSec": 406
     },
     {
-     "title": "Keene and Cranston",
-     "startSec": 639
+     "title": "How it has been read",
+     "startSec": 434
     },
     {
-     "title": "Duthie and compilation",
-     "startSec": 692
+     "title": "How it has been read (continued)",
+     "startSec": 455
     },
     {
-     "title": "Uncertain names and dates",
-     "startSec": 742
-    },
-    {
-     "title": "What translation must choose",
-     "startSec": 799
-    },
-    {
-     "title": "Whose voice is this",
-     "startSec": 847
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 912
+     "title": "Limits and open questions",
+     "startSec": 465
     },
     {
      "title": "Sources",
-     "startSec": 961
+     "startSec": 491
     }
    ]
   }
@@ -9341,140 +9237,140 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "genji-heian-prose",
   "code": "JK2",
-  "sourceHash": "2b96e3772c6bd637ce7172bfcf64a688",
+  "sourceHash": "179a504f1b69db26e518d307003ba83a",
   "short": {
-   "durationSec": 564,
-   "bytes": 12005197,
+   "durationSec": 498,
+   "bytes": 11401520,
    "slides": 12,
-   "words": 1175,
+   "words": 1002,
    "chapters": [
     {
-     "title": "Inwardness behind screens",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Fifty-four chapters of inwardness",
-     "startSec": 48
+     "title": "The short answer",
+     "startSec": 34
     },
     {
-     "title": "Tyler, McKinney, Morris, Waley",
-     "startSec": 101
+     "title": "What you can say, and what not to claim",
+     "startSec": 136
     },
     {
-     "title": "Favoured beyond all the rest",
-     "startSec": 150
+     "title": "The primary text",
+     "startSec": 178
     },
     {
-     "title": "Rank, marriage, rival empresses",
-     "startSec": 196
+     "title": "A passage to read closely",
+     "startSec": 250
     },
     {
-     "title": "Poems do the plot work",
-     "startSec": 245
+     "title": "Context and stakes",
+     "startSec": 292
     },
     {
-     "title": "Narrator, seasons, lists",
-     "startSec": 294
+     "title": "Close reading",
+     "startSec": 321
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 344
     },
     {
      "title": "Two Heian prose arts",
-     "startSec": 342
+     "startSec": 370
     },
     {
-     "title": "Memory, longing, reconstruction",
-     "startSec": 383
+     "title": "How it has been read",
+     "startSec": 396
     },
     {
-     "title": "Novel, unity, pronouns",
-     "startSec": 428
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 474
+     "title": "Limits and open questions",
+     "startSec": 435
     },
     {
      "title": "Sources",
-     "startSec": 518
+     "startSec": 478
     }
    ]
   },
   "deep": {
-   "durationSec": 1015,
-   "bytes": 21572815,
+   "durationSec": 525,
+   "bytes": 12396147,
    "slides": 18,
-   "words": 2164,
+   "words": 1053,
    "chapters": [
     {
-     "title": "Inwardness behind screens",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Fifty-four chapters of inwardness",
-     "startSec": 49
+     "title": "The short answer",
+     "startSec": 34
     },
     {
-     "title": "Tyler, McKinney, Morris, Waley",
-     "startSec": 120
+     "title": "The short answer (continued)",
+     "startSec": 114
     },
     {
-     "title": "Favoured beyond all the rest",
+     "title": "What you can say, and what not to claim",
+     "startSec": 138
+    },
+    {
+     "title": "The primary text",
      "startSec": 179
     },
     {
-     "title": "Rank and marriage politics",
-     "startSec": 231
+     "title": "A passage to read closely",
+     "startSec": 250
     },
     {
-     "title": "Kana and rival circles",
-     "startSec": 291
+     "title": "Context and stakes",
+     "startSec": 292
     },
     {
-     "title": "Favour as danger",
+     "title": "Context and stakes (continued)",
+     "startSec": 323
+    },
+    {
+     "title": "Close reading",
+     "startSec": 333
+    },
+    {
+     "title": "Close reading (continued)",
      "startSec": 354
     },
     {
-     "title": "Waka exchanges as action",
-     "startSec": 415
+     "title": "Form and structure",
+     "startSec": 363
     },
     {
-     "title": "Ageing and repetition",
-     "startSec": 467
-    },
-    {
-     "title": "A narrator who withholds",
-     "startSec": 525
-    },
-    {
-     "title": "Lists as judgement",
-     "startSec": 576
+     "title": "Form and structure (continued)",
+     "startSec": 387
     },
     {
      "title": "Two Heian prose arts",
-     "startSec": 633
+     "startSec": 395
     },
     {
-     "title": "Memory and longing",
-     "startSec": 694
+     "title": "How it has been read",
+     "startSec": 421
     },
     {
-     "title": "Reconstruction questioned",
-     "startSec": 745
+     "title": "How it has been read (continued)",
+     "startSec": 443
     },
     {
-     "title": "Unity, pronouns, the novel label",
-     "startSec": 796
+     "title": "Limits and open questions",
+     "startSec": 461
     },
     {
-     "title": "Inwardness without explanation",
-     "startSec": 856
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 918
+     "title": "Limits and open questions (continued)",
+     "startSec": 480
     },
     {
      "title": "Sources",
-     "startSec": 966
+     "startSec": 505
     }
    ]
   }
@@ -10836,144 +10732,128 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "pre-islamic-arabic-qasida",
   "code": "PA1",
-  "sourceHash": "8b7d2f8c8fed6bd6a63d8293a5fba583",
+  "sourceHash": "ec0d9b732b519931edf23a8b3c57fd21",
   "short": {
-   "durationSec": 491,
-   "bytes": 10601314,
-   "slides": 12,
-   "words": 1073,
+   "durationSec": 449,
+   "bytes": 10356485,
+   "slides": 11,
+   "words": 931,
    "chapters": [
     {
-     "title": "Traces in the sand",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Loss, endurance, honour",
-     "startSec": 43
+     "title": "The short answer",
+     "startSec": 32
     },
     {
-     "title": "Four odes, named translators",
-     "startSec": 85
+     "title": "What you can say, and what not to claim",
+     "startSec": 119
     },
     {
-     "title": "An oral tribal culture",
-     "startSec": 127
+     "title": "The primary text",
+     "startSec": 161
     },
     {
-     "title": "Three poets, three openings",
-     "startSec": 173
+     "title": "Context and stakes",
+     "startSec": 247
     },
     {
-     "title": "One metre, one rhyme",
-     "startSec": 214
+     "title": "Close reading",
+     "startSec": 273
     },
     {
-     "title": "Anatomy of the qasida",
-     "startSec": 253
+     "title": "Form and structure",
+     "startSec": 295
     },
     {
-     "title": "Ritual pattern, desert signs",
-     "startSec": 293
+     "title": "Anatomy of the classical qasida",
+     "startSec": 317
     },
     {
-     "title": "Collectors shaped survival",
-     "startSec": 335
+     "title": "How it has been read",
+     "startSec": 359
     },
     {
-     "title": "What we cannot know",
-     "startSec": 376
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 416
+     "title": "Limits and open questions",
+     "startSec": 404
     },
     {
      "title": "Sources",
-     "startSec": 454
+     "startSec": 428
     }
    ]
   },
   "deep": {
-   "durationSec": 954,
-   "bytes": 20532455,
-   "slides": 19,
-   "words": 2123,
+   "durationSec": 480,
+   "bytes": 11304748,
+   "slides": 16,
+   "words": 997,
    "chapters": [
     {
-     "title": "Traces in the sand",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Loss, endurance, honour",
-     "startSec": 57
+     "title": "The short answer",
+     "startSec": 32
     },
     {
-     "title": "Four odes, named translators",
+     "title": "The short answer (continued)",
+     "startSec": 88
+    },
+    {
+     "title": "What you can say, and what not to claim",
      "startSec": 116
     },
     {
-     "title": "An early English reshaping",
-     "startSec": 166
+     "title": "The primary text",
+     "startSec": 156
     },
     {
-     "title": "An oral tribal culture",
-     "startSec": 213
+     "title": "Context and stakes",
+     "startSec": 247
     },
     {
-     "title": "Praise could move alliances",
-     "startSec": 269
+     "title": "Context and stakes (continued)",
+     "startSec": 273
     },
     {
-     "title": "Imru al-Qays delays departure",
-     "startSec": 314
+     "title": "Close reading",
+     "startSec": 285
     },
     {
-     "title": "Camel, rain, and transience",
-     "startSec": 360
+     "title": "Close reading (continued)",
+     "startSec": 306
     },
     {
-     "title": "One metre, one rhyme",
-     "startSec": 416
+     "title": "Form and structure",
+     "startSec": 317
     },
     {
-     "title": "A map and portable lines",
-     "startSec": 461
+     "title": "Form and structure (continued)",
+     "startSec": 338
     },
     {
-     "title": "Anatomy of the qasida",
-     "startSec": 510
+     "title": "Anatomy of the classical qasida",
+     "startSec": 347
     },
     {
-     "title": "A ritual pattern",
-     "startSec": 562
+     "title": "How it has been read",
+     "startSec": 390
     },
     {
-     "title": "Signs, tracks, ruins",
-     "startSec": 613
+     "title": "How it has been read (continued)",
+     "startSec": 424
     },
     {
-     "title": "Collectors shaped survival",
-     "startSec": 659
-    },
-    {
-     "title": "Uncertain lines, strong patterns",
-     "startSec": 712
-    },
-    {
-     "title": "What English cannot carry",
-     "startSec": 759
-    },
-    {
-     "title": "Variation inside a fixed form",
-     "startSec": 804
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 860
+     "title": "Limits and open questions",
+     "startSec": 435
     },
     {
      "title": "Sources",
-     "startSec": 907
+     "startSec": 460
     }
    ]
   }
@@ -11404,148 +11284,136 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "persian-lyric-rumi-hafez-saadi",
   "code": "PA5",
-  "sourceHash": "c86401726a339fd196bfcaef297802ec",
+  "sourceHash": "ec1ee146ea68f2af3170ff32e22e723a",
   "short": {
-   "durationSec": 546,
-   "bytes": 11921768,
-   "slides": 13,
-   "words": 1122,
+   "durationSec": 515,
+   "bytes": 11745328,
+   "slides": 12,
+   "words": 1040,
    "chapters": [
     {
-     "title": "Wine, rose, nightingale, beloved",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "One vocabulary, several levels",
-     "startSec": 40
+     "title": "The short answer",
+     "startSec": 35
     },
     {
-     "title": "Nicholson, Bell, Rehatsek",
-     "startSec": 83
+     "title": "What you can say, and what not to claim",
+     "startSec": 141
     },
     {
-     "title": "Listen to the reed",
-     "startSec": 125
+     "title": "The primary text",
+     "startSec": 193
     },
     {
-     "title": "Courts and Sufi communities",
-     "startSec": 167
+     "title": "A passage to read closely",
+     "startSec": 284
     },
     {
-     "title": "Registers held together",
-     "startSec": 208
+     "title": "Context and stakes",
+     "startSec": 307
     },
     {
-     "title": "Rhyme, refrain, signature",
-     "startSec": 250
+     "title": "Close reading",
+     "startSec": 327
     },
     {
-     "title": "Ghazal form, symbol network",
-     "startSec": 292
+     "title": "Form and structure",
+     "startSec": 349
     },
     {
-     "title": "Court, symbol system, milieux",
-     "startSec": 334
+     "title": "Ghazal form and symbol network",
+     "startSec": 374
     },
     {
-     "title": "What popular versions remove",
-     "startSec": 382
+     "title": "How it has been read",
+     "startSec": 415
     },
     {
-     "title": "Undecidable, and archaic",
-     "startSec": 423
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 466
+     "title": "Limits and open questions",
+     "startSec": 449
     },
     {
      "title": "Sources",
-     "startSec": 509
+     "startSec": 491
     }
    ]
   },
   "deep": {
-   "durationSec": 1018,
-   "bytes": 21748719,
-   "slides": 19,
-   "words": 2109,
+   "durationSec": 541,
+   "bytes": 12692447,
+   "slides": 17,
+   "words": 1091,
    "chapters": [
     {
-     "title": "Wine, rose, nightingale, beloved",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "One vocabulary, several levels",
-     "startSec": 59
+     "title": "The short answer",
+     "startSec": 34
     },
     {
-     "title": "Nicholson, Bell, Rehatsek",
-     "startSec": 124
+     "title": "The short answer (continued)",
+     "startSec": 99
     },
     {
-     "title": "Listen to the reed",
-     "startSec": 186
+     "title": "What you can say, and what not to claim",
+     "startSec": 136
     },
     {
-     "title": "Courts and Sufi communities",
-     "startSec": 243
+     "title": "The primary text",
+     "startSec": 184
     },
     {
-     "title": "Shiraz, Konya, and the divan",
-     "startSec": 295
+     "title": "A passage to read closely",
+     "startSec": 277
     },
     {
-     "title": "Registers held together",
-     "startSec": 348
+     "title": "Context and stakes",
+     "startSec": 300
     },
     {
-     "title": "Story, then interpretation",
-     "startSec": 401
+     "title": "Context and stakes (continued)",
+     "startSec": 321
     },
     {
-     "title": "Rhyme, refrain, signature",
-     "startSec": 456
+     "title": "Close reading",
+     "startSec": 330
     },
     {
-     "title": "Teaching forms compared",
-     "startSec": 503
+     "title": "Close reading (continued)",
+     "startSec": 353
     },
     {
-     "title": "Ghazal form, symbol network",
-     "startSec": 557
+     "title": "Form and structure",
+     "startSec": 362
     },
     {
-     "title": "Court convention and patronage",
-     "startSec": 607
+     "title": "Form and structure (continued)",
+     "startSec": 386
     },
     {
-     "title": "A mystical symbol system",
-     "startSec": 658
+     "title": "Ghazal form and symbol network",
+     "startSec": 396
     },
     {
-     "title": "What popular versions remove",
-     "startSec": 710
+     "title": "How it has been read",
+     "startSec": 437
     },
     {
-     "title": "Preserving openness",
-     "startSec": 764
+     "title": "How it has been read (continued)",
+     "startSec": 457
     },
     {
-     "title": "Archaic English, lively poems",
-     "startSec": 812
-    },
-    {
-     "title": "Holding the levels together",
-     "startSec": 862
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 915
+     "title": "Limits and open questions",
+     "startSec": 471
     },
     {
      "title": "Sources",
-     "startSec": 963
+     "startSec": 517
     }
    ]
   }
@@ -12544,136 +12412,128 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "oral-epic-sundiata",
   "code": "AF1",
-  "sourceHash": "4ec84fef48509bd97fa910756cfc3161",
+  "sourceHash": "90271d35f8338922d28266ff8cee5c32",
   "short": {
-   "durationSec": 475,
-   "bytes": 10313604,
+   "durationSec": 457,
+   "bytes": 10465233,
    "slides": 11,
-   "words": 1038,
+   "words": 937,
    "chapters": [
     {
-     "title": "A founder sung present",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 41
+     "startSec": 34
     },
     {
-     "title": "Two printed versions",
-     "startSec": 81
+     "title": "What you can say, and what not to claim",
+     "startSec": 120
     },
     {
-     "title": "Thirteenth-century stakes",
-     "startSec": 123
+     "title": "The primary text",
+     "startSec": 153
     },
     {
-     "title": "Weakness into kingship",
-     "startSec": 168
+     "title": "Context and stakes",
+     "startSec": 221
     },
     {
-     "title": "Modular episodes",
-     "startSec": 215
+     "title": "Close reading",
+     "startSec": 244
     },
     {
-     "title": "Performance to print",
-     "startSec": 256
+     "title": "Form and structure",
+     "startSec": 283
     },
     {
-     "title": "Performed literature, living institution",
-     "startSec": 300
+     "title": "Performance context and Keita lineage",
+     "startSec": 304
     },
     {
-     "title": "What print cannot show",
-     "startSec": 349
+     "title": "How it has been read",
+     "startSec": 347
     },
     {
-     "title": "What you can say",
-     "startSec": 393
+     "title": "Limits and open questions",
+     "startSec": 406
     },
     {
      "title": "Sources",
-     "startSec": 433
+     "startSec": 436
     }
    ]
   },
   "deep": {
-   "durationSec": 1038,
-   "bytes": 21983497,
-   "slides": 18,
-   "words": 2314,
+   "durationSec": 496,
+   "bytes": 11556577,
+   "slides": 16,
+   "words": 1021,
    "chapters": [
     {
-     "title": "A founder sung present",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 55
+     "startSec": 35
     },
     {
-     "title": "Niane from Kouyaté",
-     "startSec": 117
+     "title": "What you can say, and what not to claim",
+     "startSec": 119
     },
     {
-     "title": "Suso and Kanute beside Niane",
-     "startSec": 175
+     "title": "The primary text",
+     "startSec": 153
     },
     {
-     "title": "Kirina and the founding",
-     "startSec": 232
+     "title": "Context and stakes",
+     "startSec": 220
     },
     {
-     "title": "Griots and recorders",
-     "startSec": 289
+     "title": "Context and stakes (continued)",
+     "startSec": 244
     },
     {
-     "title": "The child who rises",
-     "startSec": 348
+     "title": "Close reading",
+     "startSec": 263
     },
     {
-     "title": "Praise names interrupt",
-     "startSec": 407
+     "title": "Close reading (continued)",
+     "startSec": 300
     },
     {
-     "title": "Soumaoro the sorcerer-king",
-     "startSec": 459
+     "title": "Form and structure",
+     "startSec": 314
     },
     {
-     "title": "Modular episodes",
-     "startSec": 516
+     "title": "Form and structure (continued)",
+     "startSec": 334
     },
     {
-     "title": "Genealogy and music",
-     "startSec": 571
+     "title": "Performance context and Keita lineage",
+     "startSec": 344
     },
     {
-     "title": "Performance to print",
-     "startSec": 627
+     "title": "How it has been read",
+     "startSec": 386
     },
     {
-     "title": "Finnegan and Johnson",
-     "startSec": 687
+     "title": "How it has been read (continued)",
+     "startSec": 432
     },
     {
-     "title": "Conrad on variation",
-     "startSec": 748
+     "title": "Limits and open questions",
+     "startSec": 444
     },
     {
-     "title": "What print cannot show",
-     "startSec": 801
-    },
-    {
-     "title": "Two versions, one episode",
-     "startSec": 865
-    },
-    {
-     "title": "What you can say",
-     "startSec": 927
+     "title": "Limits and open questions (continued)",
+     "startSec": 467
     },
     {
      "title": "Sources",
-     "startSec": 980
+     "startSec": 475
     }
    ]
   }
@@ -14075,148 +13935,132 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "contemporary-afropolitan-diaspora",
   "code": "AF12",
-  "sourceHash": "8de77db740b54b0b9696a817fa5faaf2",
+  "sourceHash": "4c178aa3eb6004a5dab44005207996ee",
   "short": {
-   "durationSec": 602,
-   "bytes": 13100379,
-   "slides": 12,
-   "words": 1247,
+   "durationSec": 482,
+   "bytes": 10985717,
+   "slides": 11,
+   "words": 929,
    "chapters": [
     {
-     "title": "Biafra, Michigan, New York",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 48
+     "startSec": 44
     },
     {
-     "title": "The texts we read",
-     "startSec": 98
+     "title": "What you can say, and what not to claim",
+     "startSec": 148
     },
     {
-     "title": "A word coined, an idea developed",
-     "startSec": 147
+     "title": "The primary text",
+     "startSec": 192
     },
     {
-     "title": "Viewpoints, walking, renaming",
-     "startSec": 196
+     "title": "Context and stakes",
+     "startSec": 254
     },
     {
-     "title": "Structure against single story",
-     "startSec": 246
+     "title": "Close reading",
+     "startSec": 302
     },
     {
-     "title": "How books travel",
-     "startSec": 298
+     "title": "Form and structure",
+     "startSec": 322
     },
     {
-     "title": "Santana, Yékú, Quayson",
-     "startSec": 349
+     "title": "Publishing ecology of contemporary writing",
+     "startSec": 350
     },
     {
-     "title": "Afropolitan: name or trap",
-     "startSec": 399
+     "title": "How it has been read",
+     "startSec": 382
     },
     {
-     "title": "What excerpts cannot show",
-     "startSec": 455
-    },
-    {
-     "title": "Claims to keep",
-     "startSec": 510
+     "title": "Limits and open questions",
+     "startSec": 418
     },
     {
      "title": "Sources",
-     "startSec": 557
+     "startSec": 456
     }
    ]
   },
   "deep": {
-   "durationSec": 1038,
-   "bytes": 22364366,
-   "slides": 20,
-   "words": 2224,
+   "durationSec": 513,
+   "bytes": 11935097,
+   "slides": 17,
+   "words": 987,
    "chapters": [
     {
-     "title": "Biafra, Michigan, New York",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Adichie and Selasi",
-     "startSec": 54
+     "title": "The short answer",
+     "startSec": 47
     },
     {
-     "title": "Cole and Bulawayo",
-     "startSec": 103
+     "title": "The short answer (continued)",
+     "startSec": 118
     },
     {
-     "title": "The texts we read",
-     "startSec": 156
+     "title": "What you can say, and what not to claim",
+     "startSec": 149
     },
     {
-     "title": "A word coined",
-     "startSec": 206
+     "title": "The primary text",
+     "startSec": 196
     },
     {
-     "title": "Gatekeepers and publics",
+     "title": "Context and stakes",
      "startSec": 257
     },
     {
-     "title": "Three kinds of eyes",
-     "startSec": 314
+     "title": "Context and stakes (continued)",
+     "startSec": 303
     },
     {
-     "title": "Walking and renaming",
-     "startSec": 363
+     "title": "Close reading",
+     "startSec": 313
     },
     {
-     "title": "Structure against single story",
-     "startSec": 413
+     "title": "Close reading (continued)",
+     "startSec": 331
     },
     {
-     "title": "How books travel",
-     "startSec": 461
+     "title": "Form and structure",
+     "startSec": 341
     },
     {
-     "title": "Saga and flaneur",
-     "startSec": 512
+     "title": "Form and structure (continued)",
+     "startSec": 368
     },
     {
-     "title": "Santana's charge",
-     "startSec": 564
+     "title": "Publishing ecology of contemporary writing",
+     "startSec": 381
     },
     {
-     "title": "Yékú's publics",
-     "startSec": 621
+     "title": "How it has been read",
+     "startSec": 414
     },
     {
-     "title": "Quayson's ground",
-     "startSec": 673
+     "title": "How it has been read (continued)",
+     "startSec": 437
     },
     {
-     "title": "Name or trap",
-     "startSec": 731
+     "title": "Limits and open questions",
+     "startSec": 450
     },
     {
-     "title": "Unseen writing",
-     "startSec": 780
-    },
-    {
-     "title": "Narrowing attention",
-     "startSec": 827
-    },
-    {
-     "title": "Practice: who counts",
-     "startSec": 881
-    },
-    {
-     "title": "Claims to keep",
-     "startSec": 940
+     "title": "Limits and open questions (continued)",
+     "startSec": 473
     },
     {
      "title": "Sources",
-     "startSec": 990
+     "startSec": 488
     }
    ]
   }
@@ -14353,144 +14197,128 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "popol-vuh-mesoamerican",
   "code": "IN2",
-  "sourceHash": "b986990473430f98e703381e77e60db5",
+  "sourceHash": "9c29d8e5ff10f5599de8841e825c9372",
   "short": {
-   "durationSec": 594,
-   "bytes": 12790326,
-   "slides": 12,
-   "words": 1221,
+   "durationSec": 454,
+   "bytes": 10238185,
+   "slides": 11,
+   "words": 882,
    "chapters": [
     {
-     "title": "A book that survived conquest",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Creation, twins, kingship",
-     "startSec": 49
+     "title": "The short answer",
+     "startSec": 28
     },
     {
-     "title": "Texts and translators",
-     "startSec": 95
+     "title": "What you can say, and what not to claim",
+     "startSec": 120
     },
     {
-     "title": "Destruction and survival",
-     "startSec": 145
+     "title": "The primary text",
+     "startSec": 155
     },
     {
-     "title": "Creation by trials",
-     "startSec": 195
+     "title": "Context and stakes",
+     "startSec": 216
     },
     {
-     "title": "Flower and song",
+     "title": "Close reading",
      "startSec": 245
     },
     {
-     "title": "Parallelism and pairing",
-     "startSec": 294
+     "title": "Form and structure",
+     "startSec": 279
     },
     {
      "title": "Transmission of the Popol Vuh",
-     "startSec": 344
+     "startSec": 311
     },
     {
-     "title": "Performance against literalness",
-     "startSec": 397
+     "title": "How it has been read",
+     "startSec": 348
     },
     {
-     "title": "What cannot be proved",
-     "startSec": 447
-    },
-    {
-     "title": "Can say, do not claim",
-     "startSec": 497
+     "title": "Limits and open questions",
+     "startSec": 410
     },
     {
      "title": "Sources",
-     "startSec": 545
+     "startSec": 437
     }
    ]
   },
   "deep": {
-   "durationSec": 1094,
-   "bytes": 22969141,
-   "slides": 19,
-   "words": 2265,
+   "durationSec": 482,
+   "bytes": 11250987,
+   "slides": 16,
+   "words": 945,
    "chapters": [
     {
-     "title": "A book that survived conquest",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Creation, twins, kingship",
-     "startSec": 63
+     "title": "The short answer",
+     "startSec": 29
     },
     {
-     "title": "Two translations, one book",
-     "startSec": 123
+     "title": "What you can say, and what not to claim",
+     "startSec": 116
     },
     {
-     "title": "Texts and translators",
-     "startSec": 182
+     "title": "The primary text",
+     "startSec": 150
     },
     {
-     "title": "Destruction and survival",
+     "title": "Context and stakes",
+     "startSec": 211
+    },
+    {
+     "title": "Context and stakes (continued)",
      "startSec": 239
     },
     {
-     "title": "Ximénez and the Cantares",
-     "startSec": 293
+     "title": "Close reading",
+     "startSec": 253
     },
     {
-     "title": "Creation by trials",
-     "startSec": 352
+     "title": "Close reading (continued)",
+     "startSec": 287
     },
     {
-     "title": "The Hero Twins in Xibalba",
-     "startSec": 411
+     "title": "Form and structure",
+     "startSec": 296
     },
     {
-     "title": "Flower and song",
-     "startSec": 472
-    },
-    {
-     "title": "Parallelism and pairing",
-     "startSec": 530
-    },
-    {
-     "title": "From creation to lineage",
-     "startSec": 589
+     "title": "Form and structure (continued)",
+     "startSec": 329
     },
     {
      "title": "Transmission of the Popol Vuh",
-     "startSec": 646
+     "startSec": 340
     },
     {
-     "title": "Tedlock: the performed text",
-     "startSec": 706
+     "title": "How it has been read",
+     "startSec": 378
     },
     {
-     "title": "Christenson and the songs",
-     "startSec": 758
+     "title": "How it has been read (continued)",
+     "startSec": 408
     },
     {
-     "title": "What cannot be proved",
-     "startSec": 819
+     "title": "Limits and open questions",
+     "startSec": 436
     },
     {
-     "title": "Uncertain authorship",
-     "startSec": 872
-    },
-    {
-     "title": "Two translations, one passage",
-     "startSec": 931
-    },
-    {
-     "title": "Can say, do not claim",
-     "startSec": 992
+     "title": "Limits and open questions (continued)",
+     "startSec": 455
     },
     {
      "title": "Sources",
-     "startSec": 1043
+     "startSec": 464
     }
    ]
   }
@@ -15050,140 +14878,132 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "maori-literature",
   "code": "IN7",
-  "sourceHash": "59e7c45b47d13db60dfc3d57f8c06cf8",
+  "sourceHash": "00c085209820f89d65b48774af7d4502",
   "short": {
-   "durationSec": 549,
-   "bytes": 11838521,
-   "slides": 12,
-   "words": 1075,
+   "durationSec": 542,
+   "bytes": 12293338,
+   "slides": 11,
+   "words": 1019,
    "chapters": [
     {
-     "title": "Oratory, song, genealogy",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Genealogy as structure",
-     "startSec": 46
+     "title": "The short answer",
+     "startSec": 43
     },
     {
-     "title": "The texts we read",
-     "startSec": 95
+     "title": "What you can say, and what not to claim",
+     "startSec": 154
     },
     {
-     "title": "Te Tiriti and language loss",
-     "startSec": 142
+     "title": "The primary text",
+     "startSec": 210
     },
     {
-     "title": "Potiki and land defence",
-     "startSec": 186
+     "title": "Context and stakes",
+     "startSec": 306
     },
     {
-     "title": "Whale Rider and the poets",
-     "startSec": 228
+     "title": "Close reading",
+     "startSec": 347
     },
     {
-     "title": "Whakapapa orders narrative",
-     "startSec": 276
-    },
-    {
-     "title": "Suppression and revitalisation",
-     "startSec": 318
-    },
-    {
-     "title": "Oceania or national canon",
+     "title": "Form and structure",
      "startSec": 369
     },
     {
-     "title": "Rights, fluency, live politics",
-     "startSec": 417
+     "title": "Te reo suppression and revitalisation",
+     "startSec": 388
     },
     {
-     "title": "What you can and cannot claim",
-     "startSec": 463
+     "title": "How it has been read",
+     "startSec": 439
+    },
+    {
+     "title": "Limits and open questions",
+     "startSec": 480
     },
     {
      "title": "Sources",
-     "startSec": 507
+     "startSec": 510
     }
    ]
   },
   "deep": {
-   "durationSec": 1039,
-   "bytes": 22247396,
-   "slides": 18,
-   "words": 2134,
+   "durationSec": 598,
+   "bytes": 13884475,
+   "slides": 17,
+   "words": 1110,
    "chapters": [
     {
-     "title": "Oratory, song, genealogy",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Genealogy as structure",
-     "startSec": 56
+     "title": "The short answer",
+     "startSec": 43
     },
     {
-     "title": "The texts we read",
-     "startSec": 128
+     "title": "The short answer (continued)",
+     "startSec": 132
     },
     {
-     "title": "Te Tiriti and its violation",
-     "startSec": 185
+     "title": "What you can say, and what not to claim",
+     "startSec": 156
     },
     {
-     "title": "Preservation and revitalisation",
-     "startSec": 241
+     "title": "The primary text",
+     "startSec": 217
     },
     {
-     "title": "Potiki and land defence",
-     "startSec": 298
+     "title": "Context and stakes",
+     "startSec": 317
     },
     {
-     "title": "Whale Rider and custom",
-     "startSec": 352
+     "title": "Context and stakes (continued)",
+     "startSec": 357
     },
     {
-     "title": "Tuwhare to Tibble",
-     "startSec": 408
+     "title": "Close reading",
+     "startSec": 376
     },
     {
-     "title": "Whakapapa orders narrative",
-     "startSec": 465
+     "title": "Close reading (continued)",
+     "startSec": 399
     },
     {
-     "title": "Oratory shape, untranslated terms",
-     "startSec": 526
+     "title": "Form and structure",
+     "startSec": 418
     },
     {
-     "title": "Suppression and revitalisation",
-     "startSec": 578
+     "title": "Form and structure (continued)",
+     "startSec": 437
     },
     {
-     "title": "Oceania and comparison",
-     "startSec": 640
+     "title": "Te reo suppression and revitalisation",
+     "startSec": 448
     },
     {
-     "title": "Oceania or national canon",
-     "startSec": 700
+     "title": "How it has been read",
+     "startSec": 498
     },
     {
-     "title": "Rights and fluency",
-     "startSec": 753
+     "title": "How it has been read (continued)",
+     "startSec": 520
     },
     {
-     "title": "Live politics, unfinished claims",
-     "startSec": 813
+     "title": "Limits and open questions",
+     "startSec": 536
     },
     {
-     "title": "Whakapapa as structure",
-     "startSec": 868
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 928
+     "title": "Limits and open questions (continued)",
+     "startSec": 560
     },
     {
      "title": "Sources",
-     "startSec": 982
+     "startSec": 568
     }
    ]
   }
@@ -15602,144 +15422,140 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "beowulf-old-english",
   "code": "MR1",
-  "sourceHash": "d71dd233e028fd44e2675a4e4b60eaa7",
+  "sourceHash": "a1f234b83f92efc47c1dff9c73e33ce4",
   "short": {
-   "durationSec": 491,
-   "bytes": 10710036,
+   "durationSec": 475,
+   "bytes": 10866806,
    "slides": 12,
-   "words": 1071,
+   "words": 1026,
    "chapters": [
     {
-     "title": "Glory and the falling hall",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Loyalty praised, loyalty failing",
-     "startSec": 40
+     "title": "The short answer",
+     "startSec": 46
     },
     {
-     "title": "The poem and the elegies",
-     "startSec": 85
+     "title": "What you can say, and what not to claim",
+     "startSec": 127
     },
     {
-     "title": "Praise of people-kings",
-     "startSec": 123
+     "title": "The primary text",
+     "startSec": 155
     },
     {
-     "title": "One manuscript, an older world",
-     "startSec": 166
+     "title": "A passage to read closely",
+     "startSec": 204
     },
     {
-     "title": "Heorot, the boast, and Wiglaf",
-     "startSec": 210
+     "title": "Context and stakes",
+     "startSec": 224
     },
     {
-     "title": "Half-lines and kennings",
-     "startSec": 253
+     "title": "Close reading",
+     "startSec": 263
     },
     {
-     "title": "Three fights, one arc",
-     "startSec": 298
+     "title": "Form and structure",
+     "startSec": 287
     },
     {
-     "title": "Poem or woven structure",
-     "startSec": 339
+     "title": "Three fights, two-part arc",
+     "startSec": 321
     },
     {
-     "title": "What we cannot recover",
-     "startSec": 379
+     "title": "How it has been read",
+     "startSec": 357
     },
     {
-     "title": "What you can and cannot claim",
-     "startSec": 415
+     "title": "Limits and open questions",
+     "startSec": 404
     },
     {
      "title": "Sources",
-     "startSec": 450
+     "startSec": 441
     }
    ]
   },
   "deep": {
-   "durationSec": 982,
-   "bytes": 20910253,
-   "slides": 19,
-   "words": 2208,
+   "durationSec": 550,
+   "bytes": 12778215,
+   "slides": 18,
+   "words": 1161,
    "chapters": [
     {
-     "title": "Glory and the falling hall",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Loyalty praised, loyalty failing",
-     "startSec": 56
+     "title": "The short answer",
+     "startSec": 45
     },
     {
-     "title": "The poem and the elegies",
-     "startSec": 122
+     "title": "The short answer (continued)",
+     "startSec": 105
     },
     {
-     "title": "Praise of people-kings",
-     "startSec": 170
+     "title": "What you can say, and what not to claim",
+     "startSec": 132
     },
     {
-     "title": "One manuscript, an older world",
-     "startSec": 223
+     "title": "The primary text",
+     "startSec": 162
     },
     {
-     "title": "The comitatus and the narrator",
-     "startSec": 276
+     "title": "A passage to read closely",
+     "startSec": 210
     },
     {
-     "title": "Heorot: joy that provokes attack",
+     "title": "Context and stakes",
+     "startSec": 230
+    },
+    {
+     "title": "Context and stakes (continued)",
+     "startSec": 269
+    },
+    {
+     "title": "Close reading",
+     "startSec": 294
+    },
+    {
+     "title": "Close reading (continued)",
+     "startSec": 318
+    },
+    {
+     "title": "Form and structure",
      "startSec": 329
     },
     {
-     "title": "The boast as public obligation",
-     "startSec": 388
+     "title": "Form and structure (continued)",
+     "startSec": 368
     },
     {
-     "title": "Wiglaf alone with the king",
-     "startSec": 436
+     "title": "Three fights, two-part arc",
+     "startSec": 394
     },
     {
-     "title": "Half-lines and kennings",
-     "startSec": 485
+     "title": "How it has been read",
+     "startSec": 430
     },
     {
-     "title": "Three fights and a reversal",
-     "startSec": 544
+     "title": "How it has been read (continued)",
+     "startSec": 460
     },
     {
-     "title": "Three fights, one arc",
-     "startSec": 593
+     "title": "Limits and open questions",
+     "startSec": 480
     },
     {
-     "title": "Tolkien: read it as a poem",
-     "startSec": 642
-    },
-    {
-     "title": "Orchard, Leyerle, and interlace",
-     "startSec": 693
-    },
-    {
-     "title": "Dating and performance",
-     "startSec": 743
-    },
-    {
-     "title": "Translation and the archaic flavour",
-     "startSec": 790
-    },
-    {
-     "title": "Loyalty praised and mourned",
-     "startSec": 842
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 895
+     "title": "Limits and open questions (continued)",
+     "startSec": 496
     },
     {
      "title": "Sources",
-     "startSec": 939
+     "startSec": 518
     }
    ]
   }
@@ -16432,144 +16248,136 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "chaucer-canterbury",
   "code": "MR7",
-  "sourceHash": "cf7c31ca4395c5093872f76dc6892a9c",
+  "sourceHash": "5af86389796e1f49901b4d934149776a",
   "short": {
-   "durationSec": 530,
-   "bytes": 11499043,
+   "durationSec": 408,
+   "bytes": 9474809,
    "slides": 12,
-   "words": 1133,
+   "words": 844,
    "chapters": [
     {
-     "title": "A society judging itself on the road",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Judgment by juxtaposition",
-     "startSec": 41
+     "title": "The short answer",
+     "startSec": 34
     },
     {
-     "title": "Selections in Middle English",
-     "startSec": 88
+     "title": "What you can say, and what not to claim",
+     "startSec": 122
     },
     {
-     "title": "April showers, sweet and piercing",
-     "startSec": 130
+     "title": "The primary text",
+     "startSec": 156
     },
     {
-     "title": "London official, mixed road, unfinished book",
-     "startSec": 175
+     "title": "A passage to read closely",
+     "startSec": 195
     },
     {
-     "title": "Prioress, Wife, Pardoner",
-     "startSec": 218
+     "title": "Context and stakes",
+     "startSec": 214
     },
     {
-     "title": "Estates satire, genre as argument",
-     "startSec": 261
+     "title": "Close reading",
+     "startSec": 236
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 266
     },
     {
      "title": "Estates on the road",
-     "startSec": 306
+     "startSec": 288
     },
     {
-     "title": "Estates destabilised; the Wife constructed",
-     "startSec": 350
+     "title": "How it has been read",
+     "startSec": 315
     },
     {
-     "title": "Order, irony, and the Retraction",
-     "startSec": 400
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 443
+     "title": "Limits and open questions",
+     "startSec": 361
     },
     {
      "title": "Sources",
-     "startSec": 488
+     "startSec": 384
     }
    ]
   },
   "deep": {
-   "durationSec": 1108,
-   "bytes": 23706202,
-   "slides": 19,
-   "words": 2372,
+   "durationSec": 433,
+   "bytes": 10352012,
+   "slides": 17,
+   "words": 898,
    "chapters": [
     {
-     "title": "A society judging itself on the road",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Judgment by juxtaposition",
-     "startSec": 55
+     "title": "The short answer",
+     "startSec": 33
     },
     {
-     "title": "Selections in Middle English",
-     "startSec": 118
+     "title": "What you can say, and what not to claim",
+     "startSec": 120
     },
     {
-     "title": "April showers, sweet and piercing",
-     "startSec": 177
+     "title": "The primary text",
+     "startSec": 154
     },
     {
-     "title": "A London official who knew the estates",
-     "startSec": 235
+     "title": "A passage to read closely",
+     "startSec": 193
     },
     {
-     "title": "The mixed road and the unfinished book",
-     "startSec": 292
+     "title": "Context and stakes",
+     "startSec": 212
     },
     {
-     "title": "The Prioress: manners and motto",
-     "startSec": 351
+     "title": "Context and stakes (continued)",
+     "startSec": 234
     },
     {
-     "title": "The Wife of Bath: experience against authority",
-     "startSec": 410
+     "title": "Close reading",
+     "startSec": 243
     },
     {
-     "title": "The Pardoner: true words, corrupt speaker",
-     "startSec": 467
+     "title": "Close reading (continued)",
+     "startSec": 272
     },
     {
-     "title": "Estates satire, types destabilised",
-     "startSec": 522
+     "title": "Form and structure",
+     "startSec": 282
     },
     {
-     "title": "Genre is argument",
-     "startSec": 581
+     "title": "Form and structure (continued)",
+     "startSec": 304
     },
     {
      "title": "Estates on the road",
-     "startSec": 637
+     "startSec": 312
     },
     {
-     "title": "Mann: invoked and destabilised",
-     "startSec": 697
+     "title": "How it has been read",
+     "startSec": 339
     },
     {
-     "title": "Hansen and the question of the final word",
-     "startSec": 755
+     "title": "How it has been read (continued)",
+     "startSec": 370
     },
     {
-     "title": "Manuscript order and calibrated irony",
-     "startSec": 813
+     "title": "Limits and open questions",
+     "startSec": 385
     },
     {
-     "title": "The Retraction and Chaucer's intent",
-     "startSec": 872
-    },
-    {
-     "title": "Voices in contention",
-     "startSec": 931
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 994
+     "title": "Limits and open questions (continued)",
+     "startSec": 401
     },
     {
      "title": "Sources",
-     "startSec": 1052
+     "startSec": 409
     }
    ]
   }
@@ -17693,144 +17501,136 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "enlightenment-satire",
   "code": "ER2",
-  "sourceHash": "2f691137483b6bd9e0894549ea04c9a6",
+  "sourceHash": "aeaa4dfc16dc86d3ae22bb74309b05a4",
   "short": {
-   "durationSec": 512,
-   "bytes": 11139641,
+   "durationSec": 416,
+   "bytes": 9663007,
    "slides": 12,
-   "words": 1090,
+   "words": 838,
    "chapters": [
     {
-     "title": "Tiny people, talking horses",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Satire argues by indirection",
-     "startSec": 38
+     "title": "The short answer",
+     "startSec": 23
     },
     {
-     "title": "The texts we read",
-     "startSec": 81
+     "title": "What you can say, and what not to claim",
+     "startSec": 113
     },
     {
-     "title": "A small estate in Nottinghamshire",
-     "startSec": 123
+     "title": "The primary text",
+     "startSec": 150
     },
     {
-     "title": "Censorship, pamphlets, earthquake",
-     "startSec": 167
+     "title": "A passage to read closely",
+     "startSec": 223
     },
     {
-     "title": "Arithmetic and repetition",
-     "startSec": 210
+     "title": "Context and stakes",
+     "startSec": 236
     },
     {
-     "title": "Mirrors that reset",
-     "startSec": 255
+     "title": "Close reading",
+     "startSec": 257
     },
     {
-     "title": "The satiric mechanism",
-     "startSec": 298
+     "title": "Form and structure",
+     "startSec": 276
     },
     {
-     "title": "Hard reading, unstable energy",
-     "startSec": 342
+     "title": "Satiric mechanism",
+     "startSec": 294
     },
     {
-     "title": "Irony can be misread",
-     "startSec": 385
+     "title": "How it has been read",
+     "startSec": 324
     },
     {
-     "title": "What you can claim",
-     "startSec": 428
+     "title": "Limits and open questions",
+     "startSec": 373
     },
     {
      "title": "Sources",
-     "startSec": 470
+     "startSec": 390
     }
    ]
   },
   "deep": {
-   "durationSec": 1029,
-   "bytes": 22057051,
-   "slides": 19,
-   "words": 2250,
+   "durationSec": 471,
+   "bytes": 11134493,
+   "slides": 17,
+   "words": 949,
    "chapters": [
     {
-     "title": "Tiny people, talking horses",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Satire argues by indirection",
-     "startSec": 53
+     "title": "The short answer",
+     "startSec": 23
     },
     {
-     "title": "The texts we read",
-     "startSec": 114
+     "title": "The short answer (continued)",
+     "startSec": 88
     },
     {
-     "title": "A small estate in Nottinghamshire",
-     "startSec": 167
+     "title": "What you can say, and what not to claim",
+     "startSec": 112
     },
     {
-     "title": "Censorship and party conflict",
+     "title": "The primary text",
+     "startSec": 149
+    },
+    {
+     "title": "A passage to read closely",
      "startSec": 221
     },
     {
-     "title": "Borrowed respectable genres",
-     "startSec": 274
+     "title": "Context and stakes",
+     "startSec": 233
     },
     {
-     "title": "Lisbon and the slogan",
-     "startSec": 330
+     "title": "Context and stakes (continued)",
+     "startSec": 254
     },
     {
-     "title": "Gulliver's calm reports",
-     "startSec": 381
+     "title": "Close reading",
+     "startSec": 263
     },
     {
-     "title": "The projector's arithmetic",
-     "startSec": 438
+     "title": "Close reading (continued)",
+     "startSec": 282
     },
     {
-     "title": "Pangloss repeats himself",
-     "startSec": 494
+     "title": "Form and structure",
+     "startSec": 318
     },
     {
-     "title": "Voyages that reset the mirror",
-     "startSec": 548
+     "title": "Form and structure (continued)",
+     "startSec": 336
     },
     {
-     "title": "Candide's episodic speed",
-     "startSec": 602
+     "title": "Satiric mechanism",
+     "startSec": 345
     },
     {
-     "title": "The satiric mechanism",
-     "startSec": 653
+     "title": "How it has been read",
+     "startSec": 377
     },
     {
-     "title": "Rawson's unstable Swift",
-     "startSec": 708
+     "title": "How it has been read (continued)",
+     "startSec": 412
     },
     {
-     "title": "Hard reading versus open gap",
-     "startSec": 758
-    },
-    {
-     "title": "Practice: where irony bites",
-     "startSec": 814
-    },
-    {
-     "title": "Limits: misreading and excerpts",
-     "startSec": 870
-    },
-    {
-     "title": "What you can claim",
-     "startSec": 924
+     "title": "Limits and open questions",
+     "startSec": 427
     },
     {
      "title": "Sources",
-     "startSec": 977
+     "startSec": 444
     }
    ]
   }
@@ -17983,144 +17783,136 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "romantic-poetry",
   "code": "ER4",
-  "sourceHash": "7c6cd1ec01cf753dc00820c5053d7e53",
+  "sourceHash": "d0c4d5a80638daa346c711e34d899808",
   "short": {
-   "durationSec": 542,
-   "bytes": 11635549,
+   "durationSec": 431,
+   "bytes": 9977692,
    "slides": 12,
-   "words": 1104,
+   "words": 883,
    "chapters": [
     {
-     "title": "A walk, a mariner, an urn, a wind",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Imagination knows, at a cost",
-     "startSec": 46
+     "title": "The short answer",
+     "startSec": 26
     },
     {
-     "title": "The poems we read",
-     "startSec": 97
+     "title": "What you can say, and what not to claim",
+     "startSec": 118
     },
     {
-     "title": "Five years have passed",
-     "startSec": 137
+     "title": "The primary text",
+     "startSec": 146
     },
     {
-     "title": "Revolution behind the landscape",
-     "startSec": 182
+     "title": "A passage to read closely",
+     "startSec": 217
     },
     {
-     "title": "Blessing, bride, and murmur",
-     "startSec": 227
+     "title": "Context and stakes",
+     "startSec": 246
     },
     {
-     "title": "Ode, ballad, blank verse",
-     "startSec": 277
+     "title": "Close reading",
+     "startSec": 281
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 299
     },
     {
      "title": "Four imaginations",
-     "startSec": 318
+     "startSec": 317
     },
     {
-     "title": "Mirror, lamp, and displacement",
-     "startSec": 369
+     "title": "How it has been read",
+     "startSec": 350
     },
     {
-     "title": "Whose solitude, which Romanticism",
-     "startSec": 414
-    },
-    {
-     "title": "What you can claim",
-     "startSec": 456
+     "title": "Limits and open questions",
+     "startSec": 382
     },
     {
      "title": "Sources",
-     "startSec": 499
+     "startSec": 403
     }
    ]
   },
   "deep": {
-   "durationSec": 1055,
-   "bytes": 22520078,
-   "slides": 19,
-   "words": 2215,
+   "durationSec": 463,
+   "bytes": 10876925,
+   "slides": 17,
+   "words": 931,
    "chapters": [
     {
-     "title": "A walk, a mariner, an urn, a wind",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Imagination knows, at a cost",
-     "startSec": 57
+     "title": "The short answer",
+     "startSec": 27
     },
     {
-     "title": "The poems we read",
-     "startSec": 123
+     "title": "The short answer (continued)",
+     "startSec": 87
     },
     {
-     "title": "Five years have passed",
-     "startSec": 178
+     "title": "What you can say, and what not to claim",
+     "startSec": 116
     },
     {
-     "title": "Revolution behind the landscape",
-     "startSec": 232
+     "title": "The primary text",
+     "startSec": 145
     },
     {
-     "title": "A programme: Lyrical Ballads",
-     "startSec": 294
+     "title": "A passage to read closely",
+     "startSec": 213
     },
     {
-     "title": "Hostility, illness, posterity",
-     "startSec": 353
+     "title": "Context and stakes",
+     "startSec": 242
     },
     {
-     "title": "The Mariner's blessing",
-     "startSec": 407
+     "title": "Context and stakes (continued)",
+     "startSec": 279
     },
     {
-     "title": "Keats's still bride",
-     "startSec": 459
+     "title": "Close reading",
+     "startSec": 290
     },
     {
-     "title": "Shelley and the wind",
-     "startSec": 514
+     "title": "Close reading (continued)",
+     "startSec": 308
     },
     {
-     "title": "Ode, ballad, blank verse",
-     "startSec": 566
+     "title": "Form and structure",
+     "startSec": 317
     },
     {
-     "title": "Imagination against fancy",
-     "startSec": 618
+     "title": "Form and structure (continued)",
+     "startSec": 336
     },
     {
      "title": "Four imaginations",
-     "startSec": 675
+     "startSec": 344
     },
     {
-     "title": "Abrams: mirror to lamp",
-     "startSec": 731
+     "title": "How it has been read",
+     "startSec": 377
     },
     {
-     "title": "McGann, Mellor, Bate reply",
-     "startSec": 785
+     "title": "How it has been read (continued)",
+     "startSec": 396
     },
     {
-     "title": "Practice: what imagination knows",
-     "startSec": 837
-    },
-    {
-     "title": "Limits: who is missing",
-     "startSec": 896
-    },
-    {
-     "title": "What you can claim",
-     "startSec": 953
+     "title": "Limits and open questions",
+     "startSec": 410
     },
     {
      "title": "Sources",
-     "startSec": 1003
+     "startSec": 433
     }
    ]
   }
@@ -19538,140 +19330,132 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "puritan-colonial-early-republic",
   "code": "US1",
-  "sourceHash": "a26105ed981bec826ee87a61ca57a0be",
+  "sourceHash": "df7c95a34e3396134c80d7e6d6583888",
   "short": {
-   "durationSec": 482,
-   "bytes": 10626597,
+   "durationSec": 497,
+   "bytes": 11395389,
    "slides": 12,
-   "words": 1043,
+   "words": 1018,
    "chapters": [
     {
-     "title": "Inventing an American self",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Argued into being",
-     "startSec": 37
+     "title": "The short answer",
+     "startSec": 32
     },
     {
-     "title": "Seven voices in print",
-     "startSec": 82
+     "title": "What you can say, and what not to claim",
+     "startSec": 115
     },
     {
-     "title": "Two were one",
-     "startSec": 123
+     "title": "The primary text",
+     "startSec": 138
     },
     {
-     "title": "A covenanted community",
-     "startSec": 164
+     "title": "A passage to read closely",
+     "startSec": 250
     },
     {
-     "title": "Doctrine you can feel",
-     "startSec": 205
+     "title": "Context and stakes",
+     "startSec": 265
     },
     {
-     "title": "Load-bearing genres",
-     "startSec": 244
+     "title": "Close reading",
+     "startSec": 306
     },
     {
-     "title": "Print culture and voice",
-     "startSec": 288
+     "title": "Form and structure",
+     "startSec": 330
     },
     {
-     "title": "Errand, self, and trial",
-     "startSec": 328
+     "title": "Print culture and voice, 1630-1800",
+     "startSec": 356
     },
     {
-     "title": "An uneven archive",
-     "startSec": 371
+     "title": "How it has been read",
+     "startSec": 399
     },
     {
-     "title": "What you can say",
-     "startSec": 409
+     "title": "Limits and open questions",
+     "startSec": 437
     },
     {
-     "title": "Sources for this lecture",
-     "startSec": 446
+     "title": "Sources",
+     "startSec": 466
     }
    ]
   },
   "deep": {
-   "durationSec": 1096,
-   "bytes": 23450606,
-   "slides": 18,
-   "words": 2449,
+   "durationSec": 531,
+   "bytes": 12254427,
+   "slides": 16,
+   "words": 1098,
    "chapters": [
     {
-     "title": "Inventing an American self",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Argued into being",
-     "startSec": 64
+     "title": "The short answer",
+     "startSec": 30
     },
     {
-     "title": "Seven voices in print",
-     "startSec": 134
+     "title": "What you can say, and what not to claim",
+     "startSec": 115
     },
     {
-     "title": "Two were one",
-     "startSec": 194
+     "title": "The primary text",
+     "startSec": 139
     },
     {
-     "title": "A covenanted community",
-     "startSec": 257
+     "title": "A passage to read closely",
+     "startSec": 249
     },
     {
-     "title": "Scarce print, real silences",
+     "title": "Context and stakes",
+     "startSec": 265
+    },
+    {
+     "title": "Context and stakes (continued)",
+     "startSec": 303
+    },
+    {
+     "title": "Close reading",
      "startSec": 315
     },
     {
-     "title": "Logic and sensation",
+     "title": "Close reading (continued)",
+     "startSec": 339
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 351
+    },
+    {
+     "title": "Form and structure (continued)",
      "startSec": 375
     },
     {
-     "title": "Mastery under constraint",
+     "title": "Print culture and voice, 1630-1800",
+     "startSec": 389
+    },
+    {
+     "title": "How it has been read",
      "startSec": 435
     },
     {
-     "title": "Load-bearing genres",
-     "startSec": 494
+     "title": "How it has been read (continued)",
+     "startSec": 459
     },
     {
-     "title": "The ledger of virtues",
-     "startSec": 551
+     "title": "Limits and open questions",
+     "startSec": 472
     },
     {
-     "title": "Print culture and voice",
-     "startSec": 610
-    },
-    {
-     "title": "Miller and Bercovitch",
-     "startSec": 674
-    },
-    {
-     "title": "Gates on Wheatley",
-     "startSec": 735
-    },
-    {
-     "title": "An uneven archive",
-     "startSec": 792
-    },
-    {
-     "title": "One self or several",
-     "startSec": 853
-    },
-    {
-     "title": "What you can say",
-     "startSec": 920
-    },
-    {
-     "title": "Why the argument matters",
-     "startSec": 979
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 1034
+     "title": "Sources",
+     "startSec": 500
     }
    ]
   }
@@ -19679,140 +19463,132 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "american-renaissance",
   "code": "US2",
-  "sourceHash": "0b8b31e23e496cea302c0e495bdd8e1c",
+  "sourceHash": "d1f5068ad5983565b687c99fc27ed156",
   "short": {
-   "durationSec": 518,
-   "bytes": 11298702,
+   "durationSec": 402,
+   "bytes": 9441060,
    "slides": 12,
-   "words": 1094,
+   "words": 816,
    "chapters": [
     {
-     "title": "Trust, test, and judge",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "A negotiation, not independence",
-     "startSec": 37
+     "title": "The short answer",
+     "startSec": 29
     },
     {
-     "title": "Essays, pond, romance",
-     "startSec": 77
+     "title": "What you can say, and what not to claim",
+     "startSec": 95
     },
     {
-     "title": "An iron string",
-     "startSec": 121
+     "title": "The primary text",
+     "startSec": 116
     },
     {
-     "title": "Concord neighbours",
-     "startSec": 168
+     "title": "A passage to read closely",
+     "startSec": 165
     },
     {
-     "title": "Aphorism, ledger, scaffold",
-     "startSec": 213
+     "title": "Context and stakes",
+     "startSec": 178
     },
     {
-     "title": "Three rival forms",
-     "startSec": 256
+     "title": "Close reading",
+     "startSec": 201
     },
     {
-     "title": "Where authority lives",
-     "startSec": 303
+     "title": "Form and structure",
+     "startSec": 235
     },
     {
-     "title": "Canon, culture, consensus",
+     "title": "Three answers to one question",
+     "startSec": 280
+    },
+    {
+     "title": "How it has been read",
+     "startSec": 308
+    },
+    {
+     "title": "Limits and open questions",
      "startSec": 346
     },
     {
-     "title": "Who the label hides",
-     "startSec": 396
-    },
-    {
-     "title": "What you can say",
-     "startSec": 437
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 478
+     "title": "Sources",
+     "startSec": 369
     }
    ]
   },
   "deep": {
-   "durationSec": 1127,
-   "bytes": 23691021,
-   "slides": 18,
-   "words": 2491,
+   "durationSec": 461,
+   "bytes": 10834831,
+   "slides": 16,
+   "words": 950,
    "chapters": [
     {
-     "title": "Trust, test, and judge",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "A negotiation, not independence",
-     "startSec": 56
+     "title": "The short answer",
+     "startSec": 28
     },
     {
-     "title": "Essays, pond, romance",
-     "startSec": 124
+     "title": "What you can say, and what not to claim",
+     "startSec": 94
     },
     {
-     "title": "An iron string",
-     "startSec": 190
+     "title": "The primary text",
+     "startSec": 114
     },
     {
-     "title": "Unitarian debates, reform air",
-     "startSec": 252
+     "title": "A passage to read closely",
+     "startSec": 162
     },
     {
-     "title": "Neighbours and a label",
-     "startSec": 318
+     "title": "Context and stakes",
+     "startSec": 174
     },
     {
-     "title": "Aphorism and account book",
-     "startSec": 381
+     "title": "Context and stakes (continued)",
+     "startSec": 198
     },
     {
-     "title": "The scaffold, repeated",
-     "startSec": 443
+     "title": "Close reading",
+     "startSec": 220
     },
     {
-     "title": "Three rival forms",
-     "startSec": 506
+     "title": "Close reading (continued)",
+     "startSec": 254
     },
     {
-     "title": "Seasons against the calendar",
-     "startSec": 563
+     "title": "Form and structure",
+     "startSec": 283
     },
     {
-     "title": "Where authority lives",
-     "startSec": 623
+     "title": "Form and structure (continued)",
+     "startSec": 328
     },
     {
-     "title": "Canon formed, culture recovered",
-     "startSec": 687
+     "title": "Three answers to one question",
+     "startSec": 338
     },
     {
-     "title": "Dissent and consensus",
-     "startSec": 759
+     "title": "How it has been read",
+     "startSec": 367
     },
     {
-     "title": "Who the label hides",
-     "startSec": 823
+     "title": "How it has been read (continued)",
+     "startSec": 396
     },
     {
-     "title": "Testing self-reliance",
-     "startSec": 886
+     "title": "Limits and open questions",
+     "startSec": 406
     },
     {
-     "title": "What you can say",
-     "startSec": 949
-    },
-    {
-     "title": "Why the argument lasts",
-     "startSec": 1008
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 1070
+     "title": "Sources",
+     "startSec": 429
     }
    ]
   }
@@ -21218,144 +20994,140 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "colonial-writing-sor-juana",
   "code": "LA1",
-  "sourceHash": "17211ee9e712726ee935f9998b953933",
+  "sourceHash": "5e55551597106485225895d9202a55f5",
   "short": {
-   "durationSec": 543,
-   "bytes": 11872722,
-   "slides": 13,
-   "words": 1190,
+   "durationSec": 595,
+   "bytes": 13485848,
+   "slides": 12,
+   "words": 1244,
    "chapters": [
     {
-     "title": "A nun out-argues a bishop",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 41
+     "startSec": 30
     },
     {
-     "title": "Three writers, three translators",
-     "startSec": 87
+     "title": "What you can say, and what not to claim",
+     "startSec": 129
     },
     {
-     "title": "Foolish men, in her own words",
-     "startSec": 132
+     "title": "The primary text",
+     "startSec": 176
     },
     {
-     "title": "Print, licence, and risk",
-     "startSec": 172
+     "title": "A passage to read closely",
+     "startSec": 293
     },
     {
-     "title": "A hunger for books",
-     "startSec": 218
+     "title": "Context and stakes",
+     "startSec": 317
     },
     {
-     "title": "Aristotle in the kitchen",
-     "startSec": 257
+     "title": "Close reading",
+     "startSec": 360
     },
     {
-     "title": "Humility as a protective form",
-     "startSec": 298
+     "title": "Form and structure",
+     "startSec": 387
     },
     {
-     "title": "Print and circulation",
-     "startSec": 340
+     "title": "Colonial print and circulation",
+     "startSec": 433
     },
     {
-     "title": "Manipulation or suffering",
-     "startSec": 383
+     "title": "How it has been read",
+     "startSec": 479
     },
     {
-     "title": "What we cannot know",
-     "startSec": 422
+     "title": "Limits and open questions",
+     "startSec": 526
     },
     {
-     "title": "What you can say",
-     "startSec": 465
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 506
+     "title": "Sources",
+     "startSec": 567
     }
    ]
   },
   "deep": {
-   "durationSec": 990,
-   "bytes": 21060645,
+   "durationSec": 635,
+   "bytes": 14776944,
    "slides": 18,
-   "words": 2210,
+   "words": 1331,
    "chapters": [
     {
-     "title": "A nun out-argues a bishop",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 59
+     "startSec": 29
     },
     {
-     "title": "Three writers, three translators",
-     "startSec": 119
+     "title": "The short answer (continued)",
+     "startSec": 107
     },
     {
-     "title": "Foolish men, in her own words",
-     "startSec": 184
+     "title": "What you can say, and what not to claim",
+     "startSec": 131
     },
     {
-     "title": "Print, licence, and risk",
-     "startSec": 237
+     "title": "The primary text",
+     "startSec": 180
     },
     {
-     "title": "Reason decides rights",
-     "startSec": 297
+     "title": "A passage to read closely",
+     "startSec": 295
     },
     {
-     "title": "A hunger for books",
-     "startSec": 354
+     "title": "Context and stakes",
+     "startSec": 319
     },
     {
-     "title": "Aristotle in the kitchen",
-     "startSec": 413
+     "title": "Context and stakes (continued)",
+     "startSec": 362
     },
     {
-     "title": "Humility as a protective form",
-     "startSec": 474
+     "title": "Close reading",
+     "startSec": 376
     },
     {
-     "title": "Image and report as argument",
-     "startSec": 532
+     "title": "Close reading (continued)",
+     "startSec": 404
     },
     {
-     "title": "Print and circulation",
-     "startSec": 585
+     "title": "Form and structure",
+     "startSec": 416
     },
     {
-     "title": "Merrim: manipulating the roles",
-     "startSec": 634
+     "title": "Form and structure (continued)",
+     "startSec": 460
     },
     {
-     "title": "Pagden and the genre system",
-     "startSec": 688
+     "title": "Colonial print and circulation",
+     "startSec": 477
     },
     {
-     "title": "What the record withholds",
-     "startSec": 744
+     "title": "How it has been read",
+     "startSec": 522
     },
     {
-     "title": "Translation and categories",
-     "startSec": 791
+     "title": "How it has been read (continued)",
+     "startSec": 556
     },
     {
-     "title": "Practice: obedience as argument",
-     "startSec": 839
+     "title": "Limits and open questions",
+     "startSec": 570
     },
     {
-     "title": "What you can say",
-     "startSec": 888
+     "title": "Limits and open questions (continued)",
+     "startSec": 597
     },
     {
-     "title": "Sources for this lecture",
-     "startSec": 938
+     "title": "Sources",
+     "startSec": 608
     }
    ]
   }
@@ -21641,148 +21413,132 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "borges-fictions",
   "code": "LA4",
-  "sourceHash": "0f9b53e53e3d31f5b0109f4abd8cac65",
+  "sourceHash": "962be630b93f8b37faa2915785460d94",
   "short": {
-   "durationSec": 579,
-   "bytes": 12617780,
-   "slides": 13,
-   "words": 1217,
+   "durationSec": 467,
+   "bytes": 10678983,
+   "slides": 11,
+   "words": 989,
    "chapters": [
     {
-     "title": "Every book, every outcome",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 46
+     "startSec": 29
     },
     {
-     "title": "Four stories, one translator",
-     "startSec": 90
+     "title": "What you can say, and what not to claim",
+     "startSec": 133
     },
     {
-     "title": "An invented world invades",
-     "startSec": 132
+     "title": "The primary text",
+     "startSec": 191
     },
     {
-     "title": "Buenos Aires, war, Peronism",
-     "startSec": 175
+     "title": "Context and stakes",
+     "startSec": 232
     },
     {
-     "title": "Totality and branching time",
-     "startSec": 217
+     "title": "Close reading",
+     "startSec": 257
     },
     {
-     "title": "Same words, richer meaning",
-     "startSec": 262
+     "title": "Form and structure",
+     "startSec": 294
     },
     {
-     "title": "Scholarly form, fictional authority",
-     "startSec": 305
+     "title": "Branching paths and the total library",
+     "startSec": 314
     },
     {
-     "title": "Two structures for infinity",
-     "startSec": 351
+     "title": "How it has been read",
+     "startSec": 360
     },
     {
-     "title": "History restored, edge kept",
-     "startSec": 400
+     "title": "Limits and open questions",
+     "startSec": 411
     },
     {
-     "title": "Translation, summary, politics",
-     "startSec": 446
-    },
-    {
-     "title": "What you can say",
-     "startSec": 494
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 538
+     "title": "Sources",
+     "startSec": 448
     }
    ]
   },
   "deep": {
-   "durationSec": 1057,
-   "bytes": 22503303,
-   "slides": 19,
-   "words": 2279,
+   "durationSec": 537,
+   "bytes": 12496311,
+   "slides": 17,
+   "words": 1124,
    "chapters": [
     {
-     "title": "Every book, every outcome",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 53
+     "startSec": 28
     },
     {
-     "title": "Four stories, one translator",
-     "startSec": 115
+     "title": "The short answer (continued)",
+     "startSec": 99
     },
     {
-     "title": "An invented world invades",
-     "startSec": 168
+     "title": "What you can say, and what not to claim",
+     "startSec": 139
     },
     {
-     "title": "Buenos Aires, war, Peronism",
-     "startSec": 224
+     "title": "The primary text",
+     "startSec": 194
     },
     {
-     "title": "On the edge of two cultures",
-     "startSec": 275
+     "title": "Context and stakes",
+     "startSec": 235
     },
     {
-     "title": "Meaning drowns in totality",
-     "startSec": 331
+     "title": "Context and stakes (continued)",
+     "startSec": 261
     },
     {
-     "title": "A murder that signals a city",
-     "startSec": 383
+     "title": "Close reading",
+     "startSec": 274
     },
     {
-     "title": "Same words, richer meaning",
-     "startSec": 439
+     "title": "Close reading (continued)",
+     "startSec": 311
     },
     {
-     "title": "Scholarly form, fictional authority",
-     "startSec": 498
+     "title": "Form and structure",
+     "startSec": 353
     },
     {
-     "title": "Conceit as narrative engine",
-     "startSec": 553
+     "title": "Form and structure (continued)",
+     "startSec": 374
     },
     {
-     "title": "Two structures for infinity",
-     "startSec": 605
+     "title": "Branching paths and the total library",
+     "startSec": 384
     },
     {
-     "title": "Balderston: history restored",
-     "startSec": 667
+     "title": "How it has been read",
+     "startSec": 430
     },
     {
-     "title": "Sarlo and the Companion",
-     "startSec": 722
+     "title": "How it has been read (continued)",
+     "startSec": 463
     },
     {
-     "title": "Translation and summary",
-     "startSec": 779
+     "title": "Limits and open questions",
+     "startSec": 481
     },
     {
-     "title": "Politics, early and late",
-     "startSec": 830
+     "title": "Limits and open questions (continued)",
+     "startSec": 510
     },
     {
-     "title": "Practice: same words, new meaning",
-     "startSec": 885
-    },
-    {
-     "title": "What you can say",
-     "startSec": 949
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 1005
+     "title": "Sources",
+     "startSec": 518
     }
    ]
   }
@@ -22910,140 +22666,144 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "modernism-defined-globally",
   "code": "GM1",
-  "sourceHash": "f52850d1b6af903137871cce97ebd6d5",
+  "sourceHash": "2af8c219fe2efc3f3af4d14447881ab4",
   "short": {
-   "durationSec": 527,
-   "bytes": 11474906,
-   "slides": 12,
-   "words": 1058,
+   "durationSec": 560,
+   "bytes": 12735089,
+   "slides": 13,
+   "words": 1105,
    "chapters": [
     {
-     "title": "Three programmes disagree",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "A family, not one style",
-     "startSec": 43
+     "title": "The short answer",
+     "startSec": 32
     },
     {
-     "title": "The texts we read",
-     "startSec": 91
+     "title": "The short answer (continued)",
+     "startSec": 118
     },
     {
-     "title": "A luminous halo",
-     "startSec": 134
+     "title": "What you can say, and what not to claim",
+     "startSec": 144
     },
     {
-     "title": "Cities, empire, new media",
-     "startSec": 179
+     "title": "The primary text",
+     "startSec": 177
     },
     {
-     "title": "Speed, economy, consciousness",
-     "startSec": 226
+     "title": "A passage to read closely",
+     "startSec": 284
     },
     {
-     "title": "The manifesto performs itself",
-     "startSec": 268
+     "title": "Context and stakes",
+     "startSec": 316
     },
     {
-     "title": "Programmes and two models",
-     "startSec": 309
+     "title": "Close reading",
+     "startSec": 341
     },
     {
-     "title": "Planetary or period-bound?",
-     "startSec": 354
+     "title": "Form and structure",
+     "startSec": 369
     },
     {
-     "title": "Wide risks, narrow risks",
-     "startSec": 395
+     "title": "Modernist programmes, 1909–1925, a Chinese test case, and two models",
+     "startSec": 398
     },
     {
-     "title": "What you can and cannot claim",
-     "startSec": 437
+     "title": "How it has been read",
+     "startSec": 447
+    },
+    {
+     "title": "Limits and open questions",
+     "startSec": 493
     },
     {
      "title": "Sources",
-     "startSec": 485
+     "startSec": 541
     }
    ]
   },
   "deep": {
-   "durationSec": 1057,
-   "bytes": 22628580,
+   "durationSec": 629,
+   "bytes": 14547842,
    "slides": 18,
-   "words": 2187,
+   "words": 1234,
    "chapters": [
     {
-     "title": "Three programmes disagree",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "A family, not one style",
-     "startSec": 59
+     "title": "The short answer",
+     "startSec": 32
     },
     {
-     "title": "The texts we read",
-     "startSec": 123
+     "title": "The short answer (continued)",
+     "startSec": 120
     },
     {
-     "title": "A luminous halo",
-     "startSec": 184
+     "title": "What you can say, and what not to claim",
+     "startSec": 147
     },
     {
-     "title": "Cities, empire, new media",
-     "startSec": 241
+     "title": "The primary text",
+     "startSec": 180
     },
     {
-     "title": "Uneven routes of print",
-     "startSec": 303
+     "title": "A passage to read closely",
+     "startSec": 286
     },
     {
-     "title": "Speed, economy, consciousness",
-     "startSec": 365
+     "title": "Context and stakes",
+     "startSec": 319
     },
     {
-     "title": "No word that does not contribute",
-     "startSec": 422
+     "title": "Context and stakes (continued)",
+     "startSec": 346
     },
     {
-     "title": "The manifesto performs itself",
-     "startSec": 479
+     "title": "Close reading",
+     "startSec": 357
     },
     {
-     "title": "Anthologies exaggerate unity",
-     "startSec": 539
+     "title": "Close reading (continued)",
+     "startSec": 385
     },
     {
-     "title": "Programmes and two models",
-     "startSec": 594
+     "title": "Form and structure",
+     "startSec": 426
     },
     {
-     "title": "Planetary or period-bound?",
-     "startSec": 653
+     "title": "Form and structure (continued)",
+     "startSec": 455
     },
     {
-     "title": "Abrasive, reactionary, anti-utopian",
-     "startSec": 713
+     "title": "Modernist programmes, 1909–1925, a Chinese test case, and two models",
+     "startSec": 465
     },
     {
-     "title": "Wide risks, narrow risks",
-     "startSec": 768
+     "title": "How it has been read",
+     "startSec": 516
     },
     {
-     "title": "A test before labelling",
-     "startSec": 825
+     "title": "How it has been read (continued)",
+     "startSec": 549
     },
     {
-     "title": "Practice: test the label",
-     "startSec": 876
+     "title": "Limits and open questions",
+     "startSec": 561
     },
     {
-     "title": "What you can and cannot claim",
-     "startSec": 934
+     "title": "Limits and open questions (continued)",
+     "startSec": 589
     },
     {
      "title": "Sources",
-     "startSec": 999
+     "startSec": 610
     }
    ]
   }
@@ -23752,140 +23512,128 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "mann-german-modernism",
   "code": "GM7",
-  "sourceHash": "8590a2cdfa78a7620bc415b1abe0eb98",
+  "sourceHash": "5ab44a073dce493aee4cf6e96e96dba1",
   "short": {
-   "durationSec": 512,
-   "bytes": 11072562,
+   "durationSec": 470,
+   "bytes": 10693789,
    "slides": 11,
-   "words": 1107,
+   "words": 898,
    "chapters": [
     {
-     "title": "Three forms, one crisis",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 43
+     "startSec": 30
     },
     {
-     "title": "The three primary texts",
-     "startSec": 94
+     "title": "What you can say, and what not to claim",
+     "startSec": 128
     },
     {
-     "title": "Before and after the war",
-     "startSec": 139
+     "title": "The primary text",
+     "startSec": 173
     },
     {
-     "title": "Three heroes under pressure",
-     "startSec": 184
+     "title": "Context and stakes",
+     "startSec": 250
     },
     {
-     "title": "How each form works",
-     "startSec": 231
+     "title": "Close reading",
+     "startSec": 293
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 325
     },
     {
      "title": "Three modes, one crisis",
-     "startSec": 279
+     "startSec": 347
     },
     {
-     "title": "Tradition, Weimar, possibility",
-     "startSec": 324
+     "title": "How it has been read",
+     "startSec": 377
     },
     {
-     "title": "Scale and dominance",
-     "startSec": 372
-    },
-    {
-     "title": "Can say, do not claim",
-     "startSec": 417
+     "title": "Limits and open questions",
+     "startSec": 406
     },
     {
      "title": "Sources",
-     "startSec": 468
+     "startSec": 444
     }
    ]
   },
   "deep": {
-   "durationSec": 1027,
-   "bytes": 21845088,
-   "slides": 19,
-   "words": 2222,
+   "durationSec": 482,
+   "bytes": 11304216,
+   "slides": 16,
+   "words": 951,
    "chapters": [
     {
-     "title": "Three forms, one crisis",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "The short answer in full",
-     "startSec": 54
+     "title": "The short answer",
+     "startSec": 30
     },
     {
-     "title": "Reading Mann complete",
-     "startSec": 109
+     "title": "What you can say, and what not to claim",
+     "startSec": 124
     },
     {
-     "title": "Reading Döblin and Musil in part",
-     "startSec": 161
+     "title": "The primary text",
+     "startSec": 167
     },
     {
-     "title": "Before and after the war",
-     "startSec": 214
+     "title": "Context and stakes",
+     "startSec": 243
     },
     {
-     "title": "Cities of print and empire",
-     "startSec": 267
+     "title": "Context and stakes (continued)",
+     "startSec": 283
     },
     {
-     "title": "Aschenbach exposed",
-     "startSec": 321
+     "title": "Close reading",
+     "startSec": 293
     },
     {
-     "title": "Biberkopf overwhelmed",
-     "startSec": 370
+     "title": "Close reading (continued)",
+     "startSec": 323
     },
     {
-     "title": "Ulrich and possibility",
-     "startSec": 426
+     "title": "Form and structure",
+     "startSec": 331
     },
     {
-     "title": "Irony and montage as machinery",
-     "startSec": 483
-    },
-    {
-     "title": "Essayism as action",
-     "startSec": 538
+     "title": "Form and structure (continued)",
+     "startSec": 353
     },
     {
      "title": "Three modes, one crisis",
-     "startSec": 592
+     "startSec": 360
     },
     {
-     "title": "Reed and Midgley",
-     "startSec": 643
+     "title": "How it has been read",
+     "startSec": 389
     },
     {
-     "title": "Payne on possibility",
-     "startSec": 699
+     "title": "How it has been read (continued)",
+     "startSec": 409
     },
     {
-     "title": "Scale understated",
-     "startSec": 753
+     "title": "Limits and open questions",
+     "startSec": 419
     },
     {
-     "title": "Dominant, not exclusive",
-     "startSec": 803
-    },
-    {
-     "title": "Practice: one page each",
-     "startSec": 860
-    },
-    {
-     "title": "Can say, do not claim",
-     "startSec": 917
+     "title": "Limits and open questions (continued)",
+     "startSec": 447
     },
     {
      "title": "Sources",
-     "startSec": 975
+     "startSec": 458
     }
    ]
   }
@@ -24719,136 +24467,128 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "rushdie-midnights-children",
   "code": "CW2",
-  "sourceHash": "ca327a670af6a4b4d23637acd42568fb",
+  "sourceHash": "ae914252c466b8bb40676f64b55249cf",
   "short": {
-   "durationSec": 529,
-   "bytes": 11330897,
+   "durationSec": 501,
+   "bytes": 11291284,
    "slides": 11,
-   "words": 1167,
+   "words": 1011,
    "chapters": [
     {
-     "title": "Handcuffed to history",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "A nation narrated, not reported",
-     "startSec": 45
+     "title": "The short answer",
+     "startSec": 34
     },
     {
-     "title": "Novel and essay",
-     "startSec": 100
+     "title": "What you can say, and what not to claim",
+     "startSec": 114
     },
     {
-     "title": "Independence to Emergency",
-     "startSec": 147
+     "title": "The primary text",
+     "startSec": 152
     },
     {
-     "title": "Authority undermined",
-     "startSec": 192
+     "title": "Context and stakes",
+     "startSec": 210
     },
     {
-     "title": "Pickle jars and braided genres",
-     "startSec": 243
+     "title": "Close reading",
+     "startSec": 254
     },
     {
-     "title": "Two chronologies",
-     "startSec": 289
+     "title": "Form and structure",
+     "startSec": 285
     },
     {
-     "title": "Cosmopolitanism and its critics",
-     "startSec": 344
+     "title": "Saleem against the national chronology",
+     "startSec": 309
     },
     {
-     "title": "One family's India",
-     "startSec": 397
+     "title": "How it has been read",
+     "startSec": 371
     },
     {
-     "title": "Claims that hold",
-     "startSec": 447
+     "title": "Limits and open questions",
+     "startSec": 427
     },
     {
-     "title": "Sources for this lecture",
-     "startSec": 491
+     "title": "Sources",
+     "startSec": 472
     }
    ]
   },
   "deep": {
-   "durationSec": 951,
-   "bytes": 20270570,
-   "slides": 18,
-   "words": 2133,
+   "durationSec": 538,
+   "bytes": 12356726,
+   "slides": 16,
+   "words": 1089,
    "chapters": [
     {
-     "title": "Handcuffed to history",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "A nation narrated, not reported",
-     "startSec": 55
+     "title": "The short answer",
+     "startSec": 34
     },
     {
-     "title": "Novel and essay",
-     "startSec": 120
+     "title": "What you can say, and what not to claim",
+     "startSec": 115
     },
     {
-     "title": "Independence to Emergency",
-     "startSec": 171
+     "title": "The primary text",
+     "startSec": 152
     },
     {
-     "title": "Bombay, England, the Booker",
-     "startSec": 224
+     "title": "Context and stakes",
+     "startSec": 211
     },
     {
-     "title": "Authority undermined",
-     "startSec": 277
+     "title": "Context and stakes (continued)",
+     "startSec": 255
     },
     {
-     "title": "The citizen contains the nation",
-     "startSec": 331
+     "title": "Close reading",
+     "startSec": 272
     },
     {
-     "title": "The sceptic inside the book",
-     "startSec": 383
+     "title": "Close reading (continued)",
+     "startSec": 302
     },
     {
-     "title": "Preserved, labelled, flavoured",
-     "startSec": 433
+     "title": "Form and structure",
+     "startSec": 311
     },
     {
-     "title": "Braided genres, a double",
-     "startSec": 483
+     "title": "Form and structure (continued)",
+     "startSec": 334
     },
     {
-     "title": "Two chronologies",
-     "startSec": 530
+     "title": "Saleem against the national chronology",
+     "startSec": 345
     },
     {
-     "title": "National longing, Western markets",
-     "startSec": 586
+     "title": "How it has been read",
+     "startSec": 406
     },
     {
-     "title": "No absolute beginnings",
-     "startSec": 639
+     "title": "How it has been read (continued)",
+     "startSec": 429
     },
     {
-     "title": "One family's India",
-     "startSec": 691
+     "title": "Limits and open questions",
+     "startSec": 462
     },
     {
-     "title": "Errors with targets",
-     "startSec": 742
+     "title": "Limits and open questions (continued)",
+     "startSec": 498
     },
     {
-     "title": "Checking Saleem's dates",
-     "startSec": 799
-    },
-    {
-     "title": "Claims that hold",
-     "startSec": 860
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 913
+     "title": "Sources",
+     "startSec": 508
     }
    ]
   }
@@ -25972,148 +25712,132 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "translated-fiction-prizes-publishing",
   "code": "CW11",
-  "sourceHash": "e4412c3f5224ab5a5b190f564a6abb7a",
+  "sourceHash": "0ccfce3a788ed851fd10e6aa1c1ee507",
   "short": {
-   "durationSec": 518,
-   "bytes": 11175062,
-   "slides": 12,
-   "words": 1107,
+   "durationSec": 463,
+   "bytes": 10580119,
+   "slides": 11,
+   "words": 942,
    "chapters": [
     {
-     "title": "A prize shared with the translator",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 45
+     "startSec": 40
     },
     {
-     "title": "The primary texts",
-     "startSec": 89
+     "title": "What you can say, and what not to claim",
+     "startSec": 131
     },
     {
-     "title": "The prize, in its new form",
-     "startSec": 132
-    },
-    {
-     "title": "A small share translated",
+     "title": "The primary text",
      "startSec": 173
     },
     {
-     "title": "Yeong-hye barely narrates",
-     "startSec": 217
+     "title": "Context and stakes",
+     "startSec": 232
     },
     {
-     "title": "Smith’s English",
-     "startSec": 259
+     "title": "Close reading",
+     "startSec": 264
     },
     {
-     "title": "The publishing flow",
-     "startSec": 301
+     "title": "Form and structure",
+     "startSec": 304
     },
     {
-     "title": "Rival readings",
-     "startSec": 345
+     "title": "The publishing flow and its gates",
+     "startSec": 333
+    },
+    {
+     "title": "How it has been read",
+     "startSec": 374
     },
     {
      "title": "Limits and open questions",
-     "startSec": 392
+     "startSec": 404
     },
     {
-     "title": "What we can say",
-     "startSec": 434
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 480
+     "title": "Sources",
+     "startSec": 430
     }
    ]
   },
   "deep": {
-   "durationSec": 1067,
-   "bytes": 22734056,
-   "slides": 20,
-   "words": 2261,
+   "durationSec": 484,
+   "bytes": 11539510,
+   "slides": 17,
+   "words": 995,
    "chapters": [
     {
-     "title": "A prize shared with the translator",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 56
+     "startSec": 40
     },
     {
-     "title": "The primary texts",
-     "startSec": 114
+     "title": "The short answer (continued)",
+     "startSec": 106
     },
     {
-     "title": "The prize, in its new form",
+     "title": "What you can say, and what not to claim",
+     "startSec": 130
+    },
+    {
+     "title": "The primary text",
      "startSec": 170
     },
     {
-     "title": "The Nobel extension",
-     "startSec": 222
+     "title": "Context and stakes",
+     "startSec": 229
     },
     {
-     "title": "A small share translated",
-     "startSec": 277
+     "title": "Context and stakes (continued)",
+     "startSec": 261
     },
     {
-     "title": "Yeong-hye barely narrates",
-     "startSec": 332
+     "title": "Close reading",
+     "startSec": 273
     },
     {
-     "title": "Smith’s English",
-     "startSec": 388
+     "title": "Close reading (continued)",
+     "startSec": 311
     },
     {
-     "title": "Venuti reads fluency",
-     "startSec": 442
+     "title": "Form and structure",
+     "startSec": 319
     },
     {
-     "title": "Gates in sequence",
-     "startSec": 499
+     "title": "Form and structure (continued)",
+     "startSec": 347
     },
     {
-     "title": "Domesticating, foreignising",
-     "startSec": 553
+     "title": "The publishing flow and its gates",
+     "startSec": 355
     },
     {
-     "title": "Born translated",
-     "startSec": 610
+     "title": "How it has been read",
+     "startSec": 395
     },
     {
-     "title": "The publishing flow diagram",
-     "startSec": 668
+     "title": "How it has been read (continued)",
+     "startSec": 417
     },
     {
-     "title": "Apter: untranslatability",
-     "startSec": 712
+     "title": "Limits and open questions",
+     "startSec": 425
     },
     {
-     "title": "Casanova’s capitals",
-     "startSec": 765
+     "title": "Limits and open questions (continued)",
+     "startSec": 444
     },
     {
-     "title": "One case is not a flow",
-     "startSec": 820
-    },
-    {
-     "title": "The cynicism limit",
-     "startSec": 871
-    },
-    {
-     "title": "Practice: trace the gates",
-     "startSec": 923
-    },
-    {
-     "title": "What we can say",
-     "startSec": 980
-    },
-    {
-     "title": "Sources for this lecture",
-     "startSec": 1027
+     "title": "Sources",
+     "startSec": 451
     }
    ]
   }
@@ -26681,152 +26405,140 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "sanskrit-drama",
   "code": "DR2",
-  "sourceHash": "32f91476373c4e2db021592e4ed0c975",
+  "sourceHash": "233da7c74a9961afd8fbf63b44b4ec2c",
   "short": {
-   "durationSec": 591,
-   "bytes": 12664698,
+   "durationSec": 512,
+   "bytes": 11680343,
    "slides": 13,
-   "words": 1227,
+   "words": 1008,
    "chapters": [
     {
-     "title": "A ring restores love",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 44
+     "startSec": 29
     },
     {
-     "title": "Play and treatise",
-     "startSec": 92
+     "title": "The short answer (continued)",
+     "startSec": 119
     },
     {
-     "title": "Restore your arrow",
-     "startSec": 128
+     "title": "What you can say, and what not to claim",
+     "startSec": 150
     },
     {
-     "title": "Dates held loosely",
-     "startSec": 167
+     "title": "The primary text",
+     "startSec": 205
     },
     {
-     "title": "Curse, ring, recognition",
-     "startSec": 212
+     "title": "A passage to read closely",
+     "startSec": 274
     },
     {
-     "title": "Language performs place",
-     "startSec": 258
+     "title": "Context and stakes",
+     "startSec": 294
     },
     {
-     "title": "The rasa sūtra",
-     "startSec": 307
+     "title": "Close reading",
+     "startSec": 314
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 336
     },
     {
      "title": "From emotion to rasa",
-     "startSec": 353
+     "startSec": 377
     },
     {
-     "title": "Three ways of reading",
-     "startSec": 402
+     "title": "How it has been read",
+     "startSec": 417
     },
     {
-     "title": "What we cannot pin down",
-     "startSec": 453
-    },
-    {
-     "title": "What we can say",
-     "startSec": 500
+     "title": "Limits and open questions",
+     "startSec": 466
     },
     {
      "title": "Sources",
-     "startSec": 545
+     "startSec": 489
     }
    ]
   },
   "deep": {
-   "durationSec": 1092,
-   "bytes": 23268113,
-   "slides": 20,
-   "words": 2342,
+   "durationSec": 548,
+   "bytes": 12680118,
+   "slides": 17,
+   "words": 1075,
    "chapters": [
     {
-     "title": "A ring restores love",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 61
+     "startSec": 29
     },
     {
-     "title": "Play and treatise",
-     "startSec": 130
+     "title": "The short answer (continued)",
+     "startSec": 99
     },
     {
-     "title": "Restore your arrow",
-     "startSec": 182
+     "title": "What you can say, and what not to claim",
+     "startSec": 150
     },
     {
-     "title": "A poet without exact dates",
-     "startSec": 235
+     "title": "The primary text",
+     "startSec": 202
     },
     {
-     "title": "A layered treatise",
-     "startSec": 285
+     "title": "A passage to read closely",
+     "startSec": 272
     },
     {
-     "title": "Living codified forms",
-     "startSec": 337
+     "title": "Context and stakes",
+     "startSec": 291
     },
     {
-     "title": "Curse, ring, recognition",
-     "startSec": 395
+     "title": "Context and stakes (continued)",
+     "startSec": 312
     },
     {
-     "title": "Language performs place",
-     "startSec": 449
+     "title": "Close reading",
+     "startSec": 327
     },
     {
-     "title": "Hermitage, court, heaven",
-     "startSec": 504
+     "title": "Close reading (continued)",
+     "startSec": 350
     },
     {
-     "title": "The rasa sūtra",
-     "startSec": 555
+     "title": "Form and structure",
+     "startSec": 359
     },
     {
-     "title": "Eight rasas, then nine",
-     "startSec": 610
-    },
-    {
-     "title": "Four channels of acting",
-     "startSec": 665
+     "title": "Form and structure (continued)",
+     "startSec": 400
     },
     {
      "title": "From emotion to rasa",
-     "startSec": 718
+     "startSec": 413
     },
     {
-     "title": "Pollock: a philosophy of experience",
-     "startSec": 772
+     "title": "How it has been read",
+     "startSec": 453
     },
     {
-     "title": "Zarrilli and Vatsyayan",
-     "startSec": 822
+     "title": "How it has been read (continued)",
+     "startSec": 494
     },
     {
-     "title": "What we cannot pin down",
-     "startSec": 878
-    },
-    {
-     "title": "Practice: trace one rasa",
-     "startSec": 931
-    },
-    {
-     "title": "What we can say",
-     "startSec": 989
+     "title": "Limits and open questions",
+     "startSec": 504
     },
     {
      "title": "Sources",
-     "startSec": 1039
+     "startSec": 527
     }
    ]
   }
@@ -26983,144 +26695,124 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "chinese-opera-drama",
   "code": "DR4",
-  "sourceHash": "dc4a91c8c842e1f081e8b1effda02d44",
+  "sourceHash": "4ba8410982aadc532068dd7ff1cc6b6c",
   "short": {
-   "durationSec": 578,
-   "bytes": 12511982,
-   "slides": 12,
-   "words": 1210,
+   "durationSec": 420,
+   "bytes": 9608370,
+   "slides": 11,
+   "words": 860,
    "chapters": [
     {
-     "title": "Read before a word is sung",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 49
+     "startSec": 29
     },
     {
-     "title": "Two plays, two translators",
-     "startSec": 99
+     "title": "What you can say, and what not to claim",
+     "startSec": 106
     },
     {
-     "title": "Three systems, three centuries",
-     "startSec": 144
+     "title": "The primary text",
+     "startSec": 136
     },
     {
-     "title": "Snow in summer",
-     "startSec": 193
+     "title": "Context and stakes",
+     "startSec": 205
     },
     {
-     "title": "A dream that reorganises the world",
-     "startSec": 241
+     "title": "Close reading",
+     "startSec": 227
     },
     {
-     "title": "Families and subtypes",
-     "startSec": 289
+     "title": "Form and structure",
+     "startSec": 256
     },
     {
      "title": "Role types in xiqu",
-     "startSec": 335
+     "startSec": 281
     },
     {
-     "title": "Three ways of reading",
-     "startSec": 388
+     "title": "How it has been read",
+     "startSec": 322
     },
     {
-     "title": "What reading cannot recover",
-     "startSec": 439
-    },
-    {
-     "title": "What we can say",
-     "startSec": 487
+     "title": "Limits and open questions",
+     "startSec": 360
     },
     {
      "title": "Sources",
-     "startSec": 532
+     "startSec": 389
     }
    ]
   },
   "deep": {
-   "durationSec": 1028,
-   "bytes": 21952613,
-   "slides": 19,
-   "words": 2197,
+   "durationSec": 458,
+   "bytes": 10701091,
+   "slides": 15,
+   "words": 922,
    "chapters": [
     {
-     "title": "Read before a word is sung",
+     "title": "Introduction",
      "startSec": 0
     },
     {
      "title": "The short answer",
-     "startSec": 60
+     "startSec": 30
     },
     {
-     "title": "Two plays, two translators",
-     "startSec": 127
+     "title": "What you can say, and what not to claim",
+     "startSec": 111
     },
     {
-     "title": "Yuan zaju and commercial stages",
-     "startSec": 178
+     "title": "The primary text",
+     "startSec": 142
     },
     {
-     "title": "Kunqu and refined singing",
-     "startSec": 229
+     "title": "Context and stakes",
+     "startSec": 211
     },
     {
-     "title": "Jingju forms in Beijing",
-     "startSec": 283
+     "title": "Context and stakes (continued)",
+     "startSec": 232
     },
     {
-     "title": "Snow in summer",
-     "startSec": 336
+     "title": "Close reading",
+     "startSec": 242
     },
     {
-     "title": "One voice sings the feeling",
-     "startSec": 390
+     "title": "Close reading (continued)",
+     "startSec": 272
     },
     {
-     "title": "A dream that reorganises the world",
-     "startSec": 439
+     "title": "Form and structure",
+     "startSec": 282
     },
     {
-     "title": "Families and subtypes",
-     "startSec": 496
-    },
-    {
-     "title": "Painted faces in context",
-     "startSec": 549
-    },
-    {
-     "title": "Civil and martial ensembles",
-     "startSec": 602
+     "title": "Form and structure (continued)",
+     "startSec": 307
     },
     {
      "title": "Role types in xiqu",
-     "startSec": 653
+     "startSec": 319
     },
     {
-     "title": "Mackerras: the whole tradition",
-     "startSec": 710
+     "title": "How it has been read",
+     "startSec": 359
     },
     {
-     "title": "Wichmann, Goldstein, Mei Lanfang",
-     "startSec": 762
+     "title": "How it has been read (continued)",
+     "startSec": 385
     },
     {
-     "title": "What reading cannot recover",
-     "startSec": 819
-    },
-    {
-     "title": "Practice: read an entrance",
-     "startSec": 872
-    },
-    {
-     "title": "What we can say",
-     "startSec": 930
+     "title": "Limits and open questions",
+     "startSec": 398
     },
     {
      "title": "Sources",
-     "startSec": 978
+     "startSec": 427
     }
    ]
   }
@@ -28369,140 +28061,132 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "meter-rhyme-form-craft",
   "code": "PO2",
-  "sourceHash": "fb749c26dd002d7b07379c9afcb8fc19",
+  "sourceHash": "65719516ec5b845a6697779925321003",
   "short": {
-   "durationSec": 518,
-   "bytes": 11241165,
+   "durationSec": 466,
+   "bytes": 10665998,
    "slides": 12,
-   "words": 1132,
+   "words": 929,
    "chapters": [
     {
-     "title": "The pattern a poem promises",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "A pattern your ear can predict",
-     "startSec": 44
+     "title": "The short answer",
+     "startSec": 31
     },
     {
-     "title": "Sonnets, couplets, sprung rhythm",
-     "startSec": 95
+     "title": "What you can say, and what not to claim",
+     "startSec": 108
     },
     {
-     "title": "Sonnet eighteen, opening",
-     "startSec": 137
+     "title": "The primary text",
+     "startSec": 142
     },
     {
-     "title": "What each language makes audible",
-     "startSec": 177
+     "title": "A passage to read closely",
+     "startSec": 211
     },
     {
-     "title": "Where the beat clashes",
-     "startSec": 222
+     "title": "Context and stakes",
+     "startSec": 245
     },
     {
-     "title": "Feet, couplets, rhyme schemes",
-     "startSec": 265
+     "title": "Close reading",
+     "startSec": 281
     },
     {
-     "title": "What each system counts",
-     "startSec": 311
+     "title": "Form and structure",
+     "startSec": 307
     },
     {
-     "title": "Beats in performance or grid",
-     "startSec": 356
+     "title": "Metrical families by language",
+     "startSec": 345
     },
     {
-     "title": "One competent performance",
-     "startSec": 400
+     "title": "How it has been read",
+     "startSec": 382
     },
     {
-     "title": "What you can and cannot claim",
-     "startSec": 440
+     "title": "Limits and open questions",
+     "startSec": 421
     },
     {
      "title": "Sources",
-     "startSec": 481
+     "startSec": 443
     }
    ]
   },
   "deep": {
-   "durationSec": 993,
-   "bytes": 21093109,
-   "slides": 18,
-   "words": 2242,
+   "durationSec": 489,
+   "bytes": 11351798,
+   "slides": 16,
+   "words": 996,
    "chapters": [
     {
-     "title": "The pattern a poem promises",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "A pattern your ear can predict",
-     "startSec": 51
+     "title": "The short answer",
+     "startSec": 31
     },
     {
-     "title": "Sonnets, couplets, sprung rhythm",
-     "startSec": 122
+     "title": "What you can say, and what not to claim",
+     "startSec": 105
     },
     {
-     "title": "Sonnet eighteen, opening",
-     "startSec": 174
+     "title": "The primary text",
+     "startSec": 140
     },
     {
-     "title": "What English makes audible",
-     "startSec": 223
+     "title": "A passage to read closely",
+     "startSec": 204
     },
     {
-     "title": "Arabic prosody and its sixteen metres",
-     "startSec": 279
+     "title": "Context and stakes",
+     "startSec": 239
     },
     {
-     "title": "The lift lands on day",
-     "startSec": 337
+     "title": "Context and stakes (continued)",
+     "startSec": 274
     },
     {
-     "title": "Rough winds and summer's lease",
-     "startSec": 389
+     "title": "Close reading",
+     "startSec": 285
     },
     {
-     "title": "Feet and the five-foot line",
-     "startSec": 439
+     "title": "Close reading (continued)",
+     "startSec": 313
     },
     {
-     "title": "Couplets, sprung rhythm, rhyme maps",
-     "startSec": 498
+     "title": "Form and structure",
+     "startSec": 323
     },
     {
-     "title": "What each system counts",
-     "startSec": 555
+     "title": "Form and structure (continued)",
+     "startSec": 360
     },
     {
-     "title": "Beats and offbeats",
-     "startSec": 613
+     "title": "Metrical families by language",
+     "startSec": 370
     },
     {
-     "title": "Description or accusation",
-     "startSec": 668
+     "title": "How it has been read",
+     "startSec": 408
     },
     {
-     "title": "One competent performance",
-     "startSec": 726
+     "title": "How it has been read (continued)",
+     "startSec": 429
     },
     {
-     "title": "Pattern is not quality",
-     "startSec": 778
-    },
-    {
-     "title": "Scan and argue",
-     "startSec": 830
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 887
+     "title": "Limits and open questions",
+     "startSec": 445
     },
     {
      "title": "Sources",
-     "startSec": 941
+     "startSec": 466
     }
    ]
   }
@@ -28651,140 +28335,132 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "ghazal-qasida-forms",
   "code": "PO4",
-  "sourceHash": "26b6c4d009f96ccf90cb8962047b9fd5",
+  "sourceHash": "ff73a2d4ccd478d7fae4169f670b1572",
   "short": {
-   "durationSec": 546,
-   "bytes": 11769473,
+   "durationSec": 599,
+   "bytes": 13332748,
    "slides": 12,
-   "words": 1145,
+   "words": 1227,
    "chapters": [
     {
-     "title": "Couplets on one refrain",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Flashes, not one story",
-     "startSec": 45
+     "title": "The short answer",
+     "startSec": 35
     },
     {
-     "title": "Qasidas, Hafiz, Ghalib, Ali",
-     "startSec": 88
+     "title": "The short answer (continued)",
+     "startSec": 123
     },
     {
-     "title": "Hearing the return",
-     "startSec": 133
+     "title": "What you can say, and what not to claim",
+     "startSec": 164
     },
     {
-     "title": "Campsite, court, and Delhi",
-     "startSec": 178
-    },
-    {
-     "title": "The same verbal door",
+     "title": "The primary text",
      "startSec": 224
     },
     {
-     "title": "Matla, qafiya, radif, maqta",
-     "startSec": 273
+     "title": "Context and stakes",
+     "startSec": 337
     },
     {
-     "title": "The parts every ghazal shares",
-     "startSec": 319
+     "title": "Close reading",
+     "startSec": 364
     },
     {
-     "title": "Court power or single couplet",
-     "startSec": 363
+     "title": "Form and structure",
+     "startSec": 400
     },
     {
-     "title": "What translation drops",
-     "startSec": 411
+     "title": "Ghazal anatomy",
+     "startSec": 442
     },
     {
-     "title": "What you can and cannot claim",
-     "startSec": 459
+     "title": "How it has been read",
+     "startSec": 484
+    },
+    {
+     "title": "Limits and open questions",
+     "startSec": 522
     },
     {
      "title": "Sources",
-     "startSec": 503
+     "startSec": 572
     }
    ]
   },
   "deep": {
-   "durationSec": 973,
-   "bytes": 20579029,
-   "slides": 18,
-   "words": 2127,
+   "durationSec": 636,
+   "bytes": 14492376,
+   "slides": 16,
+   "words": 1332,
    "chapters": [
     {
-     "title": "Couplets on one refrain",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "Flashes, not one story",
-     "startSec": 52
+     "title": "The short answer",
+     "startSec": 35
     },
     {
-     "title": "Qasidas, Hafiz, Ghalib, Ali",
-     "startSec": 118
+     "title": "The short answer (continued)",
+     "startSec": 103
     },
     {
-     "title": "Hearing the return",
-     "startSec": 174
+     "title": "What you can say, and what not to claim",
+     "startSec": 163
     },
     {
-     "title": "Campsite, journey, praise",
-     "startSec": 231
+     "title": "The primary text",
+     "startSec": 220
     },
     {
-     "title": "Court vocabulary, Delhi metaphysics",
-     "startSec": 282
+     "title": "Context and stakes",
+     "startSec": 327
     },
     {
-     "title": "Swings stitched by refrain",
-     "startSec": 335
+     "title": "Context and stakes (continued)",
+     "startSec": 353
     },
     {
-     "title": "The same verbal door, the signature",
-     "startSec": 384
+     "title": "Close reading",
+     "startSec": 365
     },
     {
-     "title": "Matla, qafiya, radif, maqta",
-     "startSec": 438
+     "title": "Close reading (continued)",
+     "startSec": 401
     },
     {
-     "title": "Quantitative metre, English discipline",
-     "startSec": 491
+     "title": "Form and structure",
+     "startSec": 415
     },
     {
-     "title": "The parts every ghazal shares",
-     "startSec": 545
+     "title": "Form and structure (continued)",
+     "startSec": 457
     },
     {
-     "title": "Cruelty as court power",
-     "startSec": 600
+     "title": "Ghazal anatomy",
+     "startSec": 481
     },
     {
-     "title": "Whole poem or single couplet",
-     "startSec": 656
+     "title": "How it has been read",
+     "startSec": 522
     },
     {
-     "title": "What translation drops",
-     "startSec": 710
+     "title": "How it has been read (continued)",
+     "startSec": 544
     },
     {
-     "title": "Named translators or nothing",
-     "startSec": 761
-    },
-    {
-     "title": "Hear the refrain in Ghalib",
-     "startSec": 817
-    },
-    {
-     "title": "What you can and cannot claim",
-     "startSec": 871
+     "title": "Limits and open questions",
+     "startSec": 560
     },
     {
      "title": "Sources",
-     "startSec": 921
+     "startSec": 610
     }
    ]
   }
@@ -30045,144 +29721,132 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "detective-crime-fiction",
   "code": "GE2",
-  "sourceHash": "b7ad2f2d0d2a55c5ef8ab432b004b2bc",
+  "sourceHash": "3299c40853e827619206dcf7c7a68174",
   "short": {
-   "durationSec": 521,
-   "bytes": 11073379,
+   "durationSec": 431,
+   "bytes": 10075737,
    "slides": 12,
-   "words": 1123,
+   "words": 875,
    "chapters": [
     {
-     "title": "Reading as clue-work",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "A gap in knowledge",
-     "startSec": 43
+     "title": "The short answer",
+     "startSec": 21
     },
     {
-     "title": "Dupin to honkaku",
+     "title": "What you can say, and what not to claim",
      "startSec": 88
     },
     {
-     "title": "Always the woman",
-     "startSec": 131
+     "title": "The primary text",
+     "startSec": 110
     },
     {
-     "title": "Traces become legible",
-     "startSec": 169
+     "title": "A passage to read closely",
+     "startSec": 173
     },
     {
-     "title": "Ordinary details promoted",
-     "startSec": 213
+     "title": "Context and stakes",
+     "startSec": 191
     },
     {
-     "title": "Two stories at once",
-     "startSec": 254
+     "title": "Close reading",
+     "startSec": 227
+    },
+    {
+     "title": "Form and structure",
+     "startSec": 243
     },
     {
      "title": "From trace to solution",
-     "startSec": 299
+     "startSec": 258
     },
     {
-     "title": "Knight against Moretti",
-     "startSec": 345
+     "title": "How it has been read",
+     "startSec": 283
     },
     {
-     "title": "Beyond the puzzle",
-     "startSec": 390
-    },
-    {
-     "title": "What you can say",
-     "startSec": 431
+     "title": "Limits and open questions",
+     "startSec": 325
     },
     {
      "title": "Sources",
-     "startSec": 476
+     "startSec": 364
     }
    ]
   },
   "deep": {
-   "durationSec": 1017,
-   "bytes": 21517010,
-   "slides": 19,
-   "words": 2229,
+   "durationSec": 507,
+   "bytes": 11942521,
+   "slides": 16,
+   "words": 1044,
    "chapters": [
     {
-     "title": "Reading as clue-work",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "A gap in knowledge",
-     "startSec": 56
+     "title": "The short answer",
+     "startSec": 21
     },
     {
-     "title": "Evidence and belief",
-     "startSec": 113
+     "title": "What you can say, and what not to claim",
+     "startSec": 89
     },
     {
-     "title": "Dupin to honkaku",
-     "startSec": 166
+     "title": "The primary text",
+     "startSec": 111
     },
     {
-     "title": "Always the woman",
-     "startSec": 217
+     "title": "A passage to read closely",
+     "startSec": 174
     },
     {
-     "title": "Traces become legible",
+     "title": "Context and stakes",
+     "startSec": 192
+    },
+    {
+     "title": "Context and stakes (continued)",
+     "startSec": 226
+    },
+    {
+     "title": "Close reading",
+     "startSec": 247
+    },
+    {
+     "title": "Close reading (continued)",
      "startSec": 263
     },
     {
-     "title": "Christie tests fair play",
-     "startSec": 317
+     "title": "Form and structure",
+     "startSec": 285
     },
     {
-     "title": "Ordinary details promoted",
-     "startSec": 363
-    },
-    {
-     "title": "Adler outwits Holmes",
-     "startSec": 418
-    },
-    {
-     "title": "Two stories at once",
-     "startSec": 469
-    },
-    {
-     "title": "Fair play and red herrings",
-     "startSec": 517
+     "title": "Form and structure (continued)",
+     "startSec": 299
     },
     {
      "title": "From trace to solution",
-     "startSec": 581
+     "startSec": 336
     },
     {
-     "title": "Knight against Moretti",
-     "startSec": 633
+     "title": "How it has been read",
+     "startSec": 362
     },
     {
-     "title": "Todorov's typology",
-     "startSec": 686
+     "title": "How it has been read (continued)",
+     "startSec": 379
     },
     {
-     "title": "Beyond the puzzle",
-     "startSec": 741
-    },
-    {
-     "title": "Uneven translation",
-     "startSec": 793
-    },
-    {
-     "title": "Audit the clue-work",
-     "startSec": 857
-    },
-    {
-     "title": "What you can say",
-     "startSec": 902
+     "title": "Limits and open questions",
+     "startSec": 403
     },
     {
      "title": "Sources",
-     "startSec": 957
+     "startSec": 441
     }
    ]
   }
@@ -30335,144 +29999,140 @@ export const LECTURE_MANIFEST: LitLectureEntry[] = [
  {
   "slug": "fantasy-literature",
   "code": "GE4",
-  "sourceHash": "d7032f724d2626f85fe4ca0759b8eed7",
+  "sourceHash": "3a346816eef0f3bb05ff7041e9930516",
   "short": {
-   "durationSec": 523,
-   "bytes": 11245057,
-   "slides": 12,
-   "words": 1145,
+   "durationSec": 462,
+   "bytes": 10654214,
+   "slides": 13,
+   "words": 954,
    "chapters": [
     {
-     "title": "Living in a secondary world",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "How the fantastic enters",
-     "startSec": 40
+     "title": "The short answer",
+     "startSec": 21
     },
     {
-     "title": "MacDonald to Okorafor",
-     "startSec": 86
+     "title": "The short answer (continued)",
+     "startSec": 100
     },
     {
-     "title": "A hole that means comfort",
-     "startSec": 130
+     "title": "What you can say, and what not to claim",
+     "startSec": 154
     },
     {
-     "title": "MacDonald and Tolkien",
-     "startSec": 173
+     "title": "The primary text",
+     "startSec": 212
     },
     {
-     "title": "Contract inside the quest",
-     "startSec": 222
+     "title": "A passage to read closely",
+     "startSec": 267
     },
     {
-     "title": "Portal and immersive",
-     "startSec": 266
+     "title": "Context and stakes",
+     "startSec": 279
     },
     {
-     "title": "Four modes of entry",
-     "startSec": 311
+     "title": "Close reading",
+     "startSec": 298
     },
     {
-     "title": "Attebery against Mendlesohn",
-     "startSec": 351
+     "title": "Form and structure",
+     "startSec": 323
     },
     {
-     "title": "Whose logic looks deviant",
-     "startSec": 394
+     "title": "Mendlesohn's four modes",
+     "startSec": 350
     },
     {
-     "title": "What you can say",
-     "startSec": 440
+     "title": "How it has been read",
+     "startSec": 381
+    },
+    {
+     "title": "Limits and open questions",
+     "startSec": 405
     },
     {
      "title": "Sources",
-     "startSec": 483
+     "startSec": 443
     }
    ]
   },
   "deep": {
-   "durationSec": 1074,
-   "bytes": 22601979,
-   "slides": 19,
-   "words": 2347,
+   "durationSec": 542,
+   "bytes": 12530745,
+   "slides": 17,
+   "words": 1128,
    "chapters": [
     {
-     "title": "Living in a secondary world",
+     "title": "Introduction",
      "startSec": 0
     },
     {
-     "title": "How the fantastic enters",
-     "startSec": 52
+     "title": "The short answer",
+     "startSec": 21
     },
     {
-     "title": "Maps carry ideas",
-     "startSec": 118
+     "title": "The short answer (continued)",
+     "startSec": 78
     },
     {
-     "title": "MacDonald to Okorafor",
-     "startSec": 166
+     "title": "What you can say, and what not to claim",
+     "startSec": 157
     },
     {
-     "title": "A hole that means comfort",
-     "startSec": 223
+     "title": "The primary text",
+     "startSec": 215
     },
     {
-     "title": "MacDonald and Tolkien",
-     "startSec": 279
+     "title": "A passage to read closely",
+     "startSec": 269
     },
     {
-     "title": "Maps become expectations",
-     "startSec": 340
+     "title": "Context and stakes",
+     "startSec": 281
     },
     {
-     "title": "Contract inside the quest",
-     "startSec": 399
+     "title": "Context and stakes (continued)",
+     "startSec": 300
     },
     {
-     "title": "Sunny and the Leopard People",
-     "startSec": 467
+     "title": "Close reading",
+     "startSec": 309
     },
     {
-     "title": "Portal and immersive",
-     "startSec": 525
+     "title": "Close reading (continued)",
+     "startSec": 332
     },
     {
-     "title": "Intrusion and liminal",
-     "startSec": 576
+     "title": "Form and structure",
+     "startSec": 392
     },
     {
-     "title": "Four modes of entry",
-     "startSec": 627
+     "title": "Form and structure (continued)",
+     "startSec": 420
     },
     {
-     "title": "Attebery against Mendlesohn",
-     "startSec": 681
+     "title": "Mendlesohn's four modes",
+     "startSec": 429
     },
     {
-     "title": "Tolkien defends escape",
-     "startSec": 736
+     "title": "How it has been read",
+     "startSec": 458
     },
     {
-     "title": "Whose logic looks deviant",
-     "startSec": 796
+     "title": "How it has been read (continued)",
+     "startSec": 476
     },
     {
-     "title": "Consistency, not realism",
-     "startSec": 861
-    },
-    {
-     "title": "Classify, then complicate",
-     "startSec": 916
-    },
-    {
-     "title": "What you can say",
-     "startSec": 969
+     "title": "Limits and open questions",
+     "startSec": 482
     },
     {
      "title": "Sources",
-     "startSec": 1025
+     "startSec": 523
     }
    ]
   }

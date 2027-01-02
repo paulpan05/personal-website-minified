@@ -503,17 +503,17 @@
    "entry": {
     "invitation": "Meet a poet who turns political rejection into a cosmic journey of complaint, fragrance, and flight.",
     "whyItMatters": "Li Sao created a durable Chinese figure: the loyal minister, slandered and exiled, whose purity indicts a corrupt court. Later poets invoke Qu Yuan whenever integrity and power part company.",
-    "shortAnswer": "The Chu Ci, or Songs of the South, gathers poems linked to the southern state of Chu and above all to Qu Yuan, a minister said to have been slandered, exiled, and finally to have drowned himself. Li Sao, 'Encountering Sorrow', is its longest and most famous poem: the speaker recounts his lineage and cultivation, protests his loyalty, seeks a worthy ruler or divine mate through journeys and failed audiences, and ends unresolved. Its language is lush, allusive, and fragrant with plants that stand for virtue. How much is Qu Yuan's own work, and how much later attribution and legend, is genuinely uncertain. That uncertainty matters, because the exiled-poet figure was built by the poems, by Sima Qian's biography, and by centuries of imitation together.",
+    "shortAnswer": "The Chu Ci, or Songs of the South, gathers poems linked to the southern state of Chu and above all to Qu Yuan, a minister said to have been slandered, exiled, and finally to have drowned himself. Li Sao, 'Encountering Sorrow', is its longest and most famous poem: the speaker recounts his lineage and cultivation, protests his loyalty, and seeks a worthy ruler or divine mate through journeys and failed audiences. The search finds no one, but the poem does not simply trail off: its closing coda vows to follow Peng Xian. Wang Yi, the Han commentator, read Peng Xian as an upright Shang minister who drowned himself when his advice was rejected, so tradition hears the vow as foreshadowing suicide; another reading takes Peng and Xian as two shamans, and the vow as withdrawal to join them. Which ending the poem has is therefore part of what must be argued, not assumed. The anthology also holds unlike pieces — the Jiu Ge spirit hymns and Tian Wen's unanswered questions to Heaven — so Li Sao's first-person lament is one Chu Ci mode, not the whole collection. Its language is lush, allusive, and fragrant with plants that stand for virtue. How much is Qu Yuan's own work, and how much later attribution and legend, is genuinely uncertain. That uncertainty matters, because the exiled-poet figure was built by the poems, by Sima Qian's biography, and by centuries of imitation together.",
     "canSay": [
-     "Li Sao joins autobiography, complaint, and spirit journey.",
+     "Li Sao joins autobiography, complaint, spirit journey, and a closing Peng Xian vow.",
      "Fragrant plants and dress figure moral purity.",
      "Qu Yuan's biography mixes early record and later legend."
     ],
     "shouldNotClaim": [
      "Every Chu Ci poem is certainly by the historical Qu Yuan.",
-     "The poem is a transparent diary of known events."
+     "That the Peng Xian ending plainly records a suicide, or that the poem is a transparent diary of known events."
     ],
-    "sixtySeconds": "Li Sao gives us the loyal exile whose fragrance exposes a corrupt court. Its speaker journeys to heaven and fails to find a worthy audience. Poem, biography, and legend built that figure together."
+    "sixtySeconds": "Li Sao gives us the loyal exile whose fragrance exposes a corrupt court. Its speaker journeys to heaven, finds no worthy audience, and closes by vowing to follow Peng Xian — read traditionally as a suicide foreshadowed, by others as withdrawal. Poem, biography, and legend built that figure together."
    },
    "primary": {
     "work": "Chu Ci selections including Li Sao, Jiu Ge, and Tian Wen",
@@ -522,9 +522,9 @@
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "路漫漫其修遠兮，吾將上下而求索。",
-     "attribution": "Li Sao, in the public-domain Chinese original. The module's literal gloss: the road is long and far, and the speaker will search above and below. Read David Hawkes's named translation alongside; no translation is quoted here."
+     "attribution": "Li Sao, in the public-domain Chinese original; some editions read the variant 路曼曼其脩遠兮 for the first line. The module's literal gloss: the road is long and far, and the speaker will search above and below. Read David Hawkes's named translation alongside; no translation is quoted here."
     },
-    "readingNote": "Read Hawkes's introduction, then Li Sao entire in his translation, then one shorter Chu Ci piece for contrast. The Chinese original is public domain and openly available at the Chinese Text Project; its machine renderings are not scholarly translations. Hawkes's translation is in copyright, so use a library or purchased copy."
+    "readingNote": "Read Hawkes's General Introduction, then Li Sao entire in his translation, then one Jiu Ge hymn (for example 'The Lady of the Xiang') and the opening questions of Tian Wen for contrast: spirit hymn and cosmic interrogation beside first-person lament. The Chinese original is public domain and openly available at the Chinese Text Project; its machine renderings are not scholarly translations. Hawkes's translation is in copyright, so use a library or purchased copy."
    },
    "sections": [
     {
@@ -536,7 +536,7 @@
        "sourceRefs": [
         {
          "sourceId": "hawkes-songs-south",
-         "locator": "the introduction and 'Li Sao'"
+         "locator": "General Introduction, pp. 15-66"
         }
        ]
       },
@@ -545,16 +545,24 @@
        "sourceRefs": [
         {
          "sourceId": "hawkes-songs-south",
-         "locator": "the introduction and 'Li Sao'"
+         "locator": "General Introduction, pp. 15-66"
+        },
+        {
+         "sourceId": "cambridge-chinese-1",
+         "locator": "Martin Kern, ch. 1, §XII, 'Western Han Historical and Anecdotal Narrative', pp. 99-106"
         }
        ]
       },
       {
-       "text": "The Chu Ci anthology took shape over centuries; attribution of individual pieces to Qu Yuan or others is unevenly supported.",
+       "text": "The Chu Ci anthology took shape over centuries and holds unlike modes — Li Sao's lament, the Jiu Ge spirit hymns, Tian Wen's questions to Heaven; attribution of individual pieces to Qu Yuan or others is unevenly supported.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-chinese-1",
-         "locator": "the discussion of Chu Ci and early southern poetry"
+         "locator": "Martin Kern, ch. 1, §X, 'The Verses of Chu', pp. 76-85"
+        },
+        {
+         "sourceId": "hawkes-songs-south",
+         "locator": "'Jiu ge' ('Nine Songs'), from p. 95; 'Tian wen' ('Heavenly Questions')"
         }
        ]
       }
@@ -569,16 +577,20 @@
        "sourceRefs": [
         {
          "sourceId": "hawkes-songs-south",
-         "locator": "'Li Sao'"
+         "locator": "'Li Sao' ('On Encountering Trouble'), pp. 67-94, and its Notes"
         }
        ]
       },
       {
-       "text": "Journeys upward and outward repeatedly end in failed audiences, so movement itself measures rejection.",
+       "text": "Journeys upward and outward repeatedly end in failed audiences, so movement itself measures rejection; the closing coda then vows to follow Peng Xian, whom Wang Yi read as a drowned Shang minister and others as two shamans — suicide foreshadowed or withdrawal, the ending must be argued.",
        "sourceRefs": [
         {
+         "sourceId": "hawkes-songs-south",
+         "locator": "'Li Sao' ('On Encountering Trouble'), pp. 67-94, and its Notes (closing coda)"
+        },
+        {
          "sourceId": "owen-anthology",
-         "locator": "the Chu Ci selections, including Li Sao, and headnotes"
+         "locator": "'The Li Sao', pp. 162-175 (Owen trans.) (closing coda)"
         }
        ]
       },
@@ -587,7 +599,7 @@
        "sourceRefs": [
         {
          "sourceId": "hawkes-songs-south",
-         "locator": "'Li Sao'"
+         "locator": "'Li Sao' ('On Encountering Trouble'), pp. 67-94, and its Notes"
         }
        ]
       }
@@ -602,7 +614,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-chinese-1",
-         "locator": "the discussion of Chu Ci and early southern poetry"
+         "locator": "Martin Kern, ch. 1, §X, 'The Verses of Chu', pp. 76-85"
         }
        ]
       },
@@ -611,7 +623,11 @@
        "sourceRefs": [
         {
          "sourceId": "hawkes-songs-south",
-         "locator": "the introduction and 'Li Sao'"
+         "locator": "General Introduction, pp. 15-66"
+        },
+        {
+         "sourceId": "hawkes-songs-south",
+         "locator": "'Li Sao' ('On Encountering Trouble'), pp. 67-94, and its Notes"
         }
        ]
       },
@@ -620,7 +636,11 @@
        "sourceRefs": [
         {
          "sourceId": "owen-anthology",
-         "locator": "the Chu Ci selections, including Li Sao, and headnotes"
+         "locator": "'The Chu-ci: Lyrics of Chu', headnote, pp. 155-156"
+        },
+        {
+         "sourceId": "owen-anthology",
+         "locator": "'The Li Sao', pp. 162-175 (Owen trans.)"
         }
        ]
       }
@@ -635,7 +655,7 @@
        "sourceRefs": [
         {
          "sourceId": "hawkes-songs-south",
-         "locator": "the introduction and 'Li Sao'"
+         "locator": "General Introduction, pp. 15-66"
         }
        ]
       },
@@ -644,7 +664,11 @@
        "sourceRefs": [
         {
          "sourceId": "owen-anthology",
-         "locator": "the Chu Ci selections, including Li Sao, and headnotes"
+         "locator": "'The Chu-ci: Lyrics of Chu', headnote, pp. 155-156"
+        },
+        {
+         "sourceId": "owen-anthology",
+         "locator": "'The Li Sao', pp. 162-175 (Owen trans.)"
         }
        ]
       },
@@ -653,7 +677,11 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-chinese-1",
-         "locator": "the discussion of Sima Qian and the Chu Ci tradition"
+         "locator": "Martin Kern, ch. 1, §X, 'The Verses of Chu', pp. 76-85"
+        },
+        {
+         "sourceId": "cambridge-chinese-1",
+         "locator": "Martin Kern, ch. 1, §XII, 'Western Han Historical and Anecdotal Narrative', pp. 99-106"
         }
        ]
       }
@@ -664,11 +692,15 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Authorship and dating of Chu Ci pieces remain disputed, so biographical readings must state their assumptions.",
+       "text": "Authorship and dating of Chu Ci pieces remain disputed, and Peng Xian's identity with them, so biographical readings — including any suicide reading of the ending — must state their assumptions.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-chinese-1",
-         "locator": "the discussion of Chu Ci and early southern poetry"
+         "locator": "Martin Kern, ch. 1, §X, 'The Verses of Chu', pp. 76-85"
+        },
+        {
+         "sourceId": "hawkes-songs-south",
+         "locator": "'Li Sao' ('On Encountering Trouble'), pp. 67-94, and its Notes (closing coda)"
         }
        ]
       },
@@ -677,7 +709,11 @@
        "sourceRefs": [
         {
          "sourceId": "hawkes-songs-south",
-         "locator": "the introduction and 'Li Sao'"
+         "locator": "General Introduction, pp. 15-66"
+        },
+        {
+         "sourceId": "hawkes-songs-south",
+         "locator": "'Li Sao' ('On Encountering Trouble'), pp. 67-94, and its Notes"
         }
        ]
       }
@@ -687,7 +723,7 @@
    "diagram": {
     "kind": "flow",
     "title": "Li Sao journey structure",
-    "caption": "Ascent and search without arrival.",
+    "caption": "Ascent and search without arrival, closing in the Peng Xian vow.",
     "items": [
      {
       "label": "Lineage",
@@ -706,8 +742,8 @@
       "detail": "Above and below, no worthy mate found"
      },
      {
-      "label": "Unresolved end",
-      "detail": "Loyalty kept, recognition refused"
+      "label": "Peng Xian vow",
+      "detail": "Coda: follow Peng Xian — drowned minister in Wang Yi's reading, shamans in another"
      }
     ]
    },
@@ -742,7 +778,11 @@
      "sourceRefs": [
       {
        "sourceId": "hawkes-songs-south",
-       "locator": "the introduction and 'Li Sao'"
+       "locator": "General Introduction, pp. 15-66"
+      },
+      {
+       "sourceId": "hawkes-songs-south",
+       "locator": "'Li Sao' ('On Encountering Trouble'), pp. 67-94, and its Notes"
       }
      ]
     },
@@ -753,7 +793,7 @@
      "sourceRefs": [
       {
        "sourceId": "owen-anthology",
-       "locator": "the Chu Ci selections, including Li Sao, and headnotes"
+       "locator": "'The Li Sao', pp. 162-175 (Owen trans.)"
       }
      ]
     },
@@ -764,7 +804,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-chinese-1",
-       "locator": "the discussion of Chu Ci and early southern poetry"
+       "locator": "Martin Kern, ch. 1, §X, 'The Verses of Chu', pp. 76-85"
       }
      ]
     },
@@ -775,7 +815,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-chinese-1",
-       "locator": "the discussion of Chu Ci and early southern poetry"
+       "locator": "Martin Kern, ch. 1, §XII, 'Western Han Historical and Anecdotal Narrative', pp. 99-106"
       }
      ]
     },
@@ -786,7 +826,7 @@
      "sourceRefs": [
       {
        "sourceId": "hawkes-songs-south",
-       "locator": "the introduction and 'Li Sao'"
+       "locator": "General Introduction, pp. 15-66"
       }
      ]
     },
@@ -797,7 +837,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-chinese-1",
-       "locator": "the discussion of Chu Ci and early southern poetry"
+       "locator": "Martin Kern, ch. 1, §X, 'The Verses of Chu', pp. 76-85"
       }
      ]
     }
@@ -808,16 +848,20 @@
      "question": "Li Sao's speaker presents himself chiefly as:",
      "options": [
       "A loyal minister, slandered and exiled",
-      "A court jester mocking the king before courtiers",
-      "A victorious general returning home from the war",
-      "A travelling merchant seeking silk and credit"
+      "A court poet praising the king who has restored him to favour",
+      "A recluse who has renounced loyalty to Chu and its court",
+      "A historian recording Chu's victories over rival states impartially"
      ],
      "correct": 0,
      "explanation": "The speaker protests loyalty after slander and exile.",
      "sourceRefs": [
       {
        "sourceId": "hawkes-songs-south",
-       "locator": "the introduction and 'Li Sao'"
+       "locator": "General Introduction, pp. 15-66"
+      },
+      {
+       "sourceId": "hawkes-songs-south",
+       "locator": "'Li Sao' ('On Encountering Trouble'), pp. 67-94, and its Notes"
       }
      ]
     },
@@ -835,7 +879,7 @@
      "sourceRefs": [
       {
        "sourceId": "owen-anthology",
-       "locator": "the Chu Ci selections, including Li Sao, and headnotes"
+       "locator": "'The Li Sao', pp. 162-175 (Owen trans.)"
       }
      ]
     },
@@ -849,11 +893,11 @@
       "Coronation and restoration at court"
      ],
      "correct": 1,
-     "explanation": "Audiences fail; the search stays unresolved.",
+     "explanation": "Audiences fail and no worthy mate is found; the poem closes instead with the Peng Xian vow, whose meaning is disputed.",
      "sourceRefs": [
       {
        "sourceId": "hawkes-songs-south",
-       "locator": "'Li Sao'"
+       "locator": "'Li Sao' ('On Encountering Trouble'), pp. 67-94, and its Notes"
       }
      ]
     },
@@ -871,7 +915,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-chinese-1",
-       "locator": "the discussion of Chu Ci and early southern poetry"
+       "locator": "Martin Kern, ch. 1, §X, 'The Verses of Chu', pp. 76-85"
       }
      ]
     },
@@ -889,7 +933,7 @@
      "sourceRefs": [
       {
        "sourceId": "hawkes-songs-south",
-       "locator": "the introduction and 'Li Sao'"
+       "locator": "General Introduction, pp. 15-66"
       }
      ]
     },
@@ -907,7 +951,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-chinese-1",
-       "locator": "the discussion of Chu Ci and early southern poetry"
+       "locator": "Martin Kern, ch. 1, §X, 'The Verses of Chu', pp. 76-85"
       }
      ]
     }
@@ -961,7 +1005,11 @@
     "sourceRefs": [
      {
       "sourceId": "hawkes-songs-south",
-      "locator": "'Li Sao' and the introduction on Chu religion"
+      "locator": "'Li Sao' ('On Encountering Trouble'), pp. 67-94, and its Notes"
+     },
+     {
+      "sourceId": "hawkes-songs-south",
+      "locator": "General Introduction, pp. 15-66"
      }
     ]
    }
@@ -5062,26 +5110,26 @@
    "accelerated": false,
    "entry": {
     "invitation": "Modernity arrives not only in streets and manifestos, but in diaries, kitchens, marriages, and occupied Shanghai flats.",
-    "whyItMatters": "Women writers test May Fourth promises against household power and war. Eileen Chang's anti-romances became modern Chinese fiction's most influential style.",
-    "shortAnswer": "May Fourth promised the 'new woman': educated, choosing love, escaping the patriarchal family. Women writers recorded the bill. Ding Ling's Miss Sophia's Diary (1928) gave female desire a frank, restless first person; Xiao Hong remembered a northeastern village and a woman's suffering body under war and poverty. Eileen Chang, writing in Japanese-occupied Shanghai, refused uplift altogether. Love in a Fallen City lets a divorced woman win marriage only because Hong Kong falls; The Golden Cangue shows a woman deformed by the family that bought her. Chang's glittering surfaces — clothes, rooms, gestures — carry historical pressure without slogans. Together these writers move modernity indoors, where power actually lives. Their work also complicates any account in which modern literature moves simply from tradition to liberation.",
+    "whyItMatters": "May Fourth — the 1919 protest movement and the wider New Culture campaign for vernacular literature, science, democracy, and women's emancipation — promised a 'new woman'; women writers tested that promise against household power and war. Eileen Chang's anti-romances show how marriage and money, not liberation, decide her heroines' fates.",
+    "shortAnswer": "May Fourth, the movement that took its name from the Beijing student protests of 4 May 1919 and grew into a wider campaign for cultural and social reform, promised the 'new woman': educated, choosing love, escaping the patriarchal family. Women writers recorded the bill. Ding Ling's Miss Sophia's Diary, written in 1927 and published in 1928, gave female desire a frank, restless first person. Xiao Hong, writing Tales of Hulan River in wartime exile, remembered the northeastern town of her childhood and the suffering it inflicted, above all on women. Eileen Chang, writing in Japanese-occupied Shanghai, often withholds redemptive uplift: Love in a Fallen City lets a divorced woman win marriage only because Hong Kong falls, and The Golden Cangue shows a woman deformed by the family that bought her. Chang's glittering surfaces — clothes, rooms, gestures — carry historical pressure without slogans. Together these writers move modernity indoors, where power actually lives, and complicate any account in which modern literature moves simply from tradition to liberation.",
     "canSay": [
      "Ding Ling gives female desire a frank diary voice.",
-     "Xiao Hong writes village, body, and war.",
-     "Chang's anti-romance refuses May Fourth uplift."
+     "Xiao Hong writes a remembered childhood town, the body, and endurance.",
+     "Chang's anti-romance tests May Fourth uplift against marriage and money."
     ],
     "shouldNotClaim": [
      "Women writers merely illustrated male reform programmes.",
      "Chang is only a writer of romantic love stories."
     ],
-    "sixtySeconds": "Ding Ling and Xiao Hong test new-woman promises against family, body, and war. Eileen Chang turns occupied Shanghai surfaces into historical pressure. Modernity moves indoors, where power lives."
+    "sixtySeconds": "Ding Ling and Xiao Hong test new-woman promises against family, body, and memory. Eileen Chang turns occupied Shanghai surfaces into historical pressure. Modernity moves indoors, where power lives."
    },
    "primary": {
     "work": "Eileen Chang, Love in a Fallen City and The Golden Cangue; Ding Ling, Miss Sophia's Diary; Xiao Hong, Tales of Hulan River excerpts",
-    "edition": "Eileen Chang, Love in a Fallen City and Other Stories, translated by Karen S. Kingsbury (NYRB Classics, 2007); Ding Ling, 'Miss Sophia's Diary' (written 1927, published 1928), translated by Tani E. Barlow, in Tani E. Barlow with Gary J. Bjorge (eds.), I Myself Am a Woman: Selected Writings of Ding Ling (Beacon Press, 1989); Xiao Hong, Tales of Hulan River, translated by Howard Goldblatt (Indiana University Press)",
-    "translator": "Karen S. Kingsbury; Tani E. Barlow (Ding Ling); Howard Goldblatt",
+    "edition": "Eileen Chang, Love in a Fallen City and Other Stories, translated by Karen S. Kingsbury and Eileen Chang (NYRB Classics, 2006), with 'Love in a Fallen City' in Kingsbury's translation and 'The Golden Cangue' in Chang's own translation; Ding Ling, 'Miss Sophia's Diary' (written 1927, published 1928), translated by Tani E. Barlow, in Tani E. Barlow with Gary J. Bjorge (eds.), I Myself Am a Woman: Selected Writings of Ding Ling (Beacon Press, 1989); Xiao Hong, Tales of Hulan River, translated by Howard Goldblatt (Indiana University Press)",
+    "translator": "Karen S. Kingsbury and Eileen Chang (Chang stories, as specified in the edition note); Tani E. Barlow (Ding Ling); Howard Goldblatt (Xiao Hong)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read one Chang novella in Kingsbury, Miss Sophia's Diary in Barlow, and Tales of Hulan River excerpts in Goldblatt. No excerpt is quoted here because the assigned translations are in copyright; use library copies of the named editions."
+    "readingNote": "Read 'Love in a Fallen City' in Kingsbury's translation and 'The Golden Cangue' in Chang's own translation, both in the NYRB collection; Miss Sophia's Diary in Barlow's translation; and Tales of Hulan River excerpts in Goldblatt's translation. No excerpt is quoted here because the assigned translations are in copyright; use library copies of the named editions."
    },
    "sections": [
     {
@@ -5107,11 +5155,11 @@
        ]
       },
       {
-       "text": "War with Japan displaced Xiao Hong and shadowed writing across the 1930s and 1940s.",
+       "text": "Xiao Hong wrote Tales of Hulan River in wartime exile, looking back to the northeastern town of her childhood — the time of composition and the time remembered are different.",
        "sourceRefs": [
         {
-         "sourceId": "chow-modernity",
-         "locator": "the discussion of women, modernity, and reading between West and East"
+         "sourceId": "goldblatt-xiaohong",
+         "locator": "Tales of Hulan River, in Howard Goldblatt's translation"
         }
        ]
       }
@@ -5143,8 +5191,8 @@
        "text": "The Golden Cangue follows Qiqiao from bought bride to tyrannical mother, damage reproducing itself.",
        "sourceRefs": [
         {
-         "sourceId": "chow-modernity",
-         "locator": "the discussion of women, modernity, and reading between West and East"
+         "sourceId": "kingsbury-chang",
+         "locator": "'The Golden Cangue', in Eileen Chang's own translation"
         }
        ]
       }
@@ -5173,11 +5221,11 @@
        ]
       },
       {
-       "text": "Xiao Hong's episodic village memory mixes lyric observation with scenes of cruelty and endurance.",
+       "text": "Xiao Hong's episodic memory of the Hulan town of her childhood mixes lyric observation with scenes of cruelty and endurance.",
        "sourceRefs": [
         {
-         "sourceId": "chow-modernity",
-         "locator": "the discussion of women, modernity, and reading between West and East"
+         "sourceId": "goldblatt-xiaohong",
+         "locator": "Tales of Hulan River, in Howard Goldblatt's translation: the remembered Hulan town"
         }
        ]
       }
@@ -5230,11 +5278,11 @@
        ]
       },
       {
-       "text": "Kingsbury's translations are in copyright and stylistically strong; wording claims should name her and the edition used.",
+       "text": "The NYRB Chang translations are in copyright and split between translators — Kingsbury for 'Love in a Fallen City', Chang herself for 'The Golden Cangue' — so wording claims should name the story's translator and the edition used.",
        "sourceRefs": [
         {
          "sourceId": "kingsbury-chang",
-         "locator": "'Love in a Fallen City' and 'The Golden Cangue'"
+         "locator": "'Love in a Fallen City' in Karen S. Kingsbury's translation and 'The Golden Cangue' in Eileen Chang's own translation"
         }
        ]
       }
@@ -5256,7 +5304,7 @@
      },
      {
       "label": "Xiao Hong",
-      "detail": "Village body under war"
+      "detail": "Childhood town remembered in exile"
      },
      {
       "label": "Eileen Chang",
@@ -5293,8 +5341,8 @@
     {
      "id": "kingsbury-chang",
      "title": "Love in a Fallen City and Other Stories",
-     "author": "Eileen Chang, translated by Karen S. Kingsbury",
-     "publisher": "NYRB Classics, 2007",
+     "author": "Eileen Chang, translated by Karen S. Kingsbury and Eileen Chang ('The Golden Cangue' translated by Chang herself)",
+     "publisher": "NYRB Classics, 2006",
      "kind": "primary-text"
     },
     {
@@ -5316,7 +5364,7 @@
     {
      "id": "CN11-C1",
      "front": "Who wrote Miss Sophia's Diary?",
-     "back": "Ding Ling, in 1928.",
+     "back": "Ding Ling — written in 1927, published in 1928.",
      "sourceRefs": [
       {
        "sourceId": "barlow-women",
@@ -5331,7 +5379,7 @@
      "sourceRefs": [
       {
        "sourceId": "kingsbury-chang",
-       "locator": "'Love in a Fallen City'"
+       "locator": "'Love in a Fallen City', in Karen S. Kingsbury's translation"
       }
      ]
     },
@@ -5341,19 +5389,19 @@
      "back": "The bought bride turned tyrannical mother in The Golden Cangue.",
      "sourceRefs": [
       {
-       "sourceId": "chow-modernity",
-       "locator": "the discussion of Eileen Chang and The Golden Cangue"
+       "sourceId": "kingsbury-chang",
+       "locator": "'The Golden Cangue', in Eileen Chang's own translation"
       }
      ]
     },
     {
      "id": "CN11-C4",
-     "front": "Who translated Chang for this module?",
-     "back": "Karen S. Kingsbury.",
+     "front": "Who translated the two Chang stories in this module?",
+     "back": "Karen S. Kingsbury translated 'Love in a Fallen City'; Eileen Chang translated 'The Golden Cangue' herself.",
      "sourceRefs": [
       {
        "sourceId": "kingsbury-chang",
-       "locator": "'Love in a Fallen City' and 'The Golden Cangue'"
+       "locator": "'Love in a Fallen City' in Karen S. Kingsbury's translation and 'The Golden Cangue' in Eileen Chang's own translation"
       }
      ]
     },
@@ -5430,8 +5478,8 @@
      "explanation": "Qiqiao's injury becomes tyranny.",
      "sourceRefs": [
       {
-       "sourceId": "chow-modernity",
-       "locator": "the discussion of women, modernity, and reading between West and East"
+       "sourceId": "kingsbury-chang",
+       "locator": "'The Golden Cangue', in Eileen Chang's own translation"
       }
      ]
     },
@@ -5459,15 +5507,15 @@
      "options": [
       "A southern treaty port in wartime",
       "A Beijing university in the 1920s",
-      "A northeastern village of her childhood",
+      "The northeastern town of her childhood",
       "A Shanghai ballroom and its dance hall crowd"
      ],
      "correct": 2,
-     "explanation": "Village memory under poverty and war.",
+     "explanation": "Written in wartime exile, it recalls the Hulan town of her childhood; the war belongs to its composition, not to the setting remembered.",
      "sourceRefs": [
       {
-       "sourceId": "chow-modernity",
-       "locator": "the discussion of women, modernity, and reading between West and East"
+       "sourceId": "goldblatt-xiaohong",
+       "locator": "Tales of Hulan River, in Howard Goldblatt's translation"
       }
      ]
     },
@@ -5493,7 +5541,7 @@
    "practice": {
     "id": "CN11-P1",
     "title": "Modernity indoors",
-    "prompt": "Compare Eileen Chang in Karen S. Kingsbury's translation with Ding Ling's Miss Sophia's Diary in Tani E. Barlow's translation. Argue how household, body, or city surface carries historical pressure.",
+    "prompt": "Compare Eileen Chang — 'Love in a Fallen City' in Karen S. Kingsbury's translation and 'The Golden Cangue' in Chang's own translation — with Ding Ling's Miss Sophia's Diary in Tani E. Barlow's translation. Argue how household, body, or city surface carries historical pressure.",
     "answerSections": [
      {
       "id": "claim",
@@ -5533,13 +5581,21 @@
     ],
     "modelAnswer": {
      "claim": "These writers locate modernity where power is exercised daily: marriage markets, rented rooms, and a body that cannot exit the family or the war.",
-     "evidence": "Sophia's diary in Barlow's translation turns desire into self-interrogation, while Chang in Kingsbury's lets Hong Kong's fall price a marriage in Love in a Fallen City and Qiqiao's household in The Golden Cangue convert injury into rule over others.",
-     "counter": "A public-history reading may call this private; the texts show the private sphere deciding who eats, marries, and survives."
+     "evidence": "Sophia's diary in Barlow's translation turns desire into self-interrogation, while Chang lets Hong Kong's fall price a marriage in 'Love in a Fallen City', in Kingsbury's translation, and Qiqiao's household in 'The Golden Cangue', in Chang's own translation, convert injury into rule over others.",
+     "counter": "The strongest rival is a public-history reading: May Fourth reform campaigns, the war with Japan, and the fall of Hong Kong are the real agents, and these interiors merely register forces decided elsewhere — on that view, Sophia's diary is a symptom of new-woman discourse and the heroine's marriage in 'Love in a Fallen City' a footnote to the war. That reading rightly insists the household is not sealed off from history, and the claim should concede it: war and reform supply the pressure. But it cannot explain the direction of the outcomes — why liberation talk leaves Sophia scrutinising herself, or why a city's fall, not love or reform, is what finally makes a marriage possible. The interiors are where public forces are converted into who may eat, marry, and survive, which is a mechanism, not a backdrop."
     },
     "sourceRefs": [
      {
       "sourceId": "huang-domesticity",
       "locator": "the discussion of Eileen Chang, Shanghai, war, and domesticity"
+     },
+     {
+      "sourceId": "kingsbury-chang",
+      "locator": "'Love in a Fallen City' in Karen S. Kingsbury's translation and 'The Golden Cangue' in Eileen Chang's own translation"
+     },
+     {
+      "sourceId": "barlow-dingling",
+      "locator": "'Miss Sophia's Diary', in Tani E. Barlow's translation"
      }
     ]
    }

@@ -1,75 +1,47 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
-import {
-  isBiologyHost,
-  isArtHost,
-  isCookingHost,
-  isEarthAstronomyHost,
-  isEconomicsHost,
-  isEtchHost,
-  isGeographyHost,
-  isHistoryHost,
-  isMathHost,
-  isLiteratureHost,
-  isFaithTechHost,
-  isLifeHost,
-  isApologeticsHost,
-  isPhysicsHost,
-  isTravelHost,
-  mainSiteForHost,
-} from '@/lib/study/hosts'
+import registry from '@/lib/surface-registry.json'
 
-// Per-host robots. Indexability is per-page metadata, not robots:
-// the subdomain surfaces are intentionally noindex (unlisted), and
-// a robots Disallow would stop crawlers fetching the page at all,
-// so they would never see the noindex and the URL could still be
-// indexed sight-unseen from links. Allow + noindex is therefore
-// the coherent pair for an unlisted surface (Etch audit F10).
-//
-// Sitemap directive: only hosts whose sitemap lists their own
-// indexable URLs advertise one. Etch hosts do not: their pages are
-// noindex and their sitemap is empty (see sitemap.ts), so pointing
-// crawlers at a sitemap there — previously the apex sitemap, which
-// lists only the apex homepage — was a conflicting signal.
+// Per-host robots derived from the surface registry
+// (src/lib/surface-registry.json). Indexability is per-page
+// metadata, not robots: a live noindex surface must stay crawlable
+// so crawlers see its noindex (a Disallow would let the URL be
+// indexed sight-unseen from links), so it allows crawling and
+// advertises no sitemap. Only hosts whose sitemap lists their own
+// indexable URLs (apexes, live indexable surfaces) advertise one.
+// Owner-only, not-live, and unknown hosts disallow everything and
+// never fall through to an apex sitemap.
 export const dynamic = 'force-dynamic'
 
 export default async function robots(): Promise<MetadataRoute.Robots> {
-  const host = (await headers()).get('host') ?? ''
-  // Travel is owner-only behind Access: never invite indexing,
-  // and never advertise a sitemap from a travel host.
-  if (isTravelHost(host)) {
-    return { rules: { userAgent: '*', disallow: '/' } }
-  }
-  if (
-    isEtchHost(host) ||
-    isCookingHost(host) ||
-    isGeographyHost(host) ||
-    isHistoryHost(host) ||
-    isMathHost(host) ||
-    isBiologyHost(host) ||
-    isLiteratureHost(host) ||
-    isArtHost(host) ||
-    isFaithTechHost(host) ||
-    isApologeticsHost(host) ||
-    isEarthAstronomyHost(host) ||
-    isPhysicsHost(host) ||
-    isEconomicsHost(host)
-  ) {
-    // Public-but-noindex surfaces: crawling allowed so the
-    // per-page noindex is seen; no sitemap advertised.
-    return { rules: { userAgent: '*', allow: '/' } }
-  }
-  const { domain } = mainSiteForHost(host)
-  if (isLifeHost(host)) {
-    // Public and indexable: advertise the life sitemap paired
-    // with the serving domain.
+  const host = ((await headers()).get('host') ?? '')
+    .toLowerCase()
+    .split(':')[0]
+  const { mainHosts, surfaces } = registry
+  const apex = mainHosts.find((m) => host === m || host === `www.${m}`)
+  const isDev =
+    host === 'localhost' ||
+    host === '127.0.0.1' ||
+    host.endsWith('.workers.dev')
+  if (apex || isDev) {
+    const domain = apex ?? mainHosts[0]
     return {
       rules: { userAgent: '*', allow: '/' },
-      sitemap: `https://life.${domain}/sitemap.xml`,
+      sitemap: `https://${domain}/sitemap.xml`,
     }
+  }
+  const domain = mainHosts.find((m) => host.endsWith(`.${m}`))
+  const surface = domain
+    ? surfaces.find((s) => host === `${s.subdomain}.${domain}`)
+    : undefined
+  if (!surface || !domain || surface.status !== 'live') {
+    return { rules: { userAgent: '*', disallow: '/' } }
+  }
+  if (!surface.indexable) {
+    return { rules: { userAgent: '*', allow: '/' } }
   }
   return {
     rules: { userAgent: '*', allow: '/' },
-    sitemap: `https://${domain}/sitemap.xml`,
+    sitemap: `https://${surface.subdomain}.${domain}/sitemap.xml`,
   }
 }

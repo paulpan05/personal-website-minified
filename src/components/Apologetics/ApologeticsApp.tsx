@@ -12,6 +12,7 @@ import {
 } from 'react'
 import { ApologeticsCitationLine } from '@/components/Apologetics/ScriptureCitation'
 import { LocalMergePrompt } from '@/components/Study/AuthForms'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 import {
   RubricAttemptView,
   RubricPromptList,
@@ -23,6 +24,7 @@ import type {
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import type { ApologeticsLectureEntry } from '@/lib/apologetics/lecture'
 import { ApologeticsLecturePlayer } from '@/components/Apologetics/LecturePlayer'
+import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 import type {
   ApologeticsCard,
   ApologeticsHomeData,
@@ -43,9 +45,9 @@ import {
   buildCardQueue,
   DEFAULT_NEW_CARDS_PER_DAY,
   dueCardCounts,
-  gradeCardSm2,
   introducedTodayKey,
 } from '@/lib/study/polish-logic'
+import { QuizPanel, SrsDeck } from '@/components/StudyForm/StudyForm'
 const SOURCE_KIND_LABELS: Record<string, string> = {
   'academic-book': 'academic book',
   'primary-text': 'primary text',
@@ -62,7 +64,10 @@ const SOURCE_KIND_LABELS: Record<string, string> = {
 
 /**
  * Apologetics client surfaces: home, argument-shaped unit reading,
- * flashcards, quiz, rubric practice. Own hosts (apologetics.*),
+ * flashcards, quiz, rubric practice. Routes stay per-unit; the
+ * activities are the shared Study-form controls (SrsDeck,
+ * QuizPanel, RubricPractice) with sf-pill controls elsewhere.
+ * Own hosts (apologetics.*),
  * progress under the stable section key `apologetics` via the shared
  * section-keyed state machinery. Public reading; sign-in only to
  * save and sync progress. Signed-out and no-database (local/preview)
@@ -299,11 +304,14 @@ export function ApologeticsHome({
           invent the Bible?” You get a short first answer, then the
           full topic behind it.
         </p>
-        <p className="apologetics-actions">
-          <Link href={OBJECTION_FINDER_HREF} className="apologetics-button">
+        <p className="sf-controls">
+          <Link
+            href={OBJECTION_FINDER_HREF}
+            className="sf-pill sf-pill-primary"
+          >
             Find what they say ({data.objectionCount} objections)
           </Link>
-          <Link href={REVIEW_HREF} className="apologetics-button apologetics-button-ghost">
+          <Link href={REVIEW_HREF} className="sf-pill">
             {dueReviews !== null
               ? `Keep it fresh (${dueReviews} cards to review)`
               : 'Keep it fresh'}
@@ -320,19 +328,27 @@ export function ApologeticsHome({
               <h3>{track.title}</h3>
               <p>{track.summary}</p>
               {units.length > 0 ? (
-                units.map((unit) => (
+                <SectionUnitsDetails
+                  label={`Topics in ${track.title}`}
+                  count={units.length}
+                  countLabel={units.length === 1 ? 'topic' : 'topics'}
+                >
+                {units.map((unit) => (
                   <div key={unit.id} className="apologetics-unit-entry">
                     <h4>
                       <Link href={unitHref(unit)}>{unit.title}</Link>
                     </h4>
                     <p>{unit.summary}</p>
-                    <p className="apologetics-actions">
-                      <Link href={unitHref(unit)} className="apologetics-button">
+                    <p className="sf-controls">
+                      <Link
+                        href={unitHref(unit)}
+                        className="sf-pill sf-pill-primary"
+                      >
                         Read the short version
                       </Link>
                       <Link
                         href={`${unitHref(unit)}/practice`}
-                        className="apologetics-button apologetics-button-ghost"
+                        className="sf-pill"
                       >
                         Practise saying it
                       </Link>
@@ -342,7 +358,8 @@ export function ApologeticsHome({
                       practice are at the end of each topic
                     </p>
                   </div>
-                ))
+                ))}
+                </SectionUnitsDetails>
               ) : (
                 <p className="apologetics-meta">
                   Planned: {track.plannedTopics.join(' · ')}
@@ -560,11 +577,11 @@ export function ApologeticsUnitPage({
           and respect, and honest limits where the evidence runs out.
         </p>
         <SyncNotice error={error} />
-        <p className="apologetics-actions">
+        <p className="sf-controls">
           {ctx && (
             <button
               type="button"
-              className="apologetics-button apologetics-button-ghost"
+              className="sf-pill"
               onClick={() =>
                 void ctx.post({
                   type: 'setTopic',
@@ -583,7 +600,11 @@ export function ApologeticsUnitPage({
 
       <UnitEntryLayer unit={unit} glossaryTerms={glossaryTerms} />
 
-      {lecture && <ApologeticsLecturePlayer lecture={lecture} />}
+      {lecture ? (
+        <ApologeticsLecturePlayer lecture={lecture} title={unit.title} />
+      ) : (
+        <SharedLecturePlaceholder sectionClassName="apologetics-card" />
+      )}
 
       <section aria-label="Go deeper" className="apologetics-deeper">
         <h2 className="apologetics-section-title">Go deeper</h2>
@@ -670,23 +691,26 @@ export function ApologeticsUnitPage({
             </li>
           ))}
         </ul>
-        <p className="apologetics-actions">
-          <Link href={`${unitHref(unit)}/cards`} className="apologetics-button">
+        <p className="sf-controls">
+          <Link
+            href={`${unitHref(unit)}/cards`}
+            className="sf-pill sf-pill-primary"
+          >
             Flashcards
           </Link>
-          <Link href={`${unitHref(unit)}/quiz`} className="apologetics-button">
+          <Link
+            href={`${unitHref(unit)}/quiz`}
+            className="sf-pill sf-pill-primary"
+          >
             Quiz
           </Link>
           <Link
             href={`${unitHref(unit)}/practice`}
-            className="apologetics-button"
+            className="sf-pill sf-pill-primary"
           >
             Practise saying it
           </Link>
-          <Link
-            href={homeHref}
-            className="apologetics-button apologetics-button-ghost"
-          >
+          <Link href={homeHref} className="sf-pill">
             ← Apologetics home
           </Link>
         </p>
@@ -698,20 +722,18 @@ export function ApologeticsUnitPage({
 /* ------------------------------ Cards ------------------------------- */
 
 /**
- * One SM-2 card session, shared by the per-unit deck and the
- * cross-unit due queue. Grades are Again/Hard/Good/Easy (quality
- * 0/3/4/5, same mapping as Study) through gradeCardSm2, which
- * reads the saved row's ease/interval/repetitions — progression
- * is never reset by a fixed interval. Again requeues at the end
- * of the session. Signed-out grades land in the local-state
- * mirror; signed-in grades sync via /api/state (section
- * `apologetics`, existing schema, no migration).
- *
- * The session list is snapshotted on mount: parents remount (key)
- * to start a fresh session, so optimistic grading never reshuffles
- * the queue under the student.
+ * One SM-2 card session on the shared SrsDeck, shared by the
+ * per-unit deck and the cross-unit due queue. Grades are
+ * Again/Hard/Good/Easy (quality 0/3/4/5, same mapping as Study)
+ * through the deck's gradeCardSm2 progression — never reset by a
+ * fixed interval. Again requeues at the end of the session;
+ * new-card introductions count against today's cap. Signed-out
+ * grades land in the local-state mirror; signed-in grades sync
+ * via /api/state (section `apologetics`, existing schema, no
+ * migration). Callers mount only once ctx has loaded, so the
+ * deck snapshot carries the saved rows.
  */
-function SrsSession({
+function ApologeticsDeck({
   initialCards,
   ctx,
   cardMeta,
@@ -719,146 +741,55 @@ function SrsSession({
   finishedActions,
 }: {
   initialCards: ApologeticsCard[]
-  ctx: SectionContext | null
+  ctx: SectionContext
   /** Meta line above each card (position supplied by the session). */
   cardMeta: (card: ApologeticsCard, position: string) => ReactNode
   empty: ReactNode
   finishedActions: (restart: () => void) => ReactNode
 }) {
-  // Snapshot the starting list: parents recompute the queue after
-  // each grade (local mode reloads state), and the session must
-  // not turn into the empty state or lose its restart deck.
-  const [initial] = useState<ApologeticsCard[]>(() => initialCards)
-  const [session, setSession] = useState<ApologeticsCard[]>(() => initial)
-  const [total, setTotal] = useState(() => initial.length)
-  const [doneCount, setDoneCount] = useState(0)
-  const [revealed, setRevealed] = useState(false)
-  // Cards graded this session, with their latest SM-2 row: a
-  // requeued Again card must grade from its just-saved row, not
-  // the stale snapshot in ctx (signed-in posts don't reload).
-  const gradedRows = useRef(
-    new Map<string, { ease: number; interval_days: number; repetitions: number; due_at: string }>(),
-  )
-  const card = session[0]
-
-  const grade = (quality: number) => {
-    if (!card) return
-    const now = Date.now()
-    const row =
-      gradedRows.current.get(card.id) ??
-      ctx?.state.cards.find((c) => c.card_id === card.id) ??
-      null
-    const wasNew = !row
-    const next = gradeCardSm2(
-      row ? { card_id: card.id, ...row } : null,
-      quality,
-      now,
-    )
-    gradedRows.current.set(card.id, {
-      ease: next.ease,
-      interval_days: next.intervalDays,
-      repetitions: next.repetitions,
-      due_at: next.dueAt,
-    })
-    if (wasNew) {
-      const key = introducedTodayKey(SECTION, now)
-      const introduced = Number(window.localStorage.getItem(key) ?? 0) || 0
-      window.localStorage.setItem(key, String(introduced + 1))
-    }
-    if (ctx) {
-      void ctx.post(
-        {
-          type: 'gradeCard',
-          cardId: card.id,
-          ease: next.ease,
-          intervalDays: next.intervalDays,
-          repetitions: next.repetitions,
-          dueAt: next.dueAt,
-        },
-        { reload: false },
-      )
-    }
-    setRevealed(false)
-    setSession((prev) => {
-      const rest = prev.slice(1)
-      return quality === 0 ? [...rest, card] : rest
-    })
-    if (quality === 0) setTotal((n) => n + 1)
-    else setDoneCount((n) => n + 1)
-  }
-
-  const restart = () => {
-    setSession(initial)
-    setTotal(initial.length)
-    setDoneCount(0)
-    setRevealed(false)
-  }
-
-  if (initial.length === 0) return <>{empty}</>
-  if (!card) {
-    return (
-      <article className="apologetics-card" data-card-id="end">
-        <p className="apologetics-meta">Deck complete</p>
-        <h2>{doneCount} cards reviewed</h2>
-        <p className="apologetics-actions">{finishedActions(restart)}</p>
-      </article>
-    )
-  }
+  const byId = new Map(initialCards.map((c) => [c.id, c]))
   return (
-    <article className="apologetics-card" data-card-id={card.id}>
-      <p className="apologetics-meta">
-        {cardMeta(card, `Card ${doneCount + 1} of ${total}`)}
-      </p>
-      <h2>{card.front}</h2>
-      {revealed ? (
-        <>
-          <p>
-            {card.back}
-            <ApologeticsCitationLine item={card} />
-          </p>
-          <p className="apologetics-actions">
-            <button
-              type="button"
-              className="apologetics-button apologetics-button-ghost"
-              onClick={() => grade(0)}
-            >
-              Again
-            </button>
-            <button
-              type="button"
-              className="apologetics-button apologetics-button-ghost"
-              onClick={() => grade(3)}
-            >
-              Hard
-            </button>
-            <button
-              type="button"
-              className="apologetics-button"
-              onClick={() => grade(4)}
-            >
-              Good
-            </button>
-            <button
-              type="button"
-              className="apologetics-button apologetics-button-ghost"
-              onClick={() => grade(5)}
-            >
-              Easy
-            </button>
-          </p>
-        </>
-      ) : (
-        <p className="apologetics-actions">
-          <button
-            type="button"
-            className="apologetics-button"
-            onClick={() => setRevealed(true)}
-          >
-            Reveal answer
-          </button>
-        </p>
-      )}
-    </article>
+    <div className="apologetics-card">
+      <SrsDeck
+        heading={null}
+        cards={initialCards.map((card) => ({
+          id: card.id,
+          front: card.front,
+          back: (
+            <>
+              {card.back}
+              <ApologeticsCitationLine item={card} />
+            </>
+          ),
+        }))}
+        getRow={(card) => ctx.state.cards.find((c) => c.card_id === card.id)}
+        onGrade={({ card, next, wasNew }) => {
+          if (wasNew) {
+            const key = introducedTodayKey(SECTION, Date.now())
+            const introduced =
+              Number(window.localStorage.getItem(key) ?? 0) || 0
+            window.localStorage.setItem(key, String(introduced + 1))
+          }
+          void ctx.post(
+            {
+              type: 'gradeCard',
+              cardId: card.id,
+              ease: next.ease,
+              intervalDays: next.intervalDays,
+              repetitions: next.repetitions,
+              dueAt: next.dueAt,
+            },
+            { reload: false },
+          )
+        }}
+        cardMeta={(card, position) => {
+          const original = byId.get(card.id)
+          return original ? cardMeta(original, position) : position
+        }}
+        empty={empty}
+        finishedActions={({ restart }) => finishedActions(restart)}
+      />
+    </div>
   )
 }
 
@@ -901,31 +832,37 @@ export function ApologeticsCards({
         <Link href={REVIEW_HREF}>review across topics</Link>
       </p>
       <SyncNotice error={error} />
-      <SrsSession
-        initialCards={unit.cards}
-        ctx={ctx}
-        cardMeta={(_card, position) => position}
-        empty={<p className="apologetics-meta">No flashcards in this unit.</p>}
-        finishedActions={(restart) => (
-          <>
-            <button type="button" className="apologetics-button" onClick={restart}>
-              Review again
-            </button>
-            <Link
-              href={`${unitHref(unit)}/quiz`}
-              className="apologetics-button apologetics-button-ghost"
-            >
-              Take the quiz
-            </Link>
-            <Link
-              href={unitHref(unit)}
-              className="apologetics-button apologetics-button-ghost"
-            >
-              Back to unit
-            </Link>
-          </>
-        )}
-      />
+      {!ctx ? (
+        <p className="apologetics-meta" role="status">
+          Loading flashcards…
+        </p>
+      ) : (
+        <ApologeticsDeck
+          initialCards={unit.cards}
+          ctx={ctx}
+          cardMeta={(_card, position) => position}
+          empty={
+            <p className="apologetics-meta">No flashcards in this unit.</p>
+          }
+          finishedActions={(restart) => (
+            <>
+              <button
+                type="button"
+                className="sf-pill sf-pill-primary"
+                onClick={restart}
+              >
+                Review again
+              </button>
+              <Link href={`${unitHref(unit)}/quiz`} className="sf-pill">
+                Take the quiz
+              </Link>
+              <Link href={unitHref(unit)} className="sf-pill">
+                Back to unit
+              </Link>
+            </>
+          )}
+        />
+      )}
     </main>
   )
 }
@@ -976,6 +913,7 @@ export function ApologeticsObjectionFinder({
           <label className="apologetics-finder-field">
             Search what they say
             <input
+              className="sf-input"
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
@@ -985,6 +923,7 @@ export function ApologeticsObjectionFinder({
           <label className="apologetics-finder-field">
             Filter by setting
             <input
+              className="sf-input"
               type="search"
               value={setting}
               onChange={(e) => setSetting(e.target.value)}
@@ -1002,10 +941,10 @@ export function ApologeticsObjectionFinder({
             {setting ? ` in a setting matching “${setting}”` : ''}. Try
             fewer words, or clear the setting filter.
           </p>
-          <p className="apologetics-actions">
+          <p className="sf-controls">
             <button
               type="button"
-              className="apologetics-button"
+              className="sf-pill sf-pill-primary"
               onClick={() => {
                 setQuery('')
                 setSetting('')
@@ -1027,8 +966,8 @@ export function ApologeticsObjectionFinder({
             </p>
             <h2>“{entry.says}”</h2>
             <p>{entry.response}</p>
-            <p className="apologetics-actions">
-              <Link href={entry.href} className="apologetics-button">
+            <p className="sf-controls">
+              <Link href={entry.href} className="sf-pill sf-pill-primary">
                 Read in {entry.unitTitle} — {entry.sectionTitle} →
               </Link>
             </p>
@@ -1118,6 +1057,7 @@ export function ApologeticsReview({
             <label>
               New cards/day{' '}
               <select
+                className="sf-select"
                 value={cap}
                 onChange={(e) => {
                   void ctx
@@ -1141,7 +1081,7 @@ export function ApologeticsReview({
               Reviews are never capped; this only paces new cards.
             </span>
           </p>
-          <SrsSession
+          <ApologeticsDeck
             key={sessionKey}
             initialCards={review.queue.queue as ApologeticsCard[]}
             ctx={ctx}
@@ -1160,7 +1100,7 @@ export function ApologeticsReview({
               )
             }}
             empty={
-              <article className="apologetics-card" data-card-id="end">
+              <article data-card-id="end">
                 <p className="apologetics-meta">Queue empty</p>
                 <h2>Nothing due right now</h2>
                 <p>
@@ -1171,14 +1111,14 @@ export function ApologeticsReview({
                     ? 'New cards are held back by today’s cap — raise it above, or come back tomorrow.'
                     : 'Every card has been introduced and none is due.'}
                 </p>
-                <p className="apologetics-actions">
-                  <Link href={homeHref} className="apologetics-button">
+                <p className="sf-controls">
+                  <Link
+                    href={homeHref}
+                    className="sf-pill sf-pill-primary"
+                  >
                     Back to units
                   </Link>
-                  <Link
-                    href={OBJECTION_FINDER_HREF}
-                    className="apologetics-button apologetics-button-ghost"
-                  >
+                  <Link href={OBJECTION_FINDER_HREF} className="sf-pill">
                     What they say — first answers
                   </Link>
                 </p>
@@ -1188,7 +1128,7 @@ export function ApologeticsReview({
               <>
                 <button
                   type="button"
-                  className="apologetics-button"
+                  className="sf-pill sf-pill-primary"
                   onClick={() => {
                     void ctx.reload().then(() => {
                       setNow(Date.now())
@@ -1198,10 +1138,7 @@ export function ApologeticsReview({
                 >
                   Check for more due
                 </button>
-                <Link
-                  href={homeHref}
-                  className="apologetics-button apologetics-button-ghost"
-                >
+                <Link href={homeHref} className="sf-pill">
                   Back to units
                 </Link>
               </>
@@ -1215,6 +1152,13 @@ export function ApologeticsReview({
 
 /* ------------------------------- Quiz ------------------------------- */
 
+/**
+ * Unit quiz on the shared QuizPanel: one question at a time,
+ * question + option order shuffled deterministically per attempt
+ * (retake bumps the seed), immediate explanation with citations.
+ * The score records once through the same recordQuiz payload —
+ * held until ctx loads if the student finishes first.
+ */
 export function ApologeticsQuiz({
   unit,
   homeHref,
@@ -1223,21 +1167,23 @@ export function ApologeticsQuiz({
   homeHref: string
 }) {
   const { ctx, error } = useApologeticsState()
-  const [position, setPosition] = useState(0)
-  const [picked, setPicked] = useState<number | null>(null)
-  const [score, setScore] = useState(0)
+  const [attempt, setAttempt] = useState(0)
+  const [finishedScore, setFinishedScore] = useState<number | null>(null)
   const recordedRef = useRef(false)
-  const finished = position >= unit.quiz.length
-  const item = finished ? null : unit.quiz[position]
 
   useEffect(() => {
-    if (!finished || !ctx || recordedRef.current) return
+    if (finishedScore === null || !ctx || recordedRef.current) return
     recordedRef.current = true
     void ctx.post(
-      { type: 'recordQuiz', scope: unit.id, score, total: unit.quiz.length },
+      {
+        type: 'recordQuiz',
+        scope: unit.id,
+        score: finishedScore,
+        total: unit.quiz.length,
+      },
       { reload: false },
     )
-  }, [finished, ctx, score, unit.id, unit.quiz.length])
+  }, [finishedScore, ctx, unit.id, unit.quiz.length])
 
   return (
     <main className="apologetics-page">
@@ -1258,101 +1204,53 @@ export function ApologeticsQuiz({
         claim.
       </p>
       <SyncNotice error={error} />
-      {finished ? (
+      {finishedScore !== null ? (
         <article className="apologetics-card">
           <p className="apologetics-meta">Quiz complete</p>
-          <h2>
-            {score}/{unit.quiz.length}
-          </h2>
           <p>
-            {score === unit.quiz.length
+            {finishedScore === unit.quiz.length
               ? 'Clean sweep — now practise saying it to a person, gently.'
               : 'Re-read the short version above, then try the questions again.'}
           </p>
-          <p className="apologetics-actions">
-            <button
-              type="button"
-              className="apologetics-button"
-              onClick={() => {
-                recordedRef.current = false
-                setPosition(0)
-                setPicked(null)
-                setScore(0)
-              }}
-            >
-              Retake quiz
-            </button>
-            <Link
-              href={`${unitHref(unit)}/practice`}
-              className="apologetics-button apologetics-button-ghost"
-            >
-              Practise saying it
-            </Link>
-            <Link
-              href={unitHref(unit)}
-              className="apologetics-button apologetics-button-ghost"
-            >
-              Back to unit
-            </Link>
-          </p>
-        </article>
-      ) : item ? (
-        <article className="apologetics-card" data-quiz-id={item.id}>
-          <p className="apologetics-meta">
-            Question {position + 1} of {unit.quiz.length}
-          </p>
-          <h2 className="apologetics-question">{item.question}</h2>
-          <div className="apologetics-options">
-            {item.options.map((option, i) => {
-              const state =
-                picked === null
-                  ? ''
-                  : i === item.correct
-                    ? ' correct'
-                    : i === picked
-                      ? ' wrong'
-                      : ''
-              return (
-                <button
-                  key={option}
-                  type="button"
-                  className={`apologetics-option${state}`}
-                  disabled={picked !== null}
-                  onClick={() => {
-                    setPicked(i)
-                    if (i === item.correct) setScore((s) => s + 1)
-                  }}
-                >
-                  {option}
-                </button>
-              )
-            })}
-          </div>
-          {picked !== null && (
-            <>
-              <p className="apologetics-explanation" role="status">
-                {picked === item.correct ? 'Correct. ' : 'Not quite. '}
-                {item.explanation}
-                <ApologeticsCitationLine item={item} />
-              </p>
-              <p>
-                <button
-                  type="button"
-                  className="apologetics-button"
-                  onClick={() => {
-                    setPicked(null)
-                    setPosition((p) => p + 1)
-                  }}
-                >
-                  {position === unit.quiz.length - 1
-                    ? 'See result →'
-                    : 'Next question →'}
-                </button>
-              </p>
-            </>
-          )}
         </article>
       ) : null}
+      <div className="apologetics-card">
+        <QuizPanel
+          heading={null}
+          shuffleSeed={`apologetics:${unit.id}:${attempt}`}
+          questions={unit.quiz.map((item) => ({
+            id: item.id,
+            question: item.question,
+            options: item.options,
+            answer: item.correct,
+            why: (
+              <>
+                {item.explanation}
+                <ApologeticsCitationLine item={item} />
+              </>
+            ),
+          }))}
+          onComplete={(score) => setFinishedScore(score)}
+          onRetake={() => {
+            recordedRef.current = false
+            setFinishedScore(null)
+            setAttempt((a) => a + 1)
+          }}
+          finishedActions={
+            <>
+              <Link
+                href={`${unitHref(unit)}/practice`}
+                className="sf-pill"
+              >
+                Practise saying it
+              </Link>
+              <Link href={unitHref(unit)} className="sf-pill">
+                Back to unit
+              </Link>
+            </>
+          }
+        />
+      </div>
     </main>
   )
 }
@@ -1401,28 +1299,26 @@ export function ApologeticsPractice({
           Loading practice…
         </p>
       ) : (
-        <div className="apologetics-card">
-          <RubricPromptList
-            section={SECTION}
-            prompts={unit.prompts}
-            ctx={ctx}
-            groups={PROMPT_GROUPS}
-            promptHref={(promptId) =>
-              `${unitHref(unit)}/practice/${promptId}`
-            }
-            heading={
-              <h2>Try a reply</h2>
-            }
-            intro={
-              <p>
-                Write as you would speak. Then check yourself: did you
-                state their view fairly, answer accurately, admit the
-                limits, and stay gentle? Gentleness is not optional —
-                an unkind answer fails, however correct it is.
-              </p>
-            }
-          />
-        </div>
+        <RubricPromptList
+          section={SECTION}
+          prompts={unit.prompts}
+          ctx={ctx}
+          groups={PROMPT_GROUPS}
+          promptHref={(promptId) =>
+            `${unitHref(unit)}/practice/${promptId}`
+          }
+          heading={
+            <h2>Try a reply</h2>
+          }
+          intro={
+            <p>
+              Write as you would speak. Then check yourself: did you
+              state their view fairly, answer accurately, admit the
+              limits, and stay gentle? Gentleness is not optional —
+              an unkind answer fails, however correct it is.
+            </p>
+          }
+        />
       )}
     </main>
   )
@@ -1484,7 +1380,7 @@ export function ApologeticsPromptPage({
           Loading practice…
         </p>
       ) : (
-        <div className="apologetics-card">
+        <>
           <p className="apologetics-scenario">{prompt.scenario}</p>
           <RubricAttemptView
             key={prompt.id}
@@ -1493,7 +1389,7 @@ export function ApologeticsPromptPage({
             rubric={rubric}
             ctx={ctx}
           />
-        </div>
+        </>
       )}
     </main>
   )

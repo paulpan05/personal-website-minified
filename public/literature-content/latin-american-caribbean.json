@@ -17,14 +17,14 @@
    "entry": {
     "invitation": "A cloistered nun in colonial Mexico out-argues a bishop, in prose that still feels electric.",
     "whyItMatters": "Colonial Latin America was not silent: Indigenous, Spanish, and creole writers argued about empire in chronicles, poems, and letters. Sor Juana shows how a woman with almost no permitted public role could turn the system's own learning against its rules for her.",
-    "shortAnswer": "Under Spanish colonial rule, writing was licensed by church and crown, centred in cities such as Mexico City and Lima, and dominated by educated men writing in Spanish or Latin. Yet others wrote back: Bartolomé de las Casas denounced violence against Indigenous peoples, and the Andean writer Guaman Poma addressed a vast illustrated chronicle to the Spanish king. Sor Juana Inés de la Cruz, a nun of the Order of St Jerome (Hieronymite) in Mexico City, entered this world through poetry and then defended women's learning in her Respuesta a Sor Filotea, written in 1691 and published posthumously in 1700. She does not reject the church or its authorities outright. Instead she piles up biblical and classical examples of learned women, argues that intellect is God-given, and exposes the double standard that blames women for faults men provoke. Her obedience is real, and so is her defiance; the tension between them is the point.",
+    "shortAnswer": "Under Spanish colonial rule, writing was licensed by church and crown, centred in cities such as Mexico City and Lima, and dominated by educated men writing in Spanish or Latin. Yet others wrote back: Bartolomé de las Casas denounced violence against Indigenous peoples, and the Andean writer Guaman Poma addressed a vast illustrated chronicle to the Spanish king. Sor Juana Inés de la Cruz, a nun of the Order of St Jerome (Hieronymite) in Mexico City, entered this world through poetry and then defended women's learning in her Respuesta a Sor Filotea, written in 1691 and published posthumously in 1700. The exchange began when her Carta atenagórica, critiquing a sermon, was printed at Puebla de los Ángeles in 1690 with a prefatory 'Sor Filotea' letter urging her to subordinate secular learning to sacred study, not to abandon books altogether. She does not reject the church or its authorities outright. Instead she piles up biblical and classical examples of learned women, argues that intellect is God-given, and exposes the double standard that blames women for faults men provoke. Her obedience is real, and so is her defiance; the tension between them is the point.",
     "canSay": [
      "Sor Juana defends women's learning from inside Catholic and classical authorities, not outside them.",
      "Colonial writing includes Indigenous and creole voices, not only Spanish officials.",
      "Genre and permission shaped who could speak: sermon, chronicle, letter, and poem carried different risks."
     ],
     "shouldNotClaim": [
-     "Do not claim Sor Juana was a modern feminist in a present-day sense; her terms are theological and early modern.",
+     "Do not claim Sor Juana was a modern feminist in a present-day sense; her terms are theological and early modern. Nor claim Sor Filotea demanded she abandon secular learning altogether, or that the humble letter was the sole genre open to her.",
      "Do not claim colonial subjects simply had no voice; access was unequal, not absent."
     ],
     "sixtySeconds": "Colonial writing was controlled by church and crown, yet Las Casas, Guaman Poma, and Sor Juana each found a genre in which to argue back. Sor Juana's Respuesta defends women's learning using the Bible, classical examples, and logic her critics claimed to respect. She obeys the institution that confines her while showing that its rule against her mind cannot justify itself."
@@ -46,7 +46,7 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Mexico City had a printing press from 1539 and Lima from 1584, but publication needed licences and faced Inquisition censorship; manuscript circulation among elites mattered as much as print.",
+       "text": "Mexico City had a printing press from 1539. A press reached Lima around 1581 but could not print books openly until authorization in 1584, the year of the earliest surviving Peruvian imprints. Publication needed licences and faced Inquisition censorship; manuscript circulation among elites mattered as much as print.",
        "sourceRefs": [
         {
          "sourceId": "s3",
@@ -112,7 +112,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "The Respuesta is formally a humble letter of obedience, which lets a nun say things a treatise by a woman could not; humility is both sincere convention and protective device.",
+       "text": "The Respuesta is formally a humble letter of obedience — one of the genres open to a cloistered nun, alongside devotional writing, commissioned poetry, and drama — which lets Sor Juana argue at length while performing submission. Humility is both sincere convention and protective device; and since the letter, written in 1691, was published only posthumously in 1700, its form is not evidence she was permitted to publish it.",
        "sourceRefs": [
         {
          "sourceId": "prim",
@@ -130,11 +130,15 @@
        ]
       },
       {
-       "text": "Guaman Poma's chronicle pairs text with hundreds of drawings, so image and writing argue together; Las Casas uses the legal-theological report to indict the encomienda system.",
+       "text": "Guaman Poma's chronicle pairs text with hundreds of drawings, so image and writing argue together; Las Casas, in the Brevísima relación (1552), uses the legal-theological report to indict the encomienda system.",
        "sourceRefs": [
         {
          "sourceId": "prim",
          "locator": "Nueva corónica, opening address and drawings"
+        },
+        {
+         "sourceId": "prim",
+         "locator": "Brevísima relación, prologue and Hispaniola chapters, on Spanish violence and the encomienda system"
         }
        ]
       }
@@ -221,8 +225,8 @@
       "detail": "Guaman Poma completes his illustrated chronicle for the king; it is not published."
      },
      {
-      "label": "1690, Mexico City",
-      "detail": "Sor Juana's Carta atenagórica, critiquing a sermon, is published with 'Sor Filotea's' letter, provoking the exchange."
+      "label": "1690, Puebla de los Ángeles",
+      "detail": "Sor Juana's Carta atenagórica, critiquing a sermon, is printed there by Diego Fernández de León with 'Sor Filotea's' letter, provoking the exchange."
      },
      {
       "label": "1691, written; published 1700",
@@ -264,7 +268,7 @@
     {
      "id": "LA1-C1",
      "front": "What is the Respuesta formally, and why does that form matter?",
-     "back": "A letter of obedience to 'Sor Filotea' (in fact Bishop Manuel Fernández de Santa Cruz). The humble-letter form lets Sor Juana argue at length while performing submission.",
+     "back": "A letter of obedience to 'Sor Filotea' (in fact Bishop Manuel Fernández de Santa Cruz of Puebla), whose prefatory letter was printed with her Carta atenagórica at Puebla de los Ángeles in 1690. The humble-letter form lets Sor Juana argue at length while performing submission.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -339,7 +343,7 @@
       "A royal order closing most convent schools in New Spain"
      ],
      "correct": 2,
-     "explanation": "Her Carta atenagórica criticising a sermon was published in 1690 with a letter from 'Sor Filotea' (Bishop Fernández de Santa Cruz) urging secular study be dropped; the Respuesta answers that letter.",
+     "explanation": "Her Carta atenagórica criticising a sermon was printed at Puebla de los Ángeles in 1690, by Diego Fernández de León, with a letter from 'Sor Filotea' (Bishop Fernández de Santa Cruz) urging her to subordinate secular learning to sacred study — not to abandon books altogether. The Respuesta answers that letter.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -424,12 +428,12 @@
      "question": "Why did genre matter so much under colonial rule?",
      "options": [
       "Rules of form set permission and risk",
-      "Genres were assigned by lottery each year",
+      "Only sermons needed a licence; other genres circulated freely",
       "Poetry was the licensed form to criticise anyone",
       "Printers refused most prose in the colonies before 1700"
      ],
      "correct": 0,
-     "explanation": "Sermon, chronicle, letter, and lyric had different licences, audiences, and dangers.",
+     "explanation": "Sermon, chronicle, letter, and lyric had different licences, audiences, and dangers; a form's conventions set who could use it and at what risk.",
      "sourceRefs": [
       {
        "sourceId": "s3",
@@ -480,7 +484,7 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Obedience enables the argument: the humble letter is the only genre in which a nun could publish a defence of her mind, and she fills it with authorities her critics cannot dismiss.",
+     "claim": "Obedience enables the argument: the humble letter was one genre open to a cloistered nun — she also wrote devotional works, commissioned poetry, and drama — and in it she fills a submissive address with authorities her critics cannot dismiss. That the Respuesta itself was published only posthumously, in 1700, limits what its form can prove about permission to publish.",
      "evidence": "In the Respuesta she recounts her failed attempts to stop studying, lists learned women from scripture and antiquity, and turns kitchen work into natural philosophy, all while addressing a supposed sister nun with deference. The one poem, the ‘Hombres necios’ redondillas, shows the same reversal in miniature: ‘Hombres necios que acusáis / a la mujer sin razón’ convicts the accusers by their own logic.",
      "counter": "A rival reading holds that the obedience was finally real and costly: she later renounced study and gave up her books and instruments. That ending does not erase the argument, but it shows the institution could still collect its price."
     },
@@ -1538,17 +1542,17 @@
    "entry": {
     "invitation": "A library containing every possible book, a garden where time forks, a man who rewrites Don Quixote word for word.",
     "whyItMatters": "Jorge Luis Borges wrote very short fictions that behave like essays, reviews, and encyclopedia entries. They changed what a story could be, and they ask whether any text, author, or self is ever truly original.",
-    "shortAnswer": "Borges, an Argentine essayist and librarian who gradually lost his sight (he was effectively blind by the mid-1950s, after these stories), published the stories collected as Ficciones in the 1940s. In The Library of Babel, the universe is a library of hexagonal galleries holding every combination of letters, so every true book exists somewhere among oceans of nonsense. In The Garden of Forking Paths, a spy story doubles as a theory of time in which all possible outcomes happen in branching futures. Pierre Menard, Author of the Quixote imagines a twentieth-century writer recreating passages of Cervantes word for word, producing identical text with different meaning. Tlön, Uqbar, Orbis Tertius begins with a fake encyclopedia entry and ends with an invented world invading the real one. Reading, authorship, and infinity are not themes pasted onto plots; they are the plots, and originality dissolves into arrangement, context, and rereading.",
+    "shortAnswer": "Borges, an Argentine essayist and librarian who gradually lost his sight (he was effectively blind by the mid-1950s, after these stories), published 'Pierre Menard, Author of the Quixote' in the journal Sur in May 1939; the other stories here followed in 1940–41, and Ficciones collected them in 1944. In The Library of Babel, the universe is a library of hexagonal galleries whose books, all of one fixed format, contain every possible combination of their letters: the number of distinct volumes is therefore finite, however endless the galleries seem to the librarians, and every true book sits somewhere among oceans of nonsense. In The Garden of Forking Paths, a spy story doubles as a theory of time in which all possible outcomes happen in branching futures. Pierre Menard imagines a twentieth-century writer recreating passages of Cervantes word for word; the story's narrator, not Borges in his own voice, judges the identical text richer for its later author and century. Tlön, Uqbar, Orbis Tertius begins with a fake encyclopedia entry and ends with an invented world invading the real one. Reading, authorship, and infinity are not themes pasted onto plots; they are the plots, and originality is put in question by arrangement, context, and rereading.",
     "canSay": [
      "In Borges, reading and writing are actions with consequences, not background activities.",
-     "Identical words can mean differently in different contexts, as Pierre Menard shows.",
-     "Infinity in Borges is a structure — library, garden, labyrinth — not a vague vastness."
+     "Menard's narrator claims identical words mean differently in different contexts; Beatriz Sarlo reads that claim as making originality a matter of enunciation — who writes and reads, and when — not of wording alone.",
+     "Infinity in Borges is a structure — library, garden, labyrinth — not a vague vastness; in the Library the distinct volumes are finite, and it is the galleries and the search that feel endless."
     ],
     "shouldNotClaim": [
      "Do not claim Borges was apolitical or purely metaphysical; his contexts include Argentina and the Second World War.",
      "Do not treat the fictions as philosophy treatises; their arguments work through narrative devices."
     ],
-    "sixtySeconds": "Borges builds stories out of libraries, encyclopedias, and manuscripts, so reading itself becomes the plot. A total library makes every book exist and therefore makes finding one hopeless, while Pierre Menard rewrites Cervantes exactly and means something new. Originality, for Borges, is not inventing words but the context in which they are read."
+    "sixtySeconds": "Borges builds stories out of libraries, encyclopedias, and manuscripts, so reading itself becomes the plot. A library of every letter-combination in a fixed format makes every book exist and therefore makes finding one hopeless, while Pierre Menard rewrites Cervantes exactly and his narrator insists the result means something new. Sarlo's reading of Menard locates originality in that act of enunciation and rereading, not in inventing new words — a critic's argument about the fiction, not a doctrine Borges states outright."
    },
    "primary": {
     "work": "Jorge Luis Borges, 'Tlön, Uqbar, Orbis Tertius', 'The Library of Babel', 'The Garden of Forking Paths', and 'Pierre Menard, Author of the Quixote'",
@@ -1568,7 +1572,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "introduction, on historical reference in Borges's fictions"
+         "locator": "ch. 1, 'Introduction: History, Politics, and Literature in Borges'; ch. 3, on 'El jardín de senderos que se bifurcan'"
         }
        ]
       },
@@ -1577,16 +1581,16 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "introduction, on historical reference in Borges's fictions"
+         "locator": "ch. 1, 'Introduction: History, Politics, and Literature in Borges'"
         }
        ]
       },
       {
-       "text": "Beatriz Sarlo places Borges on the edge: a criollo writer of European culture remaking both inheritances from the periphery.",
+       "text": "Beatriz Sarlo places Borges on the edge — on the orillas, the margins: a criollo writer formed by European culture remaking both inheritances from the periphery.",
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "on Borges between Argentine criollo culture and European culture"
+         "locator": "Introduction; ch. 2, 'Borges and Argentine Literature'"
         }
        ]
       }
@@ -1597,7 +1601,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "The Library's books contain every letter combination, so the librarians' search for a catalogue or a vindication is rational and doomed at once; meaning drowns in totality.",
+       "text": "The Library's books, all of fixed format, contain every combination of their letters, so the distinct volumes are finite in number even though the galleries seem endless to the librarians; their search for a catalogue or a vindication is rational and doomed at once, and meaning drowns in totality.",
        "sourceRefs": [
         {
          "sourceId": "prim",
@@ -1606,7 +1610,7 @@
        ]
       },
       {
-       "text": "In the Garden, Yu Tsun murders Stephen Albert to signal a city name to Berlin, while Albert's account of his ancestor's novel reveals time forking into all outcomes.",
+       "text": "In the Garden, Yu Tsun murders Stephen Albert to signal a city name to Berlin, while Albert's account of the novel by Yu Tsun's ancestor Ts'ui Pên reveals time forking into all outcomes.",
        "sourceRefs": [
         {
          "sourceId": "prim",
@@ -1615,11 +1619,20 @@
        ]
       },
       {
-       "text": "Menard's Quixote is verbally identical to Cervantes, yet the narrator finds it richer, because a twentieth-century author choosing archaism means what a seventeenth-century one could not.",
+       "text": "Menard's Quixote is verbally identical to Cervantes, yet the narrator — an admiring, possibly unreliable critic inside the fiction — finds it richer, because a twentieth-century author choosing archaism means what a seventeenth-century one could not. That judgment is the narrator's, and the story leaves open how far Borges endorses it.",
        "sourceRefs": [
         {
          "sourceId": "prim",
          "locator": "‘Pierre Menard, Author of the Quixote’"
+        }
+       ]
+      },
+      {
+       "text": "Tlön's invented world rests on idealism, the philosophy that reality is mental and linguistic: its languages and metaphysics treat objects as made by perception and naming, which is why an encyclopedia's inventions can begin displacing the real world.",
+       "sourceRefs": [
+        {
+         "sourceId": "prim",
+         "locator": "‘Tlön, Uqbar, Orbis Tertius’"
         }
        ]
       }
@@ -1667,25 +1680,25 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "introduction, on historical reference in Borges's fictions"
+         "locator": "ch. 1, 'Introduction: History, Politics, and Literature in Borges'; ch. 2, 'Menard and His Contemporaries: The Arms and Letters Debate'"
         }
        ]
       },
       {
-       "text": "Sarlo reads Borges as a writer on the edge of Argentine and European cultures, neither simply nationalist nor simply cosmopolitan.",
+       "text": "Sarlo reads Borges as a writer on the edge of Argentine and European cultures, neither simply nationalist nor simply cosmopolitan; on Menard she argues that enunciation — writing and reading in a context — both destroys and guarantees originality, so no text can simply repeat another.",
        "sourceRefs": [
         {
          "sourceId": "s2",
-         "locator": "on Borges between Argentine criollo culture and European culture"
+         "locator": "ch. 2, 'Borges and Argentine Literature', on 'Pierre Menard' and originality"
         }
        ]
       },
       {
-       "text": "The Cambridge Companion to Jorge Luis Borges, edited by Edwin Williamson, surveys the fiction, poetry, and essays and their global afterlife.",
+       "text": "In The Cambridge Companion to Jorge Luis Borges, Daniel Balderston's chapter 'Fictions' surveys the stories, while Michael Wood's 'Borges and theory' traces how later theory took Borges up — two distinct afterlives, historical and theoretical.",
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "companion essays surveying Borges's fiction, poetry, essays, and afterlife"
+         "locator": "ch. 9, 'Fictions' (Daniel Balderston); ch. 3, 'Borges and theory' (Michael Wood)"
         }
        ]
       }
@@ -1696,11 +1709,15 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Hurley's translation is fluent and modern; earlier translations differ in tone, and Borges's Spanish cadence is part of the effect.",
+       "text": "Hurley's fluent modern English is one rendering among others: Suzanne Jill Levine shows Borges himself treated translation as rewriting, so comparing Hurley with an earlier English version is a check on tone and cadence, not a search for a transparent equivalent.",
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "four named stories"
+         "locator": "the four named stories in Hurley's translation"
+        },
+        {
+         "sourceId": "s3",
+         "locator": "ch. 4, 'Borges on translation' (Suzanne Jill Levine)"
         }
        ]
       },
@@ -1718,7 +1735,7 @@
        "sourceRefs": [
         {
          "sourceId": "s1",
-         "locator": "introduction, on historical reference in Borges's fictions"
+         "locator": "ch. 1, 'Introduction: History, Politics, and Literature in Borges'"
         }
        ]
       }
@@ -1728,11 +1745,11 @@
    "diagram": {
     "kind": "flow",
     "title": "Branching paths and the total library",
-    "caption": "Two structures for infinity: every book, and every outcome.",
+    "caption": "Two structures for infinity, kept distinct: a finite set of possible books in seemingly endless galleries, and every outcome branching.",
     "items": [
      {
       "label": "Library of Babel",
-      "detail": "All letter combinations exist; finding truth is the impossible task."
+      "detail": "Every letter combination in books of fixed format exists — finite volumes, seemingly endless galleries; finding truth is the impossible task."
      },
      {
       "label": "Garden of Forking Paths",
@@ -1740,7 +1757,7 @@
      },
      {
       "label": "Pierre Menard",
-      "detail": "Same words, new author and century; meaning changes completely."
+      "detail": "Same words, new author and century; the narrator claims the meaning is richer and different."
      },
      {
       "label": "Tlön",
@@ -1766,8 +1783,8 @@
     {
      "id": "s2",
      "title": "Jorge Luis Borges: A Writer on the Edge",
-     "author": "Beatriz Sarlo, trans. John King",
-     "publisher": "Verso (1993 English translation)",
+     "author": "Beatriz Sarlo, ed. John King",
+     "publisher": "Verso (1993)",
      "kind": "academic-book"
     },
     {
@@ -1782,7 +1799,7 @@
     {
      "id": "LA4-C1",
      "front": "What does the Library of Babel contain?",
-     "back": "Every possible combination of letters in books of fixed format, hence every true book buried in nonsense.",
+     "back": "Every possible combination of letters in books of fixed format — a finite number of distinct volumes in galleries that seem endless — hence every true book buried in nonsense.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -1793,11 +1810,15 @@
     {
      "id": "LA4-C2",
      "front": "What does Pierre Menard achieve?",
-     "back": "He recreates passages of Don Quixote word for word in the twentieth century, changing their meaning by context.",
+     "back": "He recreates passages of Don Quixote word for word in the twentieth century; the narrator claims the identical words mean differently in their new context, which Sarlo reads as originality located in enunciation.",
      "sourceRefs": [
       {
        "sourceId": "prim",
        "locator": "‘Pierre Menard, Author of the Quixote’"
+      },
+      {
+       "sourceId": "s2",
+       "locator": "ch. 2, 'Borges and Argentine Literature', on 'Pierre Menard'"
       }
      ]
     },
@@ -1830,7 +1851,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "introduction, on historical reference in Borges's fictions"
+       "locator": "ch. 1, 'Introduction: History, Politics, and Literature in Borges'"
       }
      ]
     },
@@ -1841,7 +1862,7 @@
      "sourceRefs": [
       {
        "sourceId": "s2",
-       "locator": "on Borges between Argentine criollo culture and European culture"
+       "locator": "Introduction; ch. 2, 'Borges and Argentine Literature'"
       }
      ]
     }
@@ -1857,7 +1878,7 @@
       "A fire that destroyed the true catalogue"
      ],
      "correct": 0,
-     "explanation": "Because all combinations exist, finding or trusting any book becomes hopeless.",
+     "explanation": "The fixed-format books exhaust every letter combination — finite volumes in seemingly endless galleries — so finding or trusting any book becomes hopeless.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -1875,7 +1896,7 @@
       "It adds chapters about twentieth-century Paris"
      ],
      "correct": 2,
-     "explanation": "Identical text, different author and century, hence different meaning.",
+     "explanation": "Identical text, different author and century; the narrator claims the meaning differs, a judgment the story does not simply hand to Borges.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -1915,7 +1936,7 @@
      "sourceRefs": [
       {
        "sourceId": "s1",
-       "locator": "introduction, on historical reference in Borges's fictions"
+       "locator": "ch. 1, 'Introduction: History, Politics, and Literature in Borges'"
       }
      ]
     },
@@ -1926,10 +1947,10 @@
       "Idealism: reality is mental and linguistic",
       "Pragmatism: truth is whatever works",
       "Materialism: atoms and the void are real",
-      "Dualism: mind and body seldom interact"
+      "Dualism: mind and body are distinct kinds of substance"
      ],
      "correct": 0,
-     "explanation": "Tlön's languages and metaphysics treat the world as mind-made.",
+     "explanation": "Tlön's languages and metaphysics are idealist: the world is treated as mind-made and name-made, not as independent matter.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -1998,9 +2019,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Menard shows originality is contextual: identical words mean differently when author, century, and reader change, so creation includes arrangement and rereading.",
-     "evidence": "Menard's archaisms are deliberate where Cervantes' Spanish was natural, which the narrator reads as richness. The Library makes the same point by totality: when every text exists, value lies in finding, choosing, and reading, not in producing letter combinations.",
-     "counter": "A counter-reading insists Borges still prizes singular genius, since Menard's feat is heroic and the narrator is a snob. True, but the heroism is spent on reproduction, which is exactly the joke and the argument."
+     "claim": "Menard's narrator presents originality as contextual: identical words are said to mean differently when author, century, and reader change. Sarlo develops that presentation into a critical argument — originality lies in enunciation, in writing and reading in context — rather than in inventing new wording.",
+     "evidence": "Menard's archaisms are deliberate where Cervantes' Spanish was natural, which the narrator reads as richness. The Library makes a parallel point by totality: when every fixed-format text exists, value lies in finding, choosing, and reading, not in producing letter combinations.",
+     "counter": "A counter-reading insists the narrator is a snob and a satire of critical pretension, so his verdict cannot be taken as Borges's doctrine; Menard's heroic feat also still prizes singular genius. That caution stands — but the heroism is spent on reproduction, and Sarlo's reading explains why the joke still unsettles ideas of originality even if the narrator overstates it."
     },
     "sourceRefs": [
      {
@@ -2008,8 +2029,12 @@
       "locator": "‘The Library of Babel’ and ‘Pierre Menard, Author of the Quixote’"
      },
      {
+      "sourceId": "s2",
+      "locator": "ch. 2, 'Borges and Argentine Literature', on 'Pierre Menard' and originality"
+     },
+     {
       "sourceId": "s1",
-      "locator": "introduction, on historical reference in Borges's fictions"
+      "locator": "ch. 2, 'Menard and His Contemporaries: The Arms and Letters Debate'"
      }
     ]
    }

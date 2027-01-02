@@ -15,26 +15,26 @@
    "accelerated": true,
    "entry": {
     "invitation": "A griot sings a thirteenth-century founder into the present tense, and the audience hears its own family history.",
-    "whyItMatters": "Sundiata shows literature working without print: memory, music, praise, and political claim carried by a trained performer. Reading two printed versions side by side teaches what transcription keeps and what it loses.",
-    "shortAnswer": "Sundiata tells how Sunjata Keita, a child who could not walk, grows up in exile, returns, defeats the sorcerer-king Soumaoro, and founds the Mali Empire. In Mande society this story is kept by griots, hereditary praise-singers and historians, often accompanied by the kora, a harp-lute. A performance is not a fixed text recited by heart. The griot holds the genealogy, the praise names, and the great episodes, and shapes them for the patron and occasion in front of him. Djibril Tamsir Niane's printed version, drawn from the griot Mamadou Kouyaté, made the epic a short book read worldwide. Bamba Suso and Banna Kanute's version, recorded by Gordon Innes, differs in detail and emphasis. Comparing them shows that print does not simply preserve performance: it selects one telling, fixes its order, and silences the music, audience response, and improvisation that made the telling mean what it meant.",
+    "whyItMatters": "Sundiata shows literature working without print: memory, music, praise, and political claim carried by a trained performer. Reading printed versions side by side — Niane's, and the separate Gambian performances of Bamba Suso and Banna Kanute — teaches what transcription keeps and what it loses.",
+    "shortAnswer": "Sundiata tells how Sunjata Keita, a child who could not walk, grows up in exile, returns, defeats the sorcerer-king Soumaoro, and founds the Mali Empire. In Mande society this story is kept by griots, hereditary praise-singers and historians, often accompanied by the kora, a harp-lute. A performance is not a fixed text recited by heart. The griot holds the genealogy, the praise names, and the great episodes, and shapes them for the patron and occasion in front of him. Djibril Tamsir Niane's printed version, drawn from the griot Mamadou Kouyaté, made the epic a short book read worldwide. Bamba Suso and Banna Kanute each gave a separate Gambian performance, recorded and translated by Gordon Innes; the Penguin volume prints the two accounts side by side, not one joint version. Comparing these tellings shows that print does not simply preserve performance: it selects one telling, fixes its order, and silences the music, audience response, and improvisation that made the telling mean what it meant.",
     "canSay": [
      "The epic is performed by griots, not merely remembered as a fixed text.",
-     "Niane's book is one version, sourced from a named griot, Mamadou Kouyaté.",
+     "Niane's book is one version, sourced from a named griot, Mamadou Kouyaté; Suso's and Kanute's are two further, separate performances.",
      "Genealogy and praise in the epic carry claims about legitimacy."
     ],
     "shouldNotClaim": [
      "Do not call any printed Sundiata the original or definitive text.",
      "Do not treat oral epic as a rough draft waiting for print."
     ],
-    "sixtySeconds": "Sundiata is the Mande epic of Sunjata Keita, founder of the Mali Empire. Griots perform it with music, praise names, and genealogy shaped for each occasion. Printed versions preserve one telling each, so comparing Niane with Suso and Kanute shows what print fixes and what it leaves behind."
+    "sixtySeconds": "Sundiata is the Mande epic of Sunjata Keita, founder of the Mali Empire. Griots perform it with music, praise names, and genealogy shaped for each occasion. Printed versions preserve one telling each, so comparing Niane with Suso's and Kanute's separate performances shows what print fixes and what it leaves behind."
    },
    "primary": {
-    "work": "Sundiata: An Epic of Old Mali (Niane version); Sunjata (Suso and Kanute version), excerpt",
-    "edition": "Niane version, Longman/Pearson; Innes edition, Penguin",
-    "translator": "G. D. Pickett (Niane); Gordon Innes (Suso and Kanute)",
+    "work": "Sundiata: An Epic of Old Mali (Niane version); Sunjata: Gambian Versions of the Mande Epic — the separate performances of Bamba Suso and of Banna Kanute (excerpts)",
+    "edition": "Niane version, Longman/Pearson; Suso's and Kanute's separate performances, Penguin (1999), edited by Lucy Durán and Graham Furniss; Innes's translations first appeared in Sunjata: Three Mandinka Versions (School of Oriental and African Studies, 1974), which also prints a third text, Dembo Kanute's Faa Koli",
+    "translator": "G. D. Pickett (Niane); Gordon Innes, with Bakari Sidibe (Suso's performance and, separately, Kanute's)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Niane complete first (it is short), then the Innes excerpt of Suso and Kanute on the same episode. No open full text is assigned; use a library copy. Both translations are in copyright: quote briefly."
+    "readingNote": "Read Niane complete first (it is short), then the same episode in Suso's performance and in Kanute's, keeping the two Gambian tellings distinct. No open full text is assigned; use a library copy. Both translations are in copyright: quote briefly."
    },
    "sections": [
     {
@@ -55,16 +55,16 @@
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "ch. 4, 'Poetry and patronage', section 'A note on epic'; ch. 5, 'Panegyric'"
+         "locator": "ch. 5, 'Panegyric', on praise poetry's composers, occasions and delivery"
         }
        ]
       },
       {
-       "text": "Niane, a Guinean historian, published his French version in 1960 from the telling of the griot Mamadou Kouyaté; Innes recorded Gambian performers Bamba Suso and Banna Kanute.",
+       "text": "Niane, a Guinean historian, published his French version in 1960 from the telling of the griot Mamadou Kouyaté; Gordon Innes separately recorded the Gambian performers Bamba Suso and Banna Kanute, whose two accounts Penguin prints side by side.",
        "sourceRefs": [
         {
-         "sourceId": "johnson-son-jara",
-         "locator": "introduction and the performance and genealogy discussions of the Son-Jara tradition"
+         "sourceId": "innes-sunjata",
+         "locator": "Lucy Durán and Graham Furniss, introduction; contents: 'Bamba Suso: Sunjata' and 'Banna Kanute: Sunjata' as separate texts"
         }
        ]
       }
@@ -75,11 +75,15 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Sunjata's childhood inability to walk, then rising with an iron rod, turns bodily weakness into a sign of destined kingship, retold in both versions with different detail.",
+       "text": "In Niane's version Sunjata's childhood inability to walk ends when he rises with an iron rod, turning bodily weakness into a sign of destined kingship. The Gambian performances stage the first standing differently: in both Suso's and Kanute's accounts his mother assists him, and in Kanute's he also leans on the side of a hut — a version-specific detail, not a shared invariant.",
        "sourceRefs": [
         {
          "sourceId": "niane-sundiata",
          "locator": "childhood episodes"
+        },
+        {
+         "sourceId": "innes-sunjata",
+         "locator": "'Bamba Suso: Sunjata' and 'Banna Kanute: Sunjata', childhood episodes in each performance"
         }
        ]
       },
@@ -130,7 +134,7 @@
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance; ch. 4, 'A note on epic'"
+         "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance; ch. 5, 'Panegyric'"
         }
        ]
       }
@@ -141,11 +145,11 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Ruth Finnegan argues that African oral genres must be studied as performed literature with their own conventions, not as folklore awaiting written form.",
+       "text": "Ruth Finnegan argues that African oral genres must be studied as performed literature with their own conventions, not as folklore awaiting written form. Her 1970 'note on epic' also doubted that epic, as a relatively long narrative poem, was a common sub-Saharan African form at all; the Mande performances recorded by Innes, Johnson and Conrad are part of the evidence later scholarship used to qualify that scepticism.",
        "sourceRefs": [
         {
          "sourceId": "finnegan-oral-literature",
-         "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance, audience and occasion"
+         "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance, audience and occasion; ch. 4, 'Poetry and patronage', section 'A note on epic'"
         }
        ]
       },
@@ -159,7 +163,7 @@
        ]
       },
       {
-       "text": "David C. Conrad's scholarly edition stresses variation among tellings and the political uses of Keita genealogy in later Mande states.",
+       "text": "David C. Conrad's edition of Djanka Tassey Condé's performance stresses variation among tellings and the political uses of Keita genealogy in later Mande states.",
        "sourceRefs": [
         {
          "sourceId": "conrad-suntiata",
@@ -226,7 +230,7 @@
      },
      {
       "label": "Printed version",
-      "detail": "One telling fixed; music and improvisation fall away"
+      "detail": "One telling at a time fixed — Niane's, Suso's, Kanute's; music and improvisation fall away"
      }
     ]
    },
@@ -247,8 +251,8 @@
     },
     {
      "id": "conrad-suntiata",
-     "title": "Suntiata: A West African Epic of the Mande Peoples",
-     "author": "David C. Conrad (ed.)",
+     "title": "Sunjata: A West African Epic of the Mande Peoples",
+     "author": "Djanka Tassey Condé (performance), recorded, edited and translated by David C. Conrad",
      "publisher": "Hackett Publishing",
      "kind": "primary-text"
     },
@@ -261,9 +265,9 @@
     },
     {
      "id": "innes-sunjata",
-     "title": "Sunjata: Three Mandinka Versions",
-     "author": "Bamba Suso and Banna Kanute, recorded and trans. Gordon Innes",
-     "publisher": "School of Oriental and African Studies / Penguin",
+     "title": "Sunjata: Gambian Versions of the Mande Epic",
+     "author": "Bamba Suso and Banna Kanute (separate performances), translated and annotated by Gordon Innes with Bakari Sidibe, edited by Lucy Durán and Graham Furniss",
+     "publisher": "Penguin (1999); translations first published in Sunjata: Three Mandinka Versions, School of Oriental and African Studies (1974)",
      "kind": "primary-text"
     }
    ],
@@ -275,7 +279,7 @@
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
-       "locator": "ch. 4, 'Poetry and patronage', section 'A note on epic'; ch. 5, 'Panegyric'"
+       "locator": "ch. 5, 'Panegyric', on praise poetry's composers, occasions and delivery"
       }
      ]
     },
@@ -303,8 +307,8 @@
     },
     {
      "id": "AF1-C4",
-     "front": "Why compare Niane with Suso and Kanute?",
-     "back": "Version comparison shows performance variation that a single printed text hides.",
+     "front": "Why compare Niane with Suso's and Kanute's performances?",
+     "back": "They are three separate tellings, so comparison shows performance variation that a single printed text hides.",
      "sourceRefs": [
       {
        "sourceId": "johnson-son-jara",
@@ -350,7 +354,7 @@
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
-       "locator": "ch. 4, 'Poetry and patronage', section 'A note on epic'; ch. 5, 'Panegyric'"
+       "locator": "ch. 5, 'Panegyric', on praise poetry's composers, occasions and delivery"
       }
      ]
     },
@@ -364,7 +368,7 @@
       "The griot Mamadou Kouyaté"
      ],
      "correct": 3,
-     "explanation": "Niane presents Kouyaté as his griot source; Suso and Kanute stand behind Innes.",
+     "explanation": "Niane presents Kouyaté as his griot source; Suso and Kanute each stand behind a separate Innes-recorded performance.",
      "sourceRefs": [
       {
        "sourceId": "niane-sundiata",
@@ -410,7 +414,7 @@
     },
     {
      "id": "AF1-Q5",
-     "question": "Sunjata's childhood is marked by what?",
+     "question": "In Niane's version, Sunjata's childhood is marked by what?",
      "options": [
       "Training as a griot musician",
       "A prophecy naming Soumaoro as his father",
@@ -418,17 +422,21 @@
       "Inability to walk, then rising with an iron rod"
      ],
      "correct": 3,
-     "explanation": "The child who cannot walk rises with an iron rod, a sign of destiny.",
+     "explanation": "In Niane the child who cannot walk rises with an iron rod, a sign of destiny; in Suso's and Kanute's performances his mother assists his first standing, so the iron rod is version-specific.",
      "sourceRefs": [
       {
        "sourceId": "niane-sundiata",
        "locator": "childhood episodes"
+      },
+      {
+       "sourceId": "innes-sunjata",
+       "locator": "'Bamba Suso: Sunjata' and 'Banna Kanute: Sunjata', childhood episodes in each performance"
       }
      ]
     },
     {
      "id": "AF1-Q6",
-     "question": "Print transcription of a performance necessarily loses what?",
+     "question": "A print transcription on its own cannot reproduce what?",
      "options": [
       "Music, audience response, and improvisation",
       "The names and epithets of the main characters in the epic",
@@ -436,7 +444,7 @@
       "References to genealogy and praise names"
      ],
      "correct": 0,
-     "explanation": "Print fixes words while performance elements fall away.",
+     "explanation": "Print fixes words while the live event falls away; an annotated transcription can note audience response or music, but cannot reproduce the performance itself.",
      "sourceRefs": [
       {
        "sourceId": "finnegan-oral-literature",
@@ -448,7 +456,7 @@
    "practice": {
     "id": "AF1-P1",
     "title": "Two versions, one episode",
-    "prompt": "Choose one episode present in both Niane and the Innes excerpt (for example the childhood or the return). Compare what each version includes, orders, and praises, and argue what the differences show about performance and print.",
+    "prompt": "Choose one episode present in Niane and in one named Gambian performance — Suso's or Kanute's, or both kept separate (for example the childhood or the return). Compare what each version includes, orders, and praises, and argue what the differences show about performance and print.",
     "answerSections": [
      {
       "id": "claim",
@@ -487,8 +495,8 @@
      }
     ],
     "modelAnswer": {
-     "claim": "In the childhood episode, the differences between Niane’s version and the Suso and Kanute version show two performances shaped for different audiences, not one corrupted copy of a fixed original.",
-     "evidence": "Both versions keep the skeleton — the child who cannot walk rises and is recognised as destined — while differing in how much praise epithet and genealogy they expand around the episode and how directly they move to narrative action.",
+     "claim": "In the childhood episode, Niane's version and the separate Gambian performances of Bamba Suso and Banna Kanute show tellings shaped for different audiences, not corrupted copies of a fixed original.",
+     "evidence": "All three keep the skeleton — the child who cannot walk stands and is recognised as destined — but the staging differs in named detail: Niane has Sunjata rise with an iron rod, while in both Suso's and Kanute's accounts his mother assists him and in Kanute's he leans on the side of a hut. The performers' emphases differ too: Suso's account centres on dialogue and human relationships, Kanute's on violent action and supernatural forces.",
      "counter": "Some differences may come from translation and editing choices, so only patterned differences in emphasis, not single word choices, support the performance argument."
     },
     "sourceRefs": [
@@ -498,11 +506,11 @@
      },
      {
       "sourceId": "innes-sunjata",
-      "locator": "childhood episodes"
+      "locator": "'Bamba Suso: Sunjata' and 'Banna Kanute: Sunjata', childhood episodes in each performance; Durán and Furniss, introduction"
      },
      {
       "sourceId": "finnegan-oral-literature",
-      "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance; ch. 4, 'A note on epic'"
+      "locator": "ch. 1, 'The oral nature of African unwritten literature', on performance"
      }
     ]
    }
@@ -5721,27 +5729,28 @@
    "hours": 8.5,
    "accelerated": false,
    "entry": {
-    "invitation": "A Nigerian novel of Biafra wins global prizes; a Zimbabwean girl narrator lands in Michigan; a walker crosses New York thinking about Lagos and Brussels.",
-    "whyItMatters": "Contemporary African writing is produced through diaspora, prizes, festivals, and London and New York publishing. The category African literature is itself now an argument, and this module stages it.",
-    "shortAnswer": "Chimamanda Ngozi Adichie's Half of a Yellow Sun in 2006 retells the Biafran war through a houseboy, a professor's circle, and a British writer, reaching a global readership. Teju Cole's Open City in 2011 follows Julius, a Nigerian-German psychiatrist walking New York and remembering Lagos and Brussels, in a digressive first person. Taiye Selasi, who coined the word Afropolitan in a 2005 essay for a generation of Africans of the world, published Ghana Must Go in 2013 about a dispersed Ghanaian-Nigerian family. NoViolet Bulawayo's We Need New Names in 2013 narrates Darling's childhood in Zimbabwe and migration to Michigan in a child's vivid English. Critics debate whether Afropolitan writing centres mobile elites, whether prizes and Western publishers set the terms, and who counts as an African writer. Adichie's named talk The Danger of a Single Story is discussed here as a public argument, not as scholarly authority.",
+    "invitation": "A Nigerian novel of Biafra — the secessionist south-eastern republic whose attempted independence led to the 1967–70 Nigerian Civil War — wins global prizes; a Zimbabwean girl narrator lands in Michigan; a walker crosses New York thinking about Lagos and Brussels.",
+    "whyItMatters": "Contemporary African writing is produced in part through diaspora — African writers and readers living outside their countries of origin — as well as prizes, festivals, and London and New York publishing. The category African literature is itself now an argument, and this module stages it.",
+    "shortAnswer": "Chimamanda Ngozi Adichie's Half of a Yellow Sun in 2006 retells the Biafran war through a houseboy, a professor's circle, and a British writer, reaching a global readership. Teju Cole's Open City in 2011 follows Julius, a Nigerian-German psychiatrist walking New York and remembering Lagos and Brussels, in a digressive first person. Taiye Selasi's 2005 essay 'Bye-Bye Babar' popularised the word Afropolitan for a generation of Africans of the world — she did not demonstrably coin it: Sarah Balakrishnan documents Mark Gevisser already using Afropolitan in a 2004 conversation with Sarah Nuttall, and Achille Mbembe developed a related Afropolitanism in parallel, so priority is disputed. Selasi published Ghana Must Go in 2013 about a dispersed Ghanaian-Nigerian family. NoViolet Bulawayo's We Need New Names in 2013 narrates Darling's childhood in Zimbabwe and migration to Michigan in a child's vivid English. Critics debate whether Afropolitan writing centres mobile elites, whether prizes and Western publishers set the terms, and who counts as an African writer. Adichie's named talk The Danger of a Single Story is discussed here as a public argument, not as scholarly authority.",
     "canSay": [
-     "Selasi coined Afropolitan in 2005 for Africans of the world.",
+     "Selasi's 2005 essay popularised Afropolitan for Africans of the world; the word's coinage is disputed, with earlier use documented in 2004.",
      "Adichie, Cole, Selasi, and Bulawayo write across Africa and diaspora.",
      "Prizes and Western publishing shape which books travel."
     ],
     "shouldNotClaim": [
      "Do not treat diaspora writing as less African by definition.",
-     "Do not treat a popular talk as scholarly evidence."
+     "Do not treat a popular talk as scholarly evidence.",
+     "Do not credit Selasi alone with inventing Afropolitan in 2005; earlier use is documented and priority relative to Mbembe is disputed."
     ],
-    "sixtySeconds": "Adichie retells Biafra for global readers, Cole walks New York between Lagos and Brussels, Selasi names the Afropolitan generation, and Bulawayo moves Darling from Zimbabwe to Michigan. Who counts as an African writer, and who decides, is the module's open argument."
+    "sixtySeconds": "Adichie retells Biafra for global readers, Cole walks New York between Lagos and Brussels, Selasi's 2005 essay popularises the contested label Afropolitan, and Bulawayo moves Darling from Zimbabwe to Michigan. Who counts as an African writer, and who decides, is the module's open argument."
    },
    "primary": {
-    "work": "Chimamanda Ngozi Adichie, Half of a Yellow Sun, excerpt; Teju Cole, Open City, excerpt; NoViolet Bulawayo, We Need New Names, excerpt. Taiye Selasi's Ghana Must Go is discussed through Santana's account, not assigned as an excerpt here",
+    "work": "Chimamanda Ngozi Adichie, Half of a Yellow Sun, excerpt; Teju Cole, Open City, excerpt; NoViolet Bulawayo, We Need New Names, excerpt. Taiye Selasi's Ghana Must Go is discussed through Santana's and Balakrishnan's accounts, not assigned as an excerpt here",
     "edition": "Half of a Yellow Sun (Fourth Estate / Knopf); Open City (Random House); We Need New Names (Little, Brown)",
     "translator": "None: Adichie, Cole and Bulawayo wrote in English",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the three excerpts in order, noting setting, narrator, and implied reader for each; Selasi is met through Santana's account. Adichie's single-story talk is discussed as a named public argument, not assigned as scholarship. Library copies; in copyright, so quote briefly."
+    "readingNote": "Read the three excerpts in order, noting setting, narrator, and implied reader for each; Selasi is met through Santana's and Balakrishnan's accounts, not as a fourth excerpt. Adichie's single-story talk is discussed as a named public argument, not assigned as scholarship. Library copies; in copyright, so quote briefly."
    },
    "sections": [
     {
@@ -5749,17 +5758,25 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Selasi's 2005 essay coined Afropolitan for a mobile generation; Achille Mbembe later developed Afropolitanism as a cultural idea.",
+       "text": "Selasi's 2005 essay 'Bye-Bye Babar' popularised Afropolitan for a mobile, diasporic generation, but coinage is disputed: Balakrishnan documents Mark Gevisser using Afropolitan in a 2004 conversation with Sarah Nuttall, and Achille Mbembe developed a related Afropolitanism in parallel in the mid-2000s.",
        "sourceRefs": [
         {
+         "sourceId": "balakrishnan-afropolitan-idea",
+         "locator": "pp. 1–2, on Gevisser's 2004 use, Selasi (2005) and Mbembe"
+        },
+        {
          "sourceId": "santana-afropolitan",
-         "locator": "'Exorcizing the Future' (2016), on Selasi's 2005 coinage and Afropolitanism's origins"
+         "locator": "'Exorcizing the Future' (2016), on Selasi's 2005 essay and Afropolitanism's origins"
         }
        ]
       },
       {
-       "text": "London and New York publishing, prizes and festivals now mediate much African writing’s global reach, while digital publics in places such as Nigeria, studied by James Yékú, make reputations by other routes.",
+       "text": "The assigned novels reach global readers through London and New York houses (Fourth Estate/Knopf, Random House, Little, Brown), and prizes and festivals concentrate visibility on few titles, while digital publics in places such as Nigeria, studied by James Yékú, make reputations by other routes.",
        "sourceRefs": [
+        {
+         "sourceId": "santana-afropolitan",
+         "locator": "'Exorcizing the Future' (2016), on Afropolitanism, prizes and publishing"
+        },
         {
          "sourceId": "yeku-cultural-netizenship",
          "locator": "the Nigerian social-media chapters, on cultural netizenship and publics"
@@ -5828,8 +5845,12 @@
        ]
       },
       {
-       "text": "Selasi's family saga in Ghana Must Go disperses across continents, so the household plot itself maps diaspora.",
+       "text": "Selasi's family saga in Ghana Must Go (2013, discussed here rather than excerpted) disperses the Sai family across Boston, New York, London and Ghana before a funeral reunion, so the household plot itself maps diaspora.",
        "sourceRefs": [
+        {
+         "sourceId": "selasi-ghana-must-go",
+         "locator": "the Sai family's dispersal and Ghana reunion chapters"
+        },
         {
          "sourceId": "santana-afropolitan",
          "locator": "'Exorcizing the Future' (2016), on Selasi and Afropolitanism"
@@ -5885,7 +5906,7 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Excerpts from four novels cannot show the African-language and locally published writing that continues alongside diaspora success.",
+       "text": "Excerpts from three novels — Adichie, Cole and Bulawayo; Selasi is discussed through criticism, not excerpted — cannot show the African-language and locally published writing that continues alongside diaspora success.",
        "sourceRefs": [
         {
          "sourceId": "yeku-cultural-netizenship",
@@ -5983,24 +6004,42 @@
      "author": "NoViolet Bulawayo",
      "publisher": "Little, Brown",
      "kind": "primary-text"
+    },
+    {
+     "id": "balakrishnan-afropolitan-idea",
+     "title": "The Afropolitan Idea: New Perspectives on Cosmopolitanism in African Studies",
+     "author": "Sarah Balakrishnan",
+     "publisher": "History Compass 15.2 (2017)",
+     "kind": "paper"
+    },
+    {
+     "id": "selasi-ghana-must-go",
+     "title": "Ghana Must Go",
+     "author": "Taiye Selasi",
+     "publisher": "Penguin Press",
+     "kind": "primary-text"
     }
    ],
    "cards": [
     {
      "id": "AF12-C1",
-     "front": "Who coined Afropolitan, and when?",
-     "back": "Taiye Selasi, in a 2005 essay on Africans of the world.",
+     "front": "What did Selasi's 2005 essay do for 'Afropolitan', and why is coinage disputed?",
+     "back": "It popularised the term for a diasporic generation; Balakrishnan documents Gevisser using it in 2004, and Mbembe developed Afropolitanism in parallel, so Selasi cannot simply be credited with coining it.",
      "sourceRefs": [
       {
+       "sourceId": "balakrishnan-afropolitan-idea",
+       "locator": "pp. 1–2, on Gevisser's 2004 use, Selasi (2005) and Mbembe"
+      },
+      {
        "sourceId": "santana-afropolitan",
-       "locator": "'Exorcizing the Future' (2016), on Selasi's 2005 coinage and Afropolitanism's origins"
+       "locator": "'Exorcizing the Future' (2016), on Selasi's 2005 essay and Afropolitanism's origins"
       }
      ]
     },
     {
      "id": "AF12-C2",
      "front": "What war does Half of a Yellow Sun retell?",
-     "back": "The Biafran war, through servant, intellectual, and outsider viewpoints.",
+     "back": "The Biafran war (1967–70), fought over Biafra's attempted secession from Nigeria, through servant, intellectual, and outsider viewpoints.",
      "sourceRefs": [
       {
        "sourceId": "adichie-yellow-sun",
@@ -6056,19 +6095,19 @@
    "quiz": [
     {
      "id": "AF12-Q1",
-     "question": "The word Afropolitan was coined by whom?",
+     "question": "Which statement about the word Afropolitan is best supported?",
      "options": [
-      "NoViolet Bulawayo in interviews",
-      "Taiye Selasi in a 2005 essay",
-      "Chimamanda Ngozi Adichie in a novel",
-      "Teju Cole in Open City"
+      "Selasi invented the word in 2005, with no earlier use documented anywhere",
+      "Selasi popularised it in 2005, though earlier uses are documented",
+      "Mbembe coined it in Ghana Must Go, his 2013 family-saga novel",
+      "Wainaina coined it while declaring himself a Pan-Africanist writer"
      ],
      "correct": 1,
-     "explanation": "Selasi's essay named the Afropolitan generation.",
+     "explanation": "Selasi's 2005 essay popularised Afropolitan; Balakrishnan documents Gevisser using it in 2004, and Mbembe's parallel Afropolitanism makes coinage disputed.",
      "sourceRefs": [
       {
-       "sourceId": "santana-afropolitan",
-       "locator": "'Exorcizing the Future' (2016), on Afropolitanism, mobility and elites"
+       "sourceId": "balakrishnan-afropolitan-idea",
+       "locator": "pp. 1–2, on Gevisser's 2004 use, Selasi (2005) and Mbembe"
       }
      ]
     },
@@ -6131,7 +6170,7 @@
      "question": "Santana's scholarship examines which debate?",
      "options": [
       "Whether Afropolitan centres mobile elites",
-      "Whether Selasi coined the term in a novel or a poem",
+      "Whether diaspora writers should write only in African languages",
       "Whether Ghana Must Go is set wholly in Accra",
       "Whether prizes existed before Afropolitan writing"
      ],
@@ -6146,15 +6185,15 @@
     },
     {
      "id": "AF12-Q6",
-     "question": "Quayson's Oxford Street, Accra grounds reading in what?",
+     "question": "Quayson's study of Oxford Street, Accra chiefly shows transnationalism as what?",
      "options": [
-      "New York walking routes and memory",
-      "One named street, its commerce and neighbourhood life",
-      "London publishing offices and prize lists",
-      "Parisian salon culture and its journals"
+      "Imported styles replacing local street life and commerce entirely",
+      "Global flows remaking, and remade by, one street's everyday life",
+      "Publishing prizes deciding which Accra writers travel abroad next",
+      "Return migrants abandoning Accra for London and New York homes"
      ],
      "correct": 1,
-     "explanation": "His work ties texts to Accra's streets and publics.",
+     "explanation": "Quayson reads one commercial street — its shops, billboards, salsa and gym culture, planning history and inequalities — as a place where global flows and local life reshape each other.",
      "sourceRefs": [
       {
        "sourceId": "quayson-oxford-street",
@@ -6201,13 +6240,13 @@
       "section": "counter",
       "criterion": "Strongest counter-reading considered and answered",
       "points": 4,
-      "guidance": "Rival view stated fairly before reply."
+      "guidance": "Rival view stated fairly before reply; the reply must be attributed — to a named critic or explicitly as the student's own argument."
      }
     ],
     "modelAnswer": {
      "claim": "Diaspora narration splits viewpoint and setting, so home history is told from inside and outside at once.",
      "evidence": "Adichie's rotating Biafra viewpoints and Bulawayo's child language shock both stage that double position.",
-     "counter": "The elite charge Santana examines — pressed by critics such as Binyavanga Wainaina — bites where mobility and Western publishing set the terms; it weakens where child, servant and war viewpoints centre non-elite experience, as in Bulawayo's and Adichie's excerpts."
+     "counter": "The elite charge Santana examines — pressed by critics such as Binyavanga Wainaina, who refused the Afropolitan label — bites where mobility and Western publishing set the terms. My reply, as this answer's own argument rather than Santana's, is that it weakens where child, servant and war viewpoints centre non-elite experience, as in Bulawayo's and Adichie's excerpts."
     },
     "sourceRefs": [
      {
@@ -6221,6 +6260,10 @@
      {
       "sourceId": "bulawayo-new-names",
       "locator": "Darling's Zimbabwe and Michigan chapters"
+     },
+     {
+      "sourceId": "balakrishnan-afropolitan-idea",
+      "locator": "pp. 1–2, on the disputed origins of Afropolitan"
      }
     ]
    }

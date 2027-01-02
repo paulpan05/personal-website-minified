@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { headers } from 'next/headers'
+import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import Header from '@/components/Header/Header'
 import About from '@/components/About/About'
@@ -34,6 +35,8 @@ import {
   isStudyHost,
   isTravelHost,
   isWritingHost,
+  isUnregisteredSubdomainHost,
+  notLiveSurfaceForHost,
 } from '@/lib/study/hosts'
 import { NAV_ENTRIES } from '@/lib/study/sections'
 import { studyMetadata } from '@/lib/study/page-meta'
@@ -42,6 +45,14 @@ export const dynamic = 'force-dynamic'
 
 export async function generateMetadata(): Promise<Metadata> {
   const host = (await headers()).get('host') ?? ''
+  const notLive = notLiveSurfaceForHost(host)
+  if (notLive) {
+    return {
+      title: `Not live yet · ${notLive.label}`,
+      description: 'This site has not launched yet.',
+      robots: { index: false, follow: false },
+    }
+  }
   if (isTravelHost(host)) {
     // Bare title only: no trip details in metadata, ever.
     return {
@@ -211,6 +222,12 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function Home() {
   const requestHeaders = await headers()
   const host = requestHeaders.get('host') ?? ''
+  // Not-live surface hosts and unregistered subdomains must not
+  // fall through to the apex homepage: honest 404, never an
+  // apex-200 mask. Middleware answers first; this guard holds if
+  // its host check is ever dropped.
+  if (notLiveSurfaceForHost(host) || isUnregisteredSubdomainHost(host))
+    notFound()
   if (isTravelHost(host)) {
     const identity = await getIdentity(requestHeaders)
     const { TravelBlocked, TravelHome, TravelUnavailable } =

@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 import { LecturePlayer } from '@/components/Study/LecturePlayer'
 import {
   physicsLectureFileUrl,
@@ -76,39 +77,23 @@ export function PhysicsLecture({
   }, [sectionId, unitId, attempt])
 
   if (state.kind === 'loading') {
-    return (
-      <section className="physics-lecture" aria-label="Lecture">
-        <h2>Lecture</h2>
-        <p className="physics-meta" role="status">
-          Checking for lectures…
-        </p>
-      </section>
-    )
+    return <SharedLecturePlaceholder sectionClassName="physics-lecture" state="loading" />
   }
   if (state.kind === 'unavailable') {
     return (
-      <section className="physics-lecture" aria-label="Lecture">
-        <h2>Lecture</h2>
-        <p className="physics-meta" role="status">
-          Lectures for this unit are not available yet. The reading,
-          flashcards, quiz, and practice below are complete without
-          them.
-        </p>
-      </section>
+      <SharedLecturePlaceholder
+        sectionClassName="physics-lecture"
+        message="Lectures for this unit are not available yet. The reading, flashcards, quiz, and practice below are complete without them."
+      />
     )
   }
   if (state.kind === 'error') {
     return (
-      <section className="physics-lecture" aria-label="Lecture">
-        <h2>Lecture</h2>
-        <p className="study-callout study-callout-warn" role="alert">
-          Could not check for lectures (network or media-token
-          error).{' '}
-          <button type="button" onClick={() => setAttempt((a) => a + 1)}>
-            Retry
-          </button>
-        </p>
-      </section>
+      <SharedLecturePlaceholder
+        sectionClassName="physics-lecture"
+        state="error"
+        onRetry={() => setAttempt((a) => a + 1)}
+      />
     )
   }
   return (

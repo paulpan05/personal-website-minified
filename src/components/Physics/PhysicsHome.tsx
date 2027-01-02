@@ -82,9 +82,14 @@ export function PhysicsHome({ homeHref }: { homeHref: string }) {
           spine; both plans begin with the foundations, and switching
           plans only changes which units are highlighted as your path.
         </p>
-        <p className="physics-meta">
-          Reference: <Link href="/physics/constants">Constants</Link>{' '}
-          · <Link href="/physics/sources">Sources</Link>
+        <p className="sf-controls">
+          <span className="physics-meta">Reference:</span>
+          <Link className="sf-pill" href="/physics/constants">
+            Constants
+          </Link>
+          <Link className="sf-pill" href="/physics/sources">
+            Sources
+          </Link>
         </p>
       </header>
       <LocalMergePrompt />

@@ -1004,7 +1004,7 @@
        ]
       },
       {
-       "text": "Coronagraphs mask the stellar core and adaptive optics correct atmospheric wavefront errors, but residual speckles from imperfect optics mimic faint companions. Angular and spectral differential imaging exploit planet motion and molecular absorption to separate real sources, and common-proper-motion follow-up confirms companionship against background stars.",
+       "text": "Coronagraphs mask the stellar core and adaptive optics correct atmospheric wavefront errors, but residual speckles from imperfect optics mimic faint companions. Angular differential imaging exploits field rotation: the sky rotates relative to the instrument, so a real companion moves on the detector while quasi-static speckles stay fixed, and spectral differential imaging exploits molecular absorption bands where the planet dims relative to the star; neither relies on the planet's orbital motion during an observation, and common-proper-motion follow-up confirms companionship against background stars.",
        "claimIds": [
         "C10"
        ],
@@ -1132,8 +1132,8 @@
    "code": {
     "language": "python",
     "title": "Radial-velocity semi-amplitude scaling",
-    "code": "def K(m_earth, period_days, m_star=1.0):\n    # normalised to Earth-Sun: 0.09 m/s at 365 d\n    return 0.09 * m_earth * (period_days/365.0)**(-1/3) * m_star**(-2/3)\nfor name,m,p in [('Earth',1,365),('Neptune',17,60190),('Jupiter',318,4333),('hot Jupiter',318,3)]:\n    print(name, f'K={K(m,p):.2f} m/s')\n",
-    "explanation": "Scales semi-amplitude from the Earth-Sun anchor with mass, period, and stellar mass dependences."
+    "code": "def K(m_earth, period_days, m_star=1.0):\n    # normalised to Earth-Sun: 0.09 m/s at 365 d; circular orbit, m_earth = m sin i\n    return 0.09 * m_earth * (period_days/365.0)**(-1/3) * m_star**(-2/3)\nfor name,m,p in [('Earth',1,365),('Neptune',17,60190),('Jupiter',318,4333),('hot Jupiter',318,3)]:\n    print(name, f'K={K(m,p):.2f} m/s')\n",
+    "explanation": "Scales semi-amplitude from the Earth-Sun anchor with mass, period, and stellar mass dependences, assuming a circular orbit and reading the mass as the projected mass m sin i (true mass only for edge-on geometry); eccentricity would multiply K by 1/sqrt(1-e²)."
    },
    "practice": {
     "title": "Semi-amplitude and minimum-mass reasoning",
@@ -4810,12 +4810,12 @@
    "entry": {
     "invitation": "A planet in the habitable zone receives about the right amount of starlight for liquid water, which is the beginning of the question, not the answer.",
     "whyItMatters": "Habitability and life claims attract the strongest headlines and the weakest inference if context is skipped. Separating insolation, climate, atmosphere retention, and biosignature false positives keeps each claim at its earned strength.",
-    "shortAnswer": "Equilibrium temperature follows from balancing absorbed starlight against thermal emission, depending on orbital distance, stellar luminosity, albedo (the fraction of incoming light reflected), and heat redistribution. The classical habitable zone refines that into insolation limits (insolation being the stellar flux received at the planet) where climate models with Earth-like carbon dioxide feedback keep surface water liquid: too close, water vapour feedback runs away; too far, carbon dioxide condensation and scattering freeze the surface despite greenhouse warming. Those limits assume a rocky planet with water inventory, atmosphere, and geological cycling, none of which insolation measures. A planet can sit in the zone and be airless, desiccated, or Venus-like, and life could in principle persist outside it in subsurface oceans. Biosignature logic therefore starts from planetary context: mass, radius, orbit, stellar activity, atmosphere presence, and chemical environment. Candidate gases such as oxygen, ozone, methane, or nitrous oxide must then survive abiotic production routes, photochemistry, escape, and instrumental systematics, ideally with multiple gases in disequilibrium and seasonal or spatial patterns. A single spectral feature at low significance is a prompt for follow-up, not a detection of life.",
+    "shortAnswer": "Equilibrium temperature follows from balancing absorbed starlight against thermal emission, depending on orbital distance, stellar luminosity, albedo (the fraction of incoming light reflected), and heat redistribution. The classical habitable zone refines that into insolation limits (insolation being the stellar flux received at the planet) where climate models with Earth-like carbon dioxide feedback keep surface water liquid: too close, water vapour feedback runs away; too far, the maximum-greenhouse limit caps warming: added carbon dioxide gives diminishing greenhouse gains while its Rayleigh scattering of incoming starlight keeps rising. Those limits assume a rocky planet with water inventory, atmosphere, and geological cycling, none of which insolation measures. A planet can sit in the zone and be airless, desiccated, or Venus-like, and life could in principle persist outside it in subsurface oceans. Biosignature logic therefore starts from planetary context: mass, radius, orbit, stellar activity, atmosphere presence, and chemical environment. Candidate gases such as oxygen, ozone, methane, or nitrous oxide must then survive abiotic production routes, photochemistry, escape, and instrumental systematics, ideally with multiple gases in disequilibrium and seasonal or spatial patterns. A single spectral feature at low significance is a prompt for follow-up, not a detection of life.",
     "canSay": [
      "Habitable zone is an insolation and climate-model range, not measured habitability.",
      "Equilibrium temperature depends on albedo and redistribution assumptions stated with it.",
      "Biosignature assessment requires planetary context and abiotic false-positive exclusion.",
-     "Chemical disequilibrium, such as oxygen plus methane, is stronger than one gas alone."
+     "Chemical disequilibrium, such as oxygen plus methane, is stronger than one gas alone when required replenishment fluxes exceed abiotic supply."
     ],
     "shouldNotClaim": [
      "That habitable-zone membership means liquid water or life is present.",
@@ -4839,7 +4839,7 @@
     },
     {
      "id": "C04",
-     "claim": "Outer edge is set by maximum carbon dioxide greenhouse before condensation and scattering limit warming."
+     "claim": "Outer edge is set by the maximum-greenhouse limit, where added carbon dioxide Rayleigh-scatters more starlight than its diminishing greenhouse gain traps."
     },
     {
      "id": "C05",
@@ -4900,7 +4900,7 @@
        ]
       },
       {
-       "text": "Outer edge: cooling slows silicate weathering, so volcanic carbon dioxide accumulates and greenhouse warming grows, until carbon dioxide itself condenses into scattering clouds that cap further warming. Maximum-greenhouse insolation near a third of Earth's flux for Sun-like stars defines the classical outer boundary for Earth-like assumptions.",
+       "text": "Outer edge: cooling slows silicate weathering, so volcanic carbon dioxide accumulates and greenhouse warming grows, but with diminishing returns: each added increment traps less additional infrared while Rayleigh scattering of incoming starlight by the dense carbon dioxide atmosphere keeps increasing, until scattering wins and further carbon dioxide no longer warms the surface. That maximum-greenhouse limit, near a third of Earth's flux for Sun-like stars, defines the classical outer boundary for Earth-like assumptions. Carbon dioxide condensation is a separate effect that can cap how much carbon dioxide the atmosphere holds, and carbon dioxide clouds can scatter infrared and warm rather than simply cap warming, so condensation is not the principal classical maximum-greenhouse mechanism.",
        "claimIds": [
         "C04"
        ],
@@ -5014,7 +5014,7 @@
        ]
       },
       {
-       "text": "Oxygen or ozone together with methane is stronger because oxidant and reductant destroy each other rapidly; maintaining both needs large continuous fluxes, as on Earth. Even then, abiotic combinations and retrieval errors must be modelled, and abundances, not mere presence, decide disequilibrium strength.",
+       "text": "Oxygen or ozone together with methane is stronger because the pair is in strong thermodynamic disequilibrium, not because the gases directly destroy each other rapidly: methane loss depends mainly on photochemistry and radicals such as hydroxyl, while oxygen can have a much longer residence time. Maintaining both at observed abundances therefore requires replenishment fluxes set by the actual atmospheric kinetics and conditions, large on Earth, and those required fluxes are the quantitative test. Even then, abiotic combinations and retrieval errors must be modelled, and abundances, not mere presence, decide disequilibrium strength.",
        "claimIds": [
         "C10"
        ],
@@ -5026,7 +5026,7 @@
        ]
       },
       {
-       "text": "Surface and temporal biosignatures, vegetation-like spectral edges, seasonal gas variation, or ocean glint, each carry abiotic mimics: minerals produce edges, photochemistry produces seasonality, clouds produce glint-like phase behaviour. Multi-epoch, multi-wavelength consistency across independent instruments raises claim strength substantially; single-epoch anomalies at low significance do not.",
+       "text": "Surface and temporal signatures, vegetation-like spectral edges and seasonal gas variation, each carry abiotic mimics: minerals produce edges and photochemistry produces seasonality. Ocean glint is environmental evidence for a liquid surface, not a biosignature in itself, since a genuine ocean can be entirely abiotic, and clouds produce glint-like phase behaviour. Multi-epoch, multi-wavelength consistency across independent instruments raises claim strength substantially; single-epoch anomalies at low significance do not.",
        "claimIds": [
         "C11"
        ],
@@ -5044,7 +5044,7 @@
      "title": "Claim audit and decision rules",
      "bullets": [
       {
-       "text": "A defensible biosignature claim reports detection significance after systematics, abundance posteriors, stellar contamination treatment, abiotic model comparison with evidence ratios, and independent confirmation. Missing any element caps claim strength at candidate or intriguing, regardless of how suggestive the gas combination appears. A marginal single feature on an envelope planet whose surface is hidden, with abiotic or instrumental alternatives left open, cannot carry a life claim.",
+       "text": "A defensible biosignature claim reports detection significance after systematics, abundance posteriors, stellar contamination treatment, abiotic model comparison with evidence ratios, and independent confirmation. Under the evaluation standard used in this course, missing any element caps claim strength at candidate or intriguing, regardless of how suggestive the gas combination appears. A marginal single feature on an envelope planet whose surface is hidden, with abiotic or instrumental alternatives left open, cannot carry a life claim.",
        "claimIds": [
         "C11"
        ],
@@ -5081,7 +5081,7 @@
        ]
       },
       {
-       "text": "Ethical and communication discipline matters because life claims propagate faster than corrections. Pre-registered analysis choices, blinded checks where feasible, and plain-language statement of alternative explanations are part of the scientific method itself for extraordinary claims, not optional public-relations additions after the announcement.",
+       "text": "Ethical and communication discipline matters because life claims propagate faster than corrections. Pre-registered analysis choices, blinded checks where feasible, and plain-language statement of alternative explanations are the evaluation standards this course recommends for extraordinary claims, not optional public-relations additions after the announcement.",
        "claimIds": [
         "C11"
        ],
@@ -5195,7 +5195,7 @@
     {
      "id": "k4",
      "front": "What sets the outer habitable-zone edge?",
-     "back": "Maximum carbon dioxide greenhouse before condensation and scattering cap further warming.",
+     "back": "Maximum-greenhouse limit: added carbon dioxide scatters more incoming starlight than its diminishing greenhouse gain traps; condensation can separately limit atmospheric carbon dioxide.",
      "claimIds": [
       "C04"
      ],
@@ -5283,7 +5283,7 @@
     {
      "id": "k10",
      "front": "Why is oxygen plus methane stronger?",
-     "back": "Oxidant and reductant destroy each other; maintaining both needs large continuous fluxes.",
+     "back": "Thermodynamic disequilibrium; methane loss runs through photochemistry and hydroxyl radicals while oxygen can persist far longer, so required replenishment fluxes follow the actual kinetics.",
      "claimIds": [
       "C10"
      ],
@@ -5323,7 +5323,7 @@
      "options": [
       "absence of plate tectonics",
       "water-vapour feedback and water loss to space",
-      "carbon dioxide condensation clouds forming aloft",
+      "carbon dioxide Rayleigh scattering capping greenhouse warming",
       "stellar wind removing all surface oceans directly"
      ],
      "answerIndex": 1,
@@ -5340,7 +5340,7 @@
     },
     {
      "id": "q3",
-     "question": "A sub-Neptune in the habitable zone is not an Earth analogue because:",
+     "question": "A gas-enveloped sub-Neptune in the habitable zone is not an Earth analogue because:",
      "options": [
       "its orbit must be highly eccentric",
       "its surface gravity is too low to hold any atmosphere",
@@ -5389,7 +5389,7 @@
      "question": "Methane biosignature case must show required flux exceeds:",
      "options": [
       "oxygen production by photosynthesis on Earth",
-      "escape velocity of the planet itself",
+      "oxygen abundance in the same atmosphere",
       "stellar ultraviolet flux arriving at the planet",
       "plausible abiotic supply for that context"
      ],
@@ -5410,12 +5410,12 @@
      "question": "Oxygen plus methane together is stronger because they:",
      "options": [
       "never react with each other chemically",
-      "destroy each other, so both need continuous replenishment",
+      "sit in disequilibrium, so abundances imply replenishment fluxes",
       "are both produced only by surface rocks",
       "absorb at identical wavelengths in spectra"
      ],
      "answerIndex": 1,
-     "explanation": "Disequilibrium maintenance requires large ongoing sources.",
+     "explanation": "Disequilibrium maintenance requires ongoing sources sized by photochemical loss rates, not rapid direct reaction.",
      "claimIds": [
       "C10"
      ],

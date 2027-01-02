@@ -1,11 +1,15 @@
 'use client'
 
 import Link from 'next/link'
+import { useMemo, useState, type ReactNode } from 'react'
 import {
-  useMemo,
-  useState,
-  type ReactNode,
-} from 'react'
+  FlashcardDeck,
+  ModulePanel,
+  ModuleTabs,
+  PracticePanel,
+  QuizPanel,
+  type QuizStorageAdapter,
+} from '@/components/StudyForm/StudyForm'
 import type { SectionContext } from '@/components/Study/StudySection'
 import type {
   UnitInteractiveData,
@@ -14,6 +18,8 @@ import type {
 import { EarthAstronomyLecturePlayer } from './LecturePlayer'
 import {
   SyncNotice,
+  earthQuizSessionRaw,
+  earthQuizSettingsFromSession,
   unitSettingKey,
   unitStatus,
   useEarthAstronomyState,
@@ -21,11 +27,15 @@ import {
 
 /**
  * Client islands for Earth/Astronomy: hub search, section unit
- * lists with progress status, and the unit page's interactive layer
- * (progress controls, lecture, practice, flashcards, quiz). Reading
- * content is server-rendered and passed in as children; only the
- * slim interactive slice of the unit (practice/cards/quiz) or slim
- * summaries cross to the client.
+ * lists with progress status, and the unit page's Study-form tab
+ * shell (Learn / Cards / Quiz / Practice, lecture inside Learn)
+ * over the shared StudyForm panels. Reading content is
+ * server-rendered and passed in as children (the Learn layer);
+ * only the slim interactive slice of the unit (practice/cards/
+ * quiz) or slim summaries cross to the client. Synced settings
+ * keep their legacy shapes: quiz answers/recorded fingerprint,
+ * cards.index, and practice.checked all round-trip through the
+ * panel adapters below.
  */
 
 export function unitHref(basePath: string, unit: UnitSummary): string {
@@ -138,25 +148,89 @@ export function SectionUnitList({
 
 /* ------------------------------ Unit wrapper ------------------------------ */
 
+type UnitTab = 'learn' | 'cards' | 'quiz' | 'practice'
+
 export function UnitInteractive({
   unit,
   lectureOutline = [],
+  entry,
   children,
 }: {
   unit: UnitInteractiveData
   lectureOutline?: string[]
+  /** Plain entry ("Start here"), rendered before the lecture. */
+  entry: ReactNode
+  /** Reading layer (study sections, diagrams, code, sources). */
   children: ReactNode
 }) {
   const { ctx, error } = useEarthAstronomyState()
+  const [tab, setTab] = useState<UnitTab>('learn')
+  // Latest panel state, kept above the tab panels: switching tabs
+  // unmounts a panel, and signed-in setting posts (reload: false)
+  // do not refresh ctx.state, so remounts restore from this state
+  // first and the synced settings second.
+  const [quizSession, setQuizSession] = useState<string | null>(null)
+  const [cardsIndex, setCardsIndex] = useState<number | null>(null)
+  const [practiceChecked, setPracticeChecked] = useState<boolean[] | null>(
+    null,
+  )
   return (
     <>
       <SyncNotice error={error} />
-      <ProgressControls unit={unit} ctx={ctx} />
-      <EarthAstronomyLecturePlayer unitId={unit.id} ctx={ctx} outline={lectureOutline} />
-      {children}
-      <Practice unit={unit} ctx={ctx} />
-      <Flashcards unit={unit} ctx={ctx} />
-      <Quiz unit={unit} ctx={ctx} />
+      <ModuleTabs
+        ariaLabel="Unit"
+        tabs={[
+          { id: 'learn', label: 'Learn' },
+          { id: 'cards', label: `Cards (${unit.cards.length})` },
+          { id: 'quiz', label: `Quiz (${unit.quiz.length})` },
+          { id: 'practice', label: 'Practice' },
+        ]}
+        value={tab}
+        onChange={setTab}
+      />
+      {tab === 'learn' ? (
+        <ModulePanel tab="learn">
+          <ProgressControls unit={unit} ctx={ctx} />
+          {entry}
+          <EarthAstronomyLecturePlayer
+            unitId={unit.id}
+            title={unit.title}
+            ctx={ctx}
+            outline={lectureOutline}
+          />
+          {children}
+        </ModulePanel>
+      ) : null}
+      {tab === 'cards' ? (
+        <ModulePanel tab="cards">
+          <Flashcards
+            unit={unit}
+            ctx={ctx}
+            savedIndex={cardsIndex}
+            onIndexChange={setCardsIndex}
+          />
+        </ModulePanel>
+      ) : null}
+      {tab === 'quiz' ? (
+        <ModulePanel tab="quiz">
+          <Quiz
+            unit={unit}
+            ctx={ctx}
+            savedSession={quizSession}
+            onSessionChange={setQuizSession}
+          />
+        </ModulePanel>
+      ) : null}
+      {tab === 'practice' ? (
+        <ModulePanel tab="practice">
+          <Practice
+            unit={unit}
+            ctx={ctx}
+            savedChecked={practiceChecked}
+            onCheckedChange={setPracticeChecked}
+          />
+        </ModulePanel>
+      ) : null}
     </>
   )
 }
@@ -186,7 +260,7 @@ function ProgressControls({
       <p className="ea-actions">
         <button
           type="button"
-          className="ea-button ea-button-ghost"
+          className="sf-pill"
           disabled={!ctx || status === 'in progress'}
           onClick={() => setStatus('in-progress')}
         >
@@ -194,7 +268,7 @@ function ProgressControls({
         </button>
         <button
           type="button"
-          className="ea-button"
+          className="sf-pill sf-pill-primary"
           disabled={!ctx || status === 'completed'}
           onClick={() => setStatus('done')}
         >
@@ -203,7 +277,7 @@ function ProgressControls({
         {status !== 'not started' && (
           <button
             type="button"
-            className="ea-button ea-button-ghost"
+            className="sf-pill"
             disabled={!ctx}
             onClick={() => setStatus('not-started')}
           >
@@ -215,162 +289,88 @@ function ProgressControls({
   )
 }
 
+function LoadingProgress() {
+  return (
+    <section className="ea-card">
+      <p className="ea-meta" role="status">
+        Loading saved progress…
+      </p>
+    </section>
+  )
+}
+
 /* -------------------------------- Practice -------------------------------- */
 
 function Practice({
   unit,
   ctx,
+  savedChecked,
+  onCheckedChange: saveChecked,
 }: {
   unit: UnitInteractiveData
   ctx: SectionContext | null
+  savedChecked: boolean[] | null
+  onCheckedChange: (checked: boolean[]) => void
 }) {
   const practice = unit.practice
-  const [answer, setAnswer] = useState('')
-  const [verdict, setVerdict] = useState<'correct' | 'incorrect' | null>(null)
-  const [checked, setChecked] = useState<boolean[]>(() =>
-    practice.rubric.map(() => false),
-  )
-  const [showRubric, setShowRubric] = useState(false)
-  const [showSolution, setShowSolution] = useState(false)
-  const [hydrated, setHydrated] = useState(false)
-  if (ctx && !hydrated) {
-    // Progress loaded after first paint: adopt saved rubric checks.
-    setHydrated(true)
+  if (!ctx) return <LoadingProgress />
+  let initialChecked = savedChecked ?? undefined
+  if (!initialChecked) {
     try {
       const raw = ctx.state.settings[unitSettingKey(unit.id, 'practice.checked')]
       const parsed = raw ? (JSON.parse(raw) as boolean[]) : []
-      setChecked(practice.rubric.map((_, i) => Boolean(parsed[i])))
+      initialChecked = practice.rubric.map((_, i) => Boolean(parsed[i]))
     } catch {
       // Corrupt setting: stay unchecked.
+      initialChecked = practice.rubric.map(() => false)
     }
   }
-
-  const toggleCriterion = (i: number) => {
-    const next = checked.map((v, j) => (j === i ? !v : v))
-    setChecked(next)
-    if (ctx) {
-      void ctx.post(
-        {
-          type: 'setSetting',
-          key: unitSettingKey(unit.id, 'practice.checked'),
-          value: JSON.stringify(next),
-        },
-        { reload: false },
-      )
-    }
-  }
-
-  const checkNumeric = () => {
-    if (practice.checker.type !== 'numeric') return
-    const value = Number(answer.replace(/,/g, '').trim())
-    if (!Number.isFinite(value)) {
-      setVerdict('incorrect')
-      return
-    }
-    const ok =
-      Math.abs(value - practice.checker.expected) <= practice.checker.tolerance
-    setVerdict(ok ? 'correct' : 'incorrect')
-    if (ctx) {
-      void ctx.post(
-        {
-          type: 'savePractice',
-          questionId: unit.id,
-          rating: ok ? 5 : 2,
-          durationSec: 0,
-        },
-        { reload: false },
-      )
-    }
-  }
-
   return (
     <section className="ea-card" aria-label="Practice">
-      <p className="ea-eyebrow">Practice</p>
-      <h2>{practice.title}</h2>
-      <p>{practice.prompt}</p>
-      {practice.checker.type === 'numeric' && (
-        <div className="ea-search-controls">
-          <label className="ea-field">
-            <span className="ea-meta">
-              Your answer{practice.checker.unit ? ` (${practice.checker.unit})` : ''}
-            </span>
-            <input
-              type="text"
-              inputMode="decimal"
-              value={answer}
-              onChange={(e) => {
-                setAnswer(e.target.value)
-                setVerdict(null)
-              }}
-              placeholder="Number"
-            />
-          </label>
-          <button type="button" className="ea-button" onClick={checkNumeric}>
-            Check answer
-          </button>
-        </div>
-      )}
-      {verdict && (
-        <p className="ea-meta" role="status">
-          {verdict === 'correct'
-            ? 'Correct — within tolerance.'
-            : 'Not yet — recheck the inputs, units, and arithmetic, or reveal the worked solution.'}
-        </p>
-      )}
-      {/* Staged like Study rubric practice: attempt first, rubric (which
-          names expected values) only on explicit reveal, worked
-          solution behind its own reveal. */}
-      {!showRubric && (
-        <p className="ea-actions">
-          <button
-            type="button"
-            className="ea-button ea-button-ghost"
-            aria-expanded={showRubric}
-            onClick={() => setShowRubric(true)}
-          >
-            Reveal rubric to self-check
-          </button>
-        </p>
-      )}
-      {showRubric && (
-        <>
-      <h3>Self-check against the rubric</h3>
-      <ul className="ea-rubric">
-        {practice.rubric.map((criterion, i) => (
-          <li key={i}>
-            <label className="ea-check">
-              <input
-                type="checkbox"
-                checked={checked[i] ?? false}
-                onChange={() => toggleCriterion(i)}
-              />{' '}
-              {criterion}
-            </label>
-          </li>
-        ))}
-      </ul>
-      <p className="ea-meta" role="status">
-        {checked.filter(Boolean).length} of {practice.rubric.length} criteria
-        checked
-      </p>
-        </>
-      )}
-      <p className="ea-actions">
-        <button
-          type="button"
-          className="ea-button ea-button-ghost"
-          aria-expanded={showSolution}
-          onClick={() => setShowSolution((v) => !v)}
-        >
-          {showSolution ? 'Hide worked solution' : 'Reveal worked solution'}
-        </button>
-      </p>
-      {showSolution && (
-        <div className="ea-solution">
-          <h3>Worked solution</h3>
-          <p>{practice.solution}</p>
-        </div>
-      )}
+      <PracticePanel
+        title={practice.title}
+        prompt={<p>{practice.prompt}</p>}
+        rubric={practice.rubric}
+        rubricInitiallyHidden
+        initialChecked={initialChecked}
+        onCheckedChange={(checked) => {
+          saveChecked(checked)
+          void ctx.post(
+            {
+              type: 'setSetting',
+              key: unitSettingKey(unit.id, 'practice.checked'),
+              value: JSON.stringify(checked),
+            },
+            { reload: false },
+          )
+        }}
+        model={<p>{practice.solution}</p>}
+        modelLabel="Reveal worked solution"
+        modelHeading="Worked solution"
+        storageKey={`earth-astronomy:practice:${unit.id}`}
+        checker={
+          practice.checker.type === 'numeric'
+            ? {
+                type: 'numeric',
+                expected: practice.checker.expected,
+                tolerance: practice.checker.tolerance,
+                unit: practice.checker.unit,
+                hint: 'Recheck the inputs, units, and arithmetic, or reveal the worked solution.',
+              }
+            : undefined
+        }
+        onCheck={(result) =>
+          void ctx.post(
+            {
+              type: 'savePractice',
+              questionId: unit.id,
+              rating: result.rating,
+              durationSec: 0,
+            },
+            { reload: false },
+          )
+        }
+      />
     </section>
   )
 }
@@ -380,24 +380,14 @@ function Practice({
 function Flashcards({
   unit,
   ctx,
+  savedIndex,
+  onIndexChange: saveIndex,
 }: {
   unit: UnitInteractiveData
   ctx: SectionContext | null
+  savedIndex: number | null
+  onIndexChange: (index: number) => void
 }) {
-  const [index, setIndex] = useState(0)
-  const [flipped, setFlipped] = useState(false)
-  const [hydrated, setHydrated] = useState(false)
-  if (ctx && !hydrated) {
-    setHydrated(true)
-    const saved = Number(
-      ctx.state.settings[unitSettingKey(unit.id, 'cards.index')] ?? 0,
-    )
-    if (Number.isFinite(saved) && saved > 0 && saved < unit.cards.length) {
-      setIndex(saved)
-    }
-  }
-
-  const card = unit.cards[index]
   const knownCount = useMemo(() => {
     if (!ctx) return 0
     const prefix = `${unit.id}:`
@@ -405,101 +395,50 @@ function Flashcards({
       (r) => r.card_id.startsWith(prefix) && r.repetitions > 0,
     ).length
   }, [ctx, unit.id])
-
-  if (!card) return null
-
-  const goTo = (next: number) => {
-    const clamped = Math.max(0, Math.min(unit.cards.length - 1, next))
-    setIndex(clamped)
-    setFlipped(false)
-    if (ctx) {
-      void ctx.post(
-        {
-          type: 'setSetting',
-          key: unitSettingKey(unit.id, 'cards.index'),
-          value: String(clamped),
-        },
-        { reload: false },
-      )
-    }
-  }
-
-  const grade = (known: boolean) => {
-    if (ctx) {
-      const due = new Date(
-        Date.now() + (known ? 3 : 0) * 24 * 60 * 60 * 1000,
-      ).toISOString()
-      void ctx.post({
-        type: 'gradeCard',
-        cardId: `${unit.id}:${card.id}`,
-        ease: known ? 2.5 : 1.8,
-        intervalDays: known ? 3 : 0,
-        repetitions: known ? 1 : 0,
-        dueAt: due,
-      })
-    }
-    if (index < unit.cards.length - 1) goTo(index + 1)
-    else setFlipped(false)
-  }
-
+  if (!ctx) return <LoadingProgress />
+  const settingIndex = Number(
+    ctx.state.settings[unitSettingKey(unit.id, 'cards.index')] ?? 0,
+  )
+  const initialIndex =
+    savedIndex ?? (Number.isFinite(settingIndex) ? settingIndex : 0)
   return (
     <section className="ea-card" aria-label="Flashcards">
-      <p className="ea-eyebrow">Flashcards</p>
-      <h2>
-        Card {index + 1} of {unit.cards.length}
-      </h2>
       <p className="ea-meta" role="status">
         {knownCount} marked known
       </p>
-      <article className="ea-flashcard" data-card-id={card.id}>
-        <p className="ea-meta">{flipped ? 'Back' : 'Front'}</p>
-        <p className="ea-flashcard-text">{flipped ? card.back : card.front}</p>
-        <p className="ea-actions">
-          <button
-            type="button"
-            className="ea-button"
-            onClick={() => setFlipped((v) => !v)}
-          >
-            {flipped ? 'Show front' : 'Flip card'}
-          </button>
-          {flipped && (
-            <>
-              <button
-                type="button"
-                className="ea-button"
-                onClick={() => grade(true)}
-              >
-                I knew this
-              </button>
-              <button
-                type="button"
-                className="ea-button ea-button-ghost"
-                onClick={() => grade(false)}
-              >
-                Still learning
-              </button>
-            </>
-          )}
-        </p>
-      </article>
-      <p className="ea-actions">
-        <button
-          type="button"
-          className="ea-button ea-button-ghost"
-          disabled={index === 0}
-          onClick={() => goTo(index - 1)}
-        >
-          Previous card
-        </button>
-        <button
-          type="button"
-          className="ea-button ea-button-ghost"
-          disabled={index >= unit.cards.length - 1}
-          onClick={() => goTo(index + 1)}
-        >
-          Next card
-        </button>
-      </p>
+      <FlashcardDeck
+        cards={unit.cards.map((card) => ({
+          front: card.front,
+          back: card.back,
+        }))}
+        initialIndex={initialIndex}
+        onIndexChange={(index) => {
+          saveIndex(index)
+          void ctx.post(
+            {
+              type: 'setSetting',
+              key: unitSettingKey(unit.id, 'cards.index'),
+              value: String(index),
+            },
+            { reload: false },
+          )
+        }}
+        onGrade={(index, known) => {
+          const card = unit.cards[index]
+          if (!card) return
+          const due = new Date(
+            Date.now() + (known ? 3 : 0) * 24 * 60 * 60 * 1000,
+          ).toISOString()
+          void ctx.post({
+            type: 'gradeCard',
+            cardId: `${unit.id}:${card.id}`,
+            ease: known ? 2.5 : 1.8,
+            intervalDays: known ? 3 : 0,
+            repetitions: known ? 1 : 0,
+            dueAt: due,
+          })
+        }}
+      />
     </section>
   )
 }
@@ -509,76 +448,32 @@ function Flashcards({
 function Quiz({
   unit,
   ctx,
+  savedSession,
+  onSessionChange,
 }: {
   unit: UnitInteractiveData
   ctx: SectionContext | null
+  savedSession: string | null
+  onSessionChange: (session: string) => void
 }) {
-  const [answers, setAnswers] = useState<Record<string, number>>({})
-  const [recorded, setRecorded] = useState('')
-  const [hydrated, setHydrated] = useState(false)
-  if (ctx && !hydrated) {
-    setHydrated(true)
-    try {
-      const raw = ctx.state.settings[unitSettingKey(unit.id, 'quiz.answers')]
-      if (raw) setAnswers(JSON.parse(raw) as Record<string, number>)
-      setRecorded(
-        ctx.state.settings[unitSettingKey(unit.id, 'quiz.recorded')] ?? '',
-      )
-    } catch {
-      // Corrupt setting: start fresh.
-    }
-  }
-
-  const answered = unit.quiz.filter((q) => answers[q.id] !== undefined)
-  const score = unit.quiz.filter(
-    (q) => answers[q.id] === q.answerIndex,
-  ).length
-  const complete = answered.length === unit.quiz.length && unit.quiz.length > 0
-
-
-  const choose = (questionId: string, optionIndex: number) => {
-    const next = { ...answers, [questionId]: optionIndex }
-    setAnswers(next)
-    if (ctx) {
-      const fingerprint = unit.quiz.map((q) => next[q.id]).join(',')
-      const allAnswered = unit.quiz.every((q) => next[q.id] !== undefined)
-      if (allAnswered && recorded !== fingerprint) {
-        setRecorded(fingerprint)
-        void ctx.post({
-          type: 'recordQuiz',
-          scope: unit.id,
-          score: unit.quiz.filter((q) => next[q.id] === q.answerIndex).length,
-          total: unit.quiz.length,
-        })
-        void ctx.post(
-          {
-            type: 'setSetting',
-            key: unitSettingKey(unit.id, 'quiz.recorded'),
-            value: fingerprint,
-          },
-          { reload: false },
-        )
-      }
+  if (!ctx) return <LoadingProgress />
+  const quizIds = unit.quiz.map((q) => q.id)
+  // Storage adapter over the synced settings (legacy shape kept by
+  // the progress.tsx conversions); savedSession holds the latest
+  // session across tab switches.
+  const storage: QuizStorageAdapter = {
+    load: () =>
+      savedSession ??
+      earthQuizSessionRaw(ctx.state.settings, unit.id, quizIds),
+    save: (value) => {
+      onSessionChange(value)
+      const settings = earthQuizSettingsFromSession(value, quizIds)
+      if (!settings) return
       void ctx.post(
         {
           type: 'setSetting',
           key: unitSettingKey(unit.id, 'quiz.answers'),
-          value: JSON.stringify(next),
-        },
-        { reload: false },
-      )
-    }
-  }
-
-  const restart = () => {
-    setAnswers({})
-    setRecorded('')
-    if (ctx) {
-      void ctx.post(
-        {
-          type: 'setSetting',
-          key: unitSettingKey(unit.id, 'quiz.answers'),
-          value: '{}',
+          value: settings.answers,
         },
         { reload: false },
       )
@@ -586,68 +481,28 @@ function Quiz({
         {
           type: 'setSetting',
           key: unitSettingKey(unit.id, 'quiz.recorded'),
-          value: '',
+          value: settings.recorded,
         },
         { reload: false },
       )
-    }
+    },
   }
-
   return (
     <section className="ea-card" aria-label="Quiz">
-      <p className="ea-eyebrow">Check yourself</p>
-      <h2>Quiz</h2>
-      <p className="ea-meta" role="status">
-        {answered.length} of {unit.quiz.length} answered
-        {complete ? ` · score ${score} of ${unit.quiz.length}` : ''}
-      </p>
-      {unit.quiz.map((item, qi) => {
-        const chosen = answers[item.id]
-        return (
-          <article key={item.id} className="ea-quiz-item" data-quiz-id={item.id}>
-            <p className="ea-meta">
-              Question {qi + 1} of {unit.quiz.length}
-            </p>
-            <h3>{item.question}</h3>
-            <div className="ea-options">
-              {item.options.map((option, oi) => {
-                const state =
-                  chosen === undefined
-                    ? ''
-                    : oi === item.answerIndex
-                      ? ' ea-option-correct'
-                      : oi === chosen
-                        ? ' ea-option-wrong'
-                        : ''
-                return (
-                  <button
-                    key={oi}
-                    type="button"
-                    className={`ea-option${state}`}
-                    aria-pressed={chosen === oi}
-                    onClick={() => choose(item.id, oi)}
-                  >
-                    {option}
-                  </button>
-                )
-              })}
-            </div>
-            {chosen !== undefined && (
-              <p className="ea-explanation" role="status">
-                {chosen === item.answerIndex ? 'Correct. ' : 'Not quite. '}
-                {item.explanation}
-              </p>
-            )}
-          </article>
-        )
-      })}
-      {complete && (
-        <p className="ea-actions">
-          <button type="button" className="ea-button" onClick={restart}>
-            Retake quiz
-          </button>
-        </p>
-      )}
+      <QuizPanel
+        questions={unit.quiz.map((item) => ({
+          id: item.id,
+          question: item.question,
+          options: item.options,
+          answer: item.answerIndex,
+          why: item.explanation,
+        }))}
+        storage={storage}
+        allowChange
+        onComplete={(score, total) =>
+          void ctx.post({ type: 'recordQuiz', scope: unit.id, score, total })
+        }
+      />
     </section>
   )
 }

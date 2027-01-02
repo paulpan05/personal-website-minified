@@ -35,7 +35,7 @@
 
   h1 {
     margin: 0.25rem 0 0.5rem;
-    font-size: clamp(1.75rem, 5vw, 2.75rem);
+    font-size: var(--h1-study);
   }
 
   p {
@@ -139,29 +139,6 @@
   margin-top: 0.75rem;
 }
 
-.biology-video {
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  display: block;
-  margin-top: 0.5rem;
-  background-color: $surface2;
-}
-
-.biology-chapters {
-  margin: 0.75rem 0 0;
-  padding-left: 1.25rem;
-}
-
-.biology-chapter {
-  background: none;
-  border: none;
-  color: $accent;
-  text-align: left;
-  padding: 0.25rem 0;
-}
-
 .biology-diagram {
   background-color: $surface;
   border: 1px solid $border;
@@ -206,6 +183,15 @@
   fill: $dim;
   font-size: 12px;
   font-family: $font-meta;
+}
+
+.biology-diagram-edge-label {
+  fill: $dim;
+  font-size: 12px;
+  font-family: $font-meta;
+  paint-order: stroke;
+  stroke: $surface;
+  stroke-width: 4px;
 }
 
 .biology-diagram-edge {

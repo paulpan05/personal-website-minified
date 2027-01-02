@@ -1516,25 +1516,25 @@
    "entry": {
     "invitation": "Watch a king fail to recognise the woman he married, and ask why the audience savours the pain of the scene.",
     "whyItMatters": "Sanskrit poetics offers a major alternative to Greek theories of drama. Rasa explains art as tasted emotion, refined by form and shared by prepared spectators.",
-    "shortAnswer": "Kalidasa's Shakuntala tells of King Dushyanta, who loves and marries Shakuntala in a forest hermitage, forgets her through a curse, rejects her at court, and recovers his memory when the lost ring is found, and is reunited with her. The play mixes Sanskrit and Prakrit speech, prose and verse, comedy through the king's jester friend, and lyrical nature imagery. Bharata's Natyashastra and later commentators explain such theatre through rasa, literally flavour or juice: emotions presented on stage — love, sorrow, wonder, heroism — are relished by a trained spectator as aesthetic experience, not suffered as personal pain. The aim is neither purging emotion nor copying life exactly. It is tasting a shaped feeling in company, until recognition, of a character and of one's own capacity to feel, becomes the pleasure.",
+    "shortAnswer": "Kalidasa's Shakuntala tells of King Dushyanta, who meets Shakuntala in a forest hermitage in Act 1, agrees a gandharva marriage — marriage by mutual consent — with her in Act 3, and leaves her before Act 4; a curse then makes him forget her, he rejects her at court in Act 5, and memory returns when the lost ring is found, before the Act 7 reunion. The play mixes Sanskrit and Prakrit speech, prose and verse, comedy through the king's jester friend (the vidushaka, who first enters in Act 2), and lyrical nature imagery. Bharata's Natyashastra and later commentators explain such theatre through rasa, literally flavour or juice: emotions presented on stage — love, sorrow, wonder, heroism — are relished by a trained spectator as aesthetic experience, not suffered as personal pain. The contrast is not with a crude purging of emotion or an exact copying of life: Aristotle's catharsis is itself read variously as purgation, purification, or clarification, and his mimesis is representation of action, not transcription. Rasa theory's distinctive claim is that tasting shaped feeling, in company, until recognition — of a character and of one's own capacity to feel — is itself the pleasure and the point.",
     "canSay": [
      "Rasa is relished aesthetic emotion, not raw personal feeling.",
      "Shakuntala joins romance, forgetting, recognition, and lyrical nature.",
      "Language choice on stage marks status, gender, and intimacy."
     ],
     "shouldNotClaim": [
-     "That rasa is simply Aristotle's catharsis under another name.",
+     "That rasa is simply Aristotle's catharsis under another name, or that catharsis plainly means purging and mimesis exact copying.",
      "That Miller's English lines reproduce Kalidasa's Sanskrit and Prakrit textures."
     ],
-    "sixtySeconds": "A curse makes a king forget his wife, and a ring restores recognition. Sanskrit theory calls the audience's savoured emotion rasa. The play is for tasting shaped feeling, not merely copying life."
+    "sixtySeconds": "A curse makes a king forget his wife, and a ring restores recognition. Sanskrit theory calls the audience's savoured emotion rasa: the play is for tasting shaped feeling, with relishing — not representation alone — as its end."
    },
    "primary": {
     "work": "Kalidasa, Shakuntala excerpts; Bharata, Natyashastra chapters 6-7 excerpts",
-    "edition": "Shakuntala trans. Barbara Stoler Miller, Theatre of Memory (Columbia UP, 1984); Natyashastra excerpts in Pollock, A Rasa Reader (Columbia UP, 2016), brief quotation",
+    "edition": "Shakuntala trans. Barbara Stoler Miller, in Theater of Memory: The Plays of Kalidasa (Columbia UP, 1984); Natyashastra excerpts in Pollock, A Rasa Reader (Columbia UP, 2016), brief quotation",
     "translator": "Barbara Stoler Miller; Sheldon Pollock (rasa texts)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Shakuntala Acts 1, 5, and 7 (hermitage, rejection, recognition) in Miller and Natyashastra chapters 6-7 on rasa in Pollock's Rasa Reader, from library copies. No open scholarly translation is assigned for long quotation here, so paraphrase in your own words and quote only briefly."
+    "readingNote": "Read Shakuntala Acts 1, 3, 4, 5, and 7 (meeting, agreed gandharva marriage, curse and parting, rejection, recognition) in Miller's translation and Natyashastra chapters 6-7 on rasa in Pollock's Rasa Reader, from library copies. No open scholarly translation is assigned for long quotation here, so paraphrase in your own words and quote only briefly."
    },
    "sections": [
     {
@@ -1546,7 +1546,7 @@
        "sourceRefs": [
         {
          "sourceId": "miller-theatre-memory",
-         "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+         "locator": "Miller, 'Kalidasa's World and His Plays' (introductory essay)"
         }
        ]
       },
@@ -1555,7 +1555,7 @@
        "sourceRefs": [
         {
          "sourceId": "miller-theatre-memory",
-         "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+         "locator": "Gerow, 'Sanskrit Dramatic Theory and Kalidasa's Plays' (introductory essay)"
         }
        ]
       },
@@ -1564,7 +1564,7 @@
        "sourceRefs": [
         {
          "sourceId": "gerow-indian-poetics",
-         "locator": "introduction, on Indian poetics as a systematic tradition"
+         "locator": "§1, 'Introduction'; §7, 'Natyasastra: Rasa in Dramatic Criticism'"
         }
        ]
       }
@@ -1584,8 +1584,12 @@
        ]
       },
       {
-       "text": "Shakuntala's rejection at court is painful partly because the audience remembers what the cursed king cannot.",
+       "text": "Shakuntala's rejection at court is painful partly because the audience remembers the Act 1 meeting, the marriage agreed in Act 3, and the curse and parting of Act 4, which the cursed king cannot.",
        "sourceRefs": [
+        {
+         "sourceId": "miller-theatre-memory",
+         "locator": "Shakuntala, Acts 3-4 (marriage agreed; curse and parting)"
+        },
         {
          "sourceId": "miller-theatre-memory",
          "locator": "Shakuntala, Act 5 (rejection at court)"
@@ -1617,11 +1621,11 @@
        ]
       },
       {
-       "text": "The vidushaka, the king's jester companion, punctures royal dignity and gives exposition a comic register.",
+       "text": "The vidushaka, the king's jester companion, first enters in Act 2; he punctures royal dignity and gives exposition a comic register.",
        "sourceRefs": [
         {
          "sourceId": "miller-theatre-memory",
-         "locator": "Shakuntala, Acts 1-2 (vidushaka scenes)"
+         "locator": "Shakuntala, Act 2 (the vidushaka's first entrance)"
         }
        ]
       },
@@ -1630,7 +1634,7 @@
        "sourceRefs": [
         {
          "sourceId": "pollock-rasa-reader",
-         "locator": "Bharata, Natyashastra Chapter 6 (in Pollock)"
+         "locator": "ch. 1, §1, 'The Basis of Rasa Theory in Drama: Treatise on Drama of Bharata'"
         }
        ]
       }
@@ -1641,11 +1645,15 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Pollock's Rasa Reader shows commentators debating how rasa is produced and who can experience it.",
+       "text": "Pollock's Rasa Reader shows commentators debating how rasa is produced and who can experience it — Bhatta Nayaka and Abhinavagupta move it toward the prepared spectator.",
        "sourceRefs": [
         {
          "sourceId": "pollock-rasa-reader",
-         "locator": "introduction, on rasa, its production, and the prepared spectator"
+         "locator": "Introduction, 'An Intellectual History of Rasa'"
+        },
+        {
+         "sourceId": "pollock-rasa-reader",
+         "locator": "ch. 3, 'An Aesthetics Revolution'; ch. 4, 'Abhinavagupta and His School'"
         }
        ]
       },
@@ -1654,7 +1662,7 @@
        "sourceRefs": [
         {
          "sourceId": "gerow-indian-poetics",
-         "locator": "introduction, on Indian poetics as a systematic tradition"
+         "locator": "§1, 'Introduction'; §7, 'Natyasastra: Rasa in Dramatic Criticism'; §12, 'Abhinavagupta'"
         }
        ]
       },
@@ -1663,7 +1671,7 @@
        "sourceRefs": [
         {
          "sourceId": "miller-theatre-memory",
-         "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+         "locator": "Miller, 'Kalidasa's World and His Plays' (introductory essay)"
         }
        ]
       }
@@ -1678,7 +1686,7 @@
        "sourceRefs": [
         {
          "sourceId": "miller-theatre-memory",
-         "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+         "locator": "Gitomer, 'The Theater in Kalidasa's Art' (introductory essay)"
         }
        ]
       },
@@ -1687,7 +1695,11 @@
        "sourceRefs": [
         {
          "sourceId": "pollock-rasa-reader",
-         "locator": "Bharata, Natyashastra Chapters 6-7 (in Pollock)"
+         "locator": "ch. 1, §1, 'The Basis of Rasa Theory in Drama: Treatise on Drama of Bharata'"
+        },
+        {
+         "sourceId": "pollock-rasa-reader",
+         "locator": "ch. 1, §5, Rudrata, 'There Are No Rules for the Number of Rasas'"
         }
        ]
       },
@@ -1696,7 +1708,7 @@
        "sourceRefs": [
         {
          "sourceId": "miller-theatre-memory",
-         "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+         "locator": "Gerow, 'Sanskrit Dramatic Theory and Kalidasa's Plays' (introductory essay)"
         }
        ]
       }
@@ -1731,21 +1743,28 @@
      "id": "pollock-rasa-reader",
      "title": "A Rasa Reader: Classical Indian Aesthetics",
      "author": "Sheldon Pollock, ed. and trans.",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press, 2016",
      "kind": "academic-book"
     },
     {
      "id": "gerow-indian-poetics",
      "title": "Indian Poetics",
      "author": "Edwin Gerow",
-     "publisher": "Harrassowitz",
+     "publisher": "Otto Harrassowitz, 1977",
      "kind": "academic-book"
     },
     {
      "id": "miller-theatre-memory",
-     "title": "Theatre of Memory: The Plays of Kalidasa",
-     "author": "Barbara Stoler Miller, trans.",
-     "publisher": "Columbia University Press",
+     "title": "Theater of Memory: The Plays of Kalidasa",
+     "author": "Barbara Stoler Miller, ed.; Shakuntala trans. Barbara Stoler Miller",
+     "publisher": "Columbia University Press, 1984",
+     "kind": "primary-text"
+    },
+    {
+     "id": "aristotle-poetics-butcher",
+     "title": "Poetics, trans. S. H. Butcher (1895)",
+     "author": "Aristotle, trans. S. H. Butcher (1895)",
+     "publisher": "Project Gutenberg / Perseus Digital Library",
      "kind": "primary-text"
     }
    ],
@@ -1757,18 +1776,22 @@
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
-       "locator": "Bharata, Natyashastra Chapter 6 (in Pollock)"
+       "locator": "ch. 1, §1, 'The Basis of Rasa Theory in Drama: Treatise on Drama of Bharata'"
       }
      ]
     },
     {
      "id": "SA4-C2",
      "front": "How does rasa differ from catharsis?",
-     "back": "It savours shaped feeling rather than purging emotion through pity and fear.",
+     "back": "Rasa is shaped feeling relished by a prepared spectator. Catharsis is not a settled synonym for purging — it is read as purgation, purification, or clarification — and mimesis is representation of action, not exact copying.",
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
-       "locator": "introduction, on rasa, its production, and the prepared spectator"
+       "locator": "Introduction, 'An Intellectual History of Rasa'"
+      },
+      {
+       "sourceId": "aristotle-poetics-butcher",
+       "locator": "ch. 6, definition of tragedy"
       }
      ]
     },
@@ -1786,11 +1809,11 @@
     {
      "id": "SA4-C4",
      "front": "What does the vidushaka do?",
-     "back": "Provides comedy, exposition, and a deflating companion voice for the king.",
+     "back": "First entering in Act 2, he provides comedy, exposition, and a deflating companion voice for the king.",
      "sourceRefs": [
       {
        "sourceId": "miller-theatre-memory",
-       "locator": "Shakuntala, Acts 1-2 (vidushaka scenes)"
+       "locator": "Shakuntala, Act 2 (the vidushaka's first entrance)"
       }
      ]
     },
@@ -1801,7 +1824,7 @@
      "sourceRefs": [
       {
        "sourceId": "miller-theatre-memory",
-       "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+       "locator": "Gerow, 'Sanskrit Dramatic Theory and Kalidasa's Plays' (introductory essay)"
       }
      ]
     },
@@ -1812,7 +1835,11 @@
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
-       "locator": "introduction, on rasa, its production, and the prepared spectator"
+       "locator": "Introduction, 'An Intellectual History of Rasa'"
+      },
+      {
+       "sourceId": "pollock-rasa-reader",
+       "locator": "ch. 3, 'An Aesthetics Revolution' (Bhatta Nayaka)"
       }
      ]
     }
@@ -1832,7 +1859,7 @@
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
-       "locator": "Bharata, Natyashastra Chapter 6 (in Pollock)"
+       "locator": "ch. 1, §1, 'The Basis of Rasa Theory in Drama: Treatise on Drama of Bharata'"
       }
      ]
     },
@@ -1846,11 +1873,11 @@
       "The audience has forgotten the hermitage scenes"
      ],
      "correct": 0,
-     "explanation": "Dramatic irony makes memory itself the wound.",
+     "explanation": "Dramatic irony makes memory itself the wound: the audience holds the Act 3 marriage and Act 4 curse that the king has lost.",
      "sourceRefs": [
       {
        "sourceId": "miller-theatre-memory",
-       "locator": "Shakuntala, Act 5 (rejection at court)"
+       "locator": "Shakuntala, Acts 3-5 (marriage agreed; curse; rejection)"
       }
      ]
     },
@@ -1868,7 +1895,7 @@
      "sourceRefs": [
       {
        "sourceId": "miller-theatre-memory",
-       "locator": "Shakuntala, Acts 1-2 (vidushaka scenes)"
+       "locator": "Shakuntala, Act 2 (the vidushaka's first entrance)"
       }
      ]
     },
@@ -1877,16 +1904,16 @@
      "question": "Verse set pieces that pause the action serve, in rasa terms, to:",
      "options": [
       "Let feeling be savoured and refined",
-      "Summarise tax policy for the audience",
-      "Hide weaknesses in the plot construction",
-      "Give actors time to change their costumes"
+      "Advance the plot by revealing a secret the king has concealed",
+      "Mark a change of place from the hermitage to the court",
+      "Give the vidushaka a solo turn of comic improvisation"
      ],
      "correct": 0,
      "explanation": "Savouring is the purpose, not an interruption of it.",
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
-       "locator": "Bharata, Natyashastra Chapter 6 (in Pollock)"
+       "locator": "ch. 1, §1, 'The Basis of Rasa Theory in Drama: Treatise on Drama of Bharata'"
       }
      ]
     },
@@ -1904,7 +1931,11 @@
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
-       "locator": "introduction, on rasa, its production, and the prepared spectator"
+       "locator": "Introduction, 'An Intellectual History of Rasa'"
+      },
+      {
+       "sourceId": "pollock-rasa-reader",
+       "locator": "ch. 3, 'An Aesthetics Revolution'; ch. 4, 'Abhinavagupta and His School'"
       }
      ]
     },
@@ -1922,7 +1953,7 @@
      "sourceRefs": [
       {
        "sourceId": "miller-theatre-memory",
-       "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+       "locator": "Gerow, 'Sanskrit Dramatic Theory and Kalidasa's Plays' (introductory essay)"
       }
      ]
     }
@@ -1970,17 +2001,21 @@
     ],
     "modelAnswer": {
      "claim": "In the Act 5 rejection scene Kalidasa shapes sorrow through memory, verse, and dramatic irony so spectators taste recognition approaching before the king achieves it.",
-     "evidence": "The audience remembers the Act 1 hermitage marriage while the cursed Dushyanta does not; Shakuntala's pleading and the absent ring (lost, so the curse holds) stretch the moment in verse, in Miller's translation, and Pollock's Bharata chapters name the relishing of presented sorrow as rasa.",
-     "counter": "A rival reading calls the scene simple melodrama; Pollock's rasa commentators, debating how presented emotion is relished, answer it — its patterned delay and lyrical pause show emotion being refined for tasting."
+     "evidence": "The audience remembers the Act 1 meeting, the gandharva marriage agreed in Act 3, and the Act 4 curse and parting, while the cursed Dushyanta in Act 5 does not; Shakuntala's pleading and the absent ring (lost, so the curse holds) stretch the moment in verse, in Miller's translation, and Pollock's Bharata selection names the relishing of presented sorrow as rasa.",
+     "counter": "An Aristotelian rival, from Poetics ch. 6, would centre the scene on representation of a serious action working through pity and fear toward catharsis — however that disputed term is read. That account explains the pain but not the patterned delay and lyrical pause, which Pollock's rasa commentators, debating how presented emotion is relished, treat as the point: emotion refined for tasting, not only discharged or clarified."
     },
     "sourceRefs": [
      {
       "sourceId": "miller-theatre-memory",
-      "locator": "Shakuntala, Act 5 (rejection at court)"
+      "locator": "Shakuntala, Acts 3-5 (marriage agreed; curse and parting; rejection at court)"
      },
      {
       "sourceId": "pollock-rasa-reader",
-      "locator": "Introduction; Bharata, Natyashastra chs. 6-7 in Pollock's selection"
+      "locator": "Introduction, 'An Intellectual History of Rasa'; ch. 1, §1, 'The Basis of Rasa Theory in Drama: Treatise on Drama of Bharata'"
+     },
+     {
+      "sourceId": "aristotle-poetics-butcher",
+      "locator": "ch. 6, definition of tragedy"
      }
     ]
    }
@@ -3046,19 +3081,19 @@
    "hours": 4,
    "accelerated": true,
    "entry": {
-    "invitation": "Enter a poem of two-line rooms: each couplet stands alone, yet rhyme and refrain bind the whole ghazal together.",
-    "whyItMatters": "The Urdu ghazal, perfected by Mir and Ghalib, is a supreme art of compression and ambiguity. Its conventions let a beloved be human, divine, or poetry itself.",
-    "shortAnswer": "The ghazal came to India with Persian literary culture and became, in Urdu, the central lyric form. A ghazal is built of couplets, each largely autonomous in meaning, linked by rhyme and a repeated refrain word or phrase. Conventional figures recur: the cruel beloved, the lover as moth or madman, wine and the tavern, the rival, the preacher who condemns ecstasy. Urdu grammar does mark gender, and the beloved is conventionally masculine; that convention, rather than grammar, lets a couplet address a human lover, God, a patron, or an ideal without settling which. Mir Taqi Mir gives the form intimate sorrow; Mirza Ghalib twists its logic into paradox and self-questioning. Meaning is generated by tension between strict pattern and sudden turn, and by an audience trained to applaud a couplet's surprise in performance.",
+    "invitation": "Enter a poem of two-line rooms: each couplet stands alone, yet metre and rhyme — and often a repeated refrain — bind the whole ghazal together.",
+    "whyItMatters": "Mir and Ghalib are central figures in the history of the Urdu ghazal, a form prized for compression and ambiguity. Its conventions let a beloved be human, divine, or poetry itself.",
+    "shortAnswer": "The ghazal came to India with Persian literary culture and became, in Urdu, the central lyric form. A ghazal is built of couplets, each largely autonomous in meaning, linked by metre and rhyme (qafia) and, commonly but not invariably, a repeated refrain (radif) after the rhyme. Conventional figures recur: the cruel beloved, the lover as moth or madman, wine and the tavern, the rival, the preacher who condemns ecstasy. Urdu grammar does mark gender, and the beloved is conventionally masculine; that convention, rather than grammar, lets a couplet address a human lover, God, a patron, or an ideal without settling which. Mir Taqi Mir gives the form intimate sorrow; Mirza Ghalib twists its logic into paradox and self-questioning. Meaning is generated by tension between strict pattern and sudden turn, and by an audience trained to applaud a couplet's surprise in performance.",
     "canSay": [
-     "Each ghazal couplet is autonomous yet bound by rhyme and refrain.",
+     "Each ghazal couplet is largely autonomous, bound by metre and rhyme and often by a refrain.",
      "Beloved, wine, rival, and preacher are conventions with flexible reference.",
      "Mir and Ghalib show contrasting uses of the same strict form."
     ],
     "shouldNotClaim": [
      "That ghazal couplets must narrate one continuous love story in order.",
-     "That an English prose rendering preserves Urdu rhyme, refrain, and ambiguity."
+     "That every ghazal must have a refrain or a signature couplet, or that an English prose rendering preserves Urdu rhyme, refrain, and ambiguity."
     ],
-    "sixtySeconds": "A ghazal strings autonomous couplets on rhyme and refrain. Its beloved may be human, divine, or an ideal. Mir grieves within the form; Ghalib makes it argue with itself."
+    "sixtySeconds": "A ghazal strings autonomous couplets on metre and rhyme, often with a refrain. Its beloved may be human, divine, or an ideal. Mir grieves within the form; Ghalib makes it argue with itself."
    },
    "primary": {
     "work": "Mir Taqi Mir and Mirza Ghalib, selected ghazals; Amir Khusrau selections for Persianate context",
@@ -3066,7 +3101,7 @@
     "translator": "Frances W. Pritchett; Ralph Russell and Khurshidul Islam; Paul E. Losensky and Sunil Sharma",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Pritchett's translation and commentary on Ghalib's ghazal beginning “hazaron khwahishen aisi” and further Ghalib ghazals on her Columbia course site first, with attribution and brief quotation only — freely readable is not an open licence — then Mir selections in Pritchett's Nets of Awareness from a library copy. Russell and Islam and Losensky and Sharma are in copyright; quote briefly and always name the translator."
+    "readingNote": "Read Pritchett's translation and commentary on Ghalib's ghazal 219, beginning “hazaron khwahishen aisi” and further Ghalib ghazals on her Columbia course site first, with attribution and brief quotation only — freely readable is not an open licence — then Mir selections in Pritchett's Nets of Awareness from a library copy. Russell and Islam and Losensky and Sharma are in copyright; quote briefly and always name the translator."
    },
    "sections": [
     {
@@ -3107,11 +3142,11 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "A Ghalib couplet can set up a lover's complaint and end by questioning whether the beloved, or existence itself, was ever promised.",
+       "text": "Ghalib's opening couplet counts thousands of desires, each worth dying for, and finds the many fulfilled still too few; Pritchett's commentary stresses how its words sustain several meanings at once.",
        "sourceRefs": [
         {
          "sourceId": "pritchett-desertful",
-         "locator": "Ghazal beginning 'hazaron khwahishen aisi' (translation and commentary)"
+         "locator": "ghazal 219, verse 1 (translation and commentary)"
         }
        ]
       },
@@ -3144,25 +3179,25 @@
        "sourceRefs": [
         {
          "sourceId": "pritchett-desertful",
-         "locator": "Pritchett's commentary on ghazal form: couplet, rhyme, refrain, and pen name"
+         "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
         }
        ]
       },
       {
-       "text": "Rhyme plus refrain creates expectation; the second line's turn earns applause by fulfilling and surprising it.",
+       "text": "Rhyme is required and a refrain is common but optional; where a radif is present, rhyme plus refrain creates expectation, and the second line's turn earns applause by fulfilling and surprising it.",
        "sourceRefs": [
         {
          "sourceId": "pritchett-desertful",
-         "locator": "Pritchett's commentary on ghazal form: couplet, rhyme, refrain, and pen name"
+         "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
         }
        ]
       },
       {
-       "text": "The pen name in the closing couplet lets the poet address, accuse, or console himself as another character.",
+       "text": "When a closing couplet (maqta) includes the poet's pen name (takhallus) — a common but optional signature — it can let the poet address, accuse, or console himself as another character.",
        "sourceRefs": [
         {
          "sourceId": "pritchett-desertful",
-         "locator": "Pritchett's commentary on ghazal form: couplet, rhyme, refrain, and pen name"
+         "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
         }
        ]
       }
@@ -3214,16 +3249,16 @@
        "sourceRefs": [
         {
          "sourceId": "pritchett-desertful",
-         "locator": "Ghazal beginning 'hazaron khwahishen aisi' (translation and commentary)"
+         "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
         }
        ]
       },
       {
-       "text": "English versions rarely keep rhyme, refrain, and metre together; state what the translation sacrifices.",
+       "text": "English versions rarely keep metre, rhyme, and any refrain together; state what the translation sacrifices.",
        "sourceRefs": [
         {
          "sourceId": "pritchett-desertful",
-         "locator": "Ghazal beginning 'hazaron khwahishen aisi' (translation and commentary)"
+         "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
         }
        ]
       },
@@ -3246,11 +3281,11 @@
     "items": [
      {
       "label": "Matla",
-      "detail": "Opening couplet rhyming in both lines"
+      "detail": "Opening couplet, with rhyme (and refrain, if used) in both lines"
      },
      {
       "label": "Qafia and radif",
-      "detail": "Rhyme followed by repeated refrain"
+      "detail": "Required rhyme; radif is the common but optional refrain after it"
      },
      {
       "label": "Sher",
@@ -3314,29 +3349,29 @@
      "sourceRefs": [
       {
        "sourceId": "pritchett-desertful",
-       "locator": "Ghazal beginning 'hazaron khwahishen aisi' (translation and commentary)"
+       "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
       }
      ]
     },
     {
      "id": "SA7-C2",
      "front": "What are qafia and radif?",
-     "back": "The rhyme and the repeated refrain that follows it in each couplet.",
+     "back": "Qafia is the required rhyme; radif, when present, is the repeated refrain that follows it.",
      "sourceRefs": [
       {
        "sourceId": "pritchett-desertful",
-       "locator": "Ghazal beginning 'hazaron khwahishen aisi' (translation and commentary)"
+       "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
       }
      ]
     },
     {
      "id": "SA7-C3",
      "front": "What is the matla and maqta?",
-     "back": "Opening couplet rhyming in both lines; closing couplet often with pen name.",
+     "back": "Matla: opening couplet rhyming in both lines. Maqta: closing couplet, often with the poet's pen name.",
      "sourceRefs": [
       {
        "sourceId": "pritchett-desertful",
-       "locator": "Ghazal beginning 'hazaron khwahishen aisi' (translation and commentary)"
+       "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
       }
      ]
     },
@@ -3347,7 +3382,7 @@
      "sourceRefs": [
       {
        "sourceId": "pritchett-desertful",
-       "locator": "Ghazal beginning 'hazaron khwahishen aisi' (translation and commentary)"
+       "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
       }
      ]
     },
@@ -3379,23 +3414,23 @@
      "id": "SA7-Q1",
      "question": "A ghazal couplet is best described as:",
      "options": [
-      "Largely autonomous, bound by rhyme and refrain",
+      "Largely autonomous, bound by metre and rhyme, often with a refrain",
       "A refrain repeated by the whole audience",
       "A chapter in a continuous prose narrative",
       "A stanza in a narrative masnavi poem"
      ],
      "correct": 0,
-     "explanation": "Autonomy plus pattern is the form's engine.",
+     "explanation": "Autonomy plus required rhyme — and, commonly, a refrain — is the form's engine; the refrain itself is optional.",
      "sourceRefs": [
       {
        "sourceId": "pritchett-desertful",
-       "locator": "Ghazal beginning 'hazaron khwahishen aisi' (translation and commentary)"
+       "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
       }
      ]
     },
     {
      "id": "SA7-Q2",
-     "question": "The radif in a ghazal is:",
+     "question": "Where a ghazal uses a radif, the radif is:",
      "options": [
       "The name of the poet's home city and quarter",
       "The metre governing the couplets’ lines",
@@ -3403,29 +3438,29 @@
       "The repeated refrain after the rhyme"
      ],
      "correct": 3,
-     "explanation": "Refrain creates expectation each couplet must satisfy.",
+     "explanation": "The optional but common refrain follows the required rhyme and creates expectation each couplet must satisfy.",
      "sourceRefs": [
       {
        "sourceId": "pritchett-desertful",
-       "locator": "Ghazal beginning 'hazaron khwahishen aisi' (translation and commentary)"
+       "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
       }
      ]
     },
     {
      "id": "SA7-Q3",
-     "question": "Beloved ambiguity in Urdu ghazal allows reference to:",
+     "question": "In the convention Pritchett describes, the ghazal's beloved is best understood as:",
      "options": [
-      "The reigning emperor of Delhi and court",
-      "A historically identified woman of the Delhi court",
+      "Only the reigning emperor of Delhi and his court",
+      "Only a historically identified woman of the Delhi court",
       "Only the poet's pen name and signature",
-      "A figure at once human, divine, patronal, and ideal"
+      "A figure who may be human, divine, patronal, or ideal"
      ],
      "correct": 3,
-     "explanation": "Flexible reference generates layered meaning.",
+     "explanation": "The convention does not force a single identification; flexible reference generates layered meaning.",
      "sourceRefs": [
       {
        "sourceId": "pritchett-desertful",
-       "locator": "Ghazal beginning 'hazaron khwahishen aisi' (translation and commentary)"
+       "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
       }
      ]
     },
@@ -3467,7 +3502,7 @@
     },
     {
      "id": "SA7-Q6",
-     "question": "The maqta often lets the poet:",
+     "question": "When a maqta includes the takhallus, it often lets the poet:",
      "options": [
       "Summarise a battle in chronological order",
       "Announce the next poet at a gathering",
@@ -3475,19 +3510,19 @@
       "List the prices of wine and roses"
      ],
      "correct": 2,
-     "explanation": "Self-address turns the poet into another character.",
+     "explanation": "The signature is common, not compulsory; self-address turns the poet into another character.",
      "sourceRefs": [
       {
        "sourceId": "pritchett-desertful",
-       "locator": "Ghazal beginning 'hazaron khwahishen aisi' (translation and commentary)"
+       "locator": "Pritchett's commentary on ghazal form and conventions: couplet, required rhyme, optional refrain, and pen name"
       }
      ]
     }
    ],
    "practice": {
     "id": "SA7-P1",
-    "title": "One couplet, several beloveds",
-    "prompt": "Take Ghalib's ghazal beginning 'hazaron khwahishen aisi' in Pritchett's translation. Show how convention and ambiguity generate at least two defensible readings.",
+    "title": "Two couplets, several readings",
+    "prompt": "Take two couplets from Ghalib's ghazal beginning 'hazaron khwahishen aisi' (ghazal 219) in Pritchett's translation — the opening couplet and the closing tavern-door couplet. Show how convention and ambiguity generate at least two defensible readings, using both couplets as evidence.",
     "answerSections": [
      {
       "id": "claim",
@@ -3526,14 +3561,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Ghalib's couplet beginning 'hazaron khwahishen aisi' — thousands of desires, each worth dying for, many fulfilled yet still too few — lets the beloved be a human lover, God, or desire itself, so erotic, devotional, and self-reflexive readings coexist.",
-     "evidence": "The sher sets up a lover's complaint and turns it into arithmetic of unfulfilled wanting; in Pritchett's translation and commentary in A Desertful of Roses, the conventional beloved, the rival, and the language of longing carry charges no single reference exhausts.",
-     "counter": "A rival reading fixes the beloved as one historical person for clarity, which Pritchett's own-terms reading resists; the conventionally masculine beloved and the ghazal's autonomous couplet show ambiguity as designed meaning, not vagueness."
+     "claim": "Across its opening and closing couplets, Ghalib's ghazal 219 makes desire outrun fulfilment and turns piety into a scene of mutual exposure, so the beloved of the opening need not be fixed as one person for the poem to work.",
+     "evidence": "In Pritchett's translation in A Desertful of Roses, the opening couplet (219,1) counts thousands of desires, each worth dying for, with the many fulfilled still too few; the closing couplet (219,9) asks where the tavern door is and where the preacher is, then notes that yesterday the preacher was leaving as the speaker came out. The first couplet's unfulfilled wanting can be read erotically, devotionally, or as desire reflecting on itself; the second grounds that ambiguity in a concrete conventional scene — tavern, preacher, and the signature 'Ghalib' — rather than in a named beloved or rival, neither of whom appears in either couplet.",
+     "counter": "A rival reading fixes the opening's addressee as a single historical beloved and treats the tavern scene as a separate joke. That reading is possible for the first couplet alone, but it must explain why the ghazal withholds any identifying detail and why its autonomous couplets keep restaging longing through conventions — beloved, tavern, preacher — whose reference the form leaves open."
     },
     "sourceRefs": [
      {
       "sourceId": "pritchett-desertful",
-      "locator": "Ghazal beginning 'hazaron khwahishen aisi' (translation and commentary)"
+      "locator": "ghazal 219, verses 1 and 9 (translation and commentary)"
      }
     ]
    }

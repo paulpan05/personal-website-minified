@@ -47,17 +47,23 @@ Study-form surface (not a Study section, not a Sciences conglomerate).
   (`earth-*`/`astronomy-*`, no letter prefix) and the accelerated
   plan is prerequisite-closed; `normalizeSectionId` only maps legacy
   `astro-*` route segments. Gate: `npm run earth-astronomy:gates`
-  (label/body coherence, residue absence, caption/alt presence,
-  citation registry, lecture-metadata shape; `--self-test` mutations).
+  (label/body coherence, residue absence including doubled-word/
+  template-metadata/authoring-note classes, caption/alt presence,
+  citation registry and chronology, dated-fact staleness,
+  heading/content mismatch, lecture-metadata shape; `--self-test`
+  mutations). `codeNaReason` is internal authoring metadata and is
+  never rendered.
 - Server-rendered reading layer (plain entry, cited study sections,
   generated schematic diagrams from kind+spec — spec is internal
   compose data, never rendered; the finished `caption` field renders
   and `alt` is the accessible description — code, sources);
   `$...$` math spans render server-side via KaTeX
-  (`htmlAndMathml`, strict). Client islands handle search, progress,
-  lecture, practice (numeric checker; rubric with expected values
-  hidden behind a staged reveal, worked solution separately revealed,
-  matching Study), flashcards, and quiz. Only slim summaries and the
+  (`htmlAndMathml`, strict). Client islands handle search and the
+  unit Study-form tab shell (Learn / Cards / Quiz / Practice,
+  lecture inside Learn) over the shared StudyForm panels: practice
+  (numeric checker; rubric with expected values hidden behind a
+  staged reveal, worked solution separately revealed, matching
+  Study), flashcards, and quiz. Only slim summaries and the
   interactive slice (practice/cards/quiz) cross to the client.
 
 ## Progress and auth

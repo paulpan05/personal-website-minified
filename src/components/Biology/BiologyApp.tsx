@@ -1,9 +1,12 @@
 'use client'
 
 import Link from 'next/link'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { BiologyDiagramFigure } from '@/components/Biology/Diagram'
 import { BiologyLecturePlayer } from '@/components/Biology/LecturePlayer'
+import { FlashcardDeck, ModulePanel, ModuleTabs, PracticePanel, QuizPanel } from '@/components/StudyForm/StudyForm'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
+import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 import type { BiologyLectureEntry } from '@/lib/biology/lecture'
 import { biologySectionHref, biologyUnitHref } from '@/lib/biology/links'
 import type {
@@ -213,12 +216,22 @@ export function BiologyHome({
             ? 'Every unit in section order, at full depth.'
             : 'The core spine only: the units later material depends on.'}
         </p>
-        <UnitList base={base} units={(plan === 'accelerated' ? data.planUnits.filter((u) => u.core) : data.planUnits).slice(0, 12)} ctx={ctx} />
-        {data.plans[plan].unitCount > 12 && (
-          <p className="biology-meta">
-            First 12 shown; the full plan runs through the sections below.
-          </p>
-        )}
+        {(() => {
+          const preview = (plan === 'accelerated' ? data.planUnits.filter((u) => u.core) : data.planUnits).slice(0, 12)
+          return (
+            <SectionUnitsDetails
+              label={`First units in the ${data.plans[plan].label} plan`}
+              count={preview.length}
+            >
+              <UnitList base={base} units={preview} ctx={ctx} />
+              {data.plans[plan].unitCount > 12 && (
+                <p className="biology-meta">
+                  First 12 shown; the full plan runs through the sections below.
+                </p>
+              )}
+            </SectionUnitsDetails>
+          )
+        })()}
       </section>
 
       <section aria-label="Sections">
@@ -317,281 +330,109 @@ function Citations({
   return <span className="biology-meta"> [{label}]</span>
 }
 
+// Cards/quiz: shared Study-form panels (one pill control set
+// each); progress payloads and the quiz session storage shape
+// ({answers, position, recorded}) are unchanged. Citations ride
+// the panels' footer slots.
 function Flashcards({ unit, ctx }: { unit: BiologyUnitRecord; ctx: BiologyContext | null }) {
-  const [index, setIndex] = useState(0)
-  const [flipped, setFlipped] = useState(false)
-  const card = unit.cards[index]
-  if (!card) return null
-  const grade = (known: boolean) => {
-    void ctx?.post({
-      type: 'gradeCard',
-      cardId: card.id,
-      ease: known ? 2.6 : 1.8,
-      intervalDays: known ? 3 : 0,
-      repetitions: known ? 1 : 0,
-      dueAt: new Date(Date.now() + (known ? 3 : 0) * 86400000).toISOString(),
-    })
-    setFlipped(false)
-    setIndex((i) => Math.min(i + 1, unit.cards.length - 1))
-  }
   return (
     <section className="biology-card" aria-label="Flashcards">
-      <h2>Flashcards</h2>
-      <p className="biology-meta">
-        Card {index + 1} of {unit.cards.length}
-      </p>
-      <button
-        type="button"
-        className="biology-flashcard"
-        aria-label={flipped ? 'Show question' : 'Show answer'}
-        onClick={() => setFlipped((f) => !f)}
-      >
-        {flipped ? card.back : card.front}
-      </button>
-      <Citations unit={unit} refs={card.sourceRefs} synthesis={card.synthesis} />
-      <div className="biology-actions">
-        <button type="button" className="biology-button biology-button-ghost" onClick={() => { setFlipped(false); setIndex((i) => Math.max(0, i - 1)) }}>
-          Previous
-        </button>
-        <button type="button" className="biology-button biology-button-ghost" onClick={() => grade(false)}>
-          Again
-        </button>
-        <button type="button" className="biology-button" onClick={() => grade(true)}>
-          Got it
-        </button>
-        <button type="button" className="biology-button biology-button-ghost" onClick={() => { setFlipped(false); setIndex((i) => Math.min(unit.cards.length - 1, i + 1)) }}>
-          Next
-        </button>
-      </div>
+      <FlashcardDeck
+        cards={unit.cards.map((card) => ({
+          front: card.front,
+          back: card.back,
+          footer: <Citations unit={unit} refs={card.sourceRefs} synthesis={card.synthesis} />,
+        }))}
+        onGrade={(index, known) => {
+          const card = unit.cards[index]
+          void ctx?.post({
+            type: 'gradeCard',
+            cardId: card.id,
+            ease: known ? 2.6 : 1.8,
+            intervalDays: known ? 3 : 0,
+            repetitions: known ? 1 : 0,
+            dueAt: new Date(Date.now() + (known ? 3 : 0) * 86400000).toISOString(),
+          })
+        }}
+      />
     </section>
   )
-}
-
-interface QuizSession {
-  answers: (number | null)[]
-  position: number
-  recorded: boolean
 }
 
 function Quiz({ unit, ctx }: { unit: BiologyUnitRecord; ctx: BiologyContext | null }) {
-  const storageKey = `biology:quiz:${unit.id}`
-  const [session, setSession] = useState<QuizSession | null>(null)
-  const recordedRef = useRef(false)
-
-  // Session survives refresh/Back via localStorage.
-  useEffect(() => {
-    try {
-      const raw = window.localStorage.getItem(storageKey)
-      const parsed = raw ? (JSON.parse(raw) as QuizSession) : null
-      setSession(
-        parsed && parsed.answers.length === unit.quiz.length
-          ? parsed
-          : { answers: unit.quiz.map(() => null), position: 0, recorded: false },
-      )
-    } catch {
-      setSession({ answers: unit.quiz.map(() => null), position: 0, recorded: false })
-    }
-  }, [storageKey, unit.quiz])
-
-  const save = (next: QuizSession) => {
-    setSession(next)
-    try {
-      window.localStorage.setItem(storageKey, JSON.stringify(next))
-    } catch {
-      // Storage blocked: session simply will not survive refresh.
-    }
-  }
-
-  if (!session) {
-    return (
-      <section className="biology-card" aria-label="Quiz">
-        <h2>Quiz</h2>
-      </section>
-    )
-  }
-  const finished = session.position >= unit.quiz.length
-  const score = unit.quiz.filter((item, i) => session.answers[i] === item.correct).length
-
-  if (finished && !session.recorded && !recordedRef.current) {
-    recordedRef.current = true
-    void ctx?.post({
-      type: 'recordQuiz',
-      scope: unit.id,
-      score,
-      total: unit.quiz.length,
-    })
-    save({ ...session, recorded: true })
-  }
-
-  if (finished) {
-    return (
-      <section className="biology-card" aria-label="Quiz">
-        <h2>Quiz</h2>
-        <p>
-          Quiz complete: {score}/{unit.quiz.length}
-        </p>
-        <button
-          type="button"
-          className="biology-button"
-          onClick={() => {
-            recordedRef.current = false
-            save({ answers: unit.quiz.map(() => null), position: 0, recorded: false })
-          }}
-        >
-          Retake quiz
-        </button>
-      </section>
-    )
-  }
-
-  const item = unit.quiz[session.position]
-  const chosen = session.answers[session.position]
   return (
     <section className="biology-card" aria-label="Quiz">
-      <h2>Quiz</h2>
-      <p className="biology-meta">
-        Question {session.position + 1} of {unit.quiz.length}
-      </p>
-      <article data-quiz-id={item.id}>
-        <p>{item.question}</p>
-        <div className="biology-quiz-options">
-          {item.options.map((option, i) => (
-            <button
-              key={i}
-              type="button"
-              disabled={chosen !== null}
-              aria-pressed={chosen === i}
-              className={
-                chosen === null
-                  ? 'biology-button biology-button-ghost'
-                  : i === item.correct
-                    ? 'biology-button biology-quiz-correct'
-                    : chosen === i
-                      ? 'biology-button biology-quiz-wrong'
-                      : 'biology-button biology-button-ghost'
-              }
-              onClick={() => {
-                const answers = [...session.answers]
-                answers[session.position] = i
-                save({ ...session, answers })
-              }}
-            >
-              {option}
-            </button>
-          ))}
-        </div>
-        {chosen !== null && (
-          <>
-            <p>{chosen === item.correct ? 'Correct. ' : 'Not quite. '}{item.explanation}</p>
-            <Citations unit={unit} refs={item.sourceRefs} synthesis={item.synthesis} />
-            <div className="biology-actions">
-              <button
-                type="button"
-                className="biology-button"
-                onClick={() => save({ ...session, position: session.position + 1 })}
-              >
-                {session.position === unit.quiz.length - 1 ? 'Finish quiz' : 'Next question'}
-              </button>
-            </div>
-          </>
-        )}
-      </article>
+      <QuizPanel
+        storageKey={`biology:quiz:${unit.id}`}
+        questions={unit.quiz.map((item) => ({
+          question: item.question,
+          options: item.options,
+          answer: item.correct,
+          why: item.explanation,
+          footer: <Citations unit={unit} refs={item.sourceRefs} synthesis={item.synthesis} />,
+        }))}
+        onComplete={(score, total) =>
+          void ctx?.post({ type: 'recordQuiz', scope: unit.id, score, total })
+        }
+      />
     </section>
   )
 }
 
+/** Practice on the shared PracticePanel: same draft storage key,
+ * code starter, checker note, rubric, model outline (reveal stays
+ * ungated and hideable, as before), and savePractice payload
+ * (rating = checked-rubric count, capped at 5). */
 function Practice({ unit, ctx }: { unit: BiologyUnitRecord; ctx: BiologyContext | null }) {
   const practice = unit.practice
-  const storageKey = `biology:practice:${unit.id}`
-  const [draft, setDraft] = useState('')
-  const [checked, setChecked] = useState<boolean[]>(practice.rubric.map(() => false))
-  const [revealed, setRevealed] = useState(false)
-
-  useEffect(() => {
-    try {
-      setDraft(window.localStorage.getItem(storageKey) ?? '')
-    } catch {
-      setDraft('')
-    }
-  }, [storageKey])
-
   return (
     <section className="biology-card" aria-label="Practice">
-      <h2>Practice: {practice.title}</h2>
-      <p className="biology-meta">{practice.kind}</p>
-      <p>{practice.prompt}</p>
-      {practice.code && (
-        <>
-          <h3>Code starter</h3>
-          <pre className="biology-code">{practice.code}</pre>
-        </>
-      )}
-      {practice.checker && (
-        <p>
-          <strong>Checker:</strong> {practice.checker}
-        </p>
-      )}
-      <label className="biology-practice-label">
-        Your answer
-        <textarea
-          className="biology-practice-input"
-          value={draft}
-          rows={8}
-          onChange={(e) => {
-            setDraft(e.target.value)
-            try {
-              window.localStorage.setItem(storageKey, e.target.value)
-            } catch {
-              // Storage blocked: draft lives in memory only.
-            }
-          }}
-        />
-      </label>
-      <h3>Self-check rubric</h3>
-      <ul className="biology-rubric">
-        {practice.rubric.map((criterion, i) => (
-          <li key={i}>
-            <label>
-              <input
-                type="checkbox"
-                checked={checked[i]}
-                onChange={(e) => {
-                  const next = [...checked]
-                  next[i] = e.target.checked
-                  setChecked(next)
-                }}
-              />{' '}
-              {criterion}
-            </label>
-          </li>
-        ))}
-      </ul>
-      <div className="biology-actions">
-        <button type="button" className="biology-button biology-button-ghost" onClick={() => setRevealed((r) => !r)}>
-          {revealed ? 'Hide model outline' : 'Reveal model outline'}
-        </button>
-        <button
-          type="button"
-          className="biology-button"
-          onClick={() =>
-            void ctx?.post({
-              type: 'savePractice',
-              questionId: unit.id,
-              rating: Math.min(5, checked.filter(Boolean).length),
-              durationSec: 0,
-            })
-          }
-        >
-          Save practice attempt
-        </button>
-      </div>
-      {revealed && (
-        <ol>
-          {practice.modelOutline.map((line, i) => (
-            <li key={i}>{line}</li>
-          ))}
-        </ol>
-      )}
+      <PracticePanel
+        title={practice.title}
+        prompt={
+          <>
+            <p className="biology-meta">{practice.kind}</p>
+            <p>{practice.prompt}</p>
+          </>
+        }
+        extras={
+          practice.code ? (
+            <>
+              <h3>Code starter</h3>
+              <pre className="biology-code">{practice.code}</pre>
+            </>
+          ) : undefined
+        }
+        checker={
+          practice.checker ? (
+            <p>
+              <strong>Checker:</strong> {practice.checker}
+            </p>
+          ) : undefined
+        }
+        storageKey={`biology:practice:${unit.id}`}
+        rubric={practice.rubric}
+        model={
+          <ol>
+            {practice.modelOutline.map((line, i) => (
+              <li key={i}>{line}</li>
+            ))}
+          </ol>
+        }
+        modelLabel="Reveal model outline"
+        modelHideLabel="Hide model outline"
+        modelHeading="Model outline"
+        revealRequiresAttempt={false}
+        saveLabel="Save practice attempt"
+        onSave={({ checkedCount }) =>
+          ctx?.post({
+            type: 'savePractice',
+            questionId: unit.id,
+            rating: Math.min(5, checkedCount),
+            durationSec: 0,
+          })
+        }
+      />
     </section>
   )
 }
@@ -608,6 +449,7 @@ export function BiologyUnitPage({
   lectures: BiologyLectureEntry[]
 }) {
   const { ctx, error } = useBiologyState()
+  const [tab, setTab] = useState<'learn' | 'cards' | 'quiz' | 'practice'>('learn')
   const next = nav.next
   const section = nav.section
   return (
@@ -631,7 +473,7 @@ export function BiologyUnitPage({
         <div className="biology-actions">
           <button
             type="button"
-            className="biology-button biology-button-ghost"
+            className="sf-pill"
             onClick={() =>
               void ctx?.post({ type: 'setTopic', topicId: unit.id, status: 'in-progress' })
             }
@@ -640,7 +482,7 @@ export function BiologyUnitPage({
           </button>
           <button
             type="button"
-            className="biology-button"
+            className="sf-pill sf-pill-primary"
             onClick={() =>
               void ctx?.post({ type: 'setTopic', topicId: unit.id, status: 'done' })
             }
@@ -650,80 +492,98 @@ export function BiologyUnitPage({
         </div>
       </header>
 
-      <section className="biology-card" aria-label="Start here">
-        <h2>Start here</h2>
-        <p>{unit.entry.invitation}</p>
-        <p>{unit.entry.whyItMatters}</p>
-        <p>{unit.entry.shortAnswer}</p>
-      </section>
+      <ModuleTabs
+        ariaLabel="Unit"
+        tabs={[
+          { id: 'learn', label: 'Learn' },
+          { id: 'cards', label: `Cards (${unit.cards.length})` },
+          { id: 'quiz', label: `Quiz (${unit.quiz.length})` },
+          { id: 'practice', label: 'Practice' },
+        ]}
+        value={tab}
+        onChange={setTab}
+      />
+      {tab === 'learn' ? (
+        <ModulePanel tab="learn">
+        <section className="biology-card" aria-label="Start here">
+          <h2>Start here</h2>
+          <p>{unit.entry.invitation}</p>
+          <p>{unit.entry.whyItMatters}</p>
+          <p>{unit.entry.shortAnswer}</p>
+        </section>
 
-      {lectures.length > 0 && <BiologyLecturePlayer lectures={lectures} />}
+        {lectures.length > 0 ? (
+          <BiologyLecturePlayer lectures={lectures} title={unit.title} />
+        ) : (
+          <SharedLecturePlaceholder sectionClassName="biology-card" />
+        )}
 
-      {unit.diagrams.map((diagram) => (
-        <BiologyDiagramFigure key={diagram.id} diagram={diagram} />
-      ))}
+        {unit.diagrams.map((diagram) => (
+          <BiologyDiagramFigure key={diagram.id} diagram={diagram} />
+        ))}
 
-      {unit.sections.map((studySection) => (
-        <section key={studySection.id} className="biology-card" aria-label={studySection.title}>
-          <h2>{studySection.title}</h2>
-          <ul className="biology-bullets">
-            {studySection.bullets.map((bullet, i) => (
-              <li key={i}>
-                {bullet.heading && <strong>{bullet.heading}. </strong>}
-                {bullet.text}
-                <Citations unit={unit} refs={bullet.sourceRefs} synthesis={bullet.synthesis} />
+        {unit.sections.map((studySection) => (
+          <section key={studySection.id} className="biology-card" aria-label={studySection.title}>
+            <h2>{studySection.title}</h2>
+            <ul className="biology-bullets">
+              {studySection.bullets.map((bullet, i) => (
+                <li key={i}>
+                  {bullet.heading && <strong>{bullet.heading}. </strong>}
+                  {bullet.text}
+                  <Citations unit={unit} refs={bullet.sourceRefs} synthesis={bullet.synthesis} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+
+        <section className="biology-card" aria-label="Sources">
+          <h2>Sources</h2>
+          <ul>
+            {unit.sources.map((source) => (
+              <li key={source.id}>
+                {source.title} — {source.locator}. {source.note}
               </li>
             ))}
           </ul>
         </section>
-      ))}
 
-      <Flashcards unit={unit} ctx={ctx} />
-      <Quiz unit={unit} ctx={ctx} />
-      <Practice unit={unit} ctx={ctx} />
-
-      <section className="biology-card" aria-label="Sources">
-        <h2>Sources</h2>
-        <ul>
-          {unit.sources.map((source) => (
-            <li key={source.id}>
-              {source.title} — {source.locator}. {source.note}
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <nav className="biology-card" aria-label="Prerequisites and next">
-        {unit.prerequisites.length > 0 && (
-          <>
-            <h2>Prerequisites</h2>
-            <ul>
-              {nav.prerequisites.map((prereq) => (
-                <li key={prereq.id}>
-                  {prereq.title && prereq.sectionId ? (
-                    <Link
-                      href={biologyUnitHref(base, {
-                        id: prereq.id,
-                        sectionId: prereq.sectionId,
-                      })}
-                    >
-                      {prereq.title}
-                    </Link>
-                  ) : (
-                    prereq.id
-                  )}
-                </li>
-              ))}
-            </ul>
-          </>
-        )}
-        {next && (
-          <p>
-            Next:{' '}
-            <Link href={biologyUnitHref(base, next)}>{next.title}</Link>
-          </p>
-        )}
-      </nav>
+        <nav className="biology-card" aria-label="Prerequisites and next">
+          {unit.prerequisites.length > 0 && (
+            <>
+              <h2>Prerequisites</h2>
+              <ul>
+                {nav.prerequisites.map((prereq) => (
+                  <li key={prereq.id}>
+                    {prereq.title && prereq.sectionId ? (
+                      <Link
+                        href={biologyUnitHref(base, {
+                          id: prereq.id,
+                          sectionId: prereq.sectionId,
+                        })}
+                      >
+                        {prereq.title}
+                      </Link>
+                    ) : (
+                      prereq.id
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          {next && (
+            <p>
+              Next:{' '}
+              <Link href={biologyUnitHref(base, next)}>{next.title}</Link>
+            </p>
+          )}
+        </nav>
+        </ModulePanel>
+      ) : null}
+      {tab === 'cards' ? <ModulePanel tab="cards"><Flashcards unit={unit} ctx={ctx} /></ModulePanel> : null}
+      {tab === 'quiz' ? <ModulePanel tab="quiz"><Quiz unit={unit} ctx={ctx} /></ModulePanel> : null}
+      {tab === 'practice' ? <ModulePanel tab="practice"><Practice unit={unit} ctx={ctx} /></ModulePanel> : null}
     </main>
   )
 }

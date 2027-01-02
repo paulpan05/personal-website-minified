@@ -550,21 +550,23 @@
    "entry": {
     "invitation": "A king forgets the woman he loves because a curse erases her from his memory, and a ring must restore both love and knowledge.",
     "whyItMatters": "Sanskrit drama comes with one of the world's great theories of performance, the Nāṭyaśāstra. Its key idea, rasa, asks what flavour of feeling a work lets an audience savour. That question reorganises acting, music, and plot.",
-    "shortAnswer": "Rasa means taste or flavour. In the Nāṭyaśāstra, a Sanskrit treatise on theatre attributed to Bharata, performance combines durable emotions such as love or sorrow with causes, physical signs, and passing feelings. When these are well combined, the spectator savours a rasa: the erotic, comic, pathetic, furious, heroic, terrible, odious, or marvellous. Later thinkers, above all Abhinavagupta, added the peaceful as a ninth. Kālidāsa's Śakuntalā shows the system at work. King Duṣyanta loves Śakuntalā, forgets her under a curse, and recognises her through a lost ring. Sanskrit and Prakrit languages, song, gesture, and costume all signal rank and feeling. The aim is not mainly mimesis, copying life as Aristotle's Poetics frames it, but to refine emotion until an audience can taste it. That taste is shared, trained, and judged by experienced spectators.",
+    "shortAnswer": "Rasa means taste or flavour. In the Nāṭyaśāstra, a Sanskrit treatise on theatre attributed to Bharata, performance combines durable emotions such as love or sorrow with causes, physical signs, and passing feelings. When these are well combined, the spectator savours a rasa: the erotic, comic, pathetic, furious, heroic, terrible, odious, or marvellous. Later thinkers, above all Abhinavagupta, added the peaceful as a ninth. Kālidāsa's Śakuntalā shows the system at work. King Duṣyanta loves Śakuntalā, forgets her under a curse, and recognises her through a lost ring. Sanskrit and Prakrit languages, song, gesture, and costume all signal rank and feeling. The contrast with Aristotle is one of emphasis, not a contrast between feeling and copying. In the Poetics, mimesis is representation of action: poetry shows what a kind of person would probably or necessarily say or do, rather than merely reporting what happened, and tragedy arranges plot so that incidents arouse pity and fear. Rasa theory asks a further, spectator-centred question: how do determinants, consequents, transitory states, language, music, and gesture combine so that a prepared audience can taste an emotion as rasa? Aristotle's account centres the probable construction of action; Bharata's and Abhinavagupta's centres the savoured aesthetic result. That taste is shared, trained, and judged by experienced spectators.",
     "canSay": [
      "Rasa is the savoured aesthetic emotion produced in a prepared spectator.",
      "The Nāṭyaśāstra links emotion to gesture, music, costume, and plot construction.",
-     "Kālidāsa's Śakuntalā turns recognition by a ring into both plot and feeling."
+     "Kālidāsa's Śakuntalā turns recognition by a ring into both plot and feeling.",
+     "Aristotelian mimesis represents probable action; rasa theory asks how arranged performance ingredients let a spectator savour emotion."
     ],
     "shouldNotClaim": [
      "Do not treat rasa as simply the actor's personal feeling or the character's mood alone.",
-     "Do not present the Nāṭyaśāstra as written by one author on one known date."
+     "Do not present the Nāṭyaśāstra as written by one author on one known date.",
+     "Do not reduce Aristotelian mimesis to copying actual life; the Poetics distinguishes probable or possible action from historical report."
     ],
-    "sixtySeconds": "Rasa is emotion made tasteable through performance. The Nāṭyaśāstra shows how gesture, music, and story combine to produce it. Śakuntalā lets us watch love, forgetting, and recognition become that shared taste."
+    "sixtySeconds": "Rasa is emotion made tasteable through performance. The Nāṭyaśāstra shows how gesture, music, and story combine to produce it, where Aristotle's Poetics centres representation of probable action and its effects. Śakuntalā lets us watch love, forgetting, and recognition become that shared taste."
    },
    "primary": {
     "work": "Kālidāsa, Śakuntalā (Abhijñānaśākuntalam); Nāṭyaśāstra excerpts",
-    "edition": "Arthur W. Ryder, Shakuntala and Other Writings (Dutton, 1912), via Internet Archive and Project Gutenberg, public domain in the United States; Nāṭyaśāstra trans. Manomohan Ghosh (Asiatic Society, 1950-1956; vol. I for ch. 6), in copyright, brief quotation only",
+    "edition": "Arthur W. Ryder, Shakuntala and Other Writings (Dutton, 1912), via Internet Archive and Project Gutenberg, public domain in the United States; Nāṭyaśāstra trans. Manomohan Ghosh (Asiatic Society, 1950–1961, two volumes; vol. I for ch. 6), in copyright, brief quotation only",
     "translator": "Arthur W. Ryder (Śakuntalā); Manomohan Ghosh (Nāṭyaśāstra), from Sanskrit",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
@@ -601,7 +603,11 @@
        "sourceRefs": [
         {
          "sourceId": "zarrilli-kathakali",
-         "locator": "chapters on kathakali training, makeup, mudra and the disciplined body-mind"
+         "locator": "Kathakali Dance-Drama: Where Gods and Demons Come to Play (Routledge, 2000), on kathakali training, makeup, mudra and performance"
+        },
+        {
+         "sourceId": "richmond-indian-theatre",
+         "locator": "chapters on kūṭiyāṭṭam and other living Indian performance traditions"
         }
        ]
       }
@@ -616,7 +622,7 @@
        "sourceRefs": [
         {
          "sourceId": "ryder-shakuntala",
-         "locator": "act 4 curse, act 6 recovery of the ring and restored memory, and act 7 recognition, in Ryder's translation"
+         "locator": "act 4 curse, act 6 recovery of the ring and restored memory, and act 7 recognition — including Śakuntalā seeing and discussing the ring and declining to take it back — in Ryder's translation"
         }
        ]
       },
@@ -645,11 +651,15 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "The rasa sūtra says rasa arises from combining determinants, consequents, and transitory states around a durable emotion, the sthāyibhāva.",
+       "text": "The rasa sūtra says rasa arises from combining determinants, consequents, and transitory states around a durable emotion, the sthāyibhāva. Set beside Aristotle, the difference is diagnostic: the Poetics asks whether an action is probable or necessary for such a person and how plot arouses pity and fear, while the rasa sūtra asks which combined ingredients make an emotion savourable by spectators.",
        "sourceRefs": [
         {
          "sourceId": "pollock-rasa-reader",
          "locator": "Bharata selection on the rasa sutra: determinants, consequents, transitory states and durable emotion"
+        },
+        {
+         "sourceId": "aristotle-poetics",
+         "locator": "chs. 6 and 9, on tragedy as representation of action, probability or necessity, and pity and fear (Butcher translation)"
         }
        ]
       },
@@ -687,11 +697,11 @@
        ]
       },
       {
-       "text": "Phillip Zarrilli, a practitioner-scholar of kathakali, argues that codified training produces a disciplined body-mind rather than mechanical imitation.",
+       "text": "Phillip Zarrilli's Kathakali Dance-Drama (Routledge, 2000) treats kathakali as a codified dance-drama of Kerala whose training, makeup, mudra, and percussion produce a disciplined performer rather than mechanical imitation. His separate When the Body Becomes All Eyes (Oxford University Press, 1998) is about kalarippayattu, the South Indian martial art, and should not be cited as a kathakali book.",
        "sourceRefs": [
         {
          "sourceId": "zarrilli-kathakali",
-         "locator": "chapters on kathakali training, makeup, mudra and the disciplined body-mind"
+         "locator": "Kathakali Dance-Drama: Where Gods and Demons Come to Play (Routledge, 2000), on kathakali training, makeup, mudra and performance"
         }
        ]
       },
@@ -723,8 +733,12 @@
        "text": "Ryder's 1912 translation is readable and public domain, but modern scholarship and performance knowledge have moved beyond some of his choices.",
        "sourceRefs": [
         {
-         "sourceId": "richmond-indian-theatre",
-         "locator": "chapters on Sanskrit drama, the layered Natyasastra, and Sakuntala's hermitage, court and heaven"
+         "sourceId": "pollock-rasa-reader",
+         "locator": "introduction and selections on rasa as a philosophy of aesthetic experience, with dating cautions"
+        },
+        {
+         "sourceId": "ryder-shakuntala",
+         "locator": "Ryder's 1912 translation, acts 1, 4, 6, and 7"
         }
        ]
       }
@@ -734,7 +748,7 @@
    "diagram": {
     "kind": "compare",
     "title": "From emotion to rasa",
-    "caption": "The treatise analyses how performance ingredients combine into savoured feeling.",
+    "caption": "The treatise analyses how performance ingredients combine into savoured feeling — a spectator-centred question, set beside Aristotle's plot-centred account of probable action.",
     "items": [
      {
       "label": "Sthāyibhāva",
@@ -770,7 +784,7 @@
      "id": "ghosh-natyasastra",
      "author": "Bharata, trans. Manomohan Ghosh",
      "title": "The Nāṭyaśāstra",
-     "publisher": "Asiatic Society, 1950-1956 (vol. I for ch. 6)",
+     "publisher": "Asiatic Society, 1950–1961, two volumes (vol. I for ch. 6)",
      "kind": "primary-text"
     },
     {
@@ -790,8 +804,8 @@
     {
      "id": "zarrilli-kathakali",
      "author": "Phillip B. Zarrilli",
-     "title": "When the Body Becomes All Eyes: Paradigms, Discourses, and Practices of Power in Kalarippayattu and Kathakali",
-     "publisher": "Oxford University Press, 1998",
+     "title": "Kathakali Dance-Drama: Where Gods and Demons Come to Play",
+     "publisher": "Routledge, 2000",
      "kind": "academic-book"
     },
     {
@@ -800,17 +814,28 @@
      "title": "Bharata: The Nāṭyaśāstra",
      "publisher": "Sahitya Akademi, 1996",
      "kind": "academic-book"
+    },
+    {
+     "id": "aristotle-poetics",
+     "author": "Aristotle, trans. S. H. Butcher",
+     "title": "Poetics",
+     "publisher": "1911 translation, via Perseus Digital Library",
+     "kind": "primary-text"
     }
    ],
    "cards": [
     {
      "id": "DR2-C1",
      "front": "What does rasa mean?",
-     "back": "Taste or flavour: the aesthetic emotion savoured by a prepared spectator.",
+     "back": "Taste or flavour: the aesthetic emotion savoured by a prepared spectator, produced by combined performance ingredients — not simply a copy of an action or the character's private mood.",
      "sourceRefs": [
       {
        "sourceId": "ghosh-natyasastra",
        "locator": "ch. 6, on rasa as savoured aesthetic emotion, in Ghosh's translation"
+      },
+      {
+       "sourceId": "aristotle-poetics",
+       "locator": "chs. 6 and 9, on representation of probable action (Butcher translation)"
       }
      ]
     },
@@ -865,7 +890,7 @@
      "sourceRefs": [
       {
        "sourceId": "zarrilli-kathakali",
-       "locator": "chapters on kathakali training, makeup, mudra and the disciplined body-mind"
+       "locator": "Kathakali Dance-Drama: Where Gods and Demons Come to Play (Routledge, 2000), on kathakali in Kerala: makeup, mudra, dance and percussion"
       }
      ]
     }
@@ -881,11 +906,15 @@
       "A metre reserved for Sanskrit dialogue"
      ],
      "correct": 1,
-     "explanation": "Rasa is the aesthetic emotion produced in the spectator through combined performance elements.",
+     "explanation": "Rasa is the aesthetic emotion savoured by the spectator through combined performance elements; Aristotle's mimesis, by contrast, centres representation of probable action.",
      "sourceRefs": [
       {
        "sourceId": "ghosh-natyasastra",
        "locator": "ch. 6, on rasa as savoured aesthetic emotion, in Ghosh's translation"
+      },
+      {
+       "sourceId": "aristotle-poetics",
+       "locator": "chs. 6 and 9, on representation of probable action (Butcher translation)"
       }
      ]
     },
@@ -947,13 +976,13 @@
      "id": "DR2-Q5",
      "question": "How many rasas did the early treatise list?",
      "options": [
-      "Eight, before the peaceful was added",
-      "Four, one for each of the social classes",
-      "Twelve, one for each month",
-      "Two, joy and sorrow for the most part"
+      "Eight rasas, with the peaceful added later",
+      "Nine rasas, with the peaceful included from the start",
+      "Seven rasas, with the marvellous added later",
+      "Ten rasas, with the peaceful and comic added later"
      ],
      "correct": 0,
-     "explanation": "Eight are early; śānta, the peaceful, became the ninth in later theory.",
+     "explanation": "Eight rasas are listed in the early treatise; śānta, the peaceful, became the ninth in later theory associated especially with Abhinavagupta.",
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
@@ -975,7 +1004,7 @@
      "sourceRefs": [
       {
        "sourceId": "zarrilli-kathakali",
-       "locator": "chapters on kathakali training, makeup, mudra and the disciplined body-mind"
+       "locator": "Kathakali Dance-Drama: Where Gods and Demons Come to Play (Routledge, 2000), on kathakali in Kerala: makeup, mudra, dance and percussion"
       }
      ]
     }
@@ -983,7 +1012,7 @@
    "practice": {
     "id": "DR2-P1",
     "title": "Trace one rasa through Śakuntalā",
-    "prompt": "Choose love, sorrow, or wonder and show how plot, language, and staging ingredients combine to produce it as rasa in one act.",
+    "prompt": "Choose love, sorrow, or wonder and show how plot, language, and staging ingredients combine to produce it as rasa in one act. Note one contrast with Aristotle's account of mimesis as representation of probable action.",
     "answerSections": [
      {
       "id": "claim",
@@ -1006,7 +1035,7 @@
       "section": "claim",
       "criterion": "Clear claim answering the prompt",
       "points": 4,
-      "guidance": "Reward a specific, arguable claim tied to performance, not a summary."
+      "guidance": "Reward a specific, arguable claim tied to performance and to the rasa–mimesis contrast, not a summary."
      },
      {
       "section": "evidence",
@@ -1022,18 +1051,22 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Act 7 produces wonder shading into peace: recognition after long separation lets love be tasted without urgency.",
-     "evidence": "The heavenly hermitage, the recognition of Śakuntalā, and the child Bharata (Sarvadamana) are determinants; embraces and tears are consequents; relief and humility pass through the durable love. The recovered ring belongs to the earlier memory-restoration, not to this scene. Language does part of the work: formal address and the naming of the child turn private recognition into dynastic and cosmic order, while song and gesture slow the scene so wonder can be savoured rather than merely reported.",
-     "counter": "Duṣyanta feels remorse and joy, but rasa names what the prepared spectator savours from the whole arrangement, not only what he feels."
+     "claim": "Act 7 produces wonder shading into peace: recognition after long separation lets love be tasted without urgency, and the scene's work is the spectator's savouring of that change rather than only the probable reversal of the plot.",
+     "evidence": "The heavenly hermitage, the recognition of Śakuntalā, and the child Bharata (Sarvadamana) are determinants; embraces and tears are consequents; relief and humility pass through the durable love. The ring is present in this scene too, not confined to the earlier memory-restoration: in Ryder's Act 7 Śakuntalā sees the ring, discusses it with the king, and declines to take it back, so the object that restored his memory in Act 6 now measures how far recognition has moved beyond proof. Language does part of the work as well: formal address and the naming of the child turn private recognition into dynastic and cosmic order. No claim about a particular song slowing the scene is needed; the verse and gesture specified in the translation, and any music a given staging adds, should be named as such rather than assumed.",
+     "counter": "A strong rival reading calls Act 7 chiefly erotic reunion — śṛṅgāra restored — or, in Aristotelian terms, a recognition plot whose pleasure is the probable reversal from ignorance to knowledge. That reading rightly insists that the lovers, not an abstract peace, are reunited. It underplays, though, Śakuntalā's refusal of the ring, the heavenly setting, and the child's naming, which cool reunion into wonder and settlement. The cost of my reading is real: calling the dominant rasa wonder-into-peace can understate the erotic charge and the dynastic politics the settlement secures, so the claim holds only as a claim about the scene's dominant flavour, not its only one."
     },
     "sourceRefs": [
      {
       "sourceId": "ryder-shakuntala",
-      "locator": "act 7, recognition in the heavenly hermitage, in Ryder's translation"
+      "locator": "act 7, recognition in the heavenly hermitage, including Śakuntalā seeing and discussing the ring and declining to take it back, in Ryder's translation"
      },
      {
       "sourceId": "pollock-rasa-reader",
       "locator": "Bharata and Abhinavagupta selections on rasa, determinants and santa"
+     },
+     {
+      "sourceId": "aristotle-poetics",
+      "locator": "chs. 6 and 9, on representation of probable action, recognition, and pity and fear (Butcher translation)"
      }
     ]
    }
@@ -1553,7 +1586,7 @@
    "entry": {
     "invitation": "A painted face, a sleeve flicked like water, and a drum pattern can tell an audience who a character is before a word is sung.",
     "whyItMatters": "Chinese xiqu, often called Chinese opera, encodes character in role type, face paint, gesture, and music. Learning that code makes performances legible across language barriers. It also shows Yuan drama and later Peking opera as distinct systems.",
-    "shortAnswer": "Xiqu is a family of Chinese sung theatre forms. Performers specialise in role types: sheng for male leads, dan for female leads, jing for forceful painted-face characters, and chou for clowns. Costume, makeup, gesture, acrobatics, and music announce character quickly, because audiences know the code. Yuan dynasty zaju, the drama of Guan Hanqing's Dou E Yuan, usually had four acts and one lead singer carrying the songs. Later forms changed the balance. Kunqu, refined in the Ming dynasty, carried Tang Xianzu's Peony Pavilion with elegant singing. Jingju, Peking opera, crystallised in Beijing in the late eighteenth and nineteenth centuries from regional styles, mixing singing, speech, dance, and combat. Mei Lanfang, a great dan performer, made that art internationally known. Audiences learn to read its codes quickly and pleasurably.",
+    "shortAnswer": "Xiqu is a family of Chinese sung theatre forms. Performers specialise in role types: sheng for male characters, dan for female characters, jing for forceful painted-face characters, and chou for clowns. Costume, makeup, gesture, acrobatics, and music announce character quickly, because audiences know the code. Yuan dynasty zaju, the drama of Guan Hanqing's Dou E Yuan, usually had four acts and one lead singer carrying the songs. Later forms changed the balance. Kunqu, refined in the Ming dynasty, carried Tang Xianzu's Peony Pavilion with elegant singing. Jingju, Peking opera, crystallised in Beijing in the late eighteenth and nineteenth centuries from regional styles, mixing singing, speech, dance, and combat. Mei Lanfang, a great dan performer, made that art internationally known. Audiences learn to read its codes quickly and pleasurably.",
     "canSay": [
      "Role types in xiqu encode character through costume, makeup, voice, and movement.",
      "Yuan zaju typically used four acts with one principal singer.",
@@ -1566,12 +1599,12 @@
     "sixtySeconds": "In xiqu, role type, paint, gesture, and music tell the audience who someone is. Yuan zaju centred songs in one lead singer. Jingju later fused singing, speech, dance, and combat in Beijing."
    },
    "primary": {
-    "work": "Guan Hanqing, Dou E Yuan (The Injustice to Dou E); Tang Xianzu, The Peony Pavilion (excerpt)",
+    "work": "Guan Hanqing, Dou E Yuan, in the Yangs' translation titled Snow in Midsummer (also rendered The Injustice to Dou E); Tang Xianzu, The Peony Pavilion (excerpt)",
     "edition": "Dou E Yuan trans. Yang Xianyi and Gladys Yang, in Selected Plays of Guan Hanqing (Foreign Languages Press, 1958); The Peony Pavilion trans. Cyril Birch (Indiana University Press, 1980); both in copyright, library copies",
     "translator": "Yang Xianyi and Gladys Yang; Cyril Birch",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Dou E Yuan in the Yang translation from a library copy and one scene of The Peony Pavilion in Birch. Both translations are in copyright, so no excerpt is reproduced here. Quotation budget: at most about 60 words from any one in-copyright work in your own writing, always attributed, and never a whole short poem or scene."
+    "readingNote": "Read Snow in Midsummer (Dou E Yuan) in the Yang translation, Snow in Midsummer, under that title in Selected Plays of Guan Hanqing, from a library copy and one scene of The Peony Pavilion in Birch. Both translations are in copyright, so no excerpt is reproduced here. Quotation budget: at most about 60 words from any one in-copyright work in your own writing, always attributed, and never a whole short poem or scene."
    },
    "sections": [
     {
@@ -1601,7 +1634,7 @@
        "sourceRefs": [
         {
          "sourceId": "goldman-opera-and-the-city",
-         "locator": "chapters on the 1790 Anhui troupes and jingju's formation in Qing Beijing"
+         "locator": "Overture and ch. 2, 'Metropolitan Opera, Border Crossings, and the State', on opera genres and venues in Qing Beijing"
         }
        ]
       }
@@ -1616,7 +1649,7 @@
        "sourceRefs": [
         {
          "sourceId": "dou-e-yang",
-         "locator": "Dou E's vows, execution and summer snow, acts 3-4, in the Yang translation"
+         "locator": "Dou E's vows, execution and summer snow, acts 3-4, in the Yang translation, Snow in Midsummer"
         }
        ]
       },
@@ -1625,7 +1658,7 @@
        "sourceRefs": [
         {
          "sourceId": "dou-e-yang",
-         "locator": "Dou E as dan lead singer, song suites against spoken dialogue, in the Yang translation"
+         "locator": "Dou E as dan lead singer, song suites against spoken dialogue, in the Yang translation, Snow in Midsummer"
         }
        ]
       },
@@ -1678,7 +1711,7 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Colin Mackerras, editing a historical survey of Chinese drama, warns against treating later jingju as the whole tradition.",
+       "text": "Colin Mackerras, in his authored historical survey of Chinese drama (he edited a different volume, Chinese Theater: From Its Origins to the Present Day, 1983), warns against treating later jingju as the whole tradition.",
        "sourceRefs": [
         {
          "sourceId": "mackerras-chinese-drama",
@@ -1720,11 +1753,11 @@
        ]
       },
       {
-       "text": "Role-type codes are historically changing conventions, not timeless essences of Chinese character.",
+       "text": "Role and genre codes are historically changing conventions, not timeless essences: in Qing Beijing they were reshaped by audiences, commercial venues, and court patronage, as Goldman's chapters on dan performers and opera hierarchy show.",
        "sourceRefs": [
         {
          "sourceId": "goldman-opera-and-the-city",
-         "locator": "chapters on Beijing role types, lianpu face paint and changing conventions"
+         "locator": "ch. 1, 'Opera Aficionados and Guides to Boy Actresses', and ch. 3, 'Musical Genre, Opera Hierarchy, and Court Patronage'"
         }
        ]
       }
@@ -1738,11 +1771,11 @@
     "items": [
      {
       "label": "Sheng",
-      "detail": "Male leads: young scholars, older officials, martial heroes."
+      "detail": "Male-character family (not only leads): young scholars, older officials, martial heroes, older men."
      },
      {
       "label": "Dan",
-      "detail": "Female leads: young women, older women, martial heroines."
+      "detail": "Female-character family (not only leads): young women, older women, martial heroines, comic older women."
      },
      {
       "label": "Jing",
@@ -1762,7 +1795,7 @@
     {
      "id": "dou-e-yang",
      "author": "Guan Hanqing, trans. Yang Xianyi and Gladys Yang",
-     "title": "The Injustice to Dou E (Dou E Yuan)",
+     "title": "Snow in Midsummer (Dou E Yuan; also rendered The Injustice to Dou E)",
      "publisher": "Foreign Languages Press, in Selected Plays of Guan Hanqing (1958)",
      "kind": "primary-text"
     },
@@ -1775,7 +1808,7 @@
     },
     {
      "id": "mackerras-chinese-drama",
-     "author": "Colin Mackerras (ed.)",
+     "author": "Colin Mackerras",
      "title": "Chinese Drama: A Historical Survey",
      "publisher": "New World Press, 1990",
      "kind": "academic-book"
@@ -1817,7 +1850,7 @@
     {
      "id": "DR4-C2",
      "front": "Name the four broad role types.",
-     "back": "Sheng (male leads), dan (female leads), jing (painted face), and chou (clowns).",
+     "back": "Sheng (male-character family), dan (female-character family), jing (painted face), and chou (clowns); sheng and dan include supporting as well as leading roles.",
      "sourceRefs": [
       {
        "sourceId": "mackerras-chinese-drama",
@@ -1843,7 +1876,7 @@
      "sourceRefs": [
       {
        "sourceId": "dou-e-yang",
-       "locator": "Dou E's vows, execution and summer snow, acts 3-4, in the Yang translation"
+       "locator": "Dou E's vows, execution and summer snow, acts 3-4, in the Yang translation, Snow in Midsummer"
       }
      ]
     },
@@ -1854,7 +1887,7 @@
      "sourceRefs": [
       {
        "sourceId": "goldman-opera-and-the-city",
-       "locator": "chapters on the 1790 Anhui troupes and jingju's formation in Qing Beijing"
+       "locator": "Overture and ch. 2, 'Metropolitan Opera, Border Crossings, and the State', on opera genres and venues in Qing Beijing"
       }
      ]
     },
@@ -1891,15 +1924,15 @@
     },
     {
      "id": "DR4-Q2",
-     "question": "Which role type is marked by full lianpu painted faces?",
+     "question": "Which role family includes generals, judges, and supernatural figures such as Xiang Yu in Farewell My Concubine?",
      "options": [
-      "Jing, the forceful, boldly made-up figure",
-      "Dan, the female lead family",
-      "Mo, the older male lead of Yuan zaju",
-      "Sheng, the principal male lead family"
+      "Jing, the painted-face family",
+      "Dan, the female-character family",
+      "Mo, the male lead-singer role of Yuan zaju",
+      "Sheng, the male-character family"
      ],
      "correct": 0,
-     "explanation": "Jing roles wear lianpu face paint signalling temperament and supernatural or martial force.",
+     "explanation": "Jing roles wear full lianpu face paint; dan and sheng are the female- and male-character families, and mo is a Yuan zaju singing role.",
      "sourceRefs": [
       {
        "sourceId": "mackerras-chinese-drama",
@@ -1921,7 +1954,7 @@
      "sourceRefs": [
       {
        "sourceId": "dou-e-yang",
-       "locator": "Dou E as dan lead singer, song suites against spoken dialogue, in the Yang translation"
+       "locator": "Dou E as dan lead singer, song suites against spoken dialogue, in the Yang translation, Snow in Midsummer"
       }
      ]
     },
@@ -1939,7 +1972,7 @@
      "sourceRefs": [
       {
        "sourceId": "dou-e-yang",
-       "locator": "Dou E's vows, execution and summer snow, acts 3-4, in the Yang translation"
+       "locator": "Dou E's vows, execution and summer snow, acts 3-4, in the Yang translation, Snow in Midsummer"
       }
      ]
     },
@@ -1957,7 +1990,7 @@
      "sourceRefs": [
       {
        "sourceId": "goldman-opera-and-the-city",
-       "locator": "chapters on the 1790 Anhui troupes and jingju's formation in Qing Beijing"
+       "locator": "Overture and ch. 2, 'Metropolitan Opera, Border Crossings, and the State', on opera genres and venues in Qing Beijing"
       }
      ]
     },
@@ -1983,7 +2016,7 @@
    "practice": {
     "id": "DR4-P1",
     "title": "Read a character before they speak",
-    "prompt": "Choose a jingju or kunqu entrance, in performance recording or description, and decode role type, costume, paint, gesture, and music before dialogue.",
+    "prompt": "Choose a jingju or kunqu entrance from a named performance recording (give production, performer, and timestamp) or a named published description, and decode role type, costume, paint, gesture, and music before dialogue.",
     "answerSections": [
      {
       "id": "claim",
@@ -1993,7 +2026,7 @@
      {
       "id": "evidence",
       "label": "Textual evidence",
-      "placeholder": "Cite two visual and one musical or vocal sign as evidence."
+      "placeholder": "Name the recording or description (production, performer, timestamp or page), then cite two visual and one musical or vocal sign as evidence."
      },
      {
       "id": "counter",
@@ -2012,7 +2045,7 @@
       "section": "evidence",
       "criterion": "Accurate textual and staging evidence",
       "points": 4,
-      "guidance": "Reward named scenes, devices, or production choices used accurately."
+      "guidance": "Reward a named recording or description (production, performer, timestamp or page) and named scenes, devices, or production choices used accurately; an unnamed 'typical entrance' earns no evidence credit."
      },
      {
       "section": "counter",
@@ -2022,9 +2055,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Xiang Yu's entrance in the jingju Farewell My Concubine is legible before speech: a jing general's painted face, padded costume and martial percussion announce force, rank and a doomed heroism.",
-     "evidence": "Lianpu pattern and colour suggest temperament, stylised strides and sleeve work show rank, and wuchang percussion cues combat readiness; the audience reads role type and situation from the entrance itself, before dialogue explains the siege.",
-     "counter": "Paint alone does not fix meaning: Xiang Yu's black-and-white 'weeping' face with drooping brows, read with costume, role subtype, and plot context, decides whether loyalty or violence dominates."
+     "claim": "Read as a convention rather than as one unnamed staging: Xiang Yu in the jingju Farewell My Concubine is conventionally a jing role, so painted face, armour-like costume, and martial percussion announce a forceful, doomed general before speech. A submitted answer must test this against a named recording or description.",
+     "evidence": "The documented conventions are the evidence here: lianpu pattern and colour suggest temperament (Xiang Yu's black-and-white design, with drooping brows, is the famous 'weeping' face), stylised strides and sleeve work show rank, and wuchang percussion cues combat readiness. In a named production, check each sign at the entrance timestamp before dialogue explains the siege.",
+     "counter": "Paint alone does not fix meaning, and Xiang Yu's design varies between performers and productions: colour read with costume, role subtype, and plot context decides whether loyalty, violence, or grief dominates, which is why the model names conventions, not a specific entrance it has not cited."
     },
     "sourceRefs": [
      {
