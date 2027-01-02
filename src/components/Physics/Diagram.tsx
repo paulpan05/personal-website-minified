@@ -44,22 +44,40 @@ function axisLabels(spec: string): { x: string; y: string } {
   const xMatch = spec.match(/x:\s*([^;,]+?)(?:[;,]\s*y:|$)/i)
   const yMatch = spec.match(/y:\s*([^;]+)/i)
   const clean = (s: string | undefined, fallback: string) =>
-    (s ?? fallback).trim().slice(0, 44)
+    (s ?? fallback).trim()
   return { x: clean(xMatch?.[1], 'x'), y: clean(yMatch?.[1], 'y') }
 }
 
+function wrapText(text: string, perLine: number): string[] {
+  const lines: string[] = []
+  let line = ''
+  for (const word of text.split(/\s+/)) {
+    if (word.length > perLine) {
+      if (line) lines.push(line)
+      for (let i = 0; i < word.length; i += perLine) lines.push(word.slice(i, i + perLine))
+      line = ''
+    } else if ((line + ' ' + word).trim().length > perLine && line) {
+      lines.push(line); line = word
+    } else line = (line + ' ' + word).trim()
+  }
+  if (line) lines.push(line)
+  return lines
+}
+
 function Axes({ xLabel, yLabel }: { xLabel: string; yLabel: string }) {
+  const xLines = wrapText(xLabel, 52)
+  const yLines = wrapText(yLabel, 52)
   return (
     <g className="physics-diagram-axes">
       <line x1={PAD} y1={H - PAD} x2={W - PAD + 12} y2={H - PAD} />
       <line x1={PAD} y1={H - PAD} x2={PAD} y2={PAD - 12} />
       <path d={`M ${W - PAD + 12} ${H - PAD} l -8 -4 v 8 z`} />
       <path d={`M ${PAD} ${PAD - 12} l -4 8 h 8 z`} />
-      <text x={W - PAD + 8} y={H - PAD + 22} textAnchor="end">
-        {xLabel}
+      <text x={W - PAD + 8} y={H - PAD + 22 - (xLines.length - 1) * 15} textAnchor="end" className="physics-diagram-axis-label">
+        {xLines.map((l, i) => <tspan key={i} x={W - PAD + 8} dy={i === 0 ? 0 : 15}>{l}</tspan>)}
       </text>
-      <text x={PAD - 8} y={PAD - 18} textAnchor="start">
-        {yLabel}
+      <text x={PAD - 8} y={PAD - 18 - (yLines.length - 1) * 15} textAnchor="start" className="physics-diagram-axis-label">
+        {yLines.map((l, i) => <tspan key={i} x={PAD - 8} dy={i === 0 ? 0 : 15}>{l}</tspan>)}
       </text>
     </g>
   )
@@ -511,44 +529,34 @@ function ProcessDiagram({ diagram }: { diagram: PhysicsDiagram }) {
     .split(/→|->|;/)
     .map((s) => s.trim())
     .filter(Boolean)
-    .slice(0, 4)
   const labels = stages.length >= 2 ? stages : [diagram.title, diagram.description]
-  const boxW = Math.min(150, (W - 110) / labels.length - 26)
-  const totalW = labels.length * boxW + (labels.length - 1) * 34
+  const perRow = Math.min(labels.length, 4)
+  const rows = Math.ceil(labels.length / perRow)
+  const boxW = Math.min(150, (W - 110) / perRow - 26)
+  const chars = Math.max(8, Math.floor((boxW - 14) / 7.2))
+  const wrapped = labels.map((l) => wrapText(l, chars))
+  const boxH = Math.min(150, Math.max(76, Math.max(...wrapped.map((w) => w.length)) * 17 + 30))
+  const rowGap = rows > 1 ? Math.min(170, (H - 40) / rows) : 0
+  const totalW = perRow * boxW + (perRow - 1) * 34
   const startX = (W - totalW) / 2
   return (
     <g className="physics-diagram-shape">
       {labels.map((label, i) => {
-        const bx = startX + i * (boxW + 34)
-        const words = label.split(/\s+/)
-        const lines: string[] = []
-        let line = ''
-        for (const word of words) {
-          if ((line + ' ' + word).trim().length > 16 && line) {
-            lines.push(line)
-            line = word
-          } else {
-            line = (line + ' ' + word).trim()
-          }
-          if (lines.length === 3) break
-        }
-        if (line && lines.length < 3) lines.push(line)
+        const row = Math.floor(i / perRow)
+        const col = i % perRow
+        const bx = startX + col * (boxW + 34)
+        const by = rows > 1 ? 24 + row * rowGap : cy - boxH / 2
+        const lines = wrapped[i]
         return (
           <g key={i}>
-            <rect x={bx} y={cy - 58} width={boxW} height={116} rx={10} />
+            <rect x={bx} y={by} width={boxW} height={boxH} rx={10} />
             {lines.map((l, j) => (
-              <text
-                key={j}
-                x={bx + boxW / 2}
-                y={cy - 22 + j * 21}
-                textAnchor="middle"
-                className="physics-diagram-box-text"
-              >
-                {l.slice(0, 20)}
+              <text key={j} x={bx + boxW / 2} y={by + 26 + j * 17} textAnchor="middle" className="physics-diagram-box-text">
+                {l}
               </text>
             ))}
-            {i < labels.length - 1 ? (
-              <Arrow from={[bx + boxW + 4, cy]} to={[bx + boxW + 30, cy]} />
+            {col < perRow - 1 && i < labels.length - 1 ? (
+              <Arrow from={[bx + boxW + 4, by + boxH / 2]} to={[bx + boxW + 30, by + boxH / 2]} />
             ) : null}
           </g>
         )

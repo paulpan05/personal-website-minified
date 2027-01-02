@@ -15,6 +15,9 @@ const PAGES = [
 	"/biology/development/dev-aging-senescence", // truncated details
 	"/math/linear-algebra/eigenvalues-and-eigenvectors",
 	"/math/calculus-1/differentiation-applications",
+	"/biology/molecular-cell/mc16-photosynthesis-light-reactions", // longest edge label
+	"/biology/physiology/potassium-acid-base-renal-endocrine", // cycle n>=5
+	"/math/foundations/proof-techniques-i", // 5-line flow node
 ];
 
 type Box = { text: string; x: number; y: number; w: number; h: number; vbW: number; vbH: number; svg: number };
