@@ -84,6 +84,12 @@
  *   two topic words across other sections fires (the E42 case:
  *   Manning/Shields/power heading over meandering/gauge bullets).
  *
+ * - science-contradiction class: defective phrasings from the
+ *   reaudit6 musts (surge/tide, redshift addition, freeze-out
+ *   direction, unqualified spin/inner-edge, inner-edge temperature
+ *   normalisation, force-vs-stress, pre-animal Proterozoic, dry
+ *   Bowen, dissipation power vs k2/Q, stale inventories) fire
+ *   wherever they appear; one chart version per unit.
  * --self-test proves every gate can fail on known-bad fixtures; it must
  * pass before trusting a green run.
  */
@@ -607,6 +613,63 @@ export function residueClassErrors(units) {
             `${u.id}.quiz.${q.id}: fragment quiz option "${option}"`,
           )
       }
+  }
+  return errors
+}
+
+// Science-contradiction class (loop7, reaudit6 musts): phrasings that
+// are wrong as stated wherever they appear — surge/tide conflation,
+// hazard independence, redshift addition, freeze-out direction,
+// unqualified spin/inner-edge and inner-edge temperature
+// normalisation, force-vs-stress, pre-animal Proterozoic, dry
+// Bowen sequence with hydrous phases, silica-removal mass balance,
+// overstated lower-stratospheric trend, inert outer-system comets,
+// stale survey/interstellar inventories, and dissipation-power vs
+// effective-factor conflation. Each pattern is the defective
+// phrasing class, not a topic ban: corrected qualified wording
+// passes. Also: one Chronostratigraphic Chart version per unit.
+const SCIENCE_CONTRADICTION_PATTERNS = [
+  [/pre-animal|animals to explain (the )?proterozoic/i, 'animals existed in late Proterozoic; restrict anachronism to early deposits'],
+  [/useful map for dry|dry, low-pressure basaltic systems/i, 'Bowen sequence with hydrous phases is not a dry-system path'],
+  [/removing olivine and pyroxene, typically/i, 'silica enrichment needs assemblage mass balance, pyroxene can exceed liquid silica'],
+  [/force water exerts on the bed is boundary shear stress/i, 'shear stress is tangential force per unit area'],
+  [/worst surges|surge is worst when|at high tide produce the worst/i, 'surge is anomaly above tide; storm tide is the total'],
+  [/ceiling by roughly 3 to 5 percent/i, 'potential-intensity sensitivity needs stated held-fixed quantities'],
+  [/vary independently/i, 'hazard quantities are coupled; category alone does not determine them'],
+  [/half a degree per decade in the lower stratosphere/i, 'lower-stratospheric trend overstated; give layer/dataset/interval'],
+  [/the two add for a galaxy|redshifts (simply )?add\b/i, 'redshift factors multiply: 1+z_obs=(1+z_cos)(1+z_pec)'],
+  [/light speed for quasars/i, 'quasar systemic redshift is cosmological, not Doppler'],
+  [/depletion inside its freeze-out|inside its freeze-out radius/i, 'CO freeze-out depletes gas outside the snow line'],
+  [/implies the impact must have/i, 'isotopic similarity has candidate mechanisms, not a forced dichotomy'],
+  [/lower average past dissipation|past average dissipation was lower|lower past ocean dissipation/i, 'effective dissipation factor (k2/Q), not total dissipated power'],
+  [/is inert in the outer system/i, 'supervolatiles sustain distant comet activity'],
+  [/largely complete for kilometre-scale|none known on impact trajectories/i, 'survey completeness needs dated contemporary assessment'],
+  [/spin moves the inner edge and raises efficiency/i, 'qualify prograde vs retrograde spin'],
+  [/temperature relative to inner edge|normalised to inner-edge|normalized to inner-edge|normalised at its inner edge|normalized at its inner edge/i, 'zero-torque disk temperature tends to zero at inner edge; normalise to maximum'],
+  [/two objects cannot define a population|two interstellar objects,/i, 'stale interstellar-object inventory (3I/ATLAS 2025)'],
+]
+
+export function scienceContradictionErrors(units) {
+  const errors = []
+  for (const u of units) {
+    const chartVersions = new Set()
+    const walk = (value, path) => {
+      if (typeof value === 'string') {
+        for (const [pattern, label] of SCIENCE_CONTRADICTION_PATTERNS)
+          if (pattern.test(value)) errors.push(`${path}: ${label}`)
+        for (const m of value.matchAll(/Chronostratigraphic Chart v(\d{4}\/\d{2})/g))
+          chartVersions.add(m[1])
+      } else if (Array.isArray(value))
+        value.forEach((v, i) => walk(v, `${path}[${i}]`))
+      else if (value && typeof value === 'object')
+        for (const [k, v] of Object.entries(value)) {
+          if (k === 'code' && path.endsWith('.code')) continue
+          walk(v, `${path}.${k}`)
+        }
+    }
+    walk(u, u.id)
+    if (chartVersions.size > 1)
+      errors.push(`${u.id}: multiple Chronostratigraphic Chart versions ${[...chartVersions].join(', ')}`)
   }
   return errors
 }
@@ -1413,6 +1476,36 @@ function selfTest() {
       codeNaReason: 'The quantitative work here is a hand calculation; the diagrams carry the geometry.',
       quiz: [{ id: 'q1', question: 'Rain-on-snow floods are largest when:', options: ['Rain falls on a ripe snowpack', 'The pack is cold and dry'], explanation: '', sourceRefs: [] }],
     })]), 0)
+  // Loop 7 science-contradiction class: each defective phrasing
+  // fires; corrected qualified wording and one chart version pass.
+  const sciBad = [
+    'Late Proterozoic eon, pre-animal',
+    "It is a useful map for dry, low-pressure basaltic systems.",
+    'Removing olivine and pyroxene, typically 40 to 50 weight percent silica, drives melt onward.',
+    'The force water exerts on the bed is boundary shear stress.',
+    'Large storms at high tide produce the worst surges.',
+    'Warming raises the ceiling by roughly 3 to 5 percent.',
+    'Surge, rainfall, size, and speed vary independently.',
+    'Cooling of roughly half a degree per decade in the lower stratosphere.',
+    'The two add for a galaxy with recession and peculiar motion.',
+    'Velocities to large fractions of light speed for quasars.',
+    'Carbon monoxide depletion inside its freeze-out radius.',
+    'Isotopic identity implies the impact must have mixed material.',
+    'Geology requires lower average past dissipation.',
+    'A comet nucleus is inert in the outer system.',
+    'Surveys were largely complete for kilometre-scale objects.',
+    'Spin moves the inner edge and raises efficiency.',
+    'Disk temperature relative to inner edge (log scale)',
+    'Two interstellar objects, 1I and 2I, had been observed.',
+  ]
+  sciBad.forEach((text, i) => expect(`science contradiction ${i + 1} fires`,
+    scienceContradictionErrors([chronUnit({ summary: text })]), 1))
+  expect('science corrected qualified wording passes',
+    scienceContradictionErrors([chronUnit({ summary: 'Prograde spin moves the inner edge inward; surge is the anomaly above the tide and storm tide is the total; redshift factors multiply; CO depletes outside its snow line; a lower past effective dissipation factor (k2/Q) is required.' })]), 0)
+  expect('science two chart versions in one unit fire',
+    scienceContradictionErrors([chronUnit({ summary: 'International Chronostratigraphic Chart v2024/12', datedFacts: [{ fact: 'International Chronostratigraphic Chart v2026/06 ages', asOf: '2026', sourceId: 'old-book' }] })]), 1)
+  expect('science one chart version passes',
+    scienceContradictionErrors([chronUnit({ summary: 'International Chronostratigraphic Chart v2026/06' })]), 0)
   expect('component codeNaReason render fires',
     componentGateErrors({ 'EarthAstronomyApp.tsx': '<section aria-label="Quantitative work"><p>{unit.codeNaReason}</p></section>' }), 1)
   // Dated-fact staleness: prospective EHT wording and edition-year
@@ -1483,6 +1576,7 @@ if (isMain) {
     ...citationChronologyErrors(units, sources),
     ...editorialResidueErrors(units),
     ...residueClassErrors(units),
+    ...scienceContradictionErrors(units),
     ...datedFactStalenessErrors(units, sources),
     ...headingContentErrors(units),
     ...crossUnitReferenceErrors(units),

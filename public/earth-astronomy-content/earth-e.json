@@ -2321,7 +2321,7 @@
    "entry": {
     "invitation": "The same river that barely moves sand at low flow can roll boulders in a flood, because stress rises with depth and slope.",
     "whyItMatters": "Rivers supply water, move most continental sediment to oceans, build floodplains, and create flood hazard. Channel response to dams, land use, and climate is predictable only through the transport mechanics, not from discharge alone.",
-    "shortAnswer": "Discharge, the volume of water passing a section per second, equals cross-sectional area times mean velocity. Velocity is resisted by bed and bank friction, summarized by the Manning equation relating velocity to hydraulic radius, slope, and roughness. The force water exerts on the bed is boundary shear stress, density times gravity times depth times slope; grains move when the dimensionless Shields stress exceeds a threshold near 0.03 to 0.06 for gravel. Fine sediment travels in suspension, sand and gravel as bedload rolling and saltating, and dissolved load moves invisibly. Transport capacity rises steeply with discharge, so rare floods do disproportionate geomorphic work. A channel tends toward equilibrium where capacity matches sediment supplied from upstream: excess supply causes aggradation and braiding, deficit causes incision and armoring. Meandering, braided, and straight patterns reflect slope, sediment calibre, bank strength, and vegetation. Gauges measure stage continuously and convert to discharge through a rating curve that shifts when the bed scours or fills.",
+    "shortAnswer": "Discharge, the volume of water passing a section per second, equals cross-sectional area times mean velocity. Velocity is resisted by bed and bank friction, summarized by the Manning equation relating velocity to hydraulic radius, slope, and roughness. The tangential force water exerts per unit bed area is boundary shear stress, in pascals: density times gravity times depth times slope in the wide, approximately uniform channel limit (hydraulic radius more generally); grains move when the dimensionless Shields stress exceeds a threshold near 0.03 to 0.06 for gravel. Fine sediment travels in suspension; sand travels as bedload or in suspension depending on flow strength, gravel mainly as bedload rolling and saltating; dissolved load moves invisibly. Transport capacity rises steeply with discharge, so rare floods do disproportionate geomorphic work. A channel tends toward equilibrium where capacity matches sediment supplied from upstream: excess supply causes aggradation and braiding, deficit causes incision and armoring. Meandering, braided, and straight patterns reflect slope, sediment calibre, bank strength, and vegetation. Gauges measure stage continuously and convert to discharge through a rating curve that shifts when the bed scours or fills.",
     "canSay": [
      "Discharge, Manning velocity, and boundary shear stress follow from channel geometry, slope, and roughness.",
      "The Shields threshold judges whether grains of a given size move.",
@@ -2490,7 +2490,7 @@
      "title": "Quantitative reasoning: Manning, Shields, power",
      "bullets": [
       {
-       "text": "Suspended load of silt and clay stays aloft by turbulence and can dominate total sediment mass, while bedload sand and gravel rolls, slides, and saltates near the bed. Dissolved load from weathering often rivals suspended load in low-relief, humid basins.",
+       "text": "Suspended load of silt and clay stays aloft by turbulence and can dominate total sediment mass; sand moves as bedload or in suspension depending on flow strength and grain size, while gravel rolls, slides, and saltates near the bed as bedload. Dissolved load from weathering often rivals suspended load in low-relief, humid basins.",
        "claimIds": [
         "C05"
        ],
@@ -2514,7 +2514,7 @@
        ]
       },
       {
-       "text": "Bankfull discharge, filling the channel to floodplain level, corresponds to roughly a one-to-two-year recurrence interval on the annual flood series in many alluvial rivers and does much of the shaping work; that interval is a statistical tenet, not a schedule, and reported values scatter widely by site and climate. The very largest floods do the most work per event but are rare, so cumulative work over time peaks at moderate, frequent events.",
+       "text": "Bankfull discharge, filling the channel to floodplain level, corresponds to roughly a one-to-two-year recurrence interval on the annual flood series in many alluvial rivers and does much of the shaping work; that interval is a statistical tenet, not a schedule, and reported values scatter widely by site and climate. The very largest floods do the most work per event but are rare, so, depending on the flood-frequency distribution, sediment availability and transport thresholds, cumulative work over time often peaks at moderate, frequent events (the effective-discharge tendency, not a universal law).",
        "claimIds": [
         "C06"
        ],
@@ -3071,7 +3071,7 @@
     "language": "python",
     "title": "Manning velocity and Shields stress",
     "code": "import math\nn=0.04; R=1.6; S=0.002\nv=(1/n)*R**(2/3)*S**0.5\ntau=1000*9.81*1.6*S\nfor d_mm in [1,10,25,80]:\n    d=d_mm/1000\n    shields=tau/((2650-1000)*9.81*d)\n    print(d_mm, round(shields,4))\nprint('velocity m/s', round(v,2), 'tau Pa', round(tau,1))",
-    "explanation": "Computes Manning velocity, bed shear stress, and Shields number across grain sizes."
+    "explanation": "Computes Manning velocity, bed shear stress, and Shields number across grain sizes. With the stated inputs it prints velocity about 1.72 m/s and tau about 31.4 Pa, with Shields numbers falling from about 1.94 at 1 mm to about 0.024 at 80 mm — so the fine sizes move readily while 80 mm gravel sits below a typical 0.03 to 0.06 threshold."
    }
   },
   {
@@ -5888,10 +5888,10 @@
      "id": "q1",
      "question": "Till is distinguished from outwash mainly by:",
      "options": [
-      "Red colour versus grey colour in all cases",
-      "Presence of fossils versus absence of fossils",
-      "Deposition in lakes versus deposition on land",
-      "Typically unsorted, often matrix-supported till versus sorted, layered outwash"
+      "Red, iron-stained sediment versus grey sediment in all cases",
+      "Abundant marine fossils versus no fossils at all",
+      "Deposition only in lakes versus only on dry land",
+      "Unsorted till versus sorted, layered outwash"
      ],
      "answerIndex": 3,
      "explanation": "Sorting records water versus direct ice deposition.",

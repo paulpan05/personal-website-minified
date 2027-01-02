@@ -3159,7 +3159,7 @@
      "title": "Mechanism: crystal separation, partitioning, assimilation",
      "bullets": [
       {
-       "text": "In fractional crystallization, crystals are physically separated from melt by settling, flotation, filter pressing, or growth on chamber walls, so they no longer re-equilibrate fully. Removing olivine and pyroxene, typically 40 to 50 weight percent silica, from basalt near 50 weight percent drives residual liquid toward andesite and rhyolite compositions.",
+       "text": "In fractional crystallization, crystals are physically separated from melt by settling, flotation, filter pressing, or growth on chamber walls, so they no longer re-equilibrate fully. Olivine is silica-poor, near 40 weight percent silica, so removing it from basalt near 50 weight percent raises the residual liquid silica share; many pyroxenes, by contrast, exceed 50 weight percent silica, and removing a phase richer in silica than the liquid would lower, not raise, liquid silica. Whether residual liquid moves toward andesite and rhyolite therefore follows from mass balance over the complete crystallizing assemblage — olivine, pyroxene, plagioclase and oxides in their actual proportions and mineral-specific compositions — together with alkali enrichment as magnesium, iron, calcium and nickel are stripped out.",
        "claimIds": [
         "C01"
        ],
@@ -3183,7 +3183,7 @@
        ]
       },
       {
-       "text": "Bowen's reaction series captures the cooling order olivine, pyroxene, amphibole, biotite on one branch and calcium-rich to sodium-rich plagioclase on the other, ending with potassium feldspar, muscovite and quartz. It is a useful map for dry, low-pressure basaltic systems, not a law when water, pressure, or alkalinity change phase stability.",
+       "text": "Bowen's reaction series captures the cooling order olivine, pyroxene, amphibole, biotite on one branch and calcium-rich to sodium-rich plagioclase on the other, ending with potassium feldspar, muscovite and quartz. It is an idealized framework, not a law: amphibole, biotite and muscovite in the sequence are hydrous minerals, so that full sequence cannot crystallize from a genuinely dry system. Dry, low-pressure basaltic fractionation follows the anhydrous part of the series (olivine, pyroxene, plagioclase, oxides); hydrous magmas follow different paths in which amphibole and micas appear and plagioclase is suppressed, and pressure or alkalinity likewise change phase stability.",
        "claimIds": [
         "C03"
        ],
@@ -3295,7 +3295,7 @@
        ]
       },
       {
-       "text": "Mixing is linear in concentration space but curved in ratio-ratio plots, because denominators change as end members blend. A 50:50 mix of basalt at 50 weight percent silica and rhyolite at 75 weight percent gives 62.5 weight percent silica only if masses are equal and no crystals are added or removed during blending.",
+       "text": "Mixing is linear in concentration space and generally curved in ratio-ratio plots, because denominators change as end members blend — though ratio-ratio mixing can be linear when the ratios share a denominator or the denominator concentrations vary proportionally. A 50:50 mix of basalt at 50 weight percent silica and rhyolite at 75 weight percent gives 62.5 weight percent silica only if masses are equal and no crystals are added or removed during blending.",
        "claimIds": [
         "C04"
        ],
@@ -3307,7 +3307,7 @@
        ]
       },
       {
-       "text": "Diffusion chronometry uses element gradients in crystals: with diffusivities near $10^{-16}$ to $10^{-20}$ square metres per second at magmatic temperatures, zoning over tens of micrometres can relax in years to millennia, depending on the element and temperature. Those times date the last recharge or heating event, not necessarily the total lifetime of the magmatic system.",
+       "text": "Diffusion chronometry uses element gradients in crystals: with diffusivities for some element-mineral systems near $10^{-16}$ to $10^{-20}$ square metres per second at magmatic temperatures (values are system- and temperature-specific), zoning over tens of micrometres can relax in years to millennia, depending on the element and temperature. Those times constrain elapsed time since an identifiable compositional or thermal disturbance, conditional on the assumed thermal history and initial profile; interpreting that disturbance as a recharge or heating event takes additional evidence, and the time is not necessarily the total lifetime of the magmatic system.",
        "claimIds": [
         "C11"
        ],
@@ -3555,7 +3555,7 @@
     {
      "id": "k10",
      "front": "What does diffusion chronometry date?",
-     "back": "Time since a zoning gradient was created, often the last recharge/heating, not total chamber lifetime.",
+     "back": "Elapsed time since a zoning gradient was disturbed, conditional on thermal history and initial profile; not total chamber lifetime, and a recharge event needs extra evidence.",
      "claimIds": [
       "C11"
      ],
@@ -3722,13 +3722,13 @@
      "id": "q8",
      "question": "Diffusion profiles in crystals primarily constrain:",
      "options": [
-      "Last heating timing",
+      "Time since a thermal/compositional disturbance",
       "Eruption column height",
       "Mantle source age",
       "Plate velocity rate"
      ],
      "answerIndex": 0,
-     "explanation": "Gradient relaxation dates recent thermal/compositional disturbance.",
+     "explanation": "Gradient relaxation constrains time since a disturbance, given an assumed thermal history and initial profile.",
      "claimIds": [
       "C11"
      ],
@@ -3841,7 +3841,7 @@
    "sources": [
     {
      "sourceId": "earle-physical-geology-2e",
-     "note": "Open entry spine for crystallization and textures"
+     "note": "Introductory treatment of crystallization, textures and igneous rock classification"
     },
     {
      "sourceId": "marshak-earth-7e",
@@ -3850,6 +3850,10 @@
     {
      "sourceId": "langmuir-broecker-habitable",
      "note": "Crust formation and reservoir-scale differentiation context"
+    },
+    {
+     "sourceId": "philpotts-ague-2009",
+     "note": "Specialist petrology: mineral compositions, partition coefficients, olivine-melt iron-magnesium exchange, diffusion chronometry assumptions"
     }
    ],
    "datedFacts": [

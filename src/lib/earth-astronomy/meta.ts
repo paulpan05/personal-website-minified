@@ -8,7 +8,7 @@ import type { EarthAstronomyUnitMeta } from './types'
 
 export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  "surface": "earth-astronomy",
- "version": "aa84c6773e872c1d",
+ "version": "608b9117b270dce5",
  "counts": {
   "sections": 19,
   "units": 185,
@@ -17,13 +17,13 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "astronomy-a": {
-   "sha256": "75ca9c5f13d5d8b79f85bb4c37f18a7c971f31905f9e345d637ece31a9c22b0e",
-   "bytes": 346911,
+   "sha256": "e529904933a9679f3841fac80661b16551f349525e9867b8df9f6639e89bf87e",
+   "bytes": 347244,
    "units": 12
   },
   "astronomy-b": {
-   "sha256": "7f2cb87e1f9651ec685af37364535dd596c88c59aa0dbb58a0192a2179c68cf0",
-   "bytes": 422229,
+   "sha256": "727c1f8d59ee0c8534be48669b1fa3c38e34efabdf8ab12f71d652b8fd752379",
+   "bytes": 425436,
    "units": 14
   },
   "astronomy-c": {
@@ -32,13 +32,13 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 8
   },
   "astronomy-d": {
-   "sha256": "6478daedec01c83a2e4d95dd1d06395b78f672211d319d83749f878f0a794694",
-   "bytes": 474768,
+   "sha256": "b13e559465a0dffaf9bd86d1255fbfca47ddfe573230eaaa72d4f6ffeb99806a",
+   "bytes": 475001,
    "units": 16
   },
   "astronomy-e": {
-   "sha256": "6f724ae7a646c40019df0f849b62f2e78dd9f1728ecf8f1723aa6ffc1e92f627",
-   "bytes": 228175,
+   "sha256": "985f08677c4fb9e90dad81b6efc07c141c9bbf0f619548776d2401bd955ecf2f",
+   "bytes": 229226,
    "units": 8
   },
   "astronomy-f": {
@@ -62,13 +62,13 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 6
   },
   "earth-a": {
-   "sha256": "bce2fe1028213363937302f7fb88132113f4234d28a4c6012d9740b152280745",
-   "bytes": 235393,
+   "sha256": "6feff3ed7cf5e8c9cb8bacc56b6c644d2ee2625b4eb01bc58cfb02bb419b31d3",
+   "bytes": 236462,
    "units": 8
   },
   "earth-b": {
-   "sha256": "6976b67c0e0de626c896e3a2816fcedcb0cc5e4f73bf0eeea6701cad73a807c6",
-   "bytes": 276742,
+   "sha256": "c85faa787caf22cc78f8f96ee3740f259700c6dfb171c568b00ee2fe63144757",
+   "bytes": 278367,
    "units": 10
   },
   "earth-c": {
@@ -82,8 +82,8 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 6
   },
   "earth-e": {
-   "sha256": "a6182a592001740b1b224a0228285350d02ad6b609301d1e5bd15907df29e78d",
-   "bytes": 271518,
+   "sha256": "17651bfee13ee3bebd762bc8d32a4ff011f5ace8678bc624ca9b81249e25bf81",
+   "bytes": 272174,
    "units": 10
   },
   "earth-f": {
@@ -92,18 +92,18 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 10
   },
   "earth-g": {
-   "sha256": "e2205b2bed7a214cf42fff69274f0cf81661589ab56cd6ed4a89588b1dd8d338",
-   "bytes": 289665,
+   "sha256": "c2f44d02612e3a197a819eada37c3baa4af49b11daaa35d3fe246037e446e8d5",
+   "bytes": 290019,
    "units": 10
   },
   "earth-h": {
-   "sha256": "96bfb1d02e7e29ae4b92c783e4511b22465742d0482c60528fd15fdb69f7424d",
-   "bytes": 293386,
+   "sha256": "fb668b31d4115bb93dfa2c99e09904dcfcca5a71d1d47d7fe6ffd833a76385f1",
+   "bytes": 295577,
    "units": 10
   },
   "earth-i": {
-   "sha256": "7bcde0fe958c2db36b14f92c7ac70276e52ea621df1e88fd29db85b249bc4504",
-   "bytes": 241314,
+   "sha256": "e2c0d09a065a53f00362cdb4df53745220cefa013c23cb742cdc8dc4c3878c44",
+   "bytes": 242423,
    "units": 8
   },
   "earth-j": {
@@ -112,9 +112,9 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 5
   },
   "sources": {
-   "sha256": "1bc1ddab91cb217c4ce2897c36e69911a14ed16122566934352a5f2ad7ec6fbb",
-   "bytes": 16954,
-   "units": 100
+   "sha256": "20f6645cd684bb5c304caeeffbd515b5ec99e6a6b5a7b651ab9be14ec9db4cac",
+   "bytes": 18623,
+   "units": 108
   }
  }
 }
@@ -1464,7 +1464,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "accelerated": true,
   "hours": 3,
   "question": "How do tropical cyclones draw energy from the ocean, what steers them, and which hazards kill?",
-  "summary": "Tropical cyclones are heat engines powered by ocean evaporation and condensation, requiring warm water, moist air, weak shear, and planetary rotation. Potential-intensity theory bounds their winds, steering currents and beta drift guide tracks, and surge plus inland flooding dominate mortality.",
+  "summary": "Tropical cyclones are heat engines powered by ocean evaporation and condensation, requiring warm water, moist air, weak shear, and planetary rotation. Potential-intensity theory bounds their winds, steering currents and beta drift guide tracks, and surge plus inland flooding have dominated recorded tropical-cyclone mortality in studied basins such as the Atlantic United States.",
   "cardCount": 10,
   "quizCount": 8
  },

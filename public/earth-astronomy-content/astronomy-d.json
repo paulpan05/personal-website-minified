@@ -4133,7 +4133,7 @@
        ]
       },
       {
-       "text": "Solar neutrino measurements, from chlorine and gallium radiochemical detectors to water and scintillator observatories, now match standard-model fluxes for the measured components — pp, beryllium-7, boron-8, and CNO neutrinos — after neutrino oscillation is included, with rarer branches such as hep constrained by combined limits rather than individually measured. The pp flux confirms total fusion power; boron-8 flux pins central temperature to about one percent.",
+       "text": "Solar neutrino measurements, from chlorine and gallium radiochemical detectors to water and scintillator observatories, now match standard-model fluxes for the measured components — pp, beryllium-7 and boron-8 neutrinos, and CNO neutrinos since their first direct detection reported in 2020 — after neutrino oscillation is included, with rarer branches such as hep constrained by combined limits rather than individually measured. The pp flux confirms total fusion power; boron-8 flux pins central temperature to about one percent.",
        "claimIds": [
         "C08"
        ],
@@ -4627,7 +4627,11 @@
     },
     {
      "sourceId": "ryden-peterson",
-     "note": "Independent clarity cross-check at comparable depth."
+     "note": "Astrophysics treatment of stellar interiors, energy generation and solar neutrinos."
+    },
+    {
+     "sourceId": "borexino-cno-2020",
+     "note": "First direct experimental evidence of solar CNO-cycle neutrinos (2020)"
     }
    ],
    "datedFacts": [
