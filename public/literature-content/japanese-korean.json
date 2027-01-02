@@ -6,7 +6,7 @@
    "code": "JK1",
    "slug": "manyoshu-early-poetry",
    "title": "Man'yoshu and Early Japanese Poetry",
-   "question": "How does Japan's first anthology — poems in Chinese characters used phonetically — record court, frontier, and commoner voices?",
+   "question": "How does the earliest surviving anthology of Japanese-language poetry — written in Chinese characters used for meaning, for sound, and in mixture — record court, frontier, and commoner voices?",
    "prereqs": [
     "LF1",
     "LF3"
@@ -14,27 +14,27 @@
    "hours": 3.5,
    "accelerated": true,
    "entry": {
-    "invitation": "Open Japan's oldest poetry anthology and listen for many kinds of speakers, not only emperors and courtiers.",
-    "whyItMatters": "The Man'yoshu shows a literature being made: a new way to write Japanese, older song habits, and a court collecting voices from across the islands. It also teaches caution, because editors chose and arranged what survives.",
-    "shortAnswer": "The Man'yoshu, compiled in the eighth century and usually dated to about 759, gathers more than 4,500 poems in twenty books. Its title means a collection of ten thousand leaves, meaning poems. Because Japanese had no native script, poets wrote with Chinese characters used for their sounds, a system called man'yogana. The poems include court ceremonies, love exchanges, elegies for the dead, travel poems, songs from eastern provinces, and poems by frontier guards sent far from home. Short poems, tanka, use five lines of 5, 7, 5, 7, and 7 sound units. Longer poems, choka, alternate 5 and 7 before closing. The anthology is not a transparent recording of common life: court editors selected, ordered, and sometimes attributed the poems. Still, its range of speakers and places is wider than later court anthologies, and that breadth is central to its value.",
+    "invitation": "Open the earliest surviving anthology of Japanese-language poetry and listen for many kinds of speakers, not only emperors and courtiers.",
+    "whyItMatters": "The Man'yoshu shows a literature being made: ways of writing Japanese with borrowed characters, older song habits, and a court collecting voices from across the islands. It also teaches caution, because editors chose and arranged what survives. It is not Japan's first anthology outright: the Kaifuso (751) already collected Chinese-language poems by Japanese courtiers.",
+    "shortAnswer": "The Man'yoshu, compiled in the eighth century — its latest dated poem is from 759, and final compilation came sometime after that — gathers more than 4,500 poems in twenty books. It is the earliest surviving anthology of Japanese-language poetry; the earlier Kaifuso (751) collected poems in Chinese. Its title means a collection of ten thousand leaves, meaning poems. Because Japanese had no native script, poets wrote with Chinese characters in mixed ways: sometimes for their meaning, sometimes purely for their sounds, often combining the two in one poem. The sound-only use is man'yogana, and largely phonetic writing is concentrated in certain books, such as the eastern songs and frontier-guard poems. The poems include court ceremonies, love exchanges, elegies for the dead, travel poems, songs from eastern provinces, and poems by frontier guards sent far from home. Short poems, tanka, use five lines of 5, 7, 5, 7, and 7 sound units. Longer poems, choka, alternate 5 and 7 before closing. The anthology is not a transparent recording of common life: court editors selected, ordered, and sometimes attributed the poems. Still, its range of speakers and places is wider than later court anthologies, and that breadth is central to its value.",
     "canSay": [
-     "The Man'yoshu is an eighth-century anthology of over 4,500 poems in twenty books.",
-     "Man'yogana used Chinese characters for sound to write Japanese words.",
+     "The Man'yoshu is an eighth-century anthology of over 4,500 poems in twenty books; 759 dates its latest dated poem, not certainly its compilation.",
+     "Its script mixes characters used for meaning with man'yogana, characters used for sound; the Kaifuso (751) is the earlier anthology, in Chinese.",
      "Its poems range across court, love, death, travel, eastern songs, and frontier guards."
     ],
     "shouldNotClaim": [
      "Do not call every poem a direct, unedited voice of ordinary people.",
-     "Do not treat tanka syllable counts as identical to English syllables."
+     "Do not treat tanka sound-unit counts as identical to English syllables, or describe the anthology's script as purely phonetic."
     ],
-    "sixtySeconds": "The Man'yoshu is Japan's first great poetry anthology, compiled in the eighth century. Poets wrote Japanese sounds with Chinese characters, before kana script matured. Its court poems sit beside love songs, elegies, eastern songs, and frontier-guard poems, though editors shaped the whole collection."
+    "sixtySeconds": "The Man'yoshu is the earliest surviving anthology of Japanese-language poetry, compiled in the eighth century after its latest dated poem of 759. Poets wrote Japanese with Chinese characters used for meaning, for sound (man'yogana), and in mixture, before kana script matured. Its court poems sit beside love songs, elegies, eastern songs, and frontier-guard poems, though editors shaped the whole collection."
    },
    "primary": {
-    "work": "Man'yoshu selections: court poems in Levy; eastern songs and frontier-guard poems in Cranston",
-    "edition": "Ian Hideo Levy, The Ten Thousand Leaves (Princeton UP, 1981); Edwin A. Cranston, A Waka Anthology vol. 1 (Stanford UP, 1993); Japanese text via Japanese Text Initiative",
+    "work": "Man'yoshu selections: Books 1-5 in Levy, including Kasa no Iratsume's Book 4 poem 587; eastern songs and frontier-guard poems in Cranston, including Book 20 poem 4322",
+    "edition": "Ian Hideo Levy, The Ten Thousand Leaves (Princeton UP, 1981), Books 1-5; Edwin A. Cranston, A Waka Anthology vol. 1: The Gem-Glistening Cup (Stanford UP, 1993); Japanese text via Japanese Text Initiative",
     "translator": "Ian Hideo Levy and Edwin A. Cranston",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the assigned court poems in Levy and the eastern songs and frontier-guard poems in Cranston, comparing one poem in both translations where they overlap. The Japanese text is openly available through the Japanese Text Initiative (University of Virginia Library); the English translations are read in library or purchased copies."
+    "readingNote": "Read Kasa no Iratsume's Book 4 poem 587 and other assigned court poems in Levy (Books 1-5 only), and the Book 20 frontier-guard poem 4322 with the eastern songs in Cranston. The Japanese text is openly available through the Japanese Text Initiative (University of Virginia Library); the English translations are read in library or purchased copies."
    },
    "sections": [
     {
@@ -42,11 +42,15 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "The anthology took shape over decades in the Nara period, when the imperial court was building a state, a capital, and a written culture alongside Chinese models.",
+       "text": "The anthology took shape over decades in the Nara period, when the imperial court was building a state, a capital, and a written culture alongside Chinese models; the Kaifuso (751), an anthology of Chinese-language poems by Japanese courtiers, precedes it.",
        "sourceRefs": [
         {
          "sourceId": "keene-seeds",
-         "locator": "the discussion of the Man'yoshu"
+         "locator": "ch. 3, 'The Man'yoshu', pp. 85-180"
+        },
+        {
+         "sourceId": "keene-seeds",
+         "locator": "ch. 2, 'Writings in Chinese of the Nara Period', pp. 62-84 (on the Kaifuso)"
         }
        ]
       },
@@ -55,7 +59,7 @@
        "sourceRefs": [
         {
          "sourceId": "cranston-waka",
-         "locator": "the Man'yoshu selections, sakimori and azuma-uta, with notes"
+         "locator": "Introduction; 'Selections from Man'yoshu', pp. 159-482"
         }
        ]
       },
@@ -64,7 +68,11 @@
        "sourceRefs": [
         {
          "sourceId": "duthie-manyoshu",
-         "locator": "Introduction and the discussion of compilation and imperial imagination"
+         "locator": "Introduction"
+        },
+        {
+         "sourceId": "duthie-manyoshu",
+         "locator": "ch. 5, 'Poetry Anthology as Imperial History'"
         }
        ]
       }
@@ -75,20 +83,24 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "In love poems (somon), a natural image often opens the poem and turns toward feeling, so landscape is a way of speaking indirectly.",
+       "text": "In love poems (somon), a natural image often opens the poem and turns toward feeling, so landscape is a way of speaking indirectly — though Kasa no Iratsume's keepsake poem (Book 4, poem 587) speaks through an object and the pillow word aratama no, 'fresh-jewel', for the years.",
        "sourceRefs": [
         {
          "sourceId": "levy-manyoshu",
-         "locator": "the assigned court poems, with notes"
+         "locator": "Book 4, poem 587 (Kasa no Iratsume to Otomo no Yakamochi)"
         }
        ]
       },
       {
-       "text": "Frontier-guard poems (sakimori) and eastern songs (azuma-uta) use place names and dialect colouring to mark distance from the capital.",
+       "text": "Frontier-guard poems (sakimori, Book 20) and eastern songs (azuma-uta, Book 14) use place names and dialect colouring to mark distance from the capital; poem 4322 sees the wife's face in drinking water.",
        "sourceRefs": [
         {
          "sourceId": "cranston-waka",
-         "locator": "the sakimori and azuma-uta selections, with notes"
+         "locator": "Book 20, poem 4322, p. 630; sakimori selections"
+        },
+        {
+         "sourceId": "cranston-waka",
+         "locator": "'Anonymous Poems', pp. 639-764 (eastern songs)"
         }
        ]
       },
@@ -97,7 +109,7 @@
        "sourceRefs": [
         {
          "sourceId": "cranston-waka",
-         "locator": "the Man'yoshu selections, sakimori and azuma-uta, with notes"
+         "locator": "'Selections from Man'yoshu', pp. 159-482 (banka selections)"
         }
        ]
       }
@@ -112,16 +124,16 @@
        "sourceRefs": [
         {
          "sourceId": "cranston-waka",
-         "locator": "the tanka selections and notes on form"
+         "locator": "Introduction; 'Selections from Man'yoshu', pp. 159-482"
         }
        ]
       },
       {
-       "text": "Man'yogana wrote Japanese sounds with Chinese characters, preserving pronunciation at the cost of difficult, ambiguous reading.",
+       "text": "The anthology's script is mixed: characters serve for meaning, for sound, or both in one poem. Man'yogana names the sound-only use, concentrated in books such as 14 and 20; reading the mixture is difficult and often ambiguous.",
        "sourceRefs": [
         {
          "sourceId": "keene-seeds",
-         "locator": "the discussion of the Man'yoshu, on man'yogana and script"
+         "locator": "ch. 3, 'The Man'yoshu', pp. 85-180 (on man'yogana and script)"
         }
        ]
       },
@@ -130,7 +142,7 @@
        "sourceRefs": [
         {
          "sourceId": "cranston-waka",
-         "locator": "the Man'yoshu selections, sakimori and azuma-uta, with notes"
+         "locator": "Glossary; 'Selections from Man'yoshu', pp. 159-482"
         }
        ]
       }
@@ -145,7 +157,11 @@
        "sourceRefs": [
         {
          "sourceId": "keene-seeds",
-         "locator": "the discussion of the Man'yoshu"
+         "locator": "ch. 3, 'The Man'yoshu', pp. 85-180"
+        },
+        {
+         "sourceId": "keene-seeds",
+         "locator": "ch. 5, 'The Transition from the Man'yoshu to the Kokinshu', pp. 218-244"
         }
        ]
       },
@@ -154,7 +170,11 @@
        "sourceRefs": [
         {
          "sourceId": "cranston-waka",
-         "locator": "the introduction, translations, and notes"
+         "locator": "Introduction"
+        },
+        {
+         "sourceId": "cranston-waka",
+         "locator": "'Selections from Man'yoshu', pp. 159-482"
         }
        ]
       },
@@ -163,7 +183,15 @@
        "sourceRefs": [
         {
          "sourceId": "duthie-manyoshu",
-         "locator": "Introduction and the discussion of compilation and imperial imagination"
+         "locator": "Introduction"
+        },
+        {
+         "sourceId": "duthie-manyoshu",
+         "locator": "ch. 5, 'Poetry Anthology as Imperial History'"
+        },
+        {
+         "sourceId": "duthie-manyoshu",
+         "locator": "ch. 6, 'The Voice of All under Heaven'"
         }
        ]
       }
@@ -174,11 +202,19 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Attributions, dates, and the roles of compilers such as Otomo no Yakamochi remain partly uncertain, so biographical claims need care.",
+       "text": "Attributions, dates, and the roles of compilers such as Otomo no Yakamochi remain partly uncertain — 759 is the latest dated poem, not a firm compilation date — so biographical claims need care.",
        "sourceRefs": [
         {
          "sourceId": "duthie-manyoshu",
-         "locator": "Introduction and the discussion of compilation and imperial imagination"
+         "locator": "Introduction"
+        },
+        {
+         "sourceId": "duthie-manyoshu",
+         "locator": "ch. 5, 'Poetry Anthology as Imperial History'"
+        },
+        {
+         "sourceId": "keene-seeds",
+         "locator": "ch. 3, 'The Man'yoshu', pp. 85-180"
         }
        ]
       },
@@ -187,7 +223,11 @@
        "sourceRefs": [
         {
          "sourceId": "levy-manyoshu",
-         "locator": "the assigned court poems, with notes"
+         "locator": "Introduction; Books 1-5"
+        },
+        {
+         "sourceId": "cranston-waka",
+         "locator": "Introduction"
         }
        ]
       }
@@ -200,8 +240,8 @@
     "caption": "Script, song, and compilation in the Man'yoshu.",
     "items": [
      {
-      "label": "Man'yogana",
-      "detail": "Chinese characters used for Japanese sounds"
+      "label": "Mixed script",
+      "detail": "Characters for meaning, for sound (man'yogana), and in mixture"
      },
      {
       "label": "Song occasions",
@@ -220,28 +260,28 @@
    "sources": [
     {
      "id": "levy-manyoshu",
-     "title": "The Ten Thousand Leaves",
+     "title": "The Ten Thousand Leaves: A Translation of the Man'yoshu (Books 1-5)",
      "author": "Ian Hideo Levy (translator)",
      "publisher": "Princeton University Press, 1981",
      "kind": "primary-text"
     },
     {
      "id": "cranston-waka",
-     "title": "A Waka Anthology, Volume One",
-     "author": "Edwin A. Cranston",
+     "title": "A Waka Anthology, Volume One: The Gem-Glistening Cup",
+     "author": "Edwin A. Cranston (trans.)",
      "publisher": "Stanford University Press, 1993",
-     "kind": "academic-book"
+     "kind": "primary-text"
     },
     {
      "id": "keene-seeds",
      "title": "Seeds in the Heart",
      "author": "Donald Keene",
-     "publisher": "Columbia University Press, 1993",
+     "publisher": "Henry Holt, 1993 (Columbia University Press reissue, 1999)",
      "kind": "academic-book"
     },
     {
      "id": "duthie-manyoshu",
-     "title": "Man'yoshu and the Imperial Imagination",
+     "title": "Man'yoshu and the Imperial Imagination in Early Japan",
      "author": "Torquil Duthie",
      "publisher": "Brill, 2014",
      "kind": "academic-book"
@@ -251,22 +291,26 @@
     {
      "id": "JK1-C1",
      "front": "What is man'yogana?",
-     "back": "A way of writing Japanese sounds with Chinese characters, used in the Man'yoshu before kana became standard.",
+     "back": "The sound-only use of Chinese characters to write Japanese. The anthology also uses characters for meaning and mixes the two; man'yogana names only the phonetic use.",
      "sourceRefs": [
       {
-       "sourceId": "cranston-waka",
-       "locator": "the Man'yoshu selections, sakimori and azuma-uta, with notes"
+       "sourceId": "keene-seeds",
+       "locator": "ch. 3, 'The Man'yoshu', pp. 85-180 (on man'yogana and script)"
       }
      ]
     },
     {
      "id": "JK1-C2",
      "front": "How large is the Man'yoshu?",
-     "back": "More than 4,500 poems in twenty books, compiled in the eighth century, usually dated to about 759.",
+     "back": "More than 4,500 poems in twenty books, compiled in the eighth century; 759 is the date of its latest dated poem, and final compilation came after that. The earlier Kaifuso (751) anthologised Chinese-language poems.",
      "sourceRefs": [
       {
        "sourceId": "keene-seeds",
-       "locator": "the discussion of the Man'yoshu"
+       "locator": "ch. 3, 'The Man'yoshu', pp. 85-180"
+      },
+      {
+       "sourceId": "keene-seeds",
+       "locator": "ch. 2, 'Writings in Chinese of the Nara Period', pp. 62-84 (on the Kaifuso)"
       }
      ]
     },
@@ -277,7 +321,7 @@
      "sourceRefs": [
       {
        "sourceId": "cranston-waka",
-       "locator": "the banka, somon, and zoka selections, with notes"
+       "locator": "'Selections from Man'yoshu', pp. 159-482"
       }
      ]
     },
@@ -288,7 +332,7 @@
      "sourceRefs": [
       {
        "sourceId": "cranston-waka",
-       "locator": "the tanka selections and notes on form"
+       "locator": "Introduction; 'Selections from Man'yoshu', pp. 159-482"
       }
      ]
     },
@@ -299,7 +343,11 @@
      "sourceRefs": [
       {
        "sourceId": "keene-seeds",
-       "locator": "the discussion of the Man'yoshu, on sakimori and azuma-uta"
+       "locator": "ch. 3, 'The Man'yoshu', pp. 85-180 (on sakimori and azuma-uta)"
+      },
+      {
+       "sourceId": "cranston-waka",
+       "locator": "Book 20, poem 4322, p. 630"
       }
      ]
     },
@@ -310,7 +358,11 @@
      "sourceRefs": [
       {
        "sourceId": "duthie-manyoshu",
-       "locator": "Introduction and the discussion of compilation and imperial imagination"
+       "locator": "Introduction"
+      },
+      {
+       "sourceId": "duthie-manyoshu",
+       "locator": "ch. 5, 'Poetry Anthology as Imperial History'"
       }
      ]
     }
@@ -323,14 +375,14 @@
       "In the eleventh century, about 1050",
       "In the sixth century, about 550",
       "In the fourteenth century, about 1370",
-      "In the eighth century, about 759"
+      "In the eighth century, after 759"
      ],
      "correct": 3,
-     "explanation": "The anthology is an eighth-century Nara-period compilation, usually dated to about 759.",
+     "explanation": "759 dates the anthology's latest dated poem; compilation was completed sometime after that, in the eighth century.",
      "sourceRefs": [
       {
        "sourceId": "keene-seeds",
-       "locator": "the discussion of the Man'yoshu"
+       "locator": "ch. 3, 'The Man'yoshu', pp. 85-180"
       }
      ]
     },
@@ -344,11 +396,11 @@
       "Translates Chinese poems into Japanese prose"
      ],
      "correct": 0,
-     "explanation": "Man'yogana borrows Chinese characters for sound values to write Japanese.",
+     "explanation": "Man'yogana borrows Chinese characters for sound values to write Japanese; elsewhere the anthology uses characters for meaning, or mixes meaning and sound.",
      "sourceRefs": [
       {
-       "sourceId": "cranston-waka",
-       "locator": "the discussion of the Man'yoshu, on man'yogana and script"
+       "sourceId": "keene-seeds",
+       "locator": "ch. 3, 'The Man'yoshu', pp. 85-180 (on man'yogana and script)"
       }
      ]
     },
@@ -366,7 +418,7 @@
      "sourceRefs": [
       {
        "sourceId": "cranston-waka",
-       "locator": "the tanka selections and notes on form"
+       "locator": "Introduction; 'Selections from Man'yoshu', pp. 159-482"
       }
      ]
     },
@@ -384,7 +436,7 @@
      "sourceRefs": [
       {
        "sourceId": "cranston-waka",
-       "locator": "the Man'yoshu selections, sakimori and azuma-uta, with notes"
+       "locator": "'Selections from Man'yoshu', pp. 159-482 (banka selections)"
       }
      ]
     },
@@ -392,8 +444,8 @@
      "id": "JK1-Q5",
      "question": "Why read eastern songs and guard poems closely?",
      "options": [
-      "They are written in hangul by the frontier guards themselves",
-      "They are written in classical Chinese",
+      "They prove editors left provincial poems wholly unaltered",
+      "They are written in classical Chinese, like the Kaifuso poems",
       "They widen the anthology beyond the court",
       "They replace tanka with prose narrative"
      ],
@@ -402,7 +454,11 @@
      "sourceRefs": [
       {
        "sourceId": "cranston-waka",
-       "locator": "the sakimori and azuma-uta selections, with notes"
+       "locator": "Book 20, poem 4322, p. 630; sakimori selections"
+      },
+      {
+       "sourceId": "cranston-waka",
+       "locator": "'Anonymous Poems', pp. 639-764 (eastern songs)"
       }
      ]
     },
@@ -420,7 +476,11 @@
      "sourceRefs": [
       {
        "sourceId": "duthie-manyoshu",
-       "locator": "Introduction and the discussion of compilation and imperial imagination"
+       "locator": "Introduction"
+      },
+      {
+       "sourceId": "duthie-manyoshu",
+       "locator": "ch. 5, 'Poetry Anthology as Imperial History'"
       }
      ]
     }
@@ -428,7 +488,7 @@
    "practice": {
     "id": "JK1-P1",
     "title": "Whose voice is this?",
-    "prompt": "Choose one assigned Man'yoshu poem by a frontier guard or from the eastern songs, and one court poem. Argue how much of each speaker's voice is personal and how much is convention or editorial placement.",
+    "prompt": "Choose one assigned Man'yoshu poem by a frontier guard or from the eastern songs (for example Book 20, poem 4322), and one court poem (for example Kasa no Iratsume's Book 4, poem 587). Argue how much of each speaker's voice is personal and how much is convention or editorial placement.",
     "answerSections": [
      {
       "id": "claim",
@@ -467,18 +527,22 @@
      }
     ],
     "modelAnswer": {
-     "claim": "The guard poem feels personal through named distance and parting, yet its tanka shape and anthology placement make that feeling legible as a recognised role; the court poem likewise joins occasion to convention.",
-     "evidence": "In a Book 20 frontier-guard poem in Cranston's translation, place names, travel direction, and parting images carry the guard's separation, while a court love poem (somon) in Levy's translation uses seasonal image and pillow word to show trained association; both use the same 5-7-5-7-7 frame.",
-     "counter": "One could call the guard poem unmediated commoner speech, but editors selected and ordered it, and translation choices shape its tone, so directness is an effect to analyse, not assume."
+     "claim": "Poem 4322 feels personal through the wife's face seen in drinking water, yet its tanka shape, headnote, and anthology placement make that feeling legible as a recognised role; Kasa no Iratsume's poem 587 likewise joins a personal keepsake to convention.",
+     "evidence": "In Book 20, poem 4322, in Cranston's translation (p. 630), the guard cannot forget his wife, whose face appears in the water he drinks; the headnote places it among guards sent to Tsukushi in 755, in a group presented by an escort officer who omitted eleven 'clumsy' poems. In Book 4, poem 587, in Levy's translation, Kasa no Iratsume asks Yakamochi to look on her keepsake and remember her through the long thread of years, the pillow word aratama no ('fresh-jewel') carrying the years; both poems use the same 5-7-5-7-7 frame.",
+     "counter": "One could call poem 4322 unmediated commoner speech, but officers selected which guard poems were recorded, editors ordered them, and Cranston's translation choices shape its tone, so directness is an effect to analyse, not assume — as Duthie's account of compilation warns."
     },
     "sourceRefs": [
      {
       "sourceId": "cranston-waka",
-      "locator": "the sakimori and azuma-uta selections, with notes"
+      "locator": "Book 20, poem 4322, p. 630, with headnote"
+     },
+     {
+      "sourceId": "levy-manyoshu",
+      "locator": "Book 4, poem 587 (Kasa no Iratsume to Otomo no Yakamochi)"
      },
      {
       "sourceId": "duthie-manyoshu",
-      "locator": "Introduction and the discussion of compilation"
+      "locator": "Introduction; ch. 5, 'Poetry Anthology as Imperial History'"
      }
     ]
    }

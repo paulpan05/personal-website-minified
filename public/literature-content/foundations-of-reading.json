@@ -527,9 +527,9 @@
    "entry": {
     "invitation": "Call a text a tragedy, a ghazal, or a haiku and you have already told a reader how to take it.",
     "whyItMatters": "Genre labels are reading instructions. Used well they sharpen attention; used carelessly they import expectations from one tradition into another where they do not belong.",
-    "shortAnswer": "Form is the shape a work takes: fourteen lines, a frame tale, a dialogue. Genre is a recognised kind of work, such as tragedy, sonnet, or ghazal, with expectations attached. Mode is a broader manner, such as the comic or the elegiac, that can appear inside many genres. Alastair Fowler argues that genres are not boxes with fixed essences but families: works resemble one another by overlapping traits, the way relatives share features without one feature defining them all. That is why a sonnet can drop rhyme and still be read as a sonnet, and why calling a Japanese or Arabic form by a European label can mislead. The skill is to name the expectations a label creates, then check the text against them.",
+    "shortAnswer": "Form, genre, and mode are a useful teaching shorthand — shape, kind, and manner — but they are not Alastair Fowler's exact taxonomy. Fowler distinguishes the historical kind (or genre, such as tragedy or sonnet, identified by a repertoire of traits), the subgenre (a kind with added substantive specification), the mode (a selection of a kind's traits, such as the elegiac or pastoral, that can colour many kinds), and the constructional type (a formal arrangement such as a sequence or frame). Fowler argues that kinds are not boxes with fixed essences but families: works resemble one another by overlapping traits, the way relatives share features without one feature defining them all. That is why a sonnet can drop rhyme and still be read as a sonnet, and why calling a Japanese or Arabic form by a European label can mislead. The skill is to name the expectations a label creates, then check the text against them.",
     "canSay": [
-     "Form, genre, and mode name different levels: shape, kind, and manner.",
+     "In this module's shorthand, form, genre, and mode name shape, kind, and manner; Fowler's own categories are kind, subgenre, mode, and constructional type.",
      "Genres resemble families of overlapping traits rather than fixed essences (Fowler).",
      "A genre label creates expectations that the text may fulfil, bend, or refuse."
     ],
@@ -537,18 +537,18 @@
      "That every work belongs to exactly one genre with a checklist of required traits.",
      "That European genre labels map neatly onto forms from other traditions."
     ],
-    "sixtySeconds": "Form is shape, genre is kind, mode is manner. Fowler treats genres as families of overlapping traits, not essences. Good reading names the expectations a label creates and then tests the text against them."
+    "sixtySeconds": "Shape, kind, manner is the shorthand; Fowler's own terms are historical kind, subgenre, mode, and constructional type. He treats kinds as families of overlapping traits, not essences. Good reading names the expectations a label creates and then tests the text against them."
    },
    "primary": {
     "work": "Aristotle, Poetics ch. 6 (trans. S. H. Butcher, 1895); Liu Xie, The Literary Mind and the Carving of Dragons excerpt (trans. Vincent Yu-chung Shih, in copyright, assigned not reproduced); Hafiz, ghazal I, “Arise, oh Cup-bearer, rise! and bring” (trans. Gertrude Bell, Poems from the Divan of Hafiz, 1897), Shakespeare's Sonnet 18, and Matsuo Basho's frog haiku (trans. Lafcadio Hearn)",
-    "edition": "Butcher's Aristotle's Theory of Poetry and Fine Art (1895); Shih's Wenxin diaolong translation (Chinese University Press), assigned not reproduced; Bell's Poems from the Divan of Hafiz (1897), ghazal I; Hearn's rendering of Basho's frog haiku in public-domain collections",
+    "edition": "Butcher's Aristotle's Theory of Poetry and Fine Art (1895); Shih's Wenxin diaolong translation (Chinese University Press), assigned not reproduced; Bell's Poems from the Divan of Hafiz (William Heinemann, 1897), poem I; Shakespeare's Sonnet 18 in a public-domain text of the Sonnets (1609); Hearn's rendering of Basho's frog haiku in Exotics and Retrospectives (Little, Brown, 1898), “Frogs”",
     "translator": "S. H. Butcher (Aristotle); Vincent Yu-chung Shih (Liu Xie); Gertrude Bell (Hafiz); Lafcadio Hearn (Basho)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
-     "text": "Tragedy, then, is an imitation of an action that is serious, complete, and of a certain magnitude; in language embellished with each kind of artistic ornament, the several kinds being found in separate parts of the play.",
+     "text": "Tragedy, then, is an imitation of an action that is serious, complete, and of a certain magnitude; in language embellished with each kind of artistic ornament, the several kinds being found in separate parts of the play; in the form of action, not of narrative; through pity and fear effecting the proper purgation of these emotions.",
      "attribution": "Aristotle, Poetics, ch. 6, trans. S. H. Butcher (1895), public domain"
     },
-    "readingNote": "Read the Aristotle excerpt first, then the three short poems, listing the expectations each label creates before checking the texts. Butcher's Poetics is openly available via Project Gutenberg and Perseus; Shih's Liu Xie is read in the library edition and is not reproduced here. Bell's and Hearn's translations are public domain, but they are Victorian and Edwardian English versions: treat their wording as the translators', not the poets'."
+    "readingNote": "Read the Aristotle excerpt first, then the three short poems, listing the expectations each label creates before checking the texts. Butcher's Poetics is openly available via Project Gutenberg and Perseus; Shih's Liu Xie is read in the library edition and is not reproduced here. Bell's (1897) and Hearn's (1898) translations are public domain, but both are Victorian English versions: treat their wording as the translators', not the poets'."
    },
    "sections": [
     {
@@ -598,7 +598,7 @@
        ]
       },
       {
-       "text": "A ghazal's autonomous couplets, refrain, and rhyme scheme produce a different logic of unity from a sonnet's single argument; reading couplets as failed narrative continuity mistakes one form's principle for another's defect.",
+       "text": "A ghazal's autonomous couplets, monorhyme, and refrain where one is used produce a different logic of unity from a sonnet's single argument; reading couplets as failed narrative continuity mistakes one form's principle for another's defect.",
        "sourceRefs": [
         {
          "sourceId": "princeton-encyclopedia",
@@ -622,7 +622,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Fowler distinguishes form (external shape), genre (kind with a repertoire of traits), and mode (a selection of traits, such as the pastoral or elegiac, that can colour many kinds). Keeping the levels apart prevents category errors in argument.",
+       "text": "Fowler distinguishes the historical kind (a genre identified by a repertoire of traits), the subgenre (that repertoire plus added substantive specification), the mode (a selection or abstraction from a kind's repertoire, such as the pastoral or elegiac, with few external rules), and the constructional type (a formal arrangement such as a sequence, frame, or catalogue). This module's form/genre/mode shorthand should not be mistaken for that four-part taxonomy; keeping the levels apart prevents category errors in argument.",
        "sourceRefs": [
         {
          "sourceId": "fowler-kinds",
@@ -706,11 +706,15 @@
        ]
       },
       {
-       "text": "Genre history is unevenly archived: oral, occasional, and women's forms are under-recorded, so an apparently complete map of kinds may reflect preservation rather than production.",
+       "text": "The surviving record is selective. Fowler distinguishes the potential canon — the whole written corpus together with surviving oral literature — from the accessible and selective canons readers actually meet, so an apparently complete map of kinds reflects survival, access, and institutional selection as well as production. This module's caution follows: forms transmitted orally or occasionally, or by writers institutions marginalised, are especially liable to drop out of the accessible record.",
        "sourceRefs": [
         {
-         "sourceId": "fowler-kinds",
-         "locator": "ch. 4, “Historical Kinds and the Generic Repertoire”"
+         "sourceId": "fowler-canon",
+         "locator": "§I, “Canons of Literature” (potential, accessible, and selective canons)"
+        },
+        {
+         "sourceId": "frow-genre",
+         "locator": "ch. 6, “System and History”"
         }
        ]
       }
@@ -732,7 +736,7 @@
      },
      {
       "label": "Ghazal cluster",
-      "detail": "Autonomous couplets, refrain and rhyme, beloved addressed in shifting moods."
+      "detail": "Autonomous couplets, monorhyme and refrain where used, beloved addressed in shifting moods."
      },
      {
       "label": "Haiku cluster",
@@ -786,13 +790,41 @@
      "author": "Liu Xie, trans. Vincent Yu-chung Shih",
      "publisher": "Chinese University Press",
      "kind": "primary-text"
+    },
+    {
+     "id": "shakespeare-sonnet-18",
+     "title": "Sonnet 18, in Shakespeare's Sonnets (1609)",
+     "author": "William Shakespeare",
+     "publisher": "Project Gutenberg (open)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "bell-hafiz",
+     "title": "Poems from the Divan of Hafiz (1897), poem I",
+     "author": "Hafiz, trans. Gertrude Lowthian Bell",
+     "publisher": "William Heinemann",
+     "kind": "primary-text"
+    },
+    {
+     "id": "hearn-basho",
+     "title": "Exotics and Retrospectives (1898), “Frogs”",
+     "author": "Matsuo Basho, trans. Lafcadio Hearn",
+     "publisher": "Little, Brown",
+     "kind": "primary-text"
+    },
+    {
+     "id": "fowler-canon",
+     "title": "Genre and the Literary Canon, New Literary History 11.1 (1979)",
+     "author": "Alastair Fowler",
+     "publisher": "Johns Hopkins University Press",
+     "kind": "academic-article"
     }
    ],
    "cards": [
     {
      "id": "LF2-C1",
-     "front": "Distinguish form, genre, and mode (Fowler).",
-     "back": "Form is external shape; genre is a kind with a repertoire of traits; mode is a manner (e.g. elegiac) that can colour many kinds.",
+     "front": "What categories does Fowler distinguish in Kinds of Literature?",
+     "back": "Historical kind (genre with a trait repertoire), subgenre (kind plus added substantive specification), mode (a selection of a kind's traits that can colour many kinds), and constructional type (formal arrangement such as sequence or frame). Form/genre/mode is this module's shorthand, not Fowler's taxonomy.",
      "sourceRefs": [
       {
        "sourceId": "fowler-kinds",
@@ -814,7 +846,7 @@
     {
      "id": "LF2-C3",
      "front": "How does Aristotle define tragedy in Poetics ch. 6?",
-     "back": "An imitation of a serious, complete action of a certain magnitude, in embellished language, effecting pity and fear.",
+     "back": "An imitation of a serious, complete action of a certain magnitude, in embellished language, enacted rather than narrated, through pity and fear effecting the proper purgation (catharsis) of those emotions — pity and fear are the means, not the end product.",
      "sourceRefs": [
       {
        "sourceId": "aristotle-poetics-butcher",
@@ -867,7 +899,7 @@
       "Form defined by a fixed number of lines"
      ],
      "correct": 1,
-     "explanation": "Modes are selections of traits, such as the elegiac or pastoral, that can appear inside many genres.",
+     "explanation": "For Fowler a mode is a selection of a kind's traits — the elegiac, the pastoral — that can appear inside many historical kinds.",
      "sourceRefs": [
       {
        "sourceId": "fowler-kinds",
@@ -971,7 +1003,7 @@
     "prompt": "Choose two of the three short poems (Sonnet 18; Hafiz, ghazal I in Bell’s translation; Basho's frog haiku in Hearn's translation), naming the edition or translator for each. For each, list the expectations its genre label creates, mark which are fulfilled, bent, or refused, and argue what the pattern of fulfilment and refusal does to a reader's experience.",
     "modelAnswer": {
      "claim": "In both poems meaning is produced less by the traits present than by the gap between expected and actual traits.",
-     "evidence": "Sonnet 18: fulfilled — fourteen lines, iambic pentameter, address to a “thee”, and the turn where the form predicts it, at line 9 (“But thy eternal summer shall not fade”); bent — the opening comparison is argued and found wanting (“more lovely and more temperate”) rather than simply assumed, so the compliment is delayed by its own audit; refused — no blazon catalogue of the beloved’s features. Hafiz’s ghazal I in Gertrude Bell’s translation (“Arise, oh Cup-bearer, rise! and bring”): fulfilled — recurrence of cup, wine, and beloved, closing with the poet's self-address as Hafiz; bent — Bell recasts each couplet as an English quatrain with alternating rhyme, so the ghazal's single binding rhyme is lost in her version; refused — couplet-to-couplet narrative continuity. Each effect is invisible without the generic expectation.",
+     "evidence": "Sonnet 18: fulfilled — fourteen lines, iambic pentameter, address to a “thee”, and the turn where the form predicts it, at line 9 (“But thy eternal summer shall not fade”); bent — the opening comparison is argued and found wanting (“more lovely and more temperate”) rather than simply assumed, so the compliment is delayed by its own audit; refused — no blazon catalogue of the beloved’s features. Hafiz’s ghazal I in Gertrude Bell’s translation (“Arise, oh Cup-bearer, rise! and bring”): fulfilled — recurrence of cup, wine, and beloved, closing with the poet's self-address as Hafiz; bent — Bell expands each Persian couplet into four English lines without reproducing the ghazal's binding monorhyme: her opening eight lines end bring / praise / thing / ways / fling / sleeps / stays / weeps (ABABACBC), a looser English rhyme web rather than one rhyme sustained across couplets, so the single-rhyme unity is lost in her version; refused — couplet-to-couplet narrative continuity. Each effect is invisible without the generic expectation.",
      "counter": "A rival account credits individual imagery rather than genre for these effects. Imagery matters, but the same images in free verse would not register as delay or recurrence; the expectation is doing identifiable work, though how much is a matter of judgment the essay should concede."
     },
     "id": "LF2-P1",
@@ -1014,12 +1046,28 @@
     ],
     "sourceRefs": [
      {
+      "sourceId": "shakespeare-sonnet-18",
+      "locator": "Sonnet 18, lines 1–14"
+     },
+     {
+      "sourceId": "bell-hafiz",
+      "locator": "poem I, “Arise, oh Cup-bearer, rise! and bring”"
+     },
+     {
+      "sourceId": "hearn-basho",
+      "locator": "“Frogs”: Basho's frog haiku in Hearn's translation"
+     },
+     {
       "sourceId": "fowler-kinds",
       "locator": "ch. 4, “Historical Kinds and the Generic Repertoire”"
      },
      {
       "sourceId": "princeton-encyclopedia",
       "locator": "entry “Ghazal”"
+     },
+     {
+      "sourceId": "princeton-encyclopedia",
+      "locator": "entry “Haiku”"
      }
     ]
    }

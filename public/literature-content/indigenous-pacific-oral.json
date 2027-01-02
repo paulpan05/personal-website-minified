@@ -528,7 +528,7 @@
   {
    "code": "IN2",
    "slug": "popol-vuh-mesoamerican",
-   "title": "*Popol Vuh* and Mesoamerican Literatures",
+   "title": "Popol Vuh and Mesoamerican Literatures",
    "question": "How does the K'iche' Maya *Popol Vuh* — creation, Hero Twins, kingly lineage — survive through alphabetic transcription under colonisation, and how do Nahua song-poems (cuicatl) work as literature?",
    "prereqs": [
     "IN1",
@@ -539,17 +539,17 @@
    "entry": {
     "invitation": "A K'iche' Maya book of creation, hero twins, and royal lineage reaches us through a colonial-era alphabetic manuscript.",
     "whyItMatters": "Its survival shows both K'iche' authorship under conquest and the violence that destroyed earlier books. Reading it well means honouring a sacred narrative as literature and history without claiming insider religious authority.",
-    "shortAnswer": "The Popol Vuh is a K'iche' Maya narrative of creation, the Hero Twins Hunahpu and Xbalanque, and the origins of K'iche' kingship. It was written in K'iche' using the Latin alphabet in the sixteenth century, after Spanish colonisation had destroyed many Maya books, and it was later copied and translated by the Dominican friar Francisco Ximénez. That history matters: K'iche' authors preserved their account in a new script, yet the text passed through colonial hands. Dennis Tedlock's translation tries to recover oral performance features such as pause and parallelism, while Allen Christenson offers a more literal rendering with extensive notes. Nahua cuicatl, or song-poems, preserved in collections such as Cantares Mexicanos, use paired phrases, flower-and-song imagery, and communal voice to think about beauty, war, and impermanence.",
+    "shortAnswer": "The Popol Vuh is a K'iche' Maya narrative of creation, the Hero Twins Hunahpu and Xbalanque, and the origins of K'iche' kingship. It was written in K'iche' using the Latin alphabet in the sixteenth century, after Spanish colonisation had destroyed many Maya books, and it was later copied and translated by the Dominican friar Francisco Ximénez. That history matters: K'iche' authors preserved their account in a new script, yet the text passed through colonial hands. Dennis Tedlock's translation is a prose rendering informed by K'iche' daykeeper performance — pause, parallelism and spoken delivery guide his paragraphing, punctuation and notes, rather than lineated verse. Allen Christenson's literal translation, by contrast, sets the text line by line in parallel couplets beside the K'iche', with extensive annotation. Nahua cuicatl, or song-poems, preserved in collections such as Cantares Mexicanos, use paired phrases, flower-and-song imagery, and communal voice to think about beauty, war, and impermanence.",
     "canSay": [
      "The Popol Vuh is K'iche' Maya, not a generic Maya or Aztec text.",
      "Alphabetic transcription preserved the narrative under colonial conditions.",
-     "Tedlock and Christenson translate differently: performance against literal annotation."
+     "Tedlock and Christenson translate differently: performance-informed prose against literal, lineated annotation."
     ],
     "shouldNotClaim": [
      "That Ximénez authored the Popol Vuh rather than copying and translating a K'iche' text.",
      "That every Maya community shares the Popol Vuh as its own sacred book in the same way."
     ],
-    "sixtySeconds": "The Popol Vuh tells K'iche' creation, the Hero Twins' victories over death, and the rise of K'iche' lords. K'iche' writers set it in alphabetic script under Spanish rule, and Ximénez later copied it. Compare Tedlock's performance-minded translation with Christenson's literal, annotated one."
+    "sixtySeconds": "The Popol Vuh tells K'iche' creation, the Hero Twins' victories over death, and the rise of K'iche' lords. K'iche' writers set it in alphabetic script under Spanish rule, and Ximénez later copied it. Compare Tedlock's performance-informed prose translation with Christenson's literal, line-by-line annotated one."
    },
    "primary": {
     "work": "Popol Vuh; Cantares Mexicanos selections",
@@ -557,7 +557,7 @@
     "translator": "Dennis Tedlock; Allen J. Christenson; John Bierhorst",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read creation and Hero Twins sections complete in Tedlock, checking passages against Christenson's open literal translation. No excerpt is reproduced: Tedlock’s, Christenson’s, and Bierhorst’s translations are in copyright and the narrative is sacred to K'iche' custodians, so paraphrase is used here."
+    "readingNote": "Read creation and Hero Twins sections complete in Tedlock's prose translation, checking passages against Christenson's open literal translation, which is set line by line in parallel couplets. No excerpt is reproduced: Tedlock’s, Christenson’s, and Bierhorst’s translations are in copyright and the narrative is sacred to K'iche' custodians, so paraphrase is used here."
    },
    "sections": [
     {
@@ -598,11 +598,11 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Creation proceeds by trials: makers test animals, mud people, and wooden people before maize people can speak, remember, and sustain reciprocal relations.",
+       "text": "Creation proceeds by trials: makers test animals, mud people, and wooden people, who can already speak and multiply but lack memory, understanding, and recognition of their makers. Only the maize people, made later in the narrative, remember and sustain reciprocal relations with the gods.",
        "sourceRefs": [
         {
          "sourceId": "popol-vuh-tedlock",
-         "locator": "Part One, creation account"
+         "locator": "Part One, creation trials (animals, mud and wooden people); Part Four, making of the maize people"
         }
        ]
       },
@@ -631,8 +631,12 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Parallel phrasing and paired lines carry argument and memory in K'iche' narrative, a feature Tedlock's lineation makes visible.",
+       "text": "Parallel phrasing and paired lines carry argument and memory in K'iche' narrative. Christenson's literal translation makes that pairing visible by setting parallel lines as couplets; Tedlock's prose translation signals pause and parallelism through paragraphing, punctuation and commentary instead of lineating each couplet.",
        "sourceRefs": [
+        {
+         "sourceId": "christenson-popul-vuh",
+         "locator": "Translator's Preface to the literal translation, on poetic structure and parallel couplets"
+        },
         {
          "sourceId": "tedlock-spoken-word",
          "locator": "ch. 8, “The Forms of Mayan Verse”; “Guide to Reading Aloud”"
@@ -664,7 +668,7 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Dennis Tedlock reads the Popol Vuh as a performed spoken text and shapes translation around breath, pause, and parallelism.",
+       "text": "Dennis Tedlock reads the Popol Vuh as a performed spoken text; his prose translation and notes are shaped by breath, pause, and parallelism learned from K'iche' daykeepers, without setting the narrative as lineated verse.",
        "sourceRefs": [
         {
          "sourceId": "tedlock-spoken-word",
@@ -673,20 +677,24 @@
        ]
       },
       {
-       "text": "Allen J. Christenson emphasises literal fidelity and annotation, letting readers test interpretive choices against K'iche' wording.",
+       "text": "Allen J. Christenson emphasises literal fidelity and annotation, setting the literal translation line by line in parallel couplets so readers can test interpretive choices against K'iche' wording.",
        "sourceRefs": [
         {
          "sourceId": "christenson-popul-vuh",
-         "locator": "Introduction, on the Ximénez manuscript and translation"
+         "locator": "Translator's Preface to the literal translation, on poetic structure and parallel couplets; Introduction, on the Ximénez manuscript and translation"
         }
        ]
       },
       {
-       "text": "Miguel León-Portilla argued that Nahua song-poems preserve a philosophy of flower and song, a reading John Bierhorst’s work on the Cantares Mexicanos qualifies by stressing colonial compilation and uncertain attribution.",
+       "text": "Miguel León-Portilla argued that Nahua song-poems preserve a philosophy of flower and song. John Bierhorst's rival reading is far stronger than a qualification: he argued that the Cantares Mexicanos songs are 'ghost songs' in which warrior-singers summon ancestral warriors to return and fight, a colonial revitalisation thesis that many specialists have disputed.",
        "sourceRefs": [
         {
          "sourceId": "leon-portilla-aztec",
          "locator": "ch. 1, “The Birth of Philosophy among the Nahuas”"
+        },
+        {
+         "sourceId": "cantares-bierhorst",
+         "locator": "Introduction, on the 'ghost song' (netotiliztli) thesis and the Cantares Mexicanos manuscript"
         }
        ]
       }
@@ -745,7 +753,7 @@
      },
      {
       "label": "Modern editions",
-      "detail": "Tedlock's performance translation; Christenson's literal annotated version."
+      "detail": "Tedlock's performance-informed prose translation; Christenson's literal, lineated annotated version."
      }
     ]
    },
@@ -823,11 +831,15 @@
     {
      "id": "IN2-C4",
      "front": "How do Tedlock and Christenson differ?",
-     "back": "Tedlock shapes translation for oral performance; Christenson gives a literal rendering with extensive annotation.",
+     "back": "Tedlock gives a performance-informed prose translation; Christenson gives a literal rendering set line by line in parallel couplets, with extensive annotation.",
      "sourceRefs": [
       {
        "sourceId": "tedlock-spoken-word",
        "locator": "ch. 8, “The Forms of Mayan Verse”; “Guide to Reading Aloud”"
+      },
+      {
+       "sourceId": "christenson-popul-vuh",
+       "locator": "Translator's Preface to the literal translation, on poetic structure and parallel couplets"
       }
      ]
     },
@@ -860,7 +872,7 @@
      "question": "The Popol Vuh is best described as which people's narrative?",
      "options": [
       "Yucatec Maya people of the Yucatán peninsula lowlands",
-      "Quiché-speaking merchants of the Pacific coastal towns",
+      "Mam Maya people of the western highland towns",
       "K'iche' Maya people of highland Guatemala",
       "Nahuatl-speaking scribes of the Valley of Mexico region"
      ],
@@ -914,12 +926,12 @@
      "question": "Tedlock's translation is distinguished by attention to what?",
      "options": [
       "Rhyme schemes borrowed from English ballad tradition",
-      "Oral performance features such as pause and parallelism",
+      "Oral performance features such as pause and parallelism, rendered in prose",
       "Spanish legal vocabulary from colonial court records",
       "Removal of repeated lines for modern novel readers"
      ],
      "correct": 1,
-     "explanation": "Tedlock treats the text as spoken performance.",
+     "explanation": "Tedlock treats the text as spoken performance and renders it in prose; the line-by-line parallel layout is Christenson's literal translation.",
      "sourceRefs": [
       {
        "sourceId": "tedlock-spoken-word",
@@ -1006,8 +1018,8 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Tedlock makes performance and parallelism visible, while Christenson makes wording and annotation checkable; neither is a transparent window on K'iche' speech.",
-     "evidence": "In the Hero Twins’ ballgame in Xibalba (Part Three), Tedlock’s line breaks mark paired phrases and pauses in the twins’ exchanges with the lords of Xibalba, while Christenson’s literal rendering and notes let a reader check how K’iche’ terms for the underworld and its lords are being translated; paraphrase, not long quotation, is used because both translations are in copyright and the narrative is sacred to K’iche’ custodians.",
+     "claim": "Tedlock's prose makes performance and spoken delivery audible, while Christenson's lineated literal translation makes parallel wording checkable; neither is a transparent window on K'iche' speech.",
+     "evidence": "In the Hero Twins’ ballgame in Xibalba (Part Three), Christenson’s literal translation sets the twins’ exchanges with the lords of Xibalba in parallel lines, so paired phrases can be checked against the K’iche’ beside them, while Tedlock’s prose paragraphing, punctuation and notes mark pauses and spoken emphasis without lineating each couplet; paraphrase, not long quotation, is used because both translations are in copyright and the narrative is sacred to K’iche’ custodians.",
      "counter": "A rival view prefers one translation as simply correct; that view underplays how performance and literalness are different, legitimate scholarly aims."
     },
     "sourceRefs": [
@@ -1017,7 +1029,7 @@
      },
      {
       "sourceId": "christenson-popul-vuh",
-      "locator": "Introduction, on the Ximénez manuscript and translation"
+      "locator": "Translator's Preface to the literal translation, on poetic structure and parallel couplets; Introduction, on the Ximénez manuscript and translation"
      },
      {
       "sourceId": "popol-vuh-tedlock",
