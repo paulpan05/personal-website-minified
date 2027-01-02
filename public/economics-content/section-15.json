@@ -5840,7 +5840,7 @@
    "normalWeek": 5,
    "accelerated": false,
    "entry": {
-    "why": "Prudential rules keep firms alive; conduct rules decide whether surviving firms treated customers fairly. Mis-selling scandals show solvency and fairness are separate failures.",
+    "why": "Prudential rules reduce firm failure risk and protect financial resilience; conduct rules decide whether surviving firms treated customers fairly. Mis-selling scandals show solvency and fairness are separate failures.",
     "plainAnswer": "Conduct regulation targets how products are designed, sold and serviced: clear disclosure, suitability or best-interest duties, fair treatment in arrears and collections, and redress when firms break rules. Complaints data are an early-warning system, not just a mailbox. Consumer remedies typically escalate from the firm's own complaints process to an ombudsman or regulator complaint, and product standards — disclosure, suitability, cooling-off, redress — differ by jurisdiction and product, so the applicable route must be checked where the consumer lives.",
     "canSay": [
      "Distinguish disclosure, suitability and product-intervention tools.",
@@ -5859,7 +5859,7 @@
      "heading": "Why conduct is its own problem",
      "bullets": [
       {
-       "text": "Retail customers face complexity, infrequent purchase and credence qualities they cannot verify even after use, weakening market discipline.",
+       "text": "Retail customers face complexity, infrequent purchase and credence qualities (qualities the buyer cannot easily judge even after use), weakening market discipline.",
        "sourceRefs": [
         {
          "sourceId": "mishkin13",
@@ -5877,7 +5877,7 @@
        ]
       },
       {
-       "text": "The CFPB states its supervision assesses compliance with federal consumer financial law and identifies risks to consumers, with attention to actual consumer harm.",
+       "text": "The US Consumer Financial Protection Bureau (CFPB) states its supervision assesses compliance with federal consumer financial law and identifies risks to consumers, with attention to actual consumer harm.",
        "sourceRefs": [
         {
          "sourceId": "cfpb-supervision",
@@ -5956,7 +5956,7 @@
        ]
       },
       {
-       "text": "Supervision priorities published by the CFPB in 2026 emphasise actual, material consumer harm including fraud, over purely technical violations.",
+       "text": "Supervision priorities issued by the US Consumer Financial Protection Bureau (CFPB) in April 2025 and updated in May 2026 emphasise actual, material consumer harm including fraud, over purely technical violations.",
        "sourceRefs": [
         {
          "sourceId": "cfpb-supervision",
@@ -5976,7 +5976,7 @@
      "heading": "Financial literacy evidence, attributed",
      "bullets": [
       {
-       "text": "Reviews of financial-education interventions generally find small average effects on behaviour, decaying over time, with just-in-time and default-design interventions performing better.",
+       "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; the two accounts disagree on effect size and decay; default design is a separate intervention class, not evaluated as education in either meta-analysis.",
        "sourceRefs": [
         {
          "sourceId": "bodie13",
@@ -5994,7 +5994,7 @@
        ]
       },
       {
-       "text": "Industry groups emphasise literacy and choice; consumer advocates emphasise product design and duties; the evidence supports combining both with duties carrying more weight for complex products.",
+       "text": "Industry groups emphasise literacy and choice; consumer advocates emphasise product design and duties; a synthesis of the two positions is that education and product duties complement each other, with duties mattering more for complex products — an interpretation, not a measured result.",
        "sourceRefs": [
         {
          "sourceId": "cfpb-supervision",
@@ -6045,13 +6045,19 @@
        "synthesis": {
         "justification": "Synthesis: outcome testing over document review."
        }
+      },
+      {
+       "text": "Dark patterns are interface designs that steer users toward choices against their interests — for example a pre-ticked add-on, a cancel button hidden behind several screens, or a countdown timer that resets.",
+       "synthesis": {
+        "justification": "Definition with interface examples."
+       }
       }
      ]
     }
    ],
    "notes": [
     {
-     "text": "Retail customers face complexity, infrequent purchase and credence qualities they cannot verify even after use, weakening market discipline.",
+     "text": "Retail customers face complexity, infrequent purchase and credence qualities (qualities the buyer cannot easily judge even after use), weakening market discipline.",
      "sourceRefs": [
       {
        "sourceId": "mishkin13",
@@ -6069,7 +6075,7 @@
      ]
     },
     {
-     "text": "The CFPB states its supervision assesses compliance with federal consumer financial law and identifies risks to consumers, with attention to actual consumer harm.",
+     "text": "The US Consumer Financial Protection Bureau (CFPB) states its supervision assesses compliance with federal consumer financial law and identifies risks to consumers, with attention to actual consumer harm.",
      "sourceRefs": [
       {
        "sourceId": "cfpb-supervision",
@@ -6138,7 +6144,7 @@
      ]
     },
     {
-     "text": "Supervision priorities published by the CFPB in 2026 emphasise actual, material consumer harm including fraud, over purely technical violations.",
+     "text": "Supervision priorities issued by the US Consumer Financial Protection Bureau (CFPB) in April 2025 and updated in May 2026 emphasise actual, material consumer harm including fraud, over purely technical violations.",
      "sourceRefs": [
       {
        "sourceId": "cfpb-supervision",
@@ -6153,7 +6159,7 @@
      }
     },
     {
-     "text": "Reviews of financial-education interventions generally find small average effects on behaviour, decaying over time, with just-in-time and default-design interventions performing better.",
+     "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; the two accounts disagree on effect size and decay; default design is a separate intervention class, not evaluated as education in either meta-analysis.",
      "sourceRefs": [
       {
        "sourceId": "bodie13",
@@ -6171,7 +6177,7 @@
      ]
     },
     {
-     "text": "Industry groups emphasise literacy and choice; consumer advocates emphasise product design and duties; the evidence supports combining both with duties carrying more weight for complex products.",
+     "text": "Industry groups emphasise literacy and choice; consumer advocates emphasise product design and duties; a synthesis of the two positions is that education and product duties complement each other, with duties mattering more for complex products — an interpretation, not a measured result.",
      "sourceRefs": [
       {
        "sourceId": "cfpb-supervision",
@@ -6216,6 +6222,12 @@
      "text": "Test the journey a tired customer actually takes, at the speed the app encourages, not the journey in the compliance manual.",
      "synthesis": {
       "justification": "Synthesis: outcome testing over document review."
+     }
+    },
+    {
+     "text": "Dark patterns are interface designs that steer users toward choices against their interests — for example a pre-ticked add-on, a cancel button hidden behind several screens, or a countdown timer that resets.",
+     "synthesis": {
+      "justification": "Definition with interface examples."
      }
     }
    ],
@@ -6269,12 +6281,12 @@
     {
      "tex": "\\text{Complaint rate}=\\frac{\\text{complaints}}{\\text{accounts}}\\times 10{,}000",
      "spoken": "complaint rate equals complaints per ten thousand accounts",
-     "meaning": "Denominators turn anecdotes into comparable rates."
+     "meaning": "Denominators turn anecdotes into comparable rates when period, complaint definitions, exposure base and reporting access are comparable."
     },
     {
      "tex": "\\text{Expected redress}=\\text{affected customers}\\times \\text{average harm}",
      "spoken": "expected redress equals affected customers times average harm",
-     "meaning": "Provisioning arithmetic for conduct failures."
+     "meaning": "Simplified full-redress arithmetic for conduct failures (affected customers times average harm; not accounting recognition or expected take-up)."
     }
    ],
    "figure": {
@@ -6309,7 +6321,7 @@
     "steps": [
      "Firm A: 2,000 complaints, 2m accounts: 10 per 10,000 accounts.",
      "Firm B: 600 complaints, 200,000 accounts: 30 per 10,000 accounts.",
-     "Raw counts rank A worse; rates rank B three times worse."
+     "Raw counts rank A worse; B’s recorded complaint rate per account is three times A’s, which alone does not prove three times the underlying harm."
     ],
     "result": "Always divide by exposure before ranking firms."
    },
@@ -6371,7 +6383,7 @@
      "assessedBy": "q2"
     },
     {
-     "claim": "Financial literacy programmes, on review evidence, typically show:",
+     "claim": "Fernandes, Lynch and Netemeyer (2014), reviewing financial-literacy programmes, found:",
      "assessedBy": "q3"
     },
     {
@@ -6391,7 +6403,7 @@
      "assessedBy": "q7"
     },
     {
-     "claim": "Product sold to 80,000 customers; 15% were unsuitable with average harm $900. Compute expected redress and the provision if legal costs add 20%.",
+     "claim": "Product sold to 80,000 customers; 15% were unsuitable with average harm $900. Compute expected redress and the modelled total cost under full redress if legal costs add 20%.",
      "assessedBy": "p1"
     },
     {
@@ -8823,7 +8835,7 @@
    "id": "consumer-protection-conduct-c6",
    "unitId": "consumer-protection-conduct",
    "front": "Literacy intervention evidence?",
-   "back": "Small average behaviour effects, decaying; just-in-time and defaults do better.",
+   "back": "Fernandes, Lynch and Netemeyer (2014) found small average behaviour effects decaying over time; Kaiser et al. (2022), meta-analysing randomised trials, report larger effects without rapid decay. Defaults are a separate intervention class from education.",
    "sourceRefs": [
     {
      "sourceId": "bodie13",
@@ -9127,7 +9139,7 @@
    "question": "A firm promises investors cash at par tomorrow while holding illiquid loans. Its core fragility is:",
    "options": [
     "Excess disclosure to investors",
-    "Too little maturity transformation in this setting",
+    "Too little maturity transformation",
     "Guaranteed profits for borrowers",
     "Run risk from liquidity transformation"
    ],
@@ -9184,7 +9196,7 @@
    "question": "The FSB narrow measure is best described as:",
    "options": [
     "All finance outside central banks",
-    "Only hedge funds and family offices for a typical institution",
+    "Only hedge funds and family offices",
     "Bank-like NBFI activities with stability risk",
     "Bank deposits in foreign currency"
    ],
@@ -9316,7 +9328,7 @@
    "unitId": "market-microstructure-i",
    "question": "Adverse-selection cost arises because:",
    "options": [
-    "Exchanges charge listing fees for a typical institution",
+    "Exchanges charge listing fees",
     "Settlement takes two days",
     "Orders arrive in round lots",
     "Some counterparties trade on better information"
@@ -9525,7 +9537,7 @@
    "unitId": "trading-execution",
    "question": "Zero-commission trading still costs the investor through:",
    "options": [
-    "Nothing, execution is free in this setting",
+    "Nothing, execution is free",
     "Only exchange listing fees",
     "Only taxes on dividends",
     "Spread, impact and delay costs"
@@ -9716,7 +9728,7 @@
    "question": "Drawing into the conservation buffer triggers:",
    "options": [
     "Automatic bank closure that day",
-    "Deposit insurance payout at once for a typical institution",
+    "Deposit insurance payout at once",
     "Restrictions on dividends and bonuses",
     "Conversion of deposits to equity"
    ],
@@ -9925,7 +9937,7 @@
    "question": "SEC registration of an offering means:",
    "options": [
     "The SEC guarantees the returns",
-    "The product is safe for retirees in this setting",
+    "The product is safe for retirees",
     "Disclosure filed, not merit approved",
     "Fraud claims are barred forever"
    ],
@@ -9984,7 +9996,7 @@
     "Hedging with futures contracts",
     "Orders meant to mislead, then cancelled",
     "Large orders that move prices",
-    "Two-sided market making quotes for a typical institution"
+    "Two-sided market making quotes"
    ],
    "correct": 1,
    "explanation": "Intent to create false appearance without execution is the violation.",
@@ -10058,7 +10070,7 @@
    "question": "A crisis centred on runnable funding of illiquid bank assets is primarily:",
    "options": [
     "A currency board collapse only",
-    "An ordinary business-cycle recession in this setting",
+    "An ordinary business-cycle recession",
     "A banking crisis with liquidity amplification",
     "A sovereign debt restructuring"
    ],
@@ -10342,7 +10354,7 @@
    "unitId": "consumer-protection-conduct",
    "question": "Suitability duties primarily shift responsibility to:",
    "options": [
-    "The customer reading disclosures under current rules",
+    "The customer reading disclosures",
     "The product manufacturer alone",
     "The adviser making the recommendation",
     "The complaints ombudsman only"
@@ -10359,15 +10371,15 @@
   {
    "id": "consumer-protection-conduct-q3",
    "unitId": "consumer-protection-conduct",
-   "question": "Financial literacy programmes, on review evidence, typically show:",
+   "question": "Fernandes, Lynch and Netemeyer (2014), reviewing financial-literacy programmes, found:",
    "options": [
     "Small, decaying average behaviour effects",
     "Effects exceeding product redesign",
     "Large permanent behaviour transformation",
-    "No effect in any study ever run"
+    "No effect in the studies reviewed here"
    ],
    "correct": 0,
-   "explanation": "Effects are modest; defaults and just-in-time help outperform classroom alone.",
+   "explanation": "That meta-analysis found small, decaying average effects; a later meta-analysis of randomised trials (Kaiser, Lusardi, Menkhoff and Urban, 2022) reports larger effects and does not support rapid decay, so the finding is attributed, not settled. The two meta-analyses disagree on size and decay; defaults are a separate intervention class.",
    "sourceRefs": [
     {
      "sourceId": "bodie13",
@@ -10380,7 +10392,7 @@
    "unitId": "consumer-protection-conduct",
    "question": "A volume-only sales bonus without clawback predicts:",
    "options": [
-    "Perfect alignment with customers for a typical institution",
+    "Perfect alignment with customers",
     "Lower complaint rates over time",
     "Unsuitable sales and later redress costs",
     "Automatic suitability compliance"
@@ -10438,7 +10450,7 @@
    "question": "Complaint spikes should be treated by supervisors as:",
    "options": [
     "Noise to be ignored completely",
-    "Automatic triggers for product bans in the standard case",
+    "Automatic triggers for product bans",
     "Proof of misconduct by themselves",
     "Signals to investigate, not verdicts"
    ],
@@ -10458,7 +10470,7 @@
    "options": [
     "All three, each at or above 25 percent",
     "Only the 40 percent owner counts",
-    "None, since no one holds a majority in this setting",
+    "None, since no one holds a majority",
     "Only owners above 50 percent count"
    ],
    "correct": 0,
@@ -10515,7 +10527,7 @@
    "options": [
     "Less regulated, less visible channels",
     "Insured deposit accounts only",
-    "Government payment systems only for a typical institution",
+    "Government payment systems only",
     "Central bank reserve accounts"
    ],
    "correct": 0,
@@ -11721,7 +11733,7 @@
    "synthesis": {
     "justification": "Original calculation practice problem applying unit 15.10 (Consumer protection & conduct); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Product sold to 80,000 customers; 15% were unsuitable with average harm $900. Compute expected redress and the provision if legal costs add 20%."
+   "promptText": "Product sold to 80,000 customers; 15% were unsuitable with average harm $900. Compute expected redress and the modelled total cost under full redress if legal costs add 20%."
   },
   {
    "id": "consumer-protection-conduct-p2",

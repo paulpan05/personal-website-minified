@@ -309,9 +309,9 @@
     {
      "id": "preferences-utility-p2-c2",
      "section": "answer",
-     "criterion": "Monotone transforms change gaps without changing choice",
+     "criterion": "Strictly increasing transforms can change gaps without changing choice",
      "points": 33,
-     "guidance": "Monotone transforms change gaps without changing choice"
+     "guidance": "Strictly increasing transforms can change gaps without changing choice"
     },
     {
      "id": "preferences-utility-p2-c3",

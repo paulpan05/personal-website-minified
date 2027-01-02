@@ -700,7 +700,7 @@
      "assessedBy": "card c1 and quiz q2"
     },
     {
-     "claim": "GDP equals consumption plus investment plus government purchases plus exports minus imports, by accounting definition.",
+     "claim": "Answer correctly: By the expenditure identity, GDP equals (assessed in quiz q3)",
      "assessedBy": "card c2 and quiz q3"
     },
     {
@@ -724,7 +724,7 @@
      "assessedBy": "card c7"
     },
     {
-     "claim": "National saving equals domestic investment plus the current-account balance in an open economy.",
+     "claim": "Answer correctly: In an open economy, national saving equals (assessed in quiz q7)",
      "assessedBy": "card c8 and quiz q7"
     },
     {
@@ -1378,7 +1378,7 @@
      "assessedBy": "card c7"
     },
     {
-     "claim": "Expected inflation enters wage bargaining, price setting, and nominal interest rates before outcomes are known.",
+     "claim": "Answer correctly: Expected inflation matters before outcomes are known because it enters (assessed in quiz q7)",
      "assessedBy": "card c8 and quiz q7"
     },
     {
@@ -2659,7 +2659,7 @@
      "assessedBy": "card c1"
     },
     {
-     "claim": "Base money is currency plus bank reserves at the central bank; reserves settle payments between banks.",
+     "claim": "Answer correctly: Base money consists of (assessed in quiz q3)",
      "assessedBy": "card c2 and quiz q3"
     },
     {
@@ -2683,7 +2683,7 @@
      "assessedBy": "card c7"
     },
     {
-     "claim": "The yield curve plots interest rates by maturity, reflecting expected future short rates plus term premia.",
+     "claim": "Answer correctly: The yield curve plots interest rates by maturity, reflecting (assessed in quiz q7)",
      "assessedBy": "card c8 and quiz q5, quiz q7"
     },
     {
@@ -3315,7 +3315,7 @@
      "assessedBy": "card c1"
     },
     {
-     "claim": "Capital next period equals undepreciated capital plus investment, and investment equals saving in a closed economy.",
+     "claim": "Answer correctly: Capital accumulation in the Solow model says next period's capital equals (assessed in quiz q3)",
      "assessedBy": "card c2 and quiz q3"
     },
     {
@@ -3339,7 +3339,7 @@
      "assessedBy": "card c7"
     },
     {
-     "claim": "A higher saving rate raises the steady-state level of income per person and growth during transition.",
+     "claim": "Answer correctly: A higher saving rate in the Solow model (assessed in quiz q7)",
      "assessedBy": "card c8 and quiz q7"
     },
     {
@@ -3989,7 +3989,7 @@
      "assessedBy": "card c7"
     },
     {
-     "claim": "Technology adoption lags mean frontier invention and average productivity can diverge for long periods.",
+     "claim": "Answer correctly: Diffusion and adoption lags imply that (assessed in quiz q7)",
      "assessedBy": "card c8 and quiz q7"
     },
     {
@@ -4047,7 +4047,7 @@
    "accelerated": false,
    "entry": {
     "why": "Stabilisation policy needs agreed facts about what fluctuates, by how much, and in what sequence.",
-    "plainAnswer": "Cycles are recurrent but irregular fluctuations in activity; measurement choices (detrending, dating, data vintage) shape the facts models must match.",
+    "plainAnswer": "Cycles are recurrent but irregular fluctuations in activity; measurement choices (detrending (removing long-run growth), dating (deciding when recessions begin and end), data vintage (which release of a statistic you use)) shape the facts models must match.",
     "canSay": [
      "Describe stylised cyclical facts with correct procyclical language",
      "Explain recession dating and why two negative quarters is a rule of thumb",
@@ -4058,7 +4058,7 @@
      "Treat filtered cycles as observed data",
      "Quote cycle amplitudes without sample period"
     ],
-    "whereItLands": "Empirical target for is-LM/AD-AS (2.8-2.9) and RBC/NK models (2.12-2.13)."
+    "whereItLands": "Empirical target for IS-LM/AD-AS (2.8-2.9) and RBC/NK models (2.12-2.13)."
    },
    "readingSections": [
     {
@@ -4092,7 +4092,7 @@
        ]
       },
       {
-       "text": "Two negative GDP quarters is a media rule of thumb, not the NBER definition.",
+       "text": "Two consecutive quarters of declining real GDP is a media rule of thumb; US recession dating by the NBER weighs depth, diffusion and duration instead of the two-quarter shorthand, which is not the NBER criterion.",
        "sourceRefs": [
         {
          "sourceId": "romer-advanced-5e",
@@ -4162,7 +4162,7 @@
      "heading": "Productivity cyclicality; Inflation and cycle",
      "bullets": [
       {
-       "text": "Measured labour productivity is mildly procyclical, partly through labour hoarding and utilisation.",
+       "text": "Measured labour productivity was procyclical in postwar US data, partly because of labour hoarding and variable utilisation. The pattern weakened or vanished after the mid-1980s, a separate fact needing its own explanation.",
        "sourceRefs": [
         {
          "sourceId": "mankiw-macro-9e",
@@ -4198,7 +4198,7 @@
        ]
       },
       {
-       "text": "Great Moderation and post-COVID volatility changed measured amplitudes; subsample choice must be disclosed.",
+       "text": "In US data, the Great Moderation (mid-1980s to 2007) lowered measured cycle amplitudes, and post-COVID volatility raised them again; subsample choice must be disclosed.",
        "sourceRefs": [
         {
          "sourceId": "blanchard-macro-9e",
@@ -4221,7 +4221,7 @@
        ]
       },
       {
-       "text": "Endpoint problems mean recent cycle estimates revise heavily as new data arrive.",
+       "text": "Endpoint estimates, especially from two-sided filters, can revise substantially as new data arrive; one-sided real-time procedures revise less mechanically but estimate the current gap with more uncertainty.",
        "sourceRefs": [
         {
          "sourceId": "mankiw-macro-9e",
@@ -4230,7 +4230,7 @@
        ]
       },
       {
-       "text": "The Hodrick-Prescott filter can generate spurious cycles and endpoint distortions, as its critics demonstrate.",
+       "text": "The Hodrick-Prescott filter can generate spurious cycles and endpoint distortions, as Hamilton (2018) and other critics demonstrate for two-sided filters.",
        "sourceRefs": [
         {
          "sourceId": "mankiw-macro-9e",
@@ -4332,7 +4332,7 @@
      ]
     },
     {
-     "text": "Two negative GDP quarters is a media rule of thumb, not the NBER definition.",
+     "text": "Two consecutive quarters of declining real GDP is a media rule of thumb; US recession dating by the NBER weighs depth, diffusion and duration instead of the two-quarter shorthand, which is not the NBER criterion.",
      "sourceRefs": [
       {
        "sourceId": "romer-advanced-5e",
@@ -4392,7 +4392,7 @@
      ]
     },
     {
-     "text": "Measured labour productivity is mildly procyclical, partly through labour hoarding and utilisation.",
+     "text": "Measured labour productivity was procyclical in postwar US data, partly because of labour hoarding and variable utilisation. The pattern weakened or vanished after the mid-1980s, a separate fact needing its own explanation.",
      "sourceRefs": [
       {
        "sourceId": "mankiw-macro-9e",
@@ -4428,7 +4428,7 @@
      ]
     },
     {
-     "text": "Great Moderation and post-COVID volatility changed measured amplitudes; subsample choice must be disclosed.",
+     "text": "In US data, the Great Moderation (mid-1980s to 2007) lowered measured cycle amplitudes, and post-COVID volatility raised them again; subsample choice must be disclosed.",
      "sourceRefs": [
       {
        "sourceId": "blanchard-macro-9e",
@@ -4446,7 +4446,7 @@
      ]
     },
     {
-     "text": "Endpoint problems mean recent cycle estimates revise heavily as new data arrive.",
+     "text": "Endpoint estimates, especially from two-sided filters, can revise substantially as new data arrive; one-sided real-time procedures revise less mechanically but estimate the current gap with more uncertainty.",
      "sourceRefs": [
       {
        "sourceId": "mankiw-macro-9e",
@@ -4455,7 +4455,7 @@
      ]
     },
     {
-     "text": "The Hodrick-Prescott filter can generate spurious cycles and endpoint distortions, as its critics demonstrate.",
+     "text": "The Hodrick-Prescott filter can generate spurious cycles and endpoint distortions, as Hamilton (2018) and other critics demonstrate for two-sided filters.",
      "sourceRefs": [
       {
        "sourceId": "mankiw-macro-9e",
@@ -4571,7 +4571,7 @@
     {
      "tex": "Y_t = T_t + C_t",
      "spoken": "Y t equals T t plus C t",
-     "meaning": "Trend-cycle decomposition in logs."
+     "meaning": "Trend-cycle decomposition in logs: log output equals a trend component plus a cycle component, so the gap is approximately a percentage deviation."
     },
     {
      "tex": "\\text{Volatility ratio} = \\frac{\\sigma(\\Delta \\log I)}{\\sigma(\\Delta \\log Y)}",
@@ -4623,48 +4623,48 @@
    "datedFacts": [],
    "coverage": [
     {
-     "claim": "A business cycle is a recurrent, irregular fluctuation in aggregate activity around trend, not a periodic wave.",
+     "claim": "Definition of a business cycle",
      "assessedBy": "card c1"
     },
     {
-     "claim": "Dating committees such as the NBER weigh depth, diffusion, and duration across many indicators.",
+     "claim": "Recession-dating criteria and why the two-quarter shorthand is not the criterion",
      "assessedBy": "card c2 and quiz q2, quiz q3"
     },
     {
-     "claim": "Consumption, investment, employment, and imports typically rise in expansions and fall in contractions.",
+     "claim": "Cyclical behaviour of major aggregates",
      "assessedBy": "card c3"
     },
     {
-     "claim": "Unemployment rises in contractions and falls in expansions, usually lagging output turning points.",
+     "claim": "Unemployment over the cycle",
      "assessedBy": "card c4"
     },
     {
-     "claim": "Measured labour productivity is mildly procyclical, partly through labour hoarding and utilisation.",
+     "claim": "Cyclicality of measured productivity",
      "assessedBy": "card c5"
     },
     {
-     "claim": "Inflation often rises late in expansions and falls after contractions, with long and variable lags.",
+     "claim": "Inflation timing over the cycle",
      "assessedBy": "card c6"
     },
     {
-     "claim": "Detrending separates trend from cycle using filters or production-function methods, each imposing assumptions.",
+     "claim": "Trend-cycle separation methods and their assumptions",
      "assessedBy": "card c7 and quiz q5"
     },
     {
-     "claim": "The Hodrick-Prescott filter can generate spurious cycles and endpoint distortions, as its critics demonstrate.",
+     "claim": "Answer correctly: A known pitfall of the Hodrick-Prescott filter is that it (assessed in quiz q7)",
      "assessedBy": "card c8 and quiz q7"
     },
     {
-     "claim": "Yield-curve slope, permits, orders, and sentiment have led turning points in some samples.",
+     "claim": "Leading indicators and their reliability",
      "assessedBy": "card c9"
     },
     {
-     "claim": "Policymakers observe preliminary data later revised; real-time datasets preserve what was known when.",
+     "claim": "Using the data release available at the time for real-time analysis",
      "assessedBy": "card c10 and quiz q6"
     },
     {
      "claim": "Apply the unit's core method to supplied numbers and state its limits (business cycles: facts & measurement).",
-     "assessedBy": "quiz q1 and q3 (calculation) and practice p1"
+     "assessedBy": "quiz q1 and q4 (calculation) and practice p2"
     }
    ],
    "prerequisites": [
@@ -5300,7 +5300,7 @@
      "assessedBy": "card c1"
     },
     {
-     "claim": "The MPC is the fraction of extra disposable income spent, governing the simple multiplier 1/(1-MPC).",
+     "claim": "Answer correctly: The marginal propensity to consume is (assessed in quiz q3)",
      "assessedBy": "card c2 and quiz q2, quiz q3"
     },
     {
@@ -5972,7 +5972,7 @@
      "assessedBy": "card c1"
     },
     {
-     "claim": "SRAS slopes upward because nominal wages and some prices adjust slowly to demand changes.",
+     "claim": "Answer correctly: Short-run aggregate supply slopes upward in the sticky-price benchmark because (assessed in quiz q3)",
      "assessedBy": "card c2 and quiz q2, quiz q3"
     },
     {
@@ -7963,7 +7963,7 @@
      "assessedBy": "card c7"
     },
     {
-     "claim": "Dynamic stochastic general equilibrium models combine optimising agents, shocks, and frictions for policy simulation.",
+     "claim": "Answer correctly: DSGE models combine (assessed in quiz q7)",
      "assessedBy": "card c8 and quiz q7"
     },
     {
@@ -8596,7 +8596,7 @@
      "assessedBy": "card c1"
     },
     {
-     "claim": "RBC models drive cycles with shocks to total factor productivity shifting labour demand and investment returns.",
+     "claim": "Answer correctly: Real business cycle models drive fluctuations mainly with (assessed in quiz q3)",
      "assessedBy": "card c2 and quiz q2, quiz q3"
     },
     {
@@ -9280,7 +9280,7 @@
      "assessedBy": "card c7"
     },
     {
-     "claim": "After depreciation, the trade balance may worsen before improving as contracts and quantities adjust slowly.",
+     "claim": "Answer correctly: The J-curve describes a depreciation after which the trade balance (assessed in quiz q7)",
      "assessedBy": "card c8 and quiz q7"
     },
     {
@@ -9913,7 +9913,7 @@
      "assessedBy": "card c1 and quiz q2"
     },
     {
-     "claim": "Funding long illiquid assets with short runnable liabilities creates liquidity risk even for solvent institutions.",
+     "claim": "Answer correctly: Maturity mismatch creates liquidity risk when institutions fund (assessed in quiz q3)",
      "assessedBy": "card c2 and quiz q3, quiz q5"
     },
     {
@@ -11429,7 +11429,7 @@
    "id": "business-cycles-facts-measurement-c2",
    "unitId": "business-cycles-facts-measurement",
    "front": "2.7 · Recession dating: what is it and why does it matter?",
-   "back": "Dating committees such as the NBER weigh depth, diffusion, and duration across many indicators. Two negative GDP quarters is a media rule of thumb, not the NBER definition.",
+   "back": "Dating committees such as the NBER weigh depth, diffusion, and duration across many indicators. Two consecutive quarters of declining real GDP is a media rule of thumb; US recession dating by the NBER weighs depth, diffusion and duration instead of the two-quarter shorthand, which is not the NBER criterion.",
    "sourceRefs": [
     {
      "sourceId": "blanchard-macro-9e",
@@ -11465,7 +11465,7 @@
    "id": "business-cycles-facts-measurement-c5",
    "unitId": "business-cycles-facts-measurement",
    "front": "2.7 · Productivity cyclicality: what is it and why does it matter?",
-   "back": "Measured labour productivity is mildly procyclical, partly through labour hoarding and utilisation. Cyclical productivity movements do not by themselves prove technology shocks caused the cycle.",
+   "back": "Measured labour productivity was procyclical in postwar US data, partly because of labour hoarding and variable utilisation. The pattern weakened or vanished after the mid-1980s, a separate fact needing its own explanation. Cyclical productivity movements do not by themselves prove technology shocks caused the cycle.",
    "sourceRefs": [
     {
      "sourceId": "mankiw-macro-9e",
@@ -11489,7 +11489,7 @@
    "id": "business-cycles-facts-measurement-c7",
    "unitId": "business-cycles-facts-measurement",
    "front": "2.7 · Detrending: what is it and why does it matter?",
-   "back": "Detrending separates trend from cycle using filters or production-function methods, each imposing assumptions. Endpoint problems mean recent cycle estimates revise heavily as new data arrive.",
+   "back": "Detrending separates trend from cycle using filters or production-function methods, each imposing assumptions. Endpoint estimates, especially from two-sided filters, can revise substantially as new data arrive; one-sided real-time procedures revise less mechanically but estimate the current gap with more uncertainty.",
    "sourceRefs": [
     {
      "sourceId": "romer-advanced-5e",
@@ -11501,7 +11501,7 @@
    "id": "business-cycles-facts-measurement-c8",
    "unitId": "business-cycles-facts-measurement",
    "front": "2.7 · HP filter pitfalls: what is it and why does it matter?",
-   "back": "The Hodrick-Prescott filter can generate spurious cycles and endpoint distortions, as its critics demonstrate. Filter choice should be reported and robustness to alternatives shown.",
+   "back": "The Hodrick-Prescott filter can generate spurious cycles and endpoint distortions, as Hamilton (2018) and other critics demonstrate for two-sided filters. Filter choice should be reported and robustness to alternatives shown.",
    "sourceRefs": [
     {
      "sourceId": "mankiw-macro-9e",
@@ -13450,7 +13450,7 @@
   {
    "id": "business-cycles-facts-measurement-q2",
    "unitId": "business-cycles-facts-measurement",
-   "question": "A committee weighs depth, diffusion and duration across many series before declaring that a contraction began in a given month. Which practice is this?",
+   "question": "A committee reviews many monthly series before declaring that a contraction began in a given month. Which practice is this?",
    "options": [
     "Recession dating",
     "Business cycle",
@@ -13471,8 +13471,8 @@
    "unitId": "business-cycles-facts-measurement",
    "question": "Recession dating committees such as the NBER weigh:",
    "options": [
-    "Two consecutive quarters of falling GDP and nothing else",
-    "The unemployment rate alone against a fixed threshold",
+    "Two consecutive quarters of falling real GDP",
+    "The unemployment rate crossing a fixed threshold",
     "Stock-market declines over a single quarter",
     "Depth, diffusion, and duration across many indicators"
    ],
@@ -13507,7 +13507,7 @@
   {
    "id": "business-cycles-facts-measurement-q5",
    "unitId": "business-cycles-facts-measurement",
-   "question": "An analyst removes a smooth trend from output to isolate fluctuations, knowing the end of the sample will revise heavily. Which operation is this?",
+   "question": "An analyst removes a smooth trend from output to isolate fluctuations, knowing end-of-sample estimates can revise substantially. Which operation is this?",
    "options": [
     "Business cycle",
     "Recession dating",
@@ -13738,7 +13738,7 @@
    "question": "Short-run aggregate supply slopes upward in the sticky-price benchmark because:",
    "options": [
     "Technology improves whenever demand rises",
-    "Firms can raise output at constant cost without limit at the values given in the prompt",
+    "Firms can raise output at constant cost without limit",
     "Nominal wages and some prices adjust slowly to demand changes",
     "Workers supply more labour only at lower real wages"
    ],
@@ -13777,7 +13777,7 @@
    "options": [
     "Long-run aggregate supply",
     "Original Phillips curve",
-    "Short-run aggregate supply in the benchmark model described",
+    "Short-run aggregate supply",
     "Expectations-augmented Phillips curve"
    ],
    "correct": 3,
@@ -13796,7 +13796,7 @@
    "options": [
     "Supply shock",
     "Sacrifice ratio",
-    "Price setting holding other margins constant",
+    "Price setting",
     "Wage setting"
    ],
    "correct": 1,
@@ -14003,7 +14003,7 @@
    "unitId": "fiscal-policy-deficits-debt-dynamics",
    "question": "The primary balance is the budget balance:",
    "options": [
-    "Including interest but excluding capital spending at the values given in the prompt",
+    "Including interest but excluding capital spending",
     "Before taxes are collected in the fiscal year",
     "Excluding interest payments, isolating current policy effort from inherited debt costs",
     "Of the central bank rather than the government"
@@ -14042,7 +14042,7 @@
    "question": "Under strict conditions, households save a debt-financed tax cut in full because they expect future taxes to repay the debt. Which proposition is this?",
    "options": [
     "Ricardian equivalence",
-    "Deficit and debt in the benchmark model described",
+    "Deficit and debt",
     "Primary balance",
     "Fiscal rules"
    ],
@@ -14271,7 +14271,7 @@
    "options": [
     "Shocks to total factor productivity shifting labour demand and investment returns",
     "Demand deficiency from sticky nominal wages",
-    "Government spending shocks financed by lump-sum taxes alone at the values given in the prompt",
+    "Government spending shocks financed by lump-sum taxes alone",
     "Unanticipated money-supply shocks under flexible prices"
    ],
    "correct": 0,
@@ -14326,7 +14326,7 @@
    "unitId": "real-business-cycle-new-classical-critique-survey",
    "question": "With rational expectations and flexible prices, anticipated money changes prices only and cannot systematically move output. Which proposition is this?",
    "options": [
-    "Time inconsistency holding other margins constant",
+    "Time inconsistency",
     "Employment in RBC",
     "Policy ineffectiveness",
     "Flexible prices"
@@ -15336,7 +15336,7 @@
    "difficulty": "rubric",
    "clarifying": [],
    "outline": [
-    "Endpoint uncertainty: filters need future data to separate trend from cycle, so the latest gap revises as data arrive",
+    "Endpoint uncertainty: two-sided filters need future data to separate trend from cycle; one-sided real-time procedures exist but estimate the current gap with more uncertainty; revisions come from new observations, parameter re-estimation, and revisions to the original data",
     "Data revision: first GDP releases are preliminary and seasonal factors are re-estimated, moving both actual and trend",
     "States assumptions and what would change the answer"
    ],
@@ -15429,7 +15429,7 @@
    "synthesis": {
     "justification": "Original rubric practice problem applying unit 2.7 (Business cycles: facts & measurement); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Given the illustrative table, rank variables by volatility and state one model implication and one measurement caveat."
+   "promptText": "Given the illustrative table, rank consumption and investment by volatility (unemployment is given by correlation, not volatility) and state one model implication and one measurement caveat."
   },
   {
    "id": "short-run-i-is-lm-goods-money-markets-p1",

@@ -4539,10 +4539,10 @@
    "accelerated": false,
    "entry": {
     "why": "Crypto assets combine a ledger technology, a custody problem, and a market structure; separating those layers shows which claims are mechanical and which are speculative.",
-    "plainAnswer": "A blockchain is a replicated ledger whose entries are ordered by a consensus process; controlling the private key normally controls the asset, with exceptions: multisignature arrangements split control, smart contracts can freeze or redirect, custodians hold keys for clients, and recovery mechanisms can override a single key. Cryptographic control is also not the same as legal ownership, which courts and contracts decide. Exchanges and custodians reintroduce counterparty risk, prices are volatile, and regulators document extensive fraud — none of which is deposit-insured.",
+    "plainAnswer": "A blockchain is a replicated ledger whose entries are ordered by a consensus process; controlling the private key normally controls the asset, with exceptions: multisignature arrangements split control, smart contracts can freeze or redirect, custodians hold keys for clients, and recovery mechanisms can override a single key. Cryptographic control is also not the same as legal ownership, which courts and contracts decide. Exchanges and custodians reintroduce counterparty risk, prices are volatile, and regulators document extensive fraud; crypto assets are not deposit-insured.",
     "canSay": [
      "Control usually follows the private key: whoever holds it can move the asset, with no chargeback — subject to multisig, contract, and custody arrangements.",
-     "Custody by an exchange is a claim on that firm, not direct possession of the asset.",
+     "Exchange custody commonly gives a contractual claim against the firm; whether assets remain customer property depends on custody terms, segregation and applicable law.",
      "Volatility and fraud typologies are documented by regulators; return promises are a warning sign."
     ],
     "shouldNotClaim": [
@@ -4595,7 +4595,7 @@
        ]
       },
       {
-       "text": "Self-custody removes counterparty risk and adds operational risk: backup, inheritance, and error handling become the holder's problem.",
+       "text": "Self-custody removes reliance on a custodian (issuer or redemption counterparty exposure can remain) and adds operational risk: backup, inheritance, and error handling become the holder's problem.",
        "sourceRefs": [
         {
          "sourceId": "cftc-digital-asset-terms",
@@ -4604,7 +4604,7 @@
        ]
       },
       {
-       "text": "Exchange custody means the customer typically holds a claim on the exchange under its account terms, exposed to its solvency, security, and honesty; whether customer assets are segregated customer property or part of the exchange's estate depends on those terms, segregation practice, and jurisdiction — precisely the contested question in exchange failures.",
+       "text": "Exchange custody means the customer typically holds a claim on the exchange under its account terms, exposed to its solvency, security, and honesty; whether customer assets are segregated customer property or part of the exchange's estate depends on those terms, segregation practice, and jurisdiction — precisely the legal question that decides outcomes in exchange failures.",
        "sourceRefs": [
         {
          "sourceId": "cftc-digital-asset-terms",
@@ -4613,7 +4613,7 @@
        ]
       },
       {
-       "text": "Crypto assets are not covered by FDIC deposit insurance, including when held through platforms that also offer insured deposits.",
+       "text": "Crypto assets are not covered by United States FDIC deposit insurance (the $250,000 per-depositor, per-bank, per-ownership-category limit applies to insured deposits, not crypto assets), including when held through platforms that also offer insured deposits.",
        "sourceRefs": [
         {
          "sourceId": "fdic-deposits-at-a-glance",
@@ -4677,13 +4677,13 @@
        }
       },
       {
-       "text": "Mechanism claims (how a ledger works) are verifiable; monetary claims (store of value, inflation hedge) are empirical and contested, and should be weighted by evidence, not adoption anecdotes.",
+       "text": "Mechanism claims (how a ledger works) are verifiable; monetary claims (store of value, inflation hedge) are empirical, and should be weighted by evidence, not adoption anecdotes.",
        "synthesis": {
         "justification": "Evidence-weighting distinction from the plan."
        }
       },
       {
-       "text": "Tax treatment of crypto transactions follows jurisdiction-specific rules for property or assets and is a dated fact requiring primary sources.",
+       "text": "Tax treatment of crypto transactions follows jurisdiction-specific rules for property or assets and requires primary sources with dates.",
        "sourceRefs": [
         {
          "sourceId": "irs-digital-assets-faq",
@@ -4729,7 +4729,7 @@
      ]
     },
     {
-     "text": "Self-custody removes counterparty risk and adds operational risk: backup, inheritance, and error handling become the holder's problem.",
+     "text": "Self-custody removes reliance on a custodian (issuer or redemption counterparty exposure can remain) and adds operational risk: backup, inheritance, and error handling become the holder's problem.",
      "sourceRefs": [
       {
        "sourceId": "cftc-digital-asset-terms",
@@ -4738,7 +4738,7 @@
      ]
     },
     {
-     "text": "Exchange custody means the customer typically holds a claim on the exchange under its account terms, exposed to its solvency, security, and honesty; whether customer assets are segregated customer property or part of the exchange's estate depends on those terms, segregation practice, and jurisdiction — precisely the contested question in exchange failures.",
+     "text": "Exchange custody means the customer typically holds a claim on the exchange under its account terms, exposed to its solvency, security, and honesty; whether customer assets are segregated customer property or part of the exchange's estate depends on those terms, segregation practice, and jurisdiction — precisely the legal question that decides outcomes in exchange failures.",
      "sourceRefs": [
       {
        "sourceId": "cftc-digital-asset-terms",
@@ -4747,7 +4747,7 @@
      ]
     },
     {
-     "text": "Crypto assets are not covered by FDIC deposit insurance, including when held through platforms that also offer insured deposits.",
+     "text": "Crypto assets are not covered by United States FDIC deposit insurance (the $250,000 per-depositor, per-bank, per-ownership-category limit applies to insured deposits, not crypto assets), including when held through platforms that also offer insured deposits.",
      "sourceRefs": [
       {
        "sourceId": "fdic-deposits-at-a-glance",
@@ -4801,13 +4801,13 @@
      }
     },
     {
-     "text": "Mechanism claims (how a ledger works) are verifiable; monetary claims (store of value, inflation hedge) are empirical and contested, and should be weighted by evidence, not adoption anecdotes.",
+     "text": "Mechanism claims (how a ledger works) are verifiable; monetary claims (store of value, inflation hedge) are empirical, and should be weighted by evidence, not adoption anecdotes.",
      "synthesis": {
       "justification": "Evidence-weighting distinction from the plan."
      }
     },
     {
-     "text": "Tax treatment of crypto transactions follows jurisdiction-specific rules for property or assets and is a dated fact requiring primary sources.",
+     "text": "Tax treatment of crypto transactions follows jurisdiction-specific rules for property or assets and requires primary sources with dates.",
      "sourceRefs": [
       {
        "sourceId": "irs-digital-assets-faq",
@@ -4838,7 +4838,7 @@
    ],
    "pitfalls": [
     {
-     "text": "Treating an exchange balance as possession of the asset rather than a claim on a firm.",
+     "text": "Assuming an exchange balance establishes direct control or a particular legal status without checking custody terms and segregation.",
      "synthesis": {
       "justification": "Original synthesis of the pitfalls in unit 16.9 (Crypto mechanism & market structure), drawn from its cited reading."
      }
@@ -4866,10 +4866,10 @@
     {
      "tex": "\\text{Realised return}=\\dfrac{P_1-P_0+\\text{distributions}}{P_0}",
      "spoken": "realised return equals end price minus start price plus distributions, divided by start price",
-     "meaning": "Return arithmetic; past values do not predict future ones."
+     "meaning": "Return arithmetic; a realised return describes a past period and carries no guarantee about future returns."
     },
     {
-     "tex": "\\text{Loss on leveraged position}\\approx \\text{leverage}\\times \\text{price fall \\%}",
+     "tex": "\\text{Loss as fraction of initial equity (simple long, before costs)}\\approx \\text{leverage}\\times \\text{fractional price decline}",
      "spoken": "loss on a leveraged position approximately equals leverage times the percentage price fall",
      "meaning": "Why small price falls can wipe out margin."
     }
@@ -4895,7 +4895,7 @@
       "Exchange custody",
       "Exchange",
       "Firm solvency and security",
-      "Claim on the firm"
+      "Claim on the firm, depending on account terms, segregation and applicable law"
      ],
      [
       "Insured deposit",
@@ -4912,9 +4912,22 @@
      "To return to 10,000 it must then rise 100%, not 50%.",
      "With 5× leverage, a 20% price fall approximately wipes out the margin posted."
     ],
-    "result": "Percentage losses and gains are asymmetric, and leverage multiplies the asymmetry. Hypothetical figures."
+    "result": "Percentage losses and recovery gains are asymmetric; leverage magnifies returns and losses relative to initial equity and can exhaust that equity. Hypothetical figures."
    },
-   "datedFacts": [],
+   "datedFacts": [
+    {
+     "value": "United States FDIC deposit insurance covers insured deposits up to $250,000 per depositor, per insured bank, per ownership category; crypto assets are not insured deposits",
+     "source": "fdic-deposits-at-a-glance",
+     "vintage": "as recorded 2026-12-31",
+     "jurisdiction": "United States"
+    },
+    {
+     "value": "US CFTC customer advisories warn that virtual-currency spot markets have limited federal oversight compared with regulated derivatives markets",
+     "source": "cftc-virtual-currency-risks",
+     "vintage": "as recorded 2026-12-31",
+     "jurisdiction": "United States"
+    }
+   ],
    "coverage": [
     {
      "claim": "What controls a crypto asset?",
@@ -6281,7 +6294,7 @@
    "id": "crypto-mechanism-market-structure-c1",
    "unitId": "crypto-mechanism-market-structure",
    "front": "What controls a crypto asset?",
-   "back": "The private key: whoever holds it can authorise transfers, generally irreversibly.",
+   "back": "In ordinary single-key self-custody without backup or recovery: whoever holds the private key can authorise transfers, generally irreversibly (multisignature and recovery arrangements change this; signing authority is not legal ownership).",
    "sourceRefs": [
     {
      "sourceId": "cftc-digital-asset-terms",
@@ -6359,7 +6372,7 @@
    "id": "crypto-mechanism-market-structure-c8",
    "unitId": "crypto-mechanism-market-structure",
    "front": "Mechanism claims versus monetary claims?",
-   "back": "Mechanism is verifiable; store-of-value claims are empirical and contested.",
+   "back": "Mechanism is verifiable; store-of-value claims are empirical.",
    "synthesis": {
     "justification": "Definition or arithmetic from the 16.9 reading; no external empirical claim."
    }
@@ -7285,7 +7298,7 @@
    "question": "An asset falls from 200 to 100, then rises 50%. Its price becomes:",
    "options": [
     "200, back to the starting level",
-    "100, unchanged by the rise at all",
+    "100, unchanged by the rise",
     "250, above the starting level",
     "150, still below the starting level"
    ],
@@ -7303,10 +7316,10 @@
     "Guaranteed high returns with low risk",
     "Fees vary across trading venues widely",
     "Prices can fall sharply without warning",
-    "Custody involves counterparty risk here"
+    "Custody involves counterparty risk"
    ],
    "correct": 0,
-   "explanation": "Guaranteed high, steady returns contradict documented volatility and headline fraud typologies. The other statements are accurate warnings.",
+   "explanation": "Guaranteed high, steady returns match documented fraud typologies and contradict the asset’s documented volatility; treat the promise as a warning sign. The other statements are accurate warnings.",
    "sourceRefs": [
     {
      "sourceId": "cftc-virtual-currency-risks",
@@ -7325,7 +7338,7 @@
     "Deposit insurance repays the balance"
    ],
    "correct": 2,
-   "explanation": "Control follows the key and there is no intermediary to restore access or insure the loss.",
+   "explanation": "Control follows the key and in single-key self-custody without backup or recovery there is no intermediary to restore access or insure the loss.",
    "sourceRefs": [
     {
      "sourceId": "cftc-digital-asset-terms",

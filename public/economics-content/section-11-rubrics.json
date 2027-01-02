@@ -758,13 +758,13 @@
     {
      "id": "lender-of-last-resort-crisis-lending-11.10-practice-1-c3",
      "section": "answer",
-     "criterion": "Subsidy difference identified",
+     "criterion": "Additional borrowing capacity identified, with subsidy implications discussed qualitatively",
      "points": 33,
-     "guidance": "Subsidy difference identified"
+     "guidance": "Additional borrowing capacity identified, with subsidy implications discussed qualitatively"
     }
    ],
    "modelAnswer": {
-    "answer": "Loan 460 at market; 496.8 at par; Backstop rate 4.5% (hypothetical, dated as such); Subsidy difference identified"
+    "answer": "Loan 460 at market; 496.8 at par; Backstop rate 4.5% (hypothetical, dated as such); Additional borrowing capacity identified, with subsidy implications discussed qualitatively"
    },
    "sources": [
     {
