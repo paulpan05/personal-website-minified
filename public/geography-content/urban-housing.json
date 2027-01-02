@@ -184,7 +184,7 @@
        "sourceRef": "wdi"
       }
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Choropleth shading four highlighted countries by urban share of population in 2018 (WDI series SP.URB.TOTL.IN.ZS, underlying UN World Urbanization Prospects): Peru 82.7 percent, Nigeria 58.2 percent, Indonesia 55.1 percent, Bangladesh 30.5 percent. Darker means a larger share. All other countries are unshaded because no value is shown for them in this figure, not because their share is zero. National urban definitions differ.",
      "chartNote": "Shaded values are the four highlighted countries only. For regional context, the WUP 2018 revision reported 2018 urban shares of Northern America 82%, Latin America and Caribbean 81%, Europe 74%, Asia 50% and Africa 43%; those regional aggregates do not join to country polygons and are not shaded. Current WDI values for 2018 reflect later UN revisions, so they need not match the 2018-revision regional figures."
     },
@@ -209,7 +209,7 @@
       "naturalearth",
       "wup2018"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Country locator. Highlights: Nigeria, Bangladesh, Peru, Indonesia. The worked cases sit in West Africa, South Asia, western South America and Southeast Asia.",
      "chartNote": "The selection locates examples at country scale. City boundaries and routes are omitted."
     }
@@ -312,7 +312,7 @@
       "Africa had the lowest share on those national definitions",
       "Africa was least urban on a harmonised definition too",
       "Asia and Africa had equal urban populations in 2018",
-      "Latin America had the largest urban population in 2018"
+      "Latin America had the largest urban population in the world in 2018"
      ],
      "answerIndex": 0,
      "explanation": "The table ranks shares under differing national definitions; it does not establish a harmonised-definition ranking or absolute urban populations.",
@@ -412,7 +412,7 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Ch. 1.",
+     "locator": "Ch. 1, cited for this unit's treatment of urbanization worldwide definitions; no chapter title is recorded in this source record.",
      "vintage": "2018"
     },
     {
@@ -424,7 +424,7 @@
     {
      "id": "montgomery2008",
      "citation": "Montgomery, M. R., 'The urban transformation of the developing world', Science 319 (2008), 761-764",
-     "locator": "Whole article; no page pinpoint is claimed.",
+     "locator": "Whole article.",
      "vintage": "2008"
     },
     {
@@ -436,8 +436,8 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail. That omission has no legal meaning.",
-     "vintage": "Version not recorded"
+     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "wup2025",
@@ -448,7 +448,7 @@
     {
      "id": "bocquier-2023",
      "citation": "Bocquier, P., Menashe-Oren, A. and Nie, W. (2023), Demographic Research 48(24), pp. 681–732 (sources of urbanization in Africa and Asia, census data).",
-     "locator": "Natural growth is the key contributor to urbanization in Africa; internal migration and reclassification contribute more in Asia.",
+     "locator": "Natural growth is the key contributor to urban population growth in the African cases; internal migration and reclassification contribute more in the Asian cases. Urban population growth and change in urban share are distinct quantities.",
      "vintage": "2023"
     }
    ],
@@ -795,7 +795,7 @@
        "sourceRef": "wup2018"
       }
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator highlighting ten countries that contained megacities in 2018: Japan, India, China, Brazil, Mexico, Egypt, Nigeria, Pakistan, Bangladesh and Indonesia. Other countries with megacities are not highlighted. Listed examples, in millions, 2018: Tokyo 37, Delhi 29, Shanghai 26, São Paulo 22, Mexico City 22, Lagos 13."
     },
     {
@@ -929,7 +929,7 @@
      "options": [
       "Double counting people in two countries",
       "Overcounting rural residents as urban",
-      "Understating the income of larger cities",
+      "Understating the income of larger cities and towns",
       "Municipal fragmentation shrinking some cities"
      ],
      "answerIndex": 3,
@@ -977,7 +977,7 @@
      "options": [
       "A steep hierarchy headed by one capital",
       "A hierarchy of one port and small towns",
-      "A hierarchy of many cities of equal size",
+      "A hierarchy of many cities of exactly equal size",
       "A flatter hierarchy with several large centres"
      ],
      "answerIndex": 3,
@@ -1024,7 +1024,7 @@
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Ch. 2.",
+     "locator": "Ch. 2, cited for this unit's treatment of city systems hierarchy; no chapter title is recorded in this source record.",
      "vintage": "2022"
     },
     {
@@ -1036,7 +1036,7 @@
     {
      "id": "pacione2009",
      "citation": "Pacione, M., Urban Geography: A Global Perspective, 3rd ed., Routledge, 2009",
-     "locator": "Ch. 6.",
+     "locator": "Ch. 6, cited for this unit's treatment of city systems hierarchy; no chapter title is recorded in this source record.",
      "vintage": "2009"
     },
     {
@@ -1048,8 +1048,8 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail. That omission has no legal meaning.",
-     "vintage": "Version not recorded"
+     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "wup2025",
@@ -1392,7 +1392,7 @@
       "naturalearth",
       "mcgee1991"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Country locator. Highlights: Indonesia, Bangladesh, Nigeria, Peru. Test how well a ring model explains development along corridors and on urban fringes.",
      "chartNote": "The selection locates examples at country scale. City boundaries and routes are omitted."
     }
@@ -1510,7 +1510,7 @@
      "options": [
       "Desakota corridor urbanization",
       "Concentric zones around the centre",
-      "Multiple nuclei around a university",
+      "Multiple nuclei around a university campus",
       "Sector extension along desirable terrain"
      ],
      "answerIndex": 3,
@@ -1583,7 +1583,7 @@
     {
      "id": "pacione2009",
      "citation": "Pacione, M., Urban Geography: A Global Perspective, 3rd ed., Routledge, 2009",
-     "locator": "Ch. 7.",
+     "locator": "Ch. 7, cited for this unit's treatment of intra urban structure models; no chapter title is recorded in this source record.",
      "vintage": "2009"
     },
     {
@@ -1595,7 +1595,7 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Ch. 3.",
+     "locator": "Ch. 3, cited for this unit's treatment of intra urban structure models; no chapter title is recorded in this source record.",
      "vintage": "2018"
     },
     {
@@ -1607,14 +1607,14 @@
     {
      "id": "roy2005",
      "citation": "Roy, A., 'Urban informality: toward an epistemology of planning', Journal of the American Planning Association 71(2) (2005), 147-158",
-     "locator": "Whole article; no page pinpoint is claimed.",
+     "locator": "Whole article.",
      "vintage": "2005"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail. That omission has no legal meaning.",
-     "vintage": "Version not recorded"
+     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "griffin-ford-1980",
@@ -1928,7 +1928,7 @@
       "naturalearth",
       "hall2018"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Country locator. Highlights: Nigeria, Kenya, Bangladesh, Peru. Core cases span West and East Africa, South Asia, and western South America.",
      "chartNote": "The selection locates examples at country scale. City boundaries and routes are omitted."
     },
@@ -1956,7 +1956,7 @@
       "wdi",
       "naturalearth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Choropleth shading five highlighted countries by slum population as a share of urban population in 2022 (WDI series EN.POP.SLUM.UR.ZS, underlying UN-Habitat): Bangladesh 51.5 percent, Nigeria 48.5 percent, Peru 45.1 percent, Kenya 40.5 percent, Indonesia 19.4 percent. Darker means a larger share. India is highlighted but unshaded because the series has no 2022 value for it; all other countries are unshaded because no value is shown for them.",
      "chartData": [
       {
@@ -2182,7 +2182,7 @@
     {
      "id": "roy2005",
      "citation": "Roy, A., 'Urban informality: toward an epistemology of planning', Journal of the American Planning Association 71(2) (2005), 147-158",
-     "locator": "Whole article; no page pinpoint is claimed.",
+     "locator": "Whole article.",
      "vintage": "2005"
     },
     {
@@ -2200,13 +2200,13 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Ch. 11.",
+     "locator": "Ch. 11, cited for this unit's treatment of informal settlements self built housing; no chapter title is recorded in this source record.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Ch. 3.",
+     "locator": "Ch. 3, cited for this unit's treatment of informal settlements self built housing; no chapter title is recorded in this source record.",
      "vintage": "2022"
     },
     {
@@ -2218,8 +2218,8 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail. That omission has no legal meaning.",
-     "vintage": "Version not recorded"
+     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "wdi",
@@ -2417,7 +2417,7 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "Every city houses its people through some mix of owning, renting, social or public provision, and informal arrangements, and the mix is a political choice with long consequences. Ownership dominates in some countries, renting in others, and in many African and Asian cities informal tenure houses many new urban residents, a share that official series rarely measure directly. This unit compares housing systems across regions, explains why tenure security matters independently of legal title, and examines how finance, land policy, and subsidies shape who gets housed where. Cases range from Singapore's public housing and Vienna's social renting to ownership promotion in Latin America and customary land systems in African cities. The goal is to evaluate a housing system by outcomes, affordability, security, location, and quality, rather than by the tenure label attached to it.",
+   "entry": "Every city houses its people through some mix of owning, renting, social or public provision, and informal arrangements, and the mix is a political choice with long consequences. Ownership dominates in some countries, renting in others, and in many African and Asian cities informal tenure houses some new urban residents, in a share that official series rarely measure directly and that this unit does not estimate. This unit compares housing systems across regions, explains why tenure security matters independently of legal title, and examines how finance, land policy, and subsidies shape who gets housed where. Cases range from Singapore's public housing and Vienna's social renting to ownership promotion in Latin America and customary land systems in African cities. The goal is to evaluate a housing system by outcomes, affordability, security, location, and quality, rather than by the tenure label attached to it.",
    "study": [
     {
      "heading": "Tenure types and what each actually provides",
@@ -2452,7 +2452,7 @@
     },
     {
      "heading": "Tenure insecurity as a measurable harm",
-     "body": "Insecurity, the credible threat of eviction or arbitrary rent increase, suppresses housing investment, harms health and schooling through forced moves, and excludes households from services tied to address or title. It exists in formal systems too: precarious private renting with weak tenancy protection, mortgage arrears, and discriminatory allocation. Measuring it requires more than title counts: perceived security surveys, eviction records, rent burden, overcrowding, and service access each capture part. Women, migrants, and ethnic minorities face systematically weaker security within the same legal system, through customary inheritance rules, documentation requirements, or landlord discrimination. Policy that raises average security while weakening these groups, for example titling that registers only male heads or upgrading that prices out tenants, fails on distribution even if headline indicators improve. Housing evaluation therefore reports outcomes by tenure, income, gender, and location, not city averages alone.",
+     "body": "Insecurity, the credible threat of eviction or arbitrary rent increase, suppresses housing investment, harms health and schooling through forced moves, and excludes households from services tied to address or title. It exists in formal systems too: precarious private renting with weak tenancy protection, mortgage arrears, and discriminatory allocation. Measuring it requires more than title counts: perceived security surveys, eviction records, rent burden, overcrowding, and service access each capture part. Within one legal system, security can differ by group — through customary inheritance rules, documentation requirements, or landlord discrimination — so whether women, migrants or ethnic minorities hold weaker security in a given city is a measurable question, not something the tenure label alone establishes. Policy that raises average security while weakening these groups, for example titling that registers only male heads or upgrading that prices out tenants, fails on distribution even if headline indicators improve. Housing evaluation therefore reports outcomes by tenure, income, gender, and location, not city averages alone.",
      "sourceRefs": [
       "unhabitat_sdg",
       "wcr2022",
@@ -2462,7 +2462,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "First, equating ownership with security and renting with failure; comparative evidence refutes both. Second, counting housing units built without asking price, location, and who obtained them. Third, treating informality as absence of a system rather than a working system that houses a large share of new residents in many cities. Fourth, assuming mortgage expansion automatically reaches low-income households, when income documentation excludes them. Fifth, importing a model, Singapore or Vienna, without its land, finance, and state-capacity preconditions. A sound housing analysis names the tenure bundle, the land and finance institutions behind it, and outcomes disaggregated by group, then compares systems on those terms.",
+     "body": "First, equating ownership with security and renting with failure; comparative evidence refutes both. Second, counting housing units built without asking price, location, and who obtained them. Third, treating informality as absence of a system rather than a working system that houses residents in many cities, in shares that need local measurement. Fourth, assuming mortgage expansion automatically reaches low-income households, when income documentation excludes them. Fifth, importing a model, Singapore or Vienna, without its land, finance, and state-capacity preconditions. A sound housing analysis names the tenure bundle, the land and finance institutions behind it, and outcomes disaggregated by group, then compares systems on those terms.",
      "sourceRefs": [
       "kemeny1995",
       "angel2000"
@@ -2555,8 +2555,8 @@
       "angel2000",
       "singstat-2025"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Country locator. Highlights: Austria, Peru, Ghana. Point markers: Singapore. Singapore has a point marker.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "altText": "Country locator. Highlights: Austria, Peru and Ghana, locating Vienna, Lima and Accra respectively. Point markers: Singapore.",
      "pointMarkers": [
       "Singapore"
      ],
@@ -2729,7 +2729,7 @@
      "options": [
       "Rental supply expanding faster than demand",
       "Sanitation coverage rising without investment",
-      "Peripheral land prices falling across the city",
+      "Peripheral land prices falling across the whole city",
       "Women’s tenure security weakening on registration"
      ],
      "answerIndex": 3,
@@ -2815,13 +2815,13 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Ch. 11.",
+     "locator": "Ch. 11, cited for this unit's treatment of housing systems tenure; no chapter title is recorded in this source record.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Ch. 3.",
+     "locator": "Ch. 3, cited for this unit's treatment of housing systems tenure; no chapter title is recorded in this source record.",
      "vintage": "2022"
     },
     {
@@ -2839,8 +2839,8 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail. That omission has no legal meaning.",
-     "vintage": "Version not recorded"
+     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "ronald2008",
@@ -2981,7 +2981,7 @@
        "bullets": [
         "Ownership is not automatically security and renting is not failure; mortgage expansion rarely reaches households without documented income.",
         "Second, counting housing units built without asking price, location, and who obtained them.",
-        "Third, treating informality as absence of a system rather than a working system that houses a large share of new residents in many cities."
+        "Third, treating informality as absence of a system rather than a working system that houses residents in many cities, in shares that need local measurement."
        ],
        "sourceRefs": [
         "kemeny1995",
@@ -3046,14 +3046,15 @@
     },
     {
      "heading": "South Asian and Middle Eastern cases",
-     "body": "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. The city studies edited by Gayer and Jaffrelot describe Muslim enclaves in Ahmedabad, Mumbai and Delhi, where insecurity after riots and exclusion from other housing both play a part. Those are qualitative case studies, and the caste study above does not estimate a Hindu–Muslim index. Beirut’s sectarian geography shows sorting by sect. In 1980 Israel’s Basic Law declared Jerusalem, complete and united, its capital. Security Council resolution 478 (1980) did not recognize that law. A municipal map alone cannot settle competing claims to the city. The segregation point is the divided legal and residential geography, not a settlement of either claim. In the United Arab Emirates, Human Rights Watch documented employer-provided labour camps for migrant construction workers in 2006. This illustrates residential sorting by citizenship and employment status in the cases studied. These cases correct a textbook diet of only North American race and European income: the axes of segregation vary, and citizenship and caste can be as spatially powerful as race or class.",
+     "body": "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. The city studies edited by Gayer and Jaffrelot describe Muslim enclaves in Ahmedabad, Mumbai and Delhi, where insecurity after riots and exclusion from other housing both play a part. Those are qualitative case studies, and the caste study above does not estimate a Hindu–Muslim index. Beirut’s sectarian geography shows sorting by sect. Jerusalem shows sorting under competing sovereignty claims, which must be attributed to their holders: Israel’s Basic Law of 1980 declared Jerusalem, complete and united, its capital, while the Palestine National Council’s 1988 declaration proclaimed a Palestinian state with Jerusalem as its capital. Security Council resolution 478 (1980) decided not to recognize the Basic Law. Those attributed positions state the claims; they do not by themselves measure residential sorting, which needs neighbourhood-level population, tenure and access data for a stated year. A municipal map alone can neither settle either claim nor substitute for that residential evidence. In the United Arab Emirates, Human Rights Watch documented employer-provided labour camps for migrant construction workers in 2006. This illustrates residential sorting by citizenship and employment status in the cases studied. These cases correct a textbook diet of only North American race and European income: the axes of segregation vary, and citizenship and caste can be as spatially powerful as race or class.",
      "sourceRefs": [
       "vithayathil2012",
       "gayer-jaffrelot-2012",
       "calame-2009",
       "basic-law-jerusalem-1980",
       "unsc-478-1980",
-      "hrw-uae-2006"
+      "hrw-uae-2006",
+      "pnc-1988"
      ],
      "takeaway": "The 2001 ward data for seven Indian cities show greater segregation by caste than by socioeconomic status. Other studies examine sorting by religion, citizenship and employment."
     },
@@ -3069,7 +3070,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "First, reporting D without scale, group definition, or year, then ranking cities. Second, confusing evenness with exposure: a small, evenly spread minority has low D, low isolation and high exposure to the majority, so neither index alone describes contact, status or access. Third, attributing segregation wholly to preference without testing discrimination and policy history. Fourth, celebrating falling segregation that reflects displacement of the disadvantaged group. Fifth, treating segregation as only a minority problem; affluent self-segregation through gated developments in Latin America, Africa, and Asia withdraws resources and political support from shared systems. Measurement discipline plus mechanism evidence turns an index into geography.",
+     "body": "First, reporting D without scale, group definition, or year, then ranking cities. Second, confusing evenness with exposure: a small, evenly spread minority can have low D and low isolation; in a two-group city that implies high exposure to the other group, but in a multigroup city low isolation implies high combined exposure to other groups, not exposure to any one named group without its share — so neither index alone describes contact, status or access. Third, attributing segregation wholly to preference without testing discrimination and policy history. Fourth, celebrating falling segregation that reflects displacement of the disadvantaged group. Fifth, treating segregation as only a minority problem; affluent self-segregation through gated developments in Latin America, Africa, and Asia withdraws resources and political support from shared systems. Measurement discipline plus mechanism evidence turns an index into geography.",
      "sourceRefs": [
       "massey1988",
       "knox2010"
@@ -3165,7 +3166,7 @@
       "hrw-uae-2006",
       "knox2010"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Country locator. Highlights: India, Lebanon, Brazil, South Africa, United Arab Emirates. Point markers: Lebanon. Case countries span South Asia, the Middle East, Latin America and Africa; highlights locate countries, not measured city segregation levels.",
      "pointMarkers": [
       "Lebanon"
@@ -3279,15 +3280,15 @@
    ],
    "quiz": [
     {
-     "question": "Using the one-group redistribution interpretation, what would D = 0.60 mean for residential evenness?",
+     "question": "The diagram's worked example gives D = 0.40. Using the one-group redistribution interpretation, what does that value mean for residential evenness?",
      "options": [
-      "6% of the city population",
-      "60% of city residents",
-      "60% of one group",
-      "6% of residential districts"
+      "4% of the city population",
+      "40% of city residents",
+      "40% of one group",
+      "4% of residential districts"
      ],
      "answerIndex": 2,
-     "explanation": "D is read as the proportion of one group that would need to relocate across areas for an even distribution — here 0.6, or sixty percent of that group, not of the whole city.",
+     "explanation": "D is read as the proportion of one group that would need to relocate across areas for an even distribution — here 0.4, or forty percent of that group, not of the whole city.",
      "claimRef": "segregation-spatial-inequality:measuring-segregation-evenness-exposure-concentration",
      "sourceRefs": [
       "massey1988"
@@ -3423,13 +3424,13 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Ch. 11.",
+     "locator": "Ch. 11, cited for this unit's treatment of segregation spatial inequality; no chapter title is recorded in this source record.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Ch. 3.",
+     "locator": "Ch. 3, cited for this unit's treatment of segregation spatial inequality; no chapter title is recorded in this source record.",
      "vintage": "2022"
     },
     {
@@ -3441,8 +3442,8 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail. That omission has no legal meaning.",
-     "vintage": "Version not recorded"
+     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "teaching-values",
@@ -3458,7 +3459,7 @@
     },
     {
      "id": "aaronson-2021",
-     "citation": "Aaronson, D., Hartley, D. and Mazumder, B. “The Effects of the 1930s HOLC ‘Redlining’ Maps.” American Economic Journal: Economic Policy 13(4) (2021), pp. 355–382.",
+     "citation": "Aaronson, D., Hartley, D. and Mazumder, B. “The Effects of the 1930s HOLC ‘Redlining’ Maps.” American Economic Journal: Economic Policy 13(4) (2021), pp. 355–392.",
      "locator": "Boundary-discontinuity comparison across HOLC grade borders: lower homeownership and house values on the lower-graded side, persisting for decades.",
      "vintage": "2021"
     },
@@ -3471,7 +3472,7 @@
     {
      "id": "calame-2009",
      "citation": "Calame, J. and Charlesworth, E., Divided Cities: Belfast, Beirut, Jerusalem, Mostar, and Nicosia, University of Pennsylvania Press, 2009",
-     "locator": "Chapters on Beirut and Jerusalem",
+     "locator": "Chapters on Belfast, Beirut, Jerusalem, Mostar and Nicosia (the divided cities named in the title); cite the chapter for the city discussed",
      "vintage": "2009"
     },
     {
@@ -3491,6 +3492,12 @@
      "citation": "Human Rights Watch, Building Towers, Cheating Workers: Exploitation of Migrant Construction Workers in the United Arab Emirates, November 2006",
      "locator": "Living conditions in labour camps",
      "vintage": "2006"
+    },
+    {
+     "id": "pnc-1988",
+     "citation": "Palestine National Council, Declaration of Independence, 15 November 1988, UN document A/43/827, annex III.",
+     "locator": "Proclamation of statehood naming Jerusalem as capital.",
+     "vintage": "1988"
     }
    ],
    "lecture": {
@@ -3625,7 +3632,7 @@
        "bullets": [
         "The recurring errors are single-index claims, scale-free comparisons, preference-only explanations and integration achieved by displacement.",
         "First, reporting D without scale, group definition, or year, then ranking cities.",
-        "Second, confusing evenness with exposure: a small, evenly spread minority has low D, low isolation and high exposure to the majority, so neither index alone describes contact, status or access."
+        "Second, confusing evenness with exposure: a small, evenly spread minority can have low D and low isolation; in a two-group city that implies high exposure to the other group, but in a multigroup city low isolation implies high combined exposure to other groups, not exposure to any one named group without its share — so neither index alone describes contact, status or access."
        ],
        "sourceRefs": [
         "massey1988",
@@ -3672,11 +3679,11 @@
       "lees2008",
       "ghertner2015"
      ],
-     "takeaway": "Gentrification combines reinvestment, rising rents and higher-income in-migration; definitions counting only evictions will find little displacement by construction."
+     "takeaway": "Gentrification combines reinvestment, rising rents and higher-income in-migration; definitions counting only evictions omit other forms of displacement and so understate it, whatever the eviction count itself."
     },
     {
      "heading": "The rent gap and rival explanations",
-     "body": "Smith's rent-gap theory argues gentrification occurs where the gap between actual ground rent under current use and potential rent under a higher use becomes large enough to make reinvestment profitable; disinvestment itself creates the opportunity, so capital, not pioneering consumers, drives the cycle. The theory predicts where and when reinvestment lands: near centres, after long devaluation, often with state assistance. Rival accounts emphasize consumer preference for central, historic, or amenity-rich districts, demographic change, and cultural capital. The accounts can be combined, with weights that vary by city. Work on Mexico City and Istanbul stresses state projects, heritage branding and developer capital; for some North American districts, household preference gets more weight. Ghertner's Delhi work shows aesthetic governance, courts and officials framing informal settlements as eyesores against a world-class city image, legitimating clearance whose beneficiaries are developers and middle-class consumers. Mechanism claims should name the actors, the finance, and the state role in each case.",
+     "body": "Smith's rent-gap theory argues gentrification occurs where the gap between actual ground rent under current use and potential rent under a higher use becomes large enough to make reinvestment profitable; disinvestment itself creates the opportunity, so capital, not pioneering consumers, drives the cycle. The theory predicts where and when reinvestment lands: near centres, after long devaluation, often with state assistance. Rival accounts emphasize consumer preference for central, historic, or amenity-rich districts, demographic change, and cultural capital. The accounts can be combined, with weights that vary by city. In some cities state projects, heritage branding and developer capital are the mechanisms to test first; in some North American districts, household preference is given more weight. Which mechanism dominates is a city-level empirical question, not a continental rule. Ghertner's Delhi work shows aesthetic governance, courts and officials framing informal settlements as eyesores against a world-class city image, legitimating clearance whose beneficiaries are developers and middle-class consumers. Mechanism claims should name the actors, the finance, and the state role in each case.",
      "sourceRefs": [
       "smith1979",
       "lees2008",
@@ -3715,7 +3722,7 @@
     },
     {
      "heading": "Evidence, limits, and who counts as displaced",
-     "body": "The evidence base is uneven by region. Longitudinal household studies concentrate in North America and Europe, where administrative data follow movers; in much of Asia, Africa, and Latin America, displacement is documented through case studies, eviction records, court cases, and resident organization counts, which capture direct displacement well and indirect, exclusionary displacement poorly. Comparing magnitudes across regions therefore risks mistaking data availability for incidence. Definitions also move results: counting only evicted households yields small numbers, counting rent-burdened leavers and excluded entrants yields large ones, and both can be presented as the displacement figure. Time horizon matters, since early gentrification may raise services with little displacement while later stages price out remaining tenants, and owners' gains can mask tenants' losses in the same street. Commercial and cultural displacement lack standard metrics altogether.\n\nA defensible study states its displacement definition, follows households rather than places where possible, separates owners from tenants, reports entrants as well as leavers, and names the state and finance actors driving reinvestment. Where such data do not exist, the honest finding is uncertainty with a research design attached, not a confident zero. Absence of displacement data in a redevelopment appraisal should be treated as a missing cost, never as evidence of no cost. Appraisals of redevelopment should therefore budget for displacement measurement and mitigation as core costs, with baseline household enumeration before values rise, tenant registration that includes informal renters, and monitoring of leavers and entrants for years after completion. Where no baseline count is made, reviewers should record the gap in the evaluation.",
+     "body": "The evidence base is uneven by region. Longitudinal household studies concentrate in North America and Europe, where administrative data follow movers; in much of Asia, Africa, and Latin America, displacement is documented through case studies, eviction records, court cases, and resident organization counts, which capture direct displacement well and indirect, exclusionary displacement poorly. Comparing magnitudes across regions therefore risks mistaking data availability for incidence. Definitions also move results: counting only evicted households omits rent-driven and exclusionary displacement, counting rent-burdened leavers and excluded entrants yields large ones, and both can be presented as the displacement figure. Time horizon matters, since early gentrification may raise services with little displacement while later stages price out remaining tenants, and owners' gains can mask tenants' losses in the same street. Commercial and cultural displacement lack standard metrics altogether.\n\nA defensible study states its displacement definition, follows households rather than places where possible, separates owners from tenants, reports entrants as well as leavers, and names the state and finance actors driving reinvestment. Where such data do not exist, the honest finding is uncertainty with a research design attached, not a confident zero. Absence of displacement data in a redevelopment appraisal should be treated as a missing cost, never as evidence of no cost. Appraisals of redevelopment should therefore budget for displacement measurement and mitigation as core costs, with baseline household enumeration before values rise, tenant registration that includes informal renters, and monitoring of leavers and entrants for years after completion. Where no baseline count is made, reviewers should record the gap in the evaluation.",
      "sourceRefs": [
       "lees2008",
       "ghertner2015"
@@ -3799,7 +3806,7 @@
      "displayNames": {
       "Turkey": "Türkiye"
      },
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Country locator. Highlights: India, Türkiye, Mexico, South Africa. The examples illustrate questions about redevelopment and the displacement of residents.",
      "chartNote": "The selection locates examples at country scale. City boundaries and routes are omitted."
     },
@@ -3942,11 +3949,11 @@
      "options": [
       "Assessed values rising for owner-occupied homes",
       "Services improving for residents who remain",
-      "Low-income households leaving while others enter",
+      "Rent-driven departures offset by other low-income arrivals",
       "Rents falling for the sitting tenants"
      ],
      "answerIndex": 2,
-     "explanation": "The share can stay the same while the households behind it change: some are pushed out, and others arrive or double up. The other options are not displacement.",
+     "explanation": "The share can stay the same while the households behind it change: rent-driven departures can be offset by other low-income arrivals or doubling-up. Turnover alone is not displacement; the rent-driven mechanism is what makes the concealed flow displacement. The other options are not displacement.",
      "claimRef": "gentrification-displacement-redevelopment:measuring-displacement-honestly",
      "mapRef": null,
      "sourceRefs": [
@@ -3970,15 +3977,15 @@
      "mapRef": null
     },
     {
-     "question": "Rents in a district are rising quickly. Which group has the least legal protection against being displaced?",
+     "question": "Rents rise across a district. Four households face the same increase; which is most exposed to being forced out first?",
      "options": [
-      "Owner-occupiers with clear registered title",
-      "Social housing tenants with secure tenancies",
-      "Landlords holding several rental properties",
-      "Private renters without tenancy protection"
+      "An owner-occupier with a fixed-rate mortgage",
+      "A social tenant whose rent is set by formula",
+      "A landlord letting three flats in the district",
+      "A month-to-month tenant with no eviction defence"
      ],
      "answerIndex": 3,
-     "explanation": "Tenants without legal protection face rent rises and eviction first; protected tenants and titled owners have defences renters lack.",
+     "explanation": "Exposure turns on the legal and contractual defences each household holds against a rent rise or eviction notice; the unprotected month-to-month tenant has none of the defences the others hold.",
      "claimRef": "gentrification-displacement-redevelopment:measuring-displacement-honestly",
      "mapRef": null,
      "sourceRefs": [
@@ -4083,8 +4090,8 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail. That omission has no legal meaning.",
-     "vintage": "Version not recorded"
+     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "teaching-values",
@@ -4106,7 +4113,7 @@
       {
        "heading": "Definitions: reinvestment, upgrading, displacement",
        "bullets": [
-        "Gentrification combines reinvestment, rising rents and higher-income in-migration; definitions counting only evictions will find little displacement by construction."
+        "Gentrification combines reinvestment, rising rents and higher-income in-migration; definitions counting only evictions omit other forms of displacement and so understate it, whatever the eviction count itself."
        ],
        "sourceRefs": [
         "lees2008",
@@ -4166,7 +4173,7 @@
       {
        "heading": "Definitions: reinvestment, upgrading, displacement",
        "bullets": [
-        "Gentrification combines reinvestment, rising rents and higher-income in-migration; definitions counting only evictions will find little displacement by construction."
+        "Gentrification combines reinvestment, rising rents and higher-income in-migration; definitions counting only evictions omit other forms of displacement and so understate it, whatever the eviction count itself."
        ],
        "sourceRefs": [
         "lees2008",
@@ -4290,7 +4297,7 @@
     },
     {
      "heading": "Costs, benefits, and form alternatives",
-     "body": "Expansion costs are real: loss of peri-urban farmland that supplies city food, destruction of wetlands that buffer floods, often higher per-capita infrastructure costs and transport emissions, and habitat fragmentation. Benefits are also real: peripheral land lowers housing cost, accommodates industry and logistics, and relieves crowding. Alternatives are matters of form and institution: guided land development that reserves road and drainage corridors before subdivision; land readjustment pooling parcels and returning serviced plots; densification along transit corridors with anti-displacement protection; and upgrading existing fringe settlements rather than leapfrogging them. Evidence on compactness and emissions is conditional: density reduces transport energy mainly when paired with transit, mixed use, and employment access, and can raise housing costs if supply is constrained. The geographer's contribution is spatial accounting, who gains land value, who bears flood and commute costs, under each form.",
+     "body": "Expansion costs are real: loss of peri-urban farmland that supplies city food, destruction of wetlands that buffer floods, often higher per-capita infrastructure costs and transport emissions, and habitat fragmentation. Benefits are also real: peripheral land can lower the purchase price of land and accommodate industry and logistics, and may relieve crowding — but total housing-and-transport cost depends on infrastructure provision, tenure, access and travel costs, so a cheaper plot need not mean a cheaper household budget. Alternatives are matters of form and institution: guided land development that reserves road and drainage corridors before subdivision; land readjustment pooling parcels and returning serviced plots; densification along transit corridors with anti-displacement protection; and upgrading existing fringe settlements rather than leapfrogging them. Evidence on compactness and emissions is conditional: density reduces transport energy mainly when paired with transit, mixed use, and employment access, and can raise housing costs if supply is constrained. The geographer's contribution is spatial accounting, who gains land value, who bears flood and commute costs, under each form.",
      "sourceRefs": [
       "angel2011",
       "seto2012",
@@ -4392,7 +4399,7 @@
       "kombe-2005",
       "nkurunziza-2008"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Country locator. Highlights: Indonesia, Thailand, Uganda, Tanzania. Indonesia and Thailand locate the Java and Bangkok examples.",
      "chartNote": "The selection locates examples at country scale. City boundaries and routes are omitted."
     },
@@ -4538,15 +4545,15 @@
      ]
     },
     {
-     "question": "In 2012, Seto and co-authors stated that global urban land area would nearly triple between 2000 and 2030 if density trends continued. That statement is best read as:",
+     "question": "A 2012 study projects urban land in 2030 from 2000s density trends, and later observation differs. How should the 2012 statement be cited?",
      "options": [
-      "A definition of urban land area",
-      "An outcome observed in 2030",
-      "A target agreed by governments",
-      "A dated, conditional forecast"
+      "As a definition of urban land area",
+      "As an outcome observed in 2030",
+      "As a target agreed by governments",
+      "As a dated, conditional projection"
      ],
      "answerIndex": 3,
-     "explanation": "A forecast made from 2000s data about 2030; it is assessed against later observation, not quoted as a result.",
+     "explanation": "It was a projection conditional on density trends continuing, made from earlier data; later observation tests it rather than turning it into a result or a target.",
      "claimRef": "urban-land-sprawl-periurban:measuring-expansion-land-versus-population",
      "sourceRefs": [
       "seto2012"
@@ -4639,20 +4646,20 @@
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Ch. 5.",
+     "locator": "Ch. 5, cited for this unit's treatment of urban land sprawl periurban; no chapter title is recorded in this source record.",
      "vintage": "2022"
     },
     {
      "id": "roy2005",
      "citation": "Roy, A., 'Urban informality: toward an epistemology of planning', Journal of the American Planning Association 71(2) (2005), 147-158",
-     "locator": "Whole article; no page pinpoint is claimed.",
+     "locator": "Whole article.",
      "vintage": "2005"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail. That omission has no legal meaning.",
-     "vintage": "Version not recorded"
+     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "kombe-2005",
@@ -4782,7 +4789,7 @@
        "heading": "Costs, benefits, and form alternatives",
        "bullets": [
         "Expansion costs fall on farmland, wetlands, infrastructure budgets and commuters, so spatial accounting of who gains land value and who bears flood and travel costs should precede form prescriptions.",
-        "Benefits are also real: peripheral land lowers housing cost, accommodates industry and logistics, and relieves crowding."
+        "Benefits are also real: peripheral land can lower the purchase price of land and accommodate industry and logistics, and may relieve crowding — but total housing-and-transport cost depends on infrastructure provision, tenure, access and travel costs, so a cheaper plot need not mean a cheaper household budget."
        ],
        "sourceRefs": [
         "angel2011",
@@ -4973,7 +4980,7 @@
      "pointMarkers": [
       "Singapore"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Country locator. Highlights: Brazil, Kenya, Nigeria, Indonesia. Point markers: Singapore. Cases span Latin America, Africa and Asia across participatory, informal and state-led models.",
      "chartNote": "The selection locates examples at country scale. City boundaries and routes are omitted."
     },
@@ -5158,7 +5165,7 @@
      "question": "Co-production differs from pure self-help mainly by adding what?",
      "options": [
       "A national master plan",
-      "A vendor's sensor platform",
+      "A vendor's sensor platform and dashboard",
       "State land and infrastructure",
       "Community savings and labour"
      ],
@@ -5216,7 +5223,7 @@
     {
      "id": "watson2009",
      "citation": "Watson, V., 'Seeing from the South: refocusing urban planning on the globe's central urban issues', Urban Studies 46(11) (2009), 2259-2275",
-     "locator": "Whole article; no page pinpoint is claimed.",
+     "locator": "Whole article.",
      "vintage": "2009"
     },
     {
@@ -5240,14 +5247,14 @@
     {
      "id": "roy2005",
      "citation": "Roy, A., 'Urban informality: toward an epistemology of planning', Journal of the American Planning Association 71(2) (2005), 147-158",
-     "locator": "Whole article; no page pinpoint is claimed.",
+     "locator": "Whole article.",
      "vintage": "2005"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail. That omission has no legal meaning.",
-     "vintage": "Version not recorded"
+     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "goncalves-2014",

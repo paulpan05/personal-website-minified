@@ -4,7 +4,8 @@
  * Admin 0 Countries (public domain):
  *   node scripts/geography-build-basemap.mjs [--from <geojson>]
  * Without --from, fetches the GeoJSON from the Natural Earth
- * vector repository. Simplifies rings (Douglas-Peucker, closed-
+ * vector repository at the pinned commit ca96624a (2022-06-02;
+ * committed geometry reproduced from that commit, wave 8). Simplifies rings (Douglas-Peucker, closed-
  * ring aware) and rounds coordinates, writing the `basemap`
  * key of public/geography-content/map-data.json (the
  * externalized map pool object) with attribution metadata.
@@ -20,7 +21,7 @@ import { fileURLToPath } from 'node:url'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const SOURCE_URL =
-  'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson'
+  'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_110m_admin_0_countries.geojson'
 
 const fromArg = process.argv.indexOf('--from')
 const raw =

@@ -11,12 +11,12 @@
    "id": "arctic-sea-ice-indigenous-homelands-shipping-resources",
    "order": 1,
    "accelerated": true,
-   "title": "The Arctic — Sea Ice, Indigenous Homelands, Shipping Routes, and Resource Frontiers",
-   "entry": "A cargo ship, a hunter and a research team may read the same stretch of ice differently. Which evidence would each need before setting out? Start with the scale of observation. Sea ice varies with season. A short passage on a globe might require an escort or a wait for better conditions. Reindeer herding offers one way to study a homeland extending across political boundaries. A resource project can change access to a hunting ground even where a settlement stays in place. The Arctic Council distinguishes member states from Indigenous Permanent Participants. The agreement between Canada and the Kingdom of Denmark divided Hans Island in 2022. What distinguishes a delivery to an Arctic port from a through voyage across the region?",
+   "title": "The Arctic — Sea Ice, Indigenous Homelands, Shipping Distinctions and Access",
+   "entry": "A cargo ship, a hunter and a research team may read the same stretch of ice differently. Which evidence would each need before setting out? Start with the scale of observation. The unit then works through sea ice extent in the Arctic Ocean, generalised freight cost in the Arctic, pastoral mobility in northern Scandinavia, use right in the Arctic, institutional membership in the Arctic and cartographic convention in Greenland. A final section tests common errors in reading the two locators.",
    "study": [
     {
      "heading": "Sea ice extent — the Arctic Ocean",
-     "body": "Sea ice varies with season. A September map and a winter map pose different questions. A decline in a regional indicator would leave the condition of a particular strait uncertain. Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date.\n\nFor a sea near the Arctic Ocean, mark each grid cell where ice covers at least a chosen fraction of the surface. Adding the full areas of qualifying cells gives extent. Weighting each cell by its ice fraction gives a different measure. Neither calculation supplies thickness. For comparisons over time, keep the threshold and season fixed and check changes in sensor coverage. A vessel following a particular route also needs local information on ice movement and ridges.",
+     "body": "Sea ice varies with season. A September map and a winter map pose different questions. A decline in a regional indicator would leave the condition of a particular strait uncertain. Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date.\n\nFor a sea near the Arctic Ocean, mark each grid cell where ice covers at least a chosen fraction of the surface — 15 per cent is the threshold NSIDC uses for extent. Adding the full areas of qualifying cells gives extent. Weighting each cell by its ice fraction gives a different measure. Neither calculation supplies thickness. For comparisons over time, keep the threshold and season fixed and check changes in sensor coverage. A vessel following a particular route also needs local information on ice movement and ridges. Worked check with invented numbers: ten qualifying cells of 625 square kilometres each give an extent of 6,250 square kilometres, whatever the ice fraction inside each cell.",
      "takeaway": "Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date.",
      "sourceRefs": [
       "nsidc-sea-ice",
@@ -26,7 +26,7 @@
     },
     {
      "heading": "Generalised freight cost — the Arctic",
-     "body": "A short passage on a globe might require an escort or a wait for better conditions. Distinguish a voyage across the region from a delivery that ends at an Arctic port. Add charges, handling, the value of time and expected losses across the journey in a common monetary unit.\n\nFor a shipment through the Arctic, write down each transfer between road, rail or ship. Add handling charges, the value of time spent waiting and losses from damage to the quoted freight price. A detour could save money if it avoids a slow transfer. Repeat the exercise for a perishable load and for a durable bulk commodity. The same delay can matter differently when spoilage is possible or when storage is relatively cheap.",
+     "body": "A short passage on a globe might require an escort or a wait for better conditions. Distinguish a voyage across the region from a delivery that ends at an Arctic port. Add charges, handling, the value of time and expected losses across the journey in a common monetary unit.\n\nFor a shipment through the Arctic, write down each transfer between road, rail or ship. Add handling charges, the value of time spent waiting and losses from damage to the quoted freight price. A detour could save money if it avoids a slow transfer. Repeat the exercise for a perishable load and for a durable bulk commodity. The same delay can matter differently when spoilage is possible or when storage is relatively cheap. Worked check with invented numbers: a quoted rate of 400 plus handling of 60, waiting valued at 90 and expected damage of 30 gives a generalised cost of 580 in the same currency; a cheaper rate with a slow transfer can cost more overall.",
      "takeaway": "Add charges, handling, the value of time and expected losses across the journey in a common monetary unit.",
      "sourceRefs": [
       "transport-cost",
@@ -35,7 +35,7 @@
     },
     {
      "heading": "Pastoral mobility — northern Scandinavia",
-     "body": "Reindeer herding offers one way to study a homeland extending across political boundaries. Seasonal travel records can reveal links between grazing sites that a fixed address misses. Moving herds allows use of forage in different places as water and grass become available through the seasons.\n\nMap a possible herd journey across northern Scandinavia with a calendar beside it. Mark pasture that becomes useful after rain and water points available on the way. Now close a narrow passage for one season. The total area of grass can stay the same while the usable area contracts. Check the right to cross as well as the physical route. A path visible from above tells you little about who can use it or when.",
+     "body": "Reindeer herding offers one way to study a homeland extending across political boundaries. Seasonal travel records can reveal links between grazing sites that a fixed address misses. Moving herds allows use of forage in different places as snow conditions and grazing become available through the seasons.\n\nMap a possible herd journey across northern Scandinavia with a calendar beside it. Mark winter grazing where reindeer can reach lichen under snow, note where ice crusts or deep snow would block access, and record the seasonal route between summer and winter grazing areas. Snow, ice-crust and lichen conditions vary by district and season and need local records; this exercise is a recording frame, not a description of a named herd. Now close a narrow passage for one season. The total area of grass can stay the same while the usable area contracts. Check the right to cross as well as the physical route. A path visible from above tells you little about who can use it or when. A discriminating test: close one passage on the map and see which grazing areas become unreachable in the season they are needed; total grass area can stay the same while usable pasture contracts.",
      "takeaway": "Moving herds allows use of forage in different places as water and grass become available through the seasons.",
      "sourceRefs": [
       "method-move",
@@ -44,7 +44,7 @@
     },
     {
      "heading": "Use right — the Arctic",
-     "body": "A resource project can change access to a hunting ground even where a settlement stays in place. Identify users and the basis of their access before estimating the impact. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.\n\nTake one parcel in the Arctic. A household may use it in one season, another group may cross it and an agency may issue permits. Record each activity separately, with the people involved and the basis on which they describe their rights. A fence shows a physical barrier. Whether it marks an agreed limit requires different evidence. Ask which rights would be affected by a proposed change, including those exercised intermittently.",
+     "body": "A resource project can change access to a hunting ground even where a settlement stays in place. Identify users and the basis of their access before estimating the impact. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.\n\nTake one parcel in the Arctic. A household may use it in one season, another group may cross it and an agency may issue permits. Record each activity separately, with the people involved and the basis on which they describe their rights. A fence shows a physical barrier. Whether it marks an agreed limit requires different evidence. Ask which rights would be affected by a proposed change, including those exercised intermittently. A discriminating test: record each activity, who carries it out and the basis claimed for it separately; a fence or a land-cover map cannot settle entitlement.",
      "takeaway": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.",
      "sourceRefs": [
       "method-rights",
@@ -53,7 +53,7 @@
     },
     {
      "heading": "Institutional membership — the Arctic",
-     "body": "The Arctic Council distinguishes member states from Indigenous Permanent Participants. A country map cannot represent the full geography of Indigenous participation or homelands. Participation under a defined status at a particular date is established by the organisation’s roster.\n\nTake an organisation relevant to the Arctic and choose the day on which you want to describe it. Check the status of each participant on that day. An observer, an applicant and a full member might all attend the same meeting. A photograph of the delegates would therefore be poor evidence for the roster. Repeat the exercise for a different date before interpreting an apparent change in the size of the region.",
+     "body": "The Arctic Council distinguishes member states from Indigenous Permanent Participants. A country map cannot represent the full geography of Indigenous participation or homelands. Participation under a defined status at a particular date is established by the organisation’s roster.\n\nTake an organisation relevant to the Arctic and choose the day on which you want to describe it. Check the status of each participant on that day. An observer, an applicant and a full member might all attend the same meeting. A photograph of the delegates would therefore be poor evidence for the roster. Repeat the exercise for a different date before interpreting an apparent change in the size of the region. A discriminating test: fix the date first, then read the roster; observers, applicants and full members can attend the same meeting with different statuses.",
      "takeaway": "Participation under a defined status at a particular date is established by the organisation’s roster.",
      "sourceRefs": [
       "arctic-council",
@@ -62,7 +62,7 @@
     },
     {
      "heading": "Cartographic convention — Greenland",
-     "body": "The agreement between Canada and the Kingdom of Denmark divided Hans Island in 2022. Region-scale mapping of Greenland and Canada is too coarse to recover that local boundary. The legend and boundary note explain the visual treatment of a line or fill at the map scale.\n\nInspect the outline around Greenland at the scale of the locator. Simplification can remove bends and narrow strips. Enlarging the image enlarges the simplified outline too. It cannot restore detail that was discarded. Read the accompanying boundary note before interpreting line types and fills. A field survey of access would require much finer information about roads, checkpoints and the date of observation. A legal inquiry would require the relevant instruments and positions.",
+     "body": "The agreement between Canada and the Kingdom of Denmark divided Hans Island in 2022. Region-scale mapping of Greenland and Canada is too coarse to recover that local boundary. The legend and boundary note explain the visual treatment of a line or fill at the map scale.\n\nInspect the outline around Greenland at the scale of the locator. Simplification can remove bends and narrow strips. Enlarging the image enlarges the simplified outline too. It cannot restore detail that was discarded. Read the accompanying boundary note before interpreting line types and fills. A field survey of access would require much finer information about how the site is reached and the date of observation. A legal inquiry would require the relevant instruments and positions. A discriminating test: read the boundary note before interpreting any line or fill at local scale; the locator cannot recover a settlement edge or survey line.",
      "takeaway": "The legend and boundary note explain the visual treatment of a line or fill at the map scale.",
      "sourceRefs": [
       "canada-denmark-hans-2022",
@@ -72,19 +72,19 @@
     },
     {
      "heading": "Common errors — Reading the Arctic through journeys",
-     "body": "What distinguishes a delivery to an Arctic port from a through voyage across the region? A delivery ends at a regional destination. A ship passing through may still call at a port along the way. Check the consignment’s origin and destination before counting transit.\n\nUse the two locators to choose the extent of a field study. The first selection includes Canada, United States, Russia, Greenland (Kingdom of Denmark), Norway, Sweden, Finland, Iceland. The second includes Canada, Russia, Greenland (Kingdom of Denmark), Norway, United States. A place in both selections, such as Canada, provides a starting point for tracing how a change of study area affects the question. Read the highlight as a choice of places. The colours give no scale of intensity. For the first selection, consider the following question. What would an Indigenous homeland map add to these outlines? For the second, change the focus of the inquiry. What evidence would separate a port call from a transit voyage? A locator cannot supply those local observations. On a separate sketch, mark a possible observation site and describe what you would record there. Choose another site where you expect a different result and identify one condition you would keep the same. A useful comparison needs the same observation period and a consistent procedure at both sites. If access favours one site, describe how that could affect the answer. Check the boundary note before reading a line at local scale. Enlarging a simplified polygon cannot recover a route, a settlement edge or a precise survey line.",
-     "takeaway": "A delivery ends at a regional destination.",
+     "body": "A delivery ends at a regional destination; a through voyage is defined by where the cargo journey ends, not by a port call on the way. A ship passing through may still call at a port along the way. Check the consignment’s origin and destination before counting transit.\n\nReading the locators. Use the two locators to choose the extent of a field study. The first selection includes Canada, United States, Russia, Greenland (Kingdom of Denmark), Norway, Sweden, Finland, Iceland. The second includes Canada, Russia, Greenland (Kingdom of Denmark), Norway, United States. A place in both selections, such as Canada, provides a starting point for tracing how a change of study area affects the question. Read the highlight as a choice of places. The colours give no scale of intensity. For the first selection, consider the following question. What would an Indigenous homeland map add to these outlines? For the second, change the focus of the inquiry. What evidence would separate a port call from a transit voyage? A locator cannot supply those local observations. On a separate sketch, mark a possible observation site and describe what you would record there. Choose another site where you expect a different result and identify one condition you would keep the same. A useful comparison needs the same observation period and a consistent procedure at both sites. If access favours one site, describe how that could affect the answer. Check the boundary note before reading a line at local scale. Enlarging a simplified polygon cannot recover a route, a settlement edge or a precise survey line.",
+     "takeaway": "A delivery ends at a regional destination; a through voyage is defined by where the cargo journey ends, not by a port call on the way.",
      "sourceRefs": [
-      "canada-denmark-hans-2022",
-      "natural-earth",
-      "nijman-2020"
+      "transport-cost",
+      "nijman-2020",
+      "natural-earth"
      ]
     }
    ],
    "concepts": [
     {
      "term": "Sea ice extent",
-     "definition": "Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date. Sea ice varies with season. A September map and a winter map pose different questions. A decline in a regional indicator would leave the condition of a particular strait uncertain.",
+     "definition": "Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date. Extent sums the full areas of cells meeting a concentration threshold; weighting by ice fraction, and thickness, give different measures.",
      "sourceRefs": [
       "nsidc-sea-ice",
       "ice-extent",
@@ -93,7 +93,7 @@
     },
     {
      "term": "Generalised freight cost",
-     "definition": "Add charges, handling, the value of time and expected losses across the journey in a common monetary unit. A short passage on a globe might require an escort or a wait for better conditions. Distinguish a voyage across the region from a delivery that ends at an Arctic port.",
+     "definition": "Add charges, handling, the value of time and expected losses across the journey in a common monetary unit. It adds money charges, handling, the value of time and expected losses; the advertised freight rate alone is only one component.",
      "sourceRefs": [
       "transport-cost",
       "nijman-2020"
@@ -101,7 +101,7 @@
     },
     {
      "term": "Pastoral mobility",
-     "definition": "Moving herds allows use of forage in different places as water and grass become available through the seasons. Reindeer herding offers one way to study a homeland extending across political boundaries. Seasonal travel records can reveal links between grazing sites that a fixed address misses.",
+     "definition": "Moving herds allows use of forage in different places as snow conditions and grazing become available through the seasons. Seasonal movement links grazing areas that a fixed address hides; closing a passage can contract usable pasture while total grass area stays the same.",
      "sourceRefs": [
       "method-move",
       "nijman-2020"
@@ -109,7 +109,7 @@
     },
     {
      "term": "Use right",
-     "definition": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. A resource project can change access to a hunting ground even where a settlement stays in place. Identify users and the basis of their access before estimating the impact.",
+     "definition": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. An entitlement to carry out an activity is distinct from ownership, physical occupation or permission to sell; a specific activity may still need its own authorisation.",
      "sourceRefs": [
       "method-rights",
       "nijman-2020"
@@ -117,7 +117,7 @@
     },
     {
      "term": "Institutional membership",
-     "definition": "Participation under a defined status at a particular date is established by the organisation’s roster. The Arctic Council distinguishes member states from Indigenous Permanent Participants. A country map cannot represent the full geography of Indigenous participation or homelands.",
+     "definition": "Participation under a defined status at a particular date is established by the organisation’s roster. Status on a given date is established by the organisation's roster; attendance at a meeting does not establish membership.",
      "sourceRefs": [
       "arctic-council",
       "nijman-2020"
@@ -125,7 +125,7 @@
     },
     {
      "term": "Cartographic convention",
-     "definition": "The legend and boundary note explain the visual treatment of a line or fill at the map scale. The agreement between Canada and the Kingdom of Denmark divided Hans Island in 2022. Region-scale mapping of Greenland and Canada is too coarse to recover that local boundary.",
+     "definition": "The legend and boundary note explain the visual treatment of a line or fill at the map scale. Line types, hatching and fills follow the boundary note; enlarging a simplified polygon cannot recover a precise survey line.",
      "sourceRefs": [
       "canada-denmark-hans-2022",
       "natural-earth",
@@ -169,9 +169,9 @@
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
      "attribution": "Made with Natural Earth (public domain). Boundary overlay geometry is course-drawn original work. Approximate point locators compiled for this course.",
      "projection": "North Pole azimuthal equal-area",
-     "normalization": "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+     "normalization": "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
      "classBreaks": "None. No quantitative classes.",
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -206,9 +206,9 @@
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
      "attribution": "Made with Natural Earth (public domain). Boundary overlay geometry is course-drawn original work. Approximate point locators compiled for this course.",
      "projection": "North Pole azimuthal equal-area",
-     "normalization": "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+     "normalization": "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
      "classBreaks": "None. No quantitative classes.",
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -235,7 +235,7 @@
     },
     {
      "front": "What combines fuel, escort charges and the value of delays on an Arctic voyage?",
-     "back": "Generalised cost. Add charges, handling, the value of time and expected losses across the journey in a common monetary unit.",
+     "back": "Full cost. Add charges, handling, the value of time and expected losses across the journey in a common monetary unit.",
      "sourceRefs": [
       "transport-cost",
       "nijman-2020"
@@ -251,7 +251,7 @@
     },
     {
      "front": "What evidence addresses a community’s entitlement to use a hunting site?",
-     "back": "Recognised use rights. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.",
+     "back": "Recorded entitlement. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.",
      "sourceRefs": [
       "method-rights",
       "nijman-2020"
@@ -267,7 +267,7 @@
     },
     {
      "front": "Where would you check how the simplified Arctic outlines are drawn?",
-     "back": "The map specification. The legend and boundary note explain the visual treatment of a line or fill at the map scale.",
+     "back": "The boundary note. The legend and boundary note explain the visual treatment of a line or fill at the map scale.",
      "sourceRefs": [
       "canada-denmark-hans-2022",
       "natural-earth",
@@ -276,7 +276,7 @@
     },
     {
      "front": "What distinguishes a delivery to an Arctic port from a through voyage across the region?",
-     "back": "A delivery ends at a regional destination. A ship passing through may still call at a port along the way. Check the consignment’s origin and destination before counting transit.",
+     "back": "A delivery ends at a regional destination; a through voyage is defined by where the cargo journey ends, not by a port call on the way. A ship passing through may still call at a port along the way. Check the consignment’s origin and destination before counting transit.",
      "sourceRefs": [
       "canada-denmark-hans-2022",
       "natural-earth",
@@ -284,7 +284,7 @@
      ]
     },
     {
-     "front": "Which country appears in the Arctic coastal selection as well as the first group?",
+     "front": "The first Arctic group highlights Canada, the United States, Russia, Greenland (Kingdom of Denmark), Norway, Sweden, Finland and Iceland. Which of these also appears on the Arctic coastal locator?",
      "back": "The selection for Arctic coastal context includes Canada, Russia, Greenland (Kingdom of Denmark), Norway, United States. Compare the two lists of highlighted places, keeping country labels separate from the names of the study regions.",
      "sourceRefs": [
       "natural-earth"
@@ -310,13 +310,13 @@
     {
      "question": "What is measured by adding full cell areas wherever ice cover meets a chosen threshold?",
      "options": [
-      "Ice extent",
-      "Mean ice thickness",
+      "Ice age",
       "Total ice volume",
-      "Ice age"
+      "Ice extent",
+      "Mean ice thickness"
      ],
-     "answerIndex": 0,
-     "explanation": "Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date. Sea ice varies with season. A September map and a winter map pose different questions. A decline in a regional indicator would leave the condition of a particular strait uncertain.",
+     "answerIndex": 2,
+     "explanation": "Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date. That is why “Ice extent” fits the sea ice extent question; “Ice age”, “Total ice volume” and “Mean ice thickness” name different measures, places or processes.",
      "claimRef": "arctic-sea-ice-indigenous-homelands-shipping-resources:sea-ice-extent-the-arctic-ocean",
      "mapRef": null,
      "sourceRefs": [
@@ -328,13 +328,13 @@
     {
      "question": "What combines fuel, escort charges and the value of delays on an Arctic voyage?",
      "options": [
-      "Driver wages",
-      "Fuel expenditure",
-      "Generalised cost",
-      "Cargo loading charges"
+      "Full cost",
+      "Escort charges alone",
+      "Cargo loading charges",
+      "Fuel expenditure"
      ],
-     "answerIndex": 2,
-     "explanation": "Add charges, handling, the value of time and expected losses across the journey in a common monetary unit. A short passage on a globe might require an escort or a wait for better conditions. Distinguish a voyage across the region from a delivery that ends at an Arctic port.",
+     "answerIndex": 0,
+     "explanation": "Add charges, handling, the value of time and expected losses across the journey in a common monetary unit. That is why “Full cost” fits the generalised freight cost question; “Escort charges alone”, “Cargo loading charges” and “Fuel expenditure” name different measures, places or processes.",
      "claimRef": "arctic-sea-ice-indigenous-homelands-shipping-resources:generalised-freight-cost-the-arctic",
      "mapRef": null,
      "sourceRefs": [
@@ -345,13 +345,13 @@
     {
      "question": "What benefit does a route connecting grazing at different times of year provide?",
      "options": [
-      "Seasonal grazing access",
       "Access to credit",
-      "Ownership of wells",
-      "Annual livestock sales"
+      "Annual livestock sales",
+      "Seasonal grazing access",
+      "Ownership of wells"
      ],
-     "answerIndex": 0,
-     "explanation": "Moving herds allows use of forage in different places as water and grass become available through the seasons. Reindeer herding offers one way to study a homeland extending across political boundaries. Seasonal travel records can reveal links between grazing sites that a fixed address misses.",
+     "answerIndex": 2,
+     "explanation": "Moving herds allows use of forage in different places as water and grass become available through the seasons. That is why “Seasonal grazing access” fits the pastoral mobility question; “Access to credit”, “Annual livestock sales” and “Ownership of wells” name different measures, places or processes.",
      "claimRef": "arctic-sea-ice-indigenous-homelands-shipping-resources:pastoral-mobility-northern-scandinavia",
      "mapRef": null,
      "sourceRefs": [
@@ -362,13 +362,13 @@
     {
      "question": "What evidence addresses a community’s entitlement to use a hunting site?",
      "options": [
-      "Present land values",
-      "Recognised use rights",
-      "Average site elevation",
-      "Observed land cover"
+      "A recent rise in land values",
+      "Familiarity with local conditions",
+      "Physical ability to reach the site",
+      "Recorded entitlement"
      ],
-     "answerIndex": 1,
-     "explanation": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. A resource project can change access to a hunting ground even where a settlement stays in place. Identify users and the basis of their access before estimating the impact.",
+     "answerIndex": 3,
+     "explanation": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. That is why “Recorded entitlement” fits the use right question; “A recent rise in land values”, “Familiarity with local conditions” and “Physical ability to reach the site” name different measures, places or processes.",
      "claimRef": "arctic-sea-ice-indigenous-homelands-shipping-resources:use-right-the-arctic",
      "mapRef": null,
      "sourceRefs": [
@@ -379,13 +379,13 @@
     {
      "question": "Which record establishes a government’s formal membership of the Arctic Council on a given date?",
      "options": [
-      "A meeting agenda",
       "A record of meeting venues",
-      "A map of trade flows",
-      "A dated roster"
+      "A meeting agenda",
+      "A dated roster",
+      "A map of trade flows"
      ],
-     "answerIndex": 3,
-     "explanation": "Participation under a defined status at a particular date is established by the organisation’s roster. The Arctic Council distinguishes member states from Indigenous Permanent Participants. A country map cannot represent the full geography of Indigenous participation or homelands.",
+     "answerIndex": 2,
+     "explanation": "Participation under a defined status at a particular date is established by the organisation’s roster. That is why “A dated roster” fits the institutional membership question; “A record of meeting venues”, “A meeting agenda” and “A map of trade flows” name different measures, places or processes.",
      "claimRef": "arctic-sea-ice-indigenous-homelands-shipping-resources:institutional-membership-the-arctic",
      "mapRef": null,
      "sourceRefs": [
@@ -396,13 +396,13 @@
     {
      "question": "Where would you check how the simplified Arctic outlines are drawn?",
      "options": [
-      "A route survey",
-      "The map specification",
       "A treaty index",
+      "The boundary note",
+      "A route survey",
       "A field itinerary"
      ],
      "answerIndex": 1,
-     "explanation": "The legend and boundary note explain the visual treatment of a line or fill at the map scale. The agreement between Canada and the Kingdom of Denmark divided Hans Island in 2022. Region-scale mapping of Greenland and Canada is too coarse to recover that local boundary.",
+     "explanation": "The legend and boundary note explain the visual treatment of a line or fill at the map scale. That is why “The boundary note” fits the cartographic convention question; “A treaty index”, “A route survey” and “A field itinerary” name different measures, places or processes.",
      "claimRef": "arctic-sea-ice-indigenous-homelands-shipping-resources:cartographic-convention-greenland",
      "mapRef": "arctic-homelands-states",
      "sourceRefs": [
@@ -415,29 +415,28 @@
      "question": "What distinguishes a delivery to an Arctic port from a through voyage across the region?",
      "options": [
       "The thickness of the ice",
-      "The vessel’s engine power",
       "The flag flown by the ship",
+      "The vessel’s engine power",
       "Where the cargo journey ends"
      ],
      "answerIndex": 3,
-     "explanation": "A delivery ends at a regional destination. A ship passing through may still call at a port along the way. Check the consignment’s origin and destination before counting transit.",
+     "explanation": "A delivery ends at a regional destination; a through voyage is defined by where the cargo journey ends, not by a port call on the way. A ship passing through may still call at a port along the way. Check the consignment’s origin and destination before counting transit.",
      "claimRef": "arctic-sea-ice-indigenous-homelands-shipping-resources:common-errors-reading-the-arctic-through-journeys",
      "mapRef": null,
      "sourceRefs": [
-      "canada-denmark-hans-2022",
-      "natural-earth",
+      "transport-cost",
       "nijman-2020"
      ]
     },
     {
-     "question": "Which country appears in the Arctic coastal selection as well as the first group?",
+     "question": "The first Arctic group highlights Canada, the United States, Russia, Greenland (Kingdom of Denmark), Norway, Sweden, Finland and Iceland. Which of these also appears on the Arctic coastal locator?",
      "options": [
-      "Sweden",
       "Iceland",
-      "Norway",
-      "Finland"
+      "Sweden",
+      "Finland",
+      "Norway"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "The selection for Arctic coastal context includes Canada, Russia, Greenland (Kingdom of Denmark), Norway, United States. Compare the two lists of highlighted places, keeping country labels separate from the names of the study regions.",
      "claimRef": "arctic-sea-ice-indigenous-homelands-shipping-resources:common-errors-reading-the-arctic-through-journeys",
      "mapRef": "arctic-routes-shelf",
@@ -450,7 +449,7 @@
     {
      "kind": "rubric",
      "prompt": "Plan a field investigation. Where would you check how the simplified Arctic outlines are drawn? Explain the observation you would make and identify a possible source of error.",
-     "modelAnswer": "The legend and boundary note explain the visual treatment of a line or fill at the map scale. Inspect the outline around Greenland at the scale of the locator. Simplification can remove bends and narrow strips. Enlarging the image enlarges the simplified outline too. It cannot restore detail that was discarded. Read the accompanying boundary note before interpreting line types and fills. A field survey of access would require much finer information about roads, checkpoints and the date of observation. A legal inquiry would require the relevant instruments and positions.",
+     "modelAnswer": "The legend and boundary note explain the visual treatment of a line or fill at the map scale. Inspect the outline around Greenland at the scale of the locator. Simplification can remove bends and narrow strips. Enlarging the image enlarges the simplified outline too. It cannot restore detail that was discarded. Read the accompanying boundary note before interpreting line types and fills. A field survey of access would require much finer information about how the site is reached and the date of observation. A legal inquiry would require the relevant instruments and positions.",
      "rubric": "Identify the relevant measure, specify where and when to observe it and explain one limitation of the design.",
      "sourceRefs": [
       "canada-denmark-hans-2022",
@@ -494,8 +493,8 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Natural Earth de facto country polygons, simplified for the course. Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. https://www.naturalearthdata.com/",
-     "vintage": "110m Admin 0 Countries, dataset version not recorded in the source record",
+     "locator": "Natural Earth de facto country polygons, simplified for the course. Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. Schematic overlay coordinates (lon, lat), drawn for this course: Kashmir Line of Control (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); Crimea claim line (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); Donbas claim line (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); Crimea fill override (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). https://www.naturalearthdata.com/",
+     "vintage": "110m Admin 0 Countries, pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022",
      "url": "https://www.naturalearthdata.com/"
     },
     {
@@ -508,7 +507,7 @@
     {
      "id": "ice-extent",
      "citation": "National Snow and Ice Data Center. Ice extent.",
-     "locator": "Cryosphere Glossary, extent and cell concentration threshold.",
+     "locator": "Cryosphere Glossary, extent and cell concentration threshold; typical threshold 15 percent, as used in Sea Ice Index products.",
      "url": "https://nsidc.org/learn/cryosphere-glossary/ice-extent",
      "vintage": "Online edition"
     },
@@ -536,7 +535,7 @@
    ],
    "lecture": {
     "short": {
-     "title": "The Arctic — Sea Ice, Indigenous Homelands, Shipping Routes, and Resource Frontiers",
+     "title": "The Arctic — Sea Ice, Indigenous Homelands, Shipping Distinctions and Access",
      "slides": [
       {
        "heading": "Reading the Arctic through journeys",
@@ -584,14 +583,14 @@
       {
        "heading": "Common errors — Reading the Arctic through journeys",
        "bullets": [
-        "A delivery ends at a regional destination."
+        "A delivery ends at a regional destination; a through voyage is defined by where the cargo journey ends, not by a port call on the way."
        ],
        "mapRef": "arctic-routes-shelf"
       }
      ]
     },
     "deep": {
-     "title": "The Arctic — Sea Ice, Indigenous Homelands, Shipping Routes, and Resource Frontiers — in depth",
+     "title": "The Arctic — Sea Ice, Indigenous Homelands, Shipping Distinctions and Access — in depth",
      "slides": [
       {
        "heading": "Reading the Arctic through journeys",
@@ -603,7 +602,7 @@
       {
        "heading": "Arctic countries and territories — locator",
        "bullets": [
-        "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+        "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
         "What would an Indigenous homeland map add to these outlines?"
        ],
        "mapRef": "arctic-homelands-states"
@@ -632,7 +631,7 @@
       {
        "heading": "Arctic coastal context — locator",
        "bullets": [
-        "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+        "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
         "What evidence would separate a port call from a transit voyage?"
        ],
        "mapRef": "arctic-routes-shelf"
@@ -661,8 +660,8 @@
       {
        "heading": "Common errors — Reading the Arctic through journeys",
        "bullets": [
-        "What distinguishes a delivery to an Arctic port from a through voyage across the region?",
-        "A delivery ends at a regional destination."
+        "Apply the lesson to a new case before checking the quiz explanation.",
+        "A delivery ends at a regional destination; a through voyage is defined by where the cargo journey ends, not by a port call on the way."
        ],
        "mapRef": "arctic-routes-shelf"
       }
@@ -698,12 +697,12 @@
    "id": "antarctica-southern-ocean-ice-sheet-stations-treaty",
    "order": 2,
    "accelerated": false,
-   "title": "Antarctica and the Southern Ocean — Ice Sheet, Research Stations, Fisheries, and Treaty Geography",
-   "entry": "Start with snow falling on the Antarctic ice sheet. Follow it towards the ocean. Along the way, separate the questions answered by a satellite, a research station and a fisheries survey. Satellite observations can help estimate changes in ice sheet mass. Sea ice forms on the ocean around Antarctica. A research station can host summer visitors and a winter crew. Article IV of the Antarctic Treaty preserves positions on territorial claims. Article 7 of the Madrid Protocol prohibits activities relating to Antarctic mineral resources other than scientific research. The Commission for the Conservation of Antarctic Marine Living Resources addresses fisheries including krill and toothfish. Which mineral-related activity falls within the Madrid Protocol’s scientific research exception? The exception concerns scientific research.",
+   "title": "Antarctica and the Southern Ocean — Ice Sheet, Treaty Rules and Fisheries Measurement",
+   "entry": "Start with snow falling on the Antarctic ice sheet. Follow it towards the ocean. Along the way, separate the questions answered by a satellite, a research station and a fisheries survey. Ice, ocean, research presence and fishing rules are read as connected questions rather than separate topics on a map. The unit then works through ice mass balance in Antarctica, sea ice extent in Antarctica, stock in Antarctica, cartographic convention in Antarctica, use right in Antarctica and landings per unit effort in the Southern Ocean. A final section tests common errors in reading the two locators.",
    "study": [
     {
      "heading": "Ice mass balance — Antarctica",
-     "body": "Satellite observations can help estimate changes in ice sheet mass. Snow accumulating inland and ice flowing out at the coast contribute opposite terms to the account. Gains minus losses over an interval give the change in mass. Excess losses give a negative balance.\n\nDraw a boundary around an ice body in Antarctica. Account for snow that accumulates, water that drains away and ice that flows across the boundary. If the losses exceed the gains over a year, the mass falls. A photograph of a retreating edge leaves the rest of this budget uncertain. For a sea level calculation, distinguish grounded ice from ice that was already floating and displacing seawater before it melted.",
+     "body": "Satellite observations can help estimate changes in ice sheet mass. Snow accumulating inland and ice flowing out at the coast contribute opposite terms to the account. Gains minus losses over an interval give the change in mass. Excess losses give a negative balance.\n\nDraw a boundary around an ice body in Antarctica. Account for snow that accumulates, water that drains away and ice that flows across the boundary. If the losses exceed the gains over a year, the mass falls. A photograph of a retreating edge leaves the rest of this budget uncertain. For a sea level calculation, distinguish grounded ice from ice that was already floating and displacing seawater before it melted. A discriminating test: account for accumulation, melt, drainage and ice flow across the boundary over the same interval before calling the balance negative.",
      "takeaway": "Gains minus losses over an interval give the change in mass. Excess losses give a negative balance.",
      "sourceRefs": [
       "imbie-2018",
@@ -712,7 +711,7 @@
     },
     {
      "heading": "Sea ice extent — Antarctica",
-     "body": "Sea ice forms on the ocean around Antarctica. A map of seasonal sea ice and a map of grounded continental ice trace different physical features. Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date.\n\nFor a sea near Antarctica, mark each grid cell where ice covers at least a chosen fraction of the surface. Adding the full areas of qualifying cells gives extent. Weighting each cell by its ice fraction gives a different measure. Neither calculation supplies thickness. For comparisons over time, keep the threshold and season fixed and check changes in sensor coverage. A vessel following a particular route also needs local information on ice movement and ridges.",
+     "body": "Sea ice forms on the ocean around Antarctica. A map of seasonal sea ice and a map of grounded continental ice trace different physical features. Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date.\n\nFor a sea near Antarctica, mark each grid cell where ice covers at least a chosen fraction of the surface — 15 per cent is the threshold NSIDC uses for extent. Adding the full areas of qualifying cells gives extent. Weighting each cell by its ice fraction gives a different measure. Neither calculation supplies thickness. For comparisons over time, keep the threshold and season fixed and check changes in sensor coverage. A vessel following a particular route also needs local information on ice movement and ridges. Worked check with invented numbers: ten qualifying cells of 625 square kilometres each give an extent of 6,250 square kilometres, whatever the ice fraction inside each cell.",
      "takeaway": "Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date.",
      "sourceRefs": [
       "ipcc-ar6-polar-2022",
@@ -722,16 +721,16 @@
     },
     {
      "heading": "Stock — Antarctica",
-     "body": "A research station can host summer visitors and a winter crew. The total number of arrivals during a season cannot establish how many people stayed through the winter. An inventory counts what is present at an instant. Additions and departures are flows measured over intervals.\n\nDraw an imaginary line around Antarctica and choose a date. The amount present inside at that instant is a stock. A delivery across the line adds to the stock, while a departure subtracts from it. A busy place could have an unchanged closing balance if additions matched departures. To reconcile the accounts, check for internal gains or losses and for changes to the boundary itself. Record the opening balance before interpreting a difference.",
+     "body": "A research station can host summer visitors and a winter crew. The total number of arrivals during a season cannot establish how many people stayed through the winter. An inventory counts what is present at an instant. Additions and departures are flows measured over intervals.\n\nDraw an imaginary line around Antarctica and choose a date. The amount present inside at that instant is a stock. A delivery across the line adds to the stock, while a departure subtracts from it. Large additions and departures could leave the closing balance unchanged if they matched. To reconcile the accounts, check for internal gains or losses and for changes to the boundary itself. Record the opening balance before interpreting a difference. Worked check with invented numbers: an opening stock of 100, additions of 30 and departures of 30 leave a closing stock of 100; large flows in both directions left the stock unchanged.",
      "takeaway": "An inventory counts what is present at an instant. Additions and departures are flows measured over intervals.",
      "sourceRefs": [
-      "nijman-2020",
+      "method-stock",
       "ats-secretariat"
      ]
     },
     {
      "heading": "Cartographic convention — Antarctica",
-     "body": "Article IV of the Antarctic Treaty preserves positions on territorial claims. It bars new or enlarged claims while the Treaty is in force. The locator draws no claim sectors. The legend and boundary note explain the visual treatment of a line or fill at the map scale.\n\nInspect the outline around Antarctica at the scale of the locator. Simplification can remove bends and narrow strips. Enlarging the image enlarges the simplified outline too. It cannot restore detail that was discarded. Read the accompanying boundary note before interpreting line types and fills. A field survey of access would require much finer information about roads, checkpoints and the date of observation. A legal inquiry would require the relevant instruments and positions.",
+     "body": "Article IV of the Antarctic Treaty preserves positions on territorial claims. It bars new or enlarged claims while the Treaty is in force. The locator draws no claim sectors. The legend and boundary note explain the visual treatment of a line or fill at the map scale.\n\nInspect the outline around Antarctica at the scale of the locator. Simplification can remove bends and narrow strips. Enlarging the image enlarges the simplified outline too. It cannot restore detail that was discarded. Read the accompanying boundary note before interpreting line types and fills. A field survey of access would require much finer information about how the site is reached and the date of observation. A legal inquiry would require the relevant instruments and positions. A discriminating test: read the boundary note before interpreting any line or fill at local scale; the locator cannot recover a settlement edge or survey line.",
      "takeaway": "The legend and boundary note explain the visual treatment of a line or fill at the map scale.",
      "sourceRefs": [
       "ats-secretariat",
@@ -740,16 +739,16 @@
     },
     {
      "heading": "Use right — Antarctica",
-     "body": "Article 7 of the Madrid Protocol prohibits activities relating to Antarctic mineral resources other than scientific research. Operating a station gives no commercial mining entitlement. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.\n\nConsider a proposal to collect small rock samples for laboratory work at a research station. Describe the purpose of collection and the intended use of the samples. Now compare a proposal to extract ore for commercial sale at the same location. The physical site has stayed fixed but the purpose has changed. An environmental assessment and the question of whether an activity falls within the scientific research exception are separate issues.",
+     "body": "Article 7 of the Madrid Protocol prohibits activities relating to Antarctic mineral resources other than scientific research. Operating a station gives no commercial mining entitlement. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.\n\nConsider a proposal to collect small rock samples for laboratory work at a research station. Describe the purpose of collection and the intended use of the samples. Now compare a proposal to extract ore for commercial sale at the same location. The physical site has stayed fixed but the purpose has changed. Activities are subject to prior environmental impact assessment, and the relevant national competent authority’s approval or requirements must be met before a specific activity proceeds; being present at a station is not that approval. Whether an activity falls within the scientific research exception is a separate question. A discriminating test: record each activity, who carries it out and the basis claimed for it separately; a fence or a land-cover map cannot settle entitlement.",
      "takeaway": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.",
      "sourceRefs": [
       "ats-secretariat"
      ]
     },
     {
-     "heading": "Catch per unit effort — the Southern Ocean",
-     "body": "The Commission for the Conservation of Antarctic Marine Living Resources addresses fisheries including krill and toothfish. To interpret a change in landings, check how and where vessels operated. Landings divided by comparable fishing effort adjust for time or gear deployed, though catchability can still vary.\n\nTake a landing site in the Southern Ocean. A larger catch could reflect an extra day on the water, a change of gear or a shift to a different fishing ground. Divide the landed mass by a consistent measure of fishing effort and compare like gear in the same season. Even this index can mislead if crews become better at finding a shrinking stock. Pair the logbooks with an independent survey of abundance and size.",
-     "takeaway": "Landings divided by comparable fishing effort adjust for time or gear deployed, though catchability can still vary.",
+     "heading": "Landings per unit effort — the Southern Ocean",
+     "body": "The Commission for the Conservation of Antarctic Marine Living Resources addresses fisheries including krill and toothfish. To interpret a change in landings, check how and where vessels operated. Landings per unit effort divides landed mass by comparable fishing effort, adjusting for time or gear deployed. It is not total catch per unit effort: fish discarded or otherwise not landed are outside the numerator, so a change in retention can move the index without an equal change in catch. Catchability can still vary.\n\nTake a vessel fishing in the Southern Ocean and landing its catch at a port; record the fishing ground and the landing port separately. Larger landings could reflect an extra day on the water, a change of gear or a shift to a different fishing ground. Divide the landed mass by a consistent measure of fishing effort and compare like gear in the same season. Even this index can mislead if crews become better at finding a shrinking stock. Pair the logbooks with an independent survey of abundance and size. Worked check with invented numbers: 60 tonnes landed over 30 comparable vessel-days is 2 tonnes per vessel-day; if discards rise while landings stay fixed, total catch has changed but this index has not.",
+     "takeaway": "Landings per unit effort divides landed mass by comparable fishing effort, adjusting for time or gear deployed. It is not total catch per unit effort: fish discarded or otherwise not landed are outside the numerator, so a change in retention can move the index without an equal change in catch. Catchability can still vary.",
      "sourceRefs": [
       "ccamlr",
       "method-fish",
@@ -758,8 +757,8 @@
     },
     {
      "heading": "Common errors — Ice, research and fisheries in the south",
-     "body": "Which mineral-related activity falls within the Madrid Protocol’s scientific research exception? The exception concerns scientific research. Commercial extraction does not become research because a station or a scientist is involved. Separate environmental assessment requirements can still apply.\n\nUse the two locators to choose the extent of a field study. The first selection includes Antarctica. The second includes Antarctica, Argentina, Chile, Australia, New Zealand, South Africa. A place in both selections, such as Antarctica, provides a starting point for tracing how a change of study area affects the question. Read the highlight as a choice of places. The colours give no scale of intensity. For the first selection, consider the following question. What station records would distinguish winter occupation from a summer visit? For the second, change the focus of the inquiry. Which ports might you investigate for supply voyages to the Southern Ocean? A locator cannot supply those local observations. On a separate sketch, mark a possible observation site and describe what you would record there. Choose another site where you expect a different result and identify one condition you would keep the same. A useful comparison needs the same observation period and a consistent procedure at both sites. If access favours one site, describe how that could affect the answer. The Antarctic selection marks the continent. Neither station sites nor boundaries between territorial claims are plotted. Southern gateway countries supply geographical context for a study of access.",
-     "takeaway": "The exception concerns scientific research.",
+     "body": "Which mineral-related activity falls within the Madrid Protocol’s scientific research exception? Sampling rock for laboratory research is the kind of activity the exception covers; commercial extraction is not. Commercial extraction does not become research because a station or a scientist is involved. Separate environmental assessment requirements can still apply.\n\nReading the locators. Use the two locators to choose the extent of a field study. The first selection includes Antarctica. The second includes Antarctica, Argentina, Chile, Australia, New Zealand, South Africa. A place in both selections, such as Antarctica, provides a starting point for tracing how a change of study area affects the question. Read the highlight as a choice of places. The colours give no scale of intensity. For the first selection, consider the following question. What station records would distinguish winter occupation from a summer visit? For the second, change the focus of the inquiry. Which ports might you investigate for supply voyages to the Southern Ocean? A locator cannot supply those local observations. On a separate sketch, mark a possible observation site and describe what you would record there. Choose another site where you expect a different result and identify one condition you would keep the same. A useful comparison needs the same observation period and a consistent procedure at both sites. If access favours one site, describe how that could affect the answer. The Antarctic selection marks the continent. Neither station sites nor boundaries between territorial claims are plotted. Southern gateway countries supply geographical context for a study of access.",
+     "takeaway": "Sampling rock for laboratory research is the kind of activity the exception covers; commercial extraction is not.",
      "sourceRefs": [
       "ats-secretariat",
       "natural-earth"
@@ -769,7 +768,7 @@
    "concepts": [
     {
      "term": "Ice mass balance",
-     "definition": "Gains minus losses over an interval give the change in mass. Excess losses give a negative balance. Satellite observations can help estimate changes in ice sheet mass. Snow accumulating inland and ice flowing out at the coast contribute opposite terms to the account.",
+     "definition": "Gains minus losses over an interval give the change in mass; a retreating edge alone leaves the rest of the budget uncertain.",
      "sourceRefs": [
       "imbie-2018",
       "nijman-2020"
@@ -777,7 +776,7 @@
     },
     {
      "term": "Sea ice extent",
-     "definition": "Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date. Sea ice forms on the ocean around Antarctica. A map of seasonal sea ice and a map of grounded continental ice trace different physical features.",
+     "definition": "Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date. Extent sums the full areas of cells meeting a concentration threshold; weighting by ice fraction, and thickness, give different measures.",
      "sourceRefs": [
       "ipcc-ar6-polar-2022",
       "ice-extent",
@@ -786,7 +785,7 @@
     },
     {
      "term": "Stock",
-     "definition": "An inventory counts what is present at an instant. Additions and departures are flows measured over intervals. A research station can host summer visitors and a winter crew. The total number of arrivals during a season cannot establish how many people stayed through the winter.",
+     "definition": "An inventory counts what is present at an instant. A stock is counted at an instant; additions and departures over an interval are flows, and a busy place can have an unchanged closing stock.",
      "sourceRefs": [
       "nijman-2020",
       "ats-secretariat"
@@ -794,7 +793,7 @@
     },
     {
      "term": "Cartographic convention",
-     "definition": "The legend and boundary note explain the visual treatment of a line or fill at the map scale. Article IV of the Antarctic Treaty preserves positions on territorial claims. It bars new or enlarged claims while the Treaty is in force. The locator draws no claim sectors.",
+     "definition": "The legend and boundary note explain the visual treatment of a line or fill at the map scale. Line types, hatching and fills follow the boundary note; enlarging a simplified polygon cannot recover a precise survey line.",
      "sourceRefs": [
       "ats-secretariat",
       "natural-earth"
@@ -802,14 +801,14 @@
     },
     {
      "term": "Use right",
-     "definition": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. Article 7 of the Madrid Protocol prohibits activities relating to Antarctic mineral resources other than scientific research. Operating a station gives no commercial mining entitlement.",
+     "definition": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. An entitlement to carry out an activity is distinct from ownership, physical occupation or permission to sell; a specific activity may still need its own authorisation.",
      "sourceRefs": [
       "ats-secretariat"
      ]
     },
     {
-     "term": "Catch per unit effort",
-     "definition": "Landings divided by comparable fishing effort adjust for time or gear deployed, though catchability can still vary. The Commission for the Conservation of Antarctic Marine Living Resources addresses fisheries including krill and toothfish. To interpret a change in landings, check how and where vessels operated.",
+     "term": "Landings per unit effort",
+     "definition": "Landings per unit effort divides landed mass by comparable fishing effort, adjusting for time or gear deployed. The numerator is landed mass, not total catch; discards are outside it, and catchability can still vary between fleets and seasons.",
      "sourceRefs": [
       "ccamlr",
       "method-fish",
@@ -840,15 +839,15 @@
       "Antarctica"
      ],
      "chartData": [],
-     "claim": "Locator selection — Antarctica. No claim sectors are drawn. The highlight indicates location, without assigning ownership. What station records would distinguish winter occupation from a summer visit?",
+     "claim": "Locator selection — Antarctica. No claim sectors are drawn, and no contested-status polygons or schematic claim/control lines fall inside this frame; the boundary note describes the course-wide treatment. The highlight indicates location, without assigning ownership. What station records would distinguish winter occupation from a summer visit?",
      "sourceRef": "natural-earth",
      "dataSource": "Natural Earth 110m Admin 0 Countries, simplified de facto polygons. Course schematic overlays and approximate point locators where applicable.",
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
      "attribution": "Made with Natural Earth (public domain). Boundary overlay geometry is course-drawn original work. Approximate point locators compiled for this course.",
      "projection": "South Pole azimuthal equal-area",
-     "normalization": "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+     "normalization": "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
      "classBreaks": "None. No quantitative classes.",
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -871,15 +870,15 @@
       "South Africa"
      ],
      "chartData": [],
-     "claim": "Locator selection — Antarctica, Argentina, Chile, Australia, New Zealand, South Africa. No claim sectors are drawn. The highlight indicates location, without assigning ownership. Which ports might you investigate for supply voyages to the Southern Ocean?",
+     "claim": "Locator selection — Antarctica, Argentina, Chile, Australia, New Zealand, South Africa. No claim sectors are drawn, and no contested-status polygons or schematic claim/control lines fall inside this frame; the boundary note describes the course-wide treatment. The highlight indicates location, without assigning ownership. Which ports might you investigate for supply voyages to the Southern Ocean?",
      "sourceRef": "natural-earth",
      "dataSource": "Natural Earth 110m Admin 0 Countries, simplified de facto polygons. Course schematic overlays and approximate point locators where applicable.",
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
      "attribution": "Made with Natural Earth (public domain). Boundary overlay geometry is course-drawn original work. Approximate point locators compiled for this course.",
      "projection": "South Pole azimuthal equal-area",
-     "normalization": "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+     "normalization": "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
      "classBreaks": "None. No quantitative classes.",
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -923,7 +922,7 @@
     },
     {
      "front": "Which source would confirm whether the Antarctic locator draws claim sectors?",
-     "back": "The map specification. The legend and boundary note explain the visual treatment of a line or fill at the map scale.",
+     "back": "The boundary note. The legend and boundary note explain the visual treatment of a line or fill at the map scale.",
      "sourceRefs": [
       "ats-secretariat",
       "natural-earth"
@@ -938,7 +937,7 @@
     },
     {
      "front": "What adjusts landed mass for comparable fishing time and gear in the Southern Ocean?",
-     "back": "Catch per unit effort. Landings divided by comparable fishing effort adjust for time or gear deployed, though catchability can still vary.",
+     "back": "Landings per unit effort. Landings per unit effort divides landed mass by comparable fishing effort, adjusting for time or gear deployed. It is not total catch per unit effort: fish discarded or otherwise not landed are outside the numerator, so a change in retention can move the index without an equal change in catch. Catchability can still vary.",
      "sourceRefs": [
       "ccamlr",
       "method-fish",
@@ -946,8 +945,8 @@
      ]
     },
     {
-     "front": "Which mineral-related activity falls within the Madrid Protocol’s scientific research exception?",
-     "back": "The exception concerns scientific research. Commercial extraction does not become research because a station or a scientist is involved. Separate environmental assessment requirements can still apply.",
+     "front": "Which activity does Article 7 of the Madrid Protocol leave open while prohibiting other mineral-resource activities?",
+     "back": "Sampling rock for laboratory research is the kind of activity the exception covers; commercial extraction is not. Commercial extraction does not become research because a station or a scientist is involved. Separate environmental assessment requirements can still apply.",
      "sourceRefs": [
       "ats-secretariat"
      ]
@@ -979,13 +978,13 @@
     {
      "question": "Which condition describes an ice sheet whose annual losses exceed accumulation?",
      "options": [
-      "A negative mass balance",
       "A stable ice mass",
+      "A negative mass balance",
       "A shorter melt season",
       "Higher winter snowfall"
      ],
-     "answerIndex": 0,
-     "explanation": "Gains minus losses over an interval give the change in mass. Excess losses give a negative balance. Satellite observations can help estimate changes in ice sheet mass. Snow accumulating inland and ice flowing out at the coast contribute opposite terms to the account.",
+     "answerIndex": 1,
+     "explanation": "Gains minus losses over an interval give the change in mass. Excess losses give a negative balance. That is why “A negative mass balance” fits the ice mass balance question; “A stable ice mass”, “A shorter melt season” and “Higher winter snowfall” name different measures, places or processes.",
      "claimRef": "antarctica-southern-ocean-ice-sheet-stations-treaty:ice-mass-balance-antarctica",
      "mapRef": null,
      "sourceRefs": [
@@ -998,11 +997,11 @@
      "options": [
       "Total ice volume",
       "Ice extent",
-      "Ice density",
-      "Mean ice thickness"
+      "Mean ice thickness",
+      "Ice density"
      ],
      "answerIndex": 1,
-     "explanation": "Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date. Sea ice forms on the ocean around Antarctica. A map of seasonal sea ice and a map of grounded continental ice trace different physical features.",
+     "explanation": "Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date. That is why “Ice extent” fits the sea ice extent question; “Total ice volume”, “Mean ice thickness” and “Ice density” name different measures, places or processes.",
      "claimRef": "antarctica-southern-ocean-ice-sheet-stations-treaty:sea-ice-extent-antarctica",
      "mapRef": null,
      "sourceRefs": [
@@ -1016,28 +1015,28 @@
      "options": [
       "A cumulative inflow",
       "A stock at one date",
-      "A net change",
-      "A growth rate"
+      "A growth rate",
+      "A net change"
      ],
      "answerIndex": 1,
-     "explanation": "An inventory counts what is present at an instant. Additions and departures are flows measured over intervals. A research station can host summer visitors and a winter crew. The total number of arrivals during a season cannot establish how many people stayed through the winter.",
+     "explanation": "An inventory counts what is present at an instant. Additions and departures are flows measured over intervals. That is why “A stock at one date” fits the stock question; “A cumulative inflow”, “A growth rate” and “A net change” name different measures, places or processes.",
      "claimRef": "antarctica-southern-ocean-ice-sheet-stations-treaty:stock-antarctica",
      "mapRef": null,
      "sourceRefs": [
-      "nijman-2020",
+      "method-stock",
       "ats-secretariat"
      ]
     },
     {
      "question": "Which source would confirm whether the Antarctic locator draws claim sectors?",
      "options": [
-      "A route survey",
-      "A treaty index",
+      "The boundary note",
       "A cadastral survey",
-      "The map specification"
+      "A route survey",
+      "A treaty index"
      ],
-     "answerIndex": 3,
-     "explanation": "The legend and boundary note explain the visual treatment of a line or fill at the map scale. Article IV of the Antarctic Treaty preserves positions on territorial claims. It bars new or enlarged claims while the Treaty is in force. The locator draws no claim sectors.",
+     "answerIndex": 0,
+     "explanation": "The legend and boundary note explain the visual treatment of a line or fill at the map scale. That is why “The boundary note” fits the cartographic convention question; “A cadastral survey”, “A route survey” and “A treaty index” name different measures, places or processes.",
      "claimRef": "antarctica-southern-ocean-ice-sheet-stations-treaty:cartographic-convention-antarctica",
      "mapRef": "antarctica-stations-claims",
      "sourceRefs": [
@@ -1048,13 +1047,13 @@
     {
      "question": "What kind of evidence would establish permission for a specific research activity at a site?",
      "options": [
-      "Observed land cover",
-      "Current access fees",
-      "Recognised use rights",
-      "Distance to the site"
+      "An environmental assessment with no authorisation",
+      "Distance from the nearest station",
+      "Prior approval from the relevant national authority",
+      "The station's summer population"
      ],
      "answerIndex": 2,
-     "explanation": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. Article 7 of the Madrid Protocol prohibits activities relating to Antarctic mineral resources other than scientific research. Operating a station gives no commercial mining entitlement.",
+     "explanation": "Permission for a specific activity is established by prior approval from, or meeting the requirements of, the relevant national competent authority, following environmental impact assessment. An assessment with no authorisation, distance from a station and station population do not grant permission.",
      "claimRef": "antarctica-southern-ocean-ice-sheet-stations-treaty:use-right-antarctica",
      "mapRef": null,
      "sourceRefs": [
@@ -1064,14 +1063,14 @@
     {
      "question": "What adjusts landed mass for comparable fishing time and gear in the Southern Ocean?",
      "options": [
-      "Catch per unit effort",
-      "Fleet carrying capacity",
+      "Fleet carrying capacity in tonnes",
+      "Sale price per tonne",
       "Total landings",
-      "Sale price per tonne"
+      "Landings per unit effort"
      ],
-     "answerIndex": 0,
-     "explanation": "Landings divided by comparable fishing effort adjust for time or gear deployed, though catchability can still vary. The Commission for the Conservation of Antarctic Marine Living Resources addresses fisheries including krill and toothfish. To interpret a change in landings, check how and where vessels operated.",
-     "claimRef": "antarctica-southern-ocean-ice-sheet-stations-treaty:catch-per-unit-effort-the-southern-ocean",
+     "answerIndex": 3,
+     "explanation": "Landings per unit effort divides landed mass by comparable fishing effort, adjusting for time or gear deployed. It is not total catch per unit effort: fish discarded or otherwise not landed are outside the numerator, so a change in retention can move the index without an equal change in catch. Catchability can still vary. The Commission for the Conservation of Antarctic Marine Living Resources addresses fisheries including krill and toothfish. To interpret a change in landings, check how and where vessels operated.",
+     "claimRef": "antarctica-southern-ocean-ice-sheet-stations-treaty:landings-per-unit-effort-the-southern-ocean",
      "mapRef": null,
      "sourceRefs": [
       "ccamlr",
@@ -1080,15 +1079,15 @@
      ]
     },
     {
-     "question": "Which mineral-related activity falls within the Madrid Protocol’s scientific research exception?",
+     "question": "Which activity does Article 7 of the Madrid Protocol leave open while prohibiting other mineral-resource activities?",
      "options": [
-      "Drilling for commercial oil",
-      "Mining coal for export",
+      "Laboratory sampling of rock",
       "Extracting ore for sale",
-      "Sampling rock for research"
+      "Drilling for commercial oil",
+      "Mining coal for export"
      ],
-     "answerIndex": 3,
-     "explanation": "The exception concerns scientific research. Commercial extraction does not become research because a station or a scientist is involved. Separate environmental assessment requirements can still apply.",
+     "answerIndex": 0,
+     "explanation": "Sampling rock for laboratory research is the kind of activity the exception covers; commercial extraction is not. Commercial extraction does not become research because a station or a scientist is involved. Separate environmental assessment requirements can still apply.",
      "claimRef": "antarctica-southern-ocean-ice-sheet-stations-treaty:common-errors-ice-research-and-fisheries-in-the-south",
      "mapRef": null,
      "sourceRefs": [
@@ -1098,10 +1097,10 @@
     {
      "question": "Which country joins Antarctica in the gateway selection?",
      "options": [
-      "Peru",
       "Brazil",
+      "Uruguay",
       "Chile",
-      "Uruguay"
+      "Peru"
      ],
      "answerIndex": 2,
      "explanation": "The selection for Antarctica and southern gateway countries includes Antarctica, Argentina, Chile, Australia, New Zealand, South Africa.",
@@ -1126,7 +1125,7 @@
     {
      "kind": "rubric",
      "prompt": "Consider the scale of the two locators. What measure adds full areas of ocean cells that meet a sea ice threshold? What information would you add to the map?",
-     "modelAnswer": "The selection includes Antarctica. The fill locates places. Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date. For a sea near Antarctica, mark each grid cell where ice covers at least a chosen fraction of the surface. Adding the full areas of qualifying cells gives extent. Weighting each cell by its ice fraction gives a different measure. Neither calculation supplies thickness. For comparisons over time, keep the threshold and season fixed and check changes in sensor coverage. A vessel following a particular route also needs local information on ice movement and ridges.",
+     "modelAnswer": "The selection includes Antarctica. The fill locates places. Sum the full areas of grid cells meeting a specified ice concentration threshold on the observation date. For a sea near Antarctica, mark each grid cell where ice covers at least a chosen fraction of the surface — 15 per cent is the threshold NSIDC uses for extent. Adding the full areas of qualifying cells gives extent. Weighting each cell by its ice fraction gives a different measure. Neither calculation supplies thickness. For comparisons over time, keep the threshold and season fixed and check changes in sensor coverage. A vessel following a particular route also needs local information on ice movement and ridges.",
      "rubric": "Name a selected place, separate the locator from field observations and explain how the extra information answers the question.",
      "sourceRefs": [
       "natural-earth",
@@ -1152,8 +1151,8 @@
     },
     {
      "id": "ats-secretariat",
-     "citation": "Secretariat of the Antarctic Treaty (2024) Antarctic Treaty, Protocol on Environmental Protection and station information.",
-     "locator": "Antarctic Treaty, Article IV (claims), and Protocol on Environmental Protection, Article 7 (mineral resource activities). https://www.ats.aq/e/antarctictreaty.html and https://www.ats.aq/e/protocol.html",
+     "citation": "Secretariat of the Antarctic Treaty. Antarctic Treaty, Protocol on Environmental Protection, and Resolution 4 (2021) General Guidelines for Visitors to the Antarctic.",
+     "locator": "Antarctic Treaty Article IV (claims); Protocol Article 7 (mineral resource activities), Article 8 and Annex I (environmental impact assessment); Resolution 4 (2021): activities must have prior approval or meet the requirements of the relevant National Competent Authority. https://www.ats.aq/e/antarctictreaty.html and https://www.ats.aq/e/protocol.html",
      "vintage": "1959 treaty, 1991 protocol; records to 2024"
     },
     {
@@ -1166,33 +1165,40 @@
      "id": "ccamlr",
      "citation": "Commission for the Conservation of Antarctic Marine Living Resources (CCAMLR) (2024) Conservation measures and marine protected areas.",
      "locator": "Krill and toothfish management, Ross Sea region MPA",
-     "vintage": "2024 measures; catch seasons as labelled"
+     "vintage": "2024 measures"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Natural Earth de facto country polygons, simplified for the course. Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. https://www.naturalearthdata.com/",
-     "vintage": "110m Admin 0 Countries, dataset version not recorded in the source record",
+     "locator": "Natural Earth de facto country polygons, simplified for the course. Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. Schematic overlay coordinates (lon, lat), drawn for this course: Kashmir Line of Control (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); Crimea claim line (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); Donbas claim line (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); Crimea fill override (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). https://www.naturalearthdata.com/",
+     "vintage": "110m Admin 0 Countries, pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022",
      "url": "https://www.naturalearthdata.com/"
     },
     {
      "id": "ice-extent",
      "citation": "National Snow and Ice Data Center. Ice extent.",
-     "locator": "Cryosphere Glossary, extent and cell concentration threshold.",
+     "locator": "Cryosphere Glossary, extent and cell concentration threshold; typical threshold 15 percent, as used in Sea Ice Index products.",
      "url": "https://nsidc.org/learn/cryosphere-glossary/ice-extent",
      "vintage": "Online edition"
     },
     {
      "id": "method-fish",
      "citation": "FAO Term Portal. Catch per unit effort.",
-     "locator": "Entry 182534, effort and interpretation of abundance indices.",
+     "locator": "Entry 182534, effort and interpretation of abundance indices. The course numerator is landed mass, so the index is named landings per unit effort; total catch including discards would need separate records.",
      "url": "https://faoterm.fao.org/viewEntry.html?entryId=182534&language=en",
+     "vintage": "Online edition"
+    },
+    {
+     "id": "method-stock",
+     "citation": "United Nations. Handbook for Improving the Production and Use of Migration Data for Development.",
+     "locator": "Box on the difference between migrant stocks and flows.",
+     "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/unpd_cm15_201702_final_handbook_30.06.16_as4_0.pdf#page=15",
      "vintage": "Online edition"
     }
    ],
    "lecture": {
     "short": {
-     "title": "Antarctica and the Southern Ocean — Ice Sheet, Research Stations, Fisheries, and Treaty Geography",
+     "title": "Antarctica and the Southern Ocean — Ice Sheet, Treaty Rules and Fisheries Measurement",
      "slides": [
       {
        "heading": "Ice, research and fisheries in the south",
@@ -1232,22 +1238,22 @@
        ]
       },
       {
-       "heading": "Catch per unit effort — the Southern Ocean",
+       "heading": "Landings per unit effort — the Southern Ocean",
        "bullets": [
-        "Landings divided by comparable fishing effort adjust for time or gear deployed, though catchability can still vary."
+        "Landings per unit effort divides landed mass by comparable fishing effort, adjusting for time or gear deployed. It is not total catch per unit effort: fish discarded or otherwise not landed are outside the numerator, so a change in retention can move the index without an equal change in catch. Catchability can still vary."
        ]
       },
       {
        "heading": "Common errors — Ice, research and fisheries in the south",
        "bullets": [
-        "The exception concerns scientific research."
+        "Sampling rock for laboratory research is the kind of activity the exception covers; commercial extraction is not."
        ],
        "mapRef": "southern-ocean-fisheries"
       }
      ]
     },
     "deep": {
-     "title": "Antarctica and the Southern Ocean — Ice Sheet, Research Stations, Fisheries, and Treaty Geography — in depth",
+     "title": "Antarctica and the Southern Ocean — Ice Sheet, Treaty Rules and Fisheries Measurement — in depth",
      "slides": [
       {
        "heading": "Ice, research and fisheries in the south",
@@ -1259,7 +1265,7 @@
       {
        "heading": "Antarctica — locator",
        "bullets": [
-        "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+        "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
         "What station records would distinguish winter occupation from a summer visit?"
        ],
        "mapRef": "antarctica-stations-claims"
@@ -1288,7 +1294,7 @@
       {
        "heading": "Antarctica and southern gateway countries — locator",
        "bullets": [
-        "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+        "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
         "Which ports might you investigate for supply voyages to the Southern Ocean?"
        ],
        "mapRef": "southern-ocean-fisheries"
@@ -1308,17 +1314,17 @@
        ]
       },
       {
-       "heading": "Catch per unit effort — the Southern Ocean",
+       "heading": "Landings per unit effort — the Southern Ocean",
        "bullets": [
         "The Commission for the Conservation of Antarctic Marine Living Resources addresses fisheries including krill and toothfish.",
-        "Landings divided by comparable fishing effort adjust for time or gear deployed, though catchability can still vary."
+        "Landings per unit effort divides landed mass by comparable fishing effort, adjusting for time or gear deployed. It is not total catch per unit effort: fish discarded or otherwise not landed are outside the numerator, so a change in retention can move the index without an equal change in catch. Catchability can still vary."
        ]
       },
       {
        "heading": "Common errors — Ice, research and fisheries in the south",
        "bullets": [
         "Which mineral-related activity falls within the Madrid Protocol’s scientific research exception?",
-        "The exception concerns scientific research."
+        "Sampling rock for laboratory research is the kind of activity the exception covers; commercial extraction is not."
        ],
        "mapRef": "southern-ocean-fisheries"
       }
