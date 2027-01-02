@@ -5649,9 +5649,9 @@
      "The gap is roughly 5σ if both error budgets are complete."
     ],
     "shouldNotClaim": [
-     "Do not present either chain as simply wrong without evidence.",
-     "Do not quote the Planck value without its model dependence.",
-     "Do not average the two values and call the tension resolved."
+     "That either chain is simply wrong, without evidence naming the bias.",
+     "That the Planck value is model-independent.",
+     "That averaging the two values resolves the tension."
     ],
     "whereThisLands": "Both chains are internally careful and externally checked; the honest position is that something in the assumptions, calibrations, or model is incomplete, and discriminating tests are still accumulating."
    },
@@ -5703,7 +5703,7 @@
      "title": "Two different kinds of measurement",
      "bullets": [
       {
-       "text": "The microwave background measures an angle: the acoustic peak scale is the comoving sound horizon at recombination divided by the comoving transverse distance to redshift about 1090, θ* = r_s(z*)/D_M(z*) — equivalently the physical sound horizon then divided by the angular-diameter distance. Given the physical matter and baryon densities from peak heights, flat LambdaCDM turns that angle into an expansion rate today, which is why the Planck value is an inference inside a model.",
+       "text": "The microwave background measures an angle: the acoustic peak scale is the comoving sound horizon at recombination divided by the comoving transverse distance to redshift about 1090, θ* = r_s(z*)/D_M(z*) — equivalently the physical sound horizon then divided by the angular-diameter distance. Given the physical matter and baryon densities from peak heights, flat LambdaCDM turns that angle into an expansion rate today, which is why the Planck value is an inference inside a model. The base model fitted here has six parameters: baryon and cold-dark-matter densities, the acoustic angular scale, reionisation optical depth, and the amplitude and tilt of primordial fluctuations; H₀ is derived from them, not fitted directly.",
        "claimIds": [
         "C01"
        ],
@@ -5727,7 +5727,7 @@
        ]
       },
       {
-       "text": "The local chain is a ladder of calibrations: geometric distances from parallaxes, detached eclipsing binaries, and masers fix Cepheid luminosities; Cepheids in supernova host galaxies fix Type Ia peak luminosities; Hubble-flow supernovae with recession velocities then give H nought directly as velocity over distance, with peculiar velocities corrected.",
+       "text": "The local chain is a ladder of calibrations: geometric distances from parallaxes, detached eclipsing binaries, and masers fix Cepheid luminosities; Cepheids in supernova host galaxies fix Type Ia peak luminosities; Hubble-flow supernovae with recession velocities then give H₀ directly as velocity over distance, with peculiar velocities corrected.",
        "claimIds": [
         "C05"
        ],
@@ -5757,7 +5757,7 @@
      "title": "The numbers and their budgets",
      "bullets": [
       {
-       "text": "Planck 2018 temperature, polarisation, and lensing data under flat LambdaCDM give H nought 67.4 plus or minus 0.5 kilometres per second per megaparsec, under one percent precision. Adding BAO data tightens related parameters but leaves the inferred value near 68, so the early-universe side is not driven by one data subset alone.",
+       "text": "Planck 2018 temperature, polarisation, and lensing data under flat LambdaCDM give H₀ 67.4 plus or minus 0.5 kilometres per second per megaparsec, under one percent precision. Adding BAO data tightens related parameters but leaves the inferred value near 68, so the early-universe side is not driven by one data subset alone.",
        "claimIds": [
         "C01"
        ],
@@ -5785,7 +5785,7 @@
        ]
       },
       {
-       "text": "Subtracting the Planck inference (67.4 ± 0.5, Planck 2018 results published 2020) from the SH0ES measurement (73.04 ± 1.04, Riess et al. 2022) gives 5.64 kilometres per second per megaparsec against a combined uncertainty near 1.15 — about 4.9 standard deviations by this course calculation, if errors are Gaussian, independent and complete. That arithmetic is only as trustworthy as the budgets: a single underestimated systematic at the few-percent level in either chain would dissolve the formal significance.",
+       "text": "Subtracting the Planck inference (67.4 ± 0.5, Planck 2018 results published 2020) from the SH0ES measurement (73.04 ± 1.04, Riess et al. 2022) gives 5.64 kilometres per second per megaparsec against a combined uncertainty near 1.15 — about 4.9 standard deviations by this course calculation, if errors are Gaussian, independent and complete. That arithmetic is only as trustworthy as the budgets: a single underestimated systematic at the few-percent level in either chain could substantially reduce the formal significance; an added independent 3 percent systematic, about 2.2 kilometres per second per megaparsec, would leave a gap of roughly 2.3 standard deviations rather than none.",
        "claimIds": [
         "C03"
        ],
@@ -5831,7 +5831,7 @@
        ]
       },
       {
-       "text": "On the local side, an 8 percent H nought shift corresponds to about 0.17 magnitudes in the distance modulus calibration. Cepheid crowding by unresolved stars, metallicity dependence of the period-luminosity relation, and photometric zero-points are all scrutinised at the few-hundredths-of-a-magnitude level because several such terms could add toward that scale.",
+       "text": "On the local side, an 8 percent H₀ shift corresponds to about 0.17 magnitudes in the distance modulus calibration. Cepheid crowding by unresolved stars, metallicity dependence of the period-luminosity relation, and photometric zero-points are all scrutinised at the few-hundredths-of-a-magnitude level because several such terms could add toward that scale.",
        "claimIds": [
         "C07"
        ],
@@ -5843,11 +5843,15 @@
        ]
       },
       {
-       "text": "The inverse distance ladder combines BAO distances, including DESI measurements released from 2024, with a sound-horizon calibration from big-bang nucleosynthesis baryon density instead of the microwave background. Turning that baryon density into a BAO ruler still assumes standard early-universe physics — the radiation content and expansion rate before recombination that set the drag-epoch sound horizon — so it is independent of the local ladder, not assumption-free. The DESI 2024 first-year BAO measurements combined with that BBN baryon-density prior in flat LambdaCDM — without any microwave-background acoustic-angle constraint — give H nought near 68.5 plus or minus 0.8, close to the Planck value, which means the disagreement is between the local ladder and the sound-horizon scale generally, not with one satellite's analysis choices.",
+       "text": "The inverse distance ladder combines BAO distances, including DESI measurements released from 2024, with a sound-horizon calibration from big-bang nucleosynthesis baryon density instead of the microwave background. Turning that baryon density into a BAO ruler still assumes standard early-universe physics — the radiation content and expansion rate before recombination that set the drag-epoch sound horizon — so it is independent of the local ladder, not assumption-free. The DESI 2024 first-year BAO measurements combined with that BBN baryon-density prior in flat LambdaCDM — without any microwave-background acoustic-angle constraint — give H₀ = 68.53 ± 0.80 kilometres per second per megaparsec (DESI 2024 VI), close to the Planck value, which means the disagreement is between the local ladder and the sound-horizon scale generally, not with one satellite's analysis choices.",
        "claimIds": [
         "C09"
        ],
        "sourceRefs": [
+        {
+         "sourceId": "desi-2024-vi",
+         "locator": "DESI+BBN in flat LambdaCDM: H0 = 68.53 ± 0.80 km/s/Mpc"
+        },
         {
          "sourceId": "dodelson-schmidt-3e",
          "locator": "ch. on BAO and inverse distance ladder"
@@ -5855,7 +5859,7 @@
        ]
       },
       {
-       "text": "Time-delay lensing measures H nought from the delay between lensed quasar images, currently near 73 with several-percent uncertainty dominated by lens mass modelling and line-of-sight structure. Its systematics share nothing with Cepheids, so improved lens samples are a genuinely discriminating check rather than another rung of the same ladder.",
+       "text": "Time-delay lensing measures H₀ from the delay between lensed quasar images; analyses available through the mid-2020s give values near 73 with several-percent uncertainty dominated by lens mass-model assumptions and line-of-sight structure. Its systematics share nothing with Cepheids, so improved lens samples are a genuinely discriminating check rather than another rung of the same ladder.",
        "claimIds": [
         "C06"
        ],
@@ -5933,8 +5937,8 @@
      "title": "H0 determinations with error bars",
      "kind": "plot",
      "spec": "x: H0 (km/s/Mpc) 62 to 78; y: method rows: Planck 2018 LambdaCDM 67.4±0.5, DESI BAO+BBN inverse ladder about 68.5±0.8, TRGB about 70±1.5, time-delay lenses about 73±3, SH0ES 2022 73.0±1.0, GW sirens broad band; horizontal 1-sigma error bars; annotate early vs local groupings; values labelled as of their cited releases.",
-     "caption": "Early-universe inferences cluster near 67-68 and local ladders near 73, with independent routes in between.",
-     "alt": "Schematic plot figure — H0 determinations with error bars: Early-universe inferences cluster near 67-68 and local ladders near 73, with independent routes in between.",
+     "caption": "Early-universe inferences cluster near 67-68 and local ladders near 73, with independent routes in between or near 73.",
+     "alt": "Schematic plot figure — H0 determinations with error bars: Early-universe inferences cluster near 67-68 and local ladders near 73, with independent routes in between or near 73.",
      "labels": {
       "x": "Hubble constant H₀ (km/s/Mpc)",
       "y": "Measurement method",
@@ -6190,7 +6194,7 @@
     },
     {
      "id": "q4",
-     "question": "The inverse distance ladder calibrates BAO using:",
+     "question": "In the BBN-calibrated inverse-distance-ladder implementation described here, BAO distances are calibrated using:",
      "options": [
       "Cepheid period-luminosity relations",
       "baryon density from nucleosynthesis",
@@ -6400,16 +6404,16 @@
      "note": "Sound horizon, DESI inverse ladder, and candidate resolutions background."
     },
     {
-     "sourceId": "ryden-cosmology-2e",
-     "note": "Accessible background treatment of expansion-rate measurement."
-    },
-    {
      "sourceId": "riess-2022-shoes",
      "note": "SH0ES distance-ladder H0 = 73.0 ± 1.0 km/s/Mpc (2022), the local value in the tension arithmetic."
     },
     {
      "sourceId": "riess-2024-jwst-cepheids",
-     "note": "JWST Cepheid cross-check of HST crowding corrections (2024), postdating the 2017 textbook treatment."
+     "note": "JWST Cepheid cross-check of HST crowding corrections (2024)."
+    },
+    {
+     "sourceId": "desi-2024-vi",
+     "note": "DESI 2024 BAO with BBN calibration: H0 = 68.53 ± 0.80 km/s/Mpc."
     }
    ],
    "datedFacts": [
@@ -6424,9 +6428,9 @@
      "sourceId": "riess-2022-shoes"
     },
     {
-     "fact": "DESI BAO with BBN sound-horizon calibration gives H0 near 68.5 km/s/Mpc, near the early-universe value",
-     "asOf": "2024 (DESI BAO release)",
-     "sourceId": "dodelson-schmidt-3e"
+     "fact": "DESI 2024 BAO with BBN sound-horizon calibration gives H0 = 68.53 ± 0.80 km/s/Mpc, near the early-universe value",
+     "asOf": "2024 (DESI BAO release; JCAP 2025)",
+     "sourceId": "desi-2024-vi"
     },
     {
      "fact": "JWST near-infrared Cepheid photometry of over 1,000 Cepheids found no crowding offset from HST distances (−0.01 ± 0.03 mag), rejecting crowding as the H0-gap cause at 8.2 sigma",

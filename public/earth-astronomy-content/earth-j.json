@@ -2548,7 +2548,7 @@
      "title": "Venus and Mars: the near-Earth experiments",
      "bullets": [
       {
-       "text": "Radar mapping shows Venus covered mostly by volcanic plains, shield volcanoes, and coronae — circular tectonic-volcanic structures hundreds of kilometres across — with only about a thousand impact craters, randomly distributed and few degraded. That pattern implies most of the surface is a few hundred million years old and was resurfaced, whether catastrophically or steadily remains argued. The deformed tessera highlands are an exception that may preserve older crust, so 'no ancient terrain' overstates the case.",
+       "text": "Radar mapping shows Venus covered mostly by volcanic plains, shield volcanoes, and coronae — circular tectonic-volcanic structures hundreds of kilometres across — with only about a thousand impact craters, randomly distributed and few degraded. That pattern implies most of the surface is a few hundred million years old and was resurfaced, whether catastrophically or steadily remains argued. The deformed tessera highlands are an exception that may preserve older crust, so the resurfacing was not necessarily total.",
        "claimIds": [
         "C04"
        ],
@@ -2560,7 +2560,7 @@
        ]
       },
       {
-       "text": "Venus's atmosphere, about ninety-two bar of carbon dioxide with surface temperature near 464 °C, records runaway greenhouse evolution and water loss: its deuterium enrichment shows hydrogen escaped to space. Whether Venus ever had oceans, and for how long, is an open question that shapes how Earth-like starting conditions are judged.",
+       "text": "Venus's atmosphere, about ninety-two bar total surface pressure of which about 96.5 percent by volume is carbon dioxide, with surface temperature near 464 °C, records runaway greenhouse evolution and water loss: its deuterium enrichment shows hydrogen escaped to space. Whether Venus ever had oceans, and for how long, is an open question that shapes how Earth-like starting conditions are judged.",
        "claimIds": [
         "C05",
         "C11"
@@ -2734,8 +2734,8 @@
      "title": "Surface age and resurfacing comparison",
      "kind": "timeline",
      "spec": "Timeline chart, x-axis time from 4.5 billion years ago to present, one row per body (Moon, Mercury, Mars, Venus, Earth). Bars show main volcanic resurfacing intervals and crater-retention age of typical terrain: Moon maria 3.9-3.1 Ga, Mercury plains ~3.8 Ga, Mars highlands >3.7 Ga with young Tharsis flows, Venus surface ~0.3-0.8 Ga, Earth oceanic crust <0.2 Ga with continental nuclei to 4.0 Ga. Log or broken axis declared if used; linear preferred.",
-     "caption": "Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and Earth's ocean floor is younger than 200 million years.",
-     "alt": "Schematic timeline figure — Surface age and resurfacing comparison: Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and Earth's ocean floor is younger than 200 million years.",
+     "caption": "Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and nearly all surviving Earth ocean floor is younger than 200 million years, allowing for older interpreted remnants.",
+     "alt": "Schematic timeline figure — Surface age and resurfacing comparison: Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and nearly all surviving Earth ocean floor is younger than 200 million years, allowing for older interpreted remnants.",
      "labels": {
       "x": "Time (billion years ago to present)",
       "y": "Body: Moon, Mercury, Mars, Venus, Earth",
@@ -2747,7 +2747,7 @@
    "codeNaReason": "Identification and interpretation unit: comparative planetary geology from remote-sensing evidence; computation is not the method.",
    "practice": {
     "title": "Interpreting planetary surface evidence",
-    "prompt": "You are given these given observations. Body A: heavily cratered highlands, valley networks and a delta in an ancient crater lake, hydrated clays, thin carbon dioxide atmosphere near 0.006 bar, giant shield volcano. Body B: radar-smooth volcanic plains, about one thousand randomly distributed craters, coronae, atmosphere near 92 bar carbon dioxide, surface near 464 °C, no plate boundaries detected. Body C: basalt plains filling impact basins dated by samples at 3.9–3.1 billion years, no atmosphere, ancient cratered highlands. (a) Identify each body. (b) For each, state its tectonic regime and one line of evidence. (c) Order the three by typical surface age, oldest to youngest, allowing two to be judged comparable where their age ranges overlap, with reasoning. (d) State one major uncertainty in your interpretation.",
+    "prompt": "You are given these observations. Body A: heavily cratered highlands, valley networks and a delta in an ancient crater lake, hydrated clays, thin carbon dioxide atmosphere near 0.006 bar, giant shield volcano. Body B: radar-smooth volcanic plains, about one thousand randomly distributed craters, coronae, atmosphere near 92 bar total pressure, mostly carbon dioxide, surface near 464 °C, no plate boundaries detected. Body C: basalt plains filling impact basins dated by samples at 3.9–3.1 billion years, no atmosphere, ancient cratered highlands. (a) Identify each body. (b) For each, state its tectonic regime and one line of evidence. (c) Order the three by typical surface age, oldest to youngest, allowing two to be judged comparable where their age ranges overlap, with reasoning. (d) State one major uncertainty in your interpretation.",
     "checker": {
      "type": "rubric"
     },
@@ -2757,7 +2757,7 @@
      "Surface-age ordering justified by crater density and sample or model ages, with Moon and Mars allowed as comparable and Venus youngest",
      "A genuine uncertainty named, such as crater-chronology transfer or Venus resurfacing style"
     ],
-    "solution": "A is Mars: channels, delta, clays, thin CO2 air, Olympus Mons. B is Venus: radar plains, coronae, 92 bar CO2, 464 °C, young crater population. C is the Moon: dated maria basalts in impact basins, airless. Regimes: Mars stagnant lid with stationary plume volcanism; Venus stagnant lid with widespread volcanic resurfacing, no plate recycling; Moon one-plate body, volcanism ended billions of years ago. Typical surface age oldest to youngest: Moon highlands/maria and Mars highlands are ancient (over 3.5 Ga), Venus youngest at a few hundred million years; between Moon and Mars, lunar maria at 3.9–3.1 Ga versus Martian highlands older than about 3.7 Ga are comparable within uncertainty. Uncertainty: crater-count ages transferred between bodies depend on impactor-flux models, and Venus resurfacing may have been gradual rather than catastrophic."
+    "solution": "A is Mars: channels, delta, clays, thin CO2 air, Olympus Mons. B is Venus: radar plains, coronae, 92 bar total pressure, mostly CO2, 464 °C, young crater population. C is the Moon: dated maria basalts in impact basins, airless. Regimes: Mars stagnant lid with stationary plume volcanism; Venus stagnant lid with widespread volcanic resurfacing, no plate recycling; Moon one-plate body, volcanism ended billions of years ago. Typical surface age oldest to youngest: Moon highlands/maria and Mars highlands are ancient (over 3.5 Ga), Venus youngest at a few hundred million years; between Moon and Mars, lunar maria at 3.9–3.1 Ga versus Martian highlands older than about 3.7 Ga are comparable within uncertainty. Uncertainty: crater-count ages transferred between bodies depend on impactor-flux models, and Venus resurfacing may have been gradual rather than catastrophic."
    },
    "cards": [
     {

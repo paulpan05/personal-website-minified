@@ -5610,11 +5610,11 @@
    "accelerated": true,
    "hours": 3,
    "question": "What ingredients turn an ordinary thunderstorm into a supercell, hailstorm, or tornado producer?",
-   "summary": "Severe convection requires instability, moisture, lift, and vertical wind shear in combination. CAPE measures buoyant energy, shear organises rotating supercells and squall lines, and tornadoes concentrate rotation to small scales, with predictability limits that keep warnings probabilistic.",
+   "summary": "Thunderstorm initiation requires instability, moisture and lift; strong vertical wind shear then favours organised, persistent severe storms, while weak-shear pulse storms can still produce severe hail and damaging downbursts. CAPE measures buoyant energy, shear organises rotating supercells and squall lines, and tornadoes concentrate rotation to small scales, with predictability limits that keep warnings probabilistic.",
    "entry": {
     "invitation": "On a humid afternoon, towering clouds can stay harmless showers or organise into storms that drop large hail and spawn tornadoes.",
     "whyItMatters": "Severe thunderstorms cause flash floods, destructive hail, damaging straight-line winds, and tornado deaths. Knowing which ingredient does what separates a merely unstable day from a genuinely dangerous one.",
-    "shortAnswer": "A thunderstorm needs moist air near the ground, instability so lifted parcels keep rising, and a trigger to start ascent. The energy available is measured as CAPE, convective available potential energy, often 1,000 to 3,000 joules per kilogram on severe-weather days, while a capping inversion can store that energy until heating or a front breaks through. What makes storms severe and long-lived is vertical wind shear, the change of wind with height. Weak shear gives short-lived pulse storms whose rain chills their own updraft. Strong shear separates updraft from downdraft and, when winds turn with height, rotates the updraft into a supercell with a persistent mesocyclone several kilometres wide. Tornadoes form when rotation is concentrated and stretched near the ground, most violently in supercells, though squall lines also produce them. Hail grows where strong updrafts recycle ice through supercooled water. Forecasters combine instability, shear, moisture, and lift, but exact tornado location and timing remain uncertain to minutes and kilometres.",
+    "shortAnswer": "A thunderstorm needs moist air near the ground, instability so lifted parcels keep rising, and a trigger to start ascent. The energy available is measured as CAPE, convective available potential energy, often 1,000 to 3,000 joules per kilogram on severe-weather days, while a capping inversion can store that energy until heating or a front breaks through. What makes storms organised and long-lived is vertical wind shear, the change of wind with height. Weak shear gives short-lived pulse storms whose rain chills their own updraft, yet those pulse storms can still be severe, dropping large hail and damaging downbursts; shear is an ingredient for sustained organisation, not a requirement for every severe hazard. Strong shear separates updraft from downdraft and, when winds turn with height, rotates the updraft into a supercell with a persistent mesocyclone several kilometres wide. Tornadoes form when rotation is concentrated and stretched near the ground, most violently in supercells, though squall lines also produce them. Hail grows where strong updrafts carry ice through supercooled water, much of the growth in a single pass through the growth zone rather than repeated up-and-down cycling. Forecasters combine instability, shear, moisture, and lift, but exact tornado location and timing remain uncertain to minutes and kilometres.",
     "canSay": [
      "CAPE of 1,000–3,000 J/kg indicates strong buoyant energy for updrafts.",
      "Vertical wind shear organises storms and separates updraft from downdraft.",
@@ -5639,7 +5639,7 @@
     },
     {
      "id": "C03",
-     "claim": "Vertical wind shear separates updraft and downdraft, prolonging storm lifetime and severity."
+     "claim": "Strong vertical wind shear separates updraft and downdraft, prolonging storm lifetime and organisation; weak-shear pulse storms can still be severe."
     },
     {
      "id": "C04",
@@ -5680,7 +5680,7 @@
      "title": "Mechanism: ingredients and storm organisation",
      "bullets": [
       {
-       "text": "Four ingredients govern severe convection: low-level moisture, instability, lift, and vertical wind shear. Moisture and instability set potential updraft strength, lift initiates parcels past any cap, and shear determines whether storms remain brief pulses or organise into supercells and squall lines lasting many hours.",
+       "text": "Ingredients separate by role. Low-level moisture, instability and lift initiate thunderstorms: moisture and instability set potential updraft strength, and lift initiates parcels past any cap. Vertical wind shear governs organisation and longevity, determining whether storms remain brief pulses or organise into supercells and squall lines lasting many hours; weak-shear pulse storms can still produce severe hail and damaging downbursts, so shear distinguishes sustained organisation from severity as such.",
        "claimIds": [
         "C01",
         "C03"
@@ -5848,7 +5848,7 @@
      "title": "Limits: prediction, climatology, and change",
      "bullets": [
       {
-       "text": "Tornadogenesis remains incompletely understood: many mesocyclones never produce tornadoes, and near-ground rotation depends on boundaries, downdraft temperature, and small-scale vorticity that models barely resolve. Warning lead times average roughly 10 to 15 minutes, with false-alarm rates reflecting this genuine physical uncertainty.",
+       "text": "Tornadogenesis remains incompletely understood: many mesocyclones never produce tornadoes, and near-ground rotation depends on boundaries, downdraft temperature, and small-scale vorticity that models barely resolve. United States tornado warning lead times have averaged roughly 10 to 15 minutes in recent operational practice, with false-alarm rates reflecting this genuine physical uncertainty; the figure is country- and period-specific, not a universal constant.",
        "claimIds": [
         "C05",
         "C11"
@@ -5886,7 +5886,7 @@
        ]
       },
       {
-       "text": "Flash flooding often kills more people than tornadoes in convective events, especially at night and in urban or steep terrain. Rainfall rates above 50 millimetres per hour overwhelm drainage, so severe-convection hazards must be assessed as a compound of wind, hail, tornado, and water.",
+       "text": "In United States convective-event mortality, flash flooding often kills more people than tornadoes, especially at night and in urban or steep terrain; the comparison is geographic and period-dependent. Rainfall rates above roughly 50 millimetres per hour can overwhelm drainage where capacity is limited, though drainage capacity varies widely by place, so severe-convection hazards must be assessed as a compound of wind, hail, tornado, and water.",
        "claimIds": [
         "C07",
         "C11"
@@ -5927,9 +5927,9 @@
      "caption": "Turning shear on the hodograph plus large CAPE area on the sounding mark a supercell-favourable environment.",
      "alt": "Schematic plot figure — Hodograph and CAPE sounding: Turning shear on the hodograph plus large CAPE area on the sounding mark a supercell-favourable environment.",
      "labels": {
-      "x": "Wind components u and v (m/s); temperature (°C)",
-      "y": "Height level; pressure (hPa, log scale)",
-      "series": "Hodograph turning shear beside sounding with CAPE shaded"
+      "x": "Hodograph: u wind component (m/s); sounding: temperature (°C)",
+      "y": "Hodograph: v wind component (m/s), height marked along curve; sounding: pressure (hPa, log scale)",
+      "series": "Hodograph (u against v, height along curve) beside sounding with CAPE shaded"
      }
     }
    ],
@@ -6251,7 +6251,7 @@
      "question": "Tornado warnings remain probabilistic mainly because:",
      "options": [
       "radar cannot detect any storm rotation",
-      "forecasters ignore sounding data each day",
+      "soundings sample the whole storm volume",
       "tornadoes form only where nobody observes",
       "near-ground tornadogenesis is incompletely resolved"
      ],
@@ -6376,7 +6376,7 @@
     },
     {
      "sourceId": "ipcc-ar6",
-     "note": "Assessment of heavy precipitation change; UN assessment provenance as in E74."
+     "note": "IPCC AR6 assessment of heavy precipitation change."
     }
    ],
    "datedFacts": [
@@ -7164,7 +7164,7 @@
     },
     {
      "sourceId": "ipcc-ar6",
-     "note": "Assessment of tropical cyclone change with warming; provenance as in E74."
+     "note": "Assessment of tropical cyclone change with warming; IPCC assessment of peer-reviewed literature, summaries government-approved."
     },
     {
      "sourceId": "nasa-earthdata",
@@ -7954,7 +7954,7 @@
     },
     {
      "sourceId": "ipcc-ar6",
-     "note": "Forcing assessments for methane, ozone, and aerosols; UN assessment provenance as in E74."
+     "note": "Forcing assessments for methane, ozone, and aerosols; IPCC assessment of peer-reviewed literature, summaries government-approved."
     },
     {
      "sourceId": "nasa-earthdata",
