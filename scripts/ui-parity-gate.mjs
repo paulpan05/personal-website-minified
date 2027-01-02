@@ -50,10 +50,35 @@
  *                        tokens defined once in _tokens.scss; raw
  *                        clamp()/rem literals in per-surface h1 rules
  *                        fail (44/26 vs 56/36 vs 28/32 drift at audit).
+ *  9. no-has-host-matcher  Middleware must never use a
+ *                        `has: [{ type: 'host', ... }]` matcher: OpenNext
+ *                        ignores the host condition, so the matcher
+ *                        matched EVERY host and 404ed all surfaces
+ *                        (2027-01-02 production outage, hotfix 65005e1).
+ *                        Host checks belong in middleware code, where
+ *                        the request host is read explicitly. (The
+ *                        headers() `has: host` rule in next.config.ts
+ *                        is a different mechanism — verified live
+ *                        2027-01-02 not to leak its noindex header to
+ *                        apex/study — and is out of scope.)
+ * 10. no-bespoke-panels  Residuals-fail: per-surface Cards/Quiz/Practice
+ *                        panel components outside Study/StudyForm must
+ *                        render the shared StudyForm panels
+ *                        (FlashcardDeck/QuizPanel/PracticePanel, or the
+ *                        shared RubricPromptList). A bespoke panel
+ *                        implementation fails until migrated. Etch,
+ *                        Cooking, Writing and Travel are not Study-form
+ *                        surfaces and are out of scope.
+ * 11. no-dead-player-css Residuals-fail: per-surface player CSS
+ *                        (.-video/.-chapters/.-speed/.-tiers/.-player
+ *                        classes) left behind by the shared LecturePlayer
+ *                        migration must be deleted, not kept as dead
+ *                        weight that can drift back into use. A player
+ *                        class no component references fails.
  *
  * Checks are pure functions over a {path: content} tree so --self-test
  * can seed one violation per check in memory and prove each fails,
- * plus a clean fixture that must pass all eight.
+ * plus a clean fixture that must pass every check.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { dirname, join, relative } from 'node:path'
@@ -89,6 +114,7 @@ export function loadTree(root) {
     }
   }
   addDir('src/components', ['.tsx', '.ts'])
+  addDir('src/app', ['.tsx', '.ts'])
   addDir('src/styles', ['.scss', '.css'])
   addDir('src/app/sites', ['.tsx', '.ts'])
   for (const f of [
@@ -405,6 +431,77 @@ function checkH1ScaleTokens(tree) {
   return v
 }
 
+/** Strip // and block comments so prose mentioning a banned pattern
+ *  (e.g. the middleware postmortem comment) does not trip the gate. */
+function stripComments(content) {
+  return content
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/(^|[^:])\/\/.*$/gm, '$1')
+}
+
+function checkNoHasHostMatcher(tree) {
+  const v = []
+  for (const p of ['src/middleware.ts']) {
+    if (!tree[p]) continue
+    const code = stripComments(tree[p])
+    if (/\bhas\s*:/.test(code) && /type\s*:\s*['"]host['"]/.test(code)) {
+      v.push(`${p}: \`has: [{ type: 'host', ... }]\` matcher is forbidden — OpenNext ignores the host condition and the matcher 404s every surface (2027-01-02 outage); check the request host in middleware code instead`)
+    } else if (/matcher/.test(code) && /type\s*:\s*['"]host['"]/.test(code)) {
+      v.push(`${p}: host-typed matcher condition is forbidden — OpenNext ignores it and it matches every host (2027-01-02 outage); check the request host in middleware code instead`)
+    }
+  }
+  return v
+}
+
+const SHARED_PANEL_RENDERERS =
+  /<(FlashcardDeck|QuizPanel|PracticePanel|RubricPromptList)[\s>]/
+const NON_STUDY_FORM_DIRS = [
+  'src/components/Study/', 'src/components/StudyForm/',
+  'src/components/shared/', 'src/components/Etch/',
+  'src/components/Cooking/', 'src/components/Writing/',
+  'src/components/Travel/',
+]
+
+function checkNoBespokePanels(tree) {
+  const v = []
+  for (const [p, c] of entries(tree)) {
+    if (!isComponent(p)) continue
+    if (NON_STUDY_FORM_DIRS.some((d) => p.startsWith(d))) continue
+    const panels = functionBlocks(c,
+      '\\w*(?:Flashcards|Cards|Quiz|Practice|SrsSession)(?:Tab|Panel|Item|Detail)?')
+    for (const b of panels) {
+      if (SHARED_PANEL_RENDERERS.test(b.body)) continue
+      v.push(`${p}: ${b.name} is a bespoke Cards/Quiz/Practice panel (does not render shared FlashcardDeck/QuizPanel/PracticePanel/RubricPromptList) — migrate it to src/components/StudyForm/StudyForm.tsx`)
+    }
+  }
+  return v
+}
+
+function checkNoDeadPlayerCss(tree) {
+  const v = []
+  const usage = entries(tree)
+    .filter(([p]) => /\.(ts|tsx)$/.test(p))
+    .map(([, c]) => c).join('\n')
+  const seen = new Set()
+  for (const [p, c] of entries(tree)) {
+    if (!/^src\/styles\/.*\.(scss|css)$/.test(p)) continue
+    for (const m of c.matchAll(/\.([a-z][a-z0-9-]*(?:-(?:player|video|chapters?|speed|tiers)))\b/g)) {
+      const cls = m[1]
+      if (seen.has(cls)) continue
+      seen.add(cls)
+      if (usage.includes(cls)) continue
+      // Dynamically constructed class names (prefix + template
+      // literal) count as used: never flag what we cannot prove dead.
+      const prefix = cls.slice(0, cls.lastIndexOf('-') + 1)
+      const prefixSegments = prefix.split('-').filter(Boolean).length
+      if (prefixSegments >= 2 &&
+          (usage.includes(prefix + '${') || usage.includes('`' + prefix))) continue
+      v.push(`${p}: .${cls} is dead player CSS (no component references it since the shared LecturePlayer migration) — delete it`)
+    }
+  }
+  return v
+}
+
 export const CHECKS = [
   ['life-hub-href', checkLifeHubHref],
   ['apex-200-masking', checkApex200Masking],
@@ -414,6 +511,9 @@ export const CHECKS = [
   ['tier-label-format', checkTierLabelFormat],
   ['footer-completeness', checkFooterCompleteness],
   ['h1-scale-tokens', checkH1ScaleTokens],
+  ['no-has-host-matcher', checkNoHasHostMatcher],
+  ['no-bespoke-panels', checkNoBespokePanels],
+  ['no-dead-player-css', checkNoDeadPlayerCss],
 ]
 
 export function runGate(tree, env = process.env) {
@@ -449,12 +549,16 @@ function cleanFixture() {
         return null
       }`,
     'wrangler.jsonc': '{ "assets": { "not_found_handling": "none" } }',
+    'src/middleware.ts': `
+      // OpenNext ignores \`has: host\` matchers; host checks live here.
+      export function middleware() {}
+      export const config = { matcher: ['/((?!_next/static).*)'] }`,
     'src/components/shared/LecturePlayer.tsx': `
       export default function LecturePlayer({ title }) {
         const tier = 'short'
         return (<div>
           <button>{tier === 'short' ? 'Short' : 'Deep-dive'} · 9:29</button>
-          <video controls aria-label={title} />
+          <video className="lecture-player-video" controls aria-label={title} />
         </div>)
       }`,
     'src/components/Study/StudySection.tsx': `
@@ -472,6 +576,7 @@ function cleanFixture() {
       export { SURFACE_CHROME }`,
     'src/styles/_tokens.scss': ':root { --h1-study: clamp(1.625rem, 5vw, 2.75rem); --h1-editorial: clamp(2.25rem, 6vw, 3.5rem); }',
     'src/styles/_study.scss': '.study { h1 { font-size: var(--h1-study); } }',
+    'src/styles/_lecture-player.scss': '.lecture-player-video { width: 100%; }',
     'src/styles/globals.scss': 'h1 { font-size: var(--h1-editorial); }',
   }
 }
@@ -485,7 +590,7 @@ function selfTest() {
       console.log(`SELF-TEST FAIL clean fixture: ${r.name}: ${r.violations.join('; ')}`)
     }
   }
-  if (!failures) console.log('SELF-TEST clean fixture: all 8 checks pass')
+  if (!failures) console.log(`SELF-TEST clean fixture: all ${CHECKS.length} checks pass`)
 
   const seeds = [
     ['life-hub-href', (t) => {
@@ -529,6 +634,24 @@ function selfTest() {
     ['h1-scale-tokens', (t) => {
       t['src/styles/_history.scss'] = '.history { h1 { font-size: clamp(2.25rem, 6vw, 3.5rem); } }'
     }],
+    ['no-has-host-matcher', (t) => {
+      t['src/middleware.ts'] = `
+        export function middleware() {}
+        export const config = { matcher: [
+          { source: '/:path*', has: [{ type: 'host', value: 'chemistry.paulpan.net' }] },
+        ] }`
+    }],
+    ['no-bespoke-panels', (t) => {
+      t['src/components/Art/ArtUnit.tsx'] = `
+        function Flashcards({ cards }) {
+          const [i, setI] = useState(0)
+          return <section><button onClick={() => setI(i + 1)}>Again</button></section>
+        }
+        function Quiz({ items }) { return <section>{items.length}</section> }`
+    }],
+    ['no-dead-player-css', (t) => {
+      t['src/styles/_art.scss'] = '.art-video { width: 100%; } .art-chapters { margin: 0; }'
+    }],
   ]
   for (const [name, mutate] of seeds) {
     const tree = cleanFixture()
@@ -541,7 +664,7 @@ function selfTest() {
       console.log(`SELF-TEST seeded ${name}: correctly fails (${result.violations.length} violation(s))`)
     }
   }
-  console.log(failures ? `SELF-TEST: ${failures} failure(s)` : 'SELF-TEST: PASS (clean passes, all 8 seeded violations fail)')
+  console.log(failures ? `SELF-TEST: ${failures} failure(s)` : `SELF-TEST: PASS (clean passes, all ${seeds.length} seeded violations fail)`)
   return failures ? 1 : 0
 }
 
@@ -565,7 +688,7 @@ if (args.includes('--self-test')) {
     }
   }
   console.log(failed
-    ? `ui-parity gate: ${failed}/8 checks FAILED`
-    : 'ui-parity gate: all 8 checks PASS')
+    ? `ui-parity gate: ${failed}/${results.length} checks FAILED`
+    : `ui-parity gate: all ${results.length} checks PASS`)
   process.exit(failed ? 1 : 0)
 }
