@@ -254,6 +254,7 @@ export function SignInForm({
     | 'earth-astronomy'
     | 'physics'
     | 'economics'
+    | 'life'
   /** Same-site path to land on after sign-in (validated server-side). */
   next?: string
 }) {
@@ -432,6 +433,7 @@ export function SignUpForm({
     | 'earth-astronomy'
     | 'physics'
     | 'economics'
+    | 'life'
   next?: string
 }) {
   const [name, setName] = useState('')
@@ -738,6 +740,7 @@ export function AccountPanel({
     | 'earth-astronomy'
     | 'physics'
     | 'economics'
+    | 'life'
 } = {}) {
   const router = useRouter()
   const [user, setUser] = useState<SessionUser | null | undefined>(undefined)

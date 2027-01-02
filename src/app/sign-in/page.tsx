@@ -18,6 +18,7 @@ import {
   historyHomeHref,
   artHomeHref,
   faithtechHomeHref,
+  lifeHomeHref,
   literatureHomeHref,
   physicsHomeHref,
   mathHomeHref,
@@ -109,6 +110,8 @@ export default async function Page({
                               ? earthAstronomyHomeHref(host)
                             : surface === 'economics'
                               ? economicsHomeHref(host)
+                            : surface === 'life'
+                              ? lifeHomeHref(host)
                               : '/'
       }
       backLabel={
@@ -138,6 +141,8 @@ export default async function Page({
                                 ? 'Earth & Astronomy'
                               : surface === 'economics'
                                 ? 'Economics & Finance'
+                              : surface === 'life'
+                                ? 'Practical Life'
                                 : 'Study'
       }
       mergePrompt={!cooking}

@@ -14,6 +14,8 @@
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv ./cloudflare-env.d.ts",
     "citations": "node scripts/citation-coverage.mjs",
+    "life:gates": "node scripts/life-gates.mjs",
+    "life:content": "node scripts/generate-life-content.mjs",
     "bsb": "node scripts/generate-bsb-verses.mjs",
     "geography:sync": "node scripts/geography-sync-content.mjs",
     "geography:gates": "node scripts/geography-gates.mjs --self-test",

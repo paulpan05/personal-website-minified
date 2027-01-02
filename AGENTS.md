@@ -650,3 +650,29 @@ Workers via OpenNext. Canonical origin:
   never add economics URIs to another surface's project). Sites
   Hub + footer domain-paired, not main nav. Gates in
   `tests/economics.spec.ts`. Full detail: `docs/economics.md`.
+
+## Practical Life
+
+- Practical Life at life.paulpan.net + life.panpaul.com root (home
+  `/`, tracks `/life/<track>`, modules `/life/<track>/<module>`,
+  review `/life/review`, sources `/life/sources`; preview home
+  `/life` on dev hosts); other real hosts 404 those paths, life
+  hosts 404 other apps' paths. Public signed-out and indexable,
+  sign-in only for progress; Sites Hub only (not nav/footer;
+  footer five links only, Jan 1, 2027) listing domain-paired;
+  life hosts serve their own sitemap. Eight tracks,
+  Normal = every module, Accelerated = core subset with deferred
+  visible; counts derived. Content integrated by
+  `scripts/generate-life-content.mjs` from the writers' content
+  directory into per-track static assets
+  (`public/life-data/track-<x>.json`, fetched at render so the
+  corpus stays out of the Worker bundle; only summaries bundled),
+  each module fingerprinted against its full source record.
+  Gates: `scripts/life-gates.mjs` + `tests/life.spec.ts`.
+  Progress key `life`, surface-scoped `/api/state`; lectures
+  private R2 `practical-life/<module>/short|deep/` via
+  `/api/life-lecture/...` signed token, manifest empty until media
+  renders from audited source (outline state, no dead toggle).
+  Google SSO own project (`LIFE_GOOGLE_*`, inert until console
+  setup; never add life URIs to another project). Full detail:
+  `docs/life.md`.

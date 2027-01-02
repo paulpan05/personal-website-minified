@@ -29,6 +29,7 @@ import {
   isMathHost,
   isLiteratureHost,
   isFaithTechHost,
+  isLifeHost,
   isPhysicsHost,
   isStudyHost,
   isTravelHost,
@@ -97,6 +98,13 @@ export async function generateMetadata(): Promise<Metadata> {
       description:
         'Technology in service of the church: theology, Bible software, AI ethics, media, missions, discipleship, privacy, and tentmaking.',
       robots: { index: false, follow: false },
+    }
+  }
+  if (isLifeHost(host)) {
+    return {
+      title: 'Practical Life',
+      description: 'The practical competence of adult life: health, money, home, work, law and safety, relationships, digital life, and life administration, taught in depth with cited sources.',
+      alternates: { canonical: '/' },
     }
   }
   if (isGeographyHost(host)) {
@@ -271,6 +279,11 @@ export default async function Home() {
   if (isPhysicsHost(host)) {
     const { PhysicsHome } = await import('@/components/Physics/PhysicsHome')
     return <PhysicsHome homeHref="/" />
+  }
+  if (isLifeHost(host)) {
+    const { LifeHome } = await import('@/components/Life/LifeApp')
+    const { LIFE_SUMMARIES, LIFE_TRACKS } = await import('@/lib/life/content')
+    return <LifeHome homeHref="/" tracks={LIFE_TRACKS} modules={LIFE_SUMMARIES} />
   }
   if (isEtchHost(host)) {
     const { EtchHome } = await import('@/components/Etch/EtchApp')

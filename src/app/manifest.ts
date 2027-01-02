@@ -11,6 +11,7 @@ import {
   isBiologyHost,
   isLiteratureHost,
   isFaithTechHost,
+  isLifeHost,
   isPhysicsHost,
   isStudyHost,
   isTravelHost,
@@ -49,6 +50,8 @@ export default async function manifest(): Promise<MetadataRoute.Manifest> {
                           ? 'Faith Tech'
                           : isPhysicsHost(host)
                             ? 'Physics'
+                          : isLifeHost(host)
+                            ? 'Practical Life'
                             : isStudyHost(host)
             ? 'Study Hub'
             : isTravelHost(host)

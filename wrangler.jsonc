@@ -41,6 +41,12 @@
 		"APOLOGETICS_GOOGLE_CLIENT_ID": "1084910595152-j0grf1v82jte9i57pko6ededchseo02d.apps.googleusercontent.com",
 		"ART_GOOGLE_CLIENT_ID": "1009395662102-9jsscei34b3ceju1f4od92c57q77sc9t.apps.googleusercontent.com",
 		"BIOLOGY_GOOGLE_CLIENT_ID": "840290238342-cb06vsp12m1vql7vgfi8brfpftffc595.apps.googleusercontent.com",
+		// Practical Life own Google project. Dashboard var name is
+		// PRACTICAL_LIFE_* (below); the code reads LIFE_GOOGLE_CLIENT_ID
+		// (src/lib/study/auth.ts), so both names carry the same client
+		// ID until they are unified (same pattern as ECON/ECONOMICS).
+		// Secret stays dashboard-only; SSO inert until both are set.
+		"LIFE_GOOGLE_CLIENT_ID": "416487010042-hmeb96g8qbi3i05d3pqvgfkcp4e6mi3u.apps.googleusercontent.com",
 		"CF_ACCESS_TEAM_DOMAIN": "https://paulpan.cloudflareaccess.com",
 		"CHEMISTRY_GOOGLE_CLIENT_ID": "1025883478679-bts5n0drkjo1itiaiv526ke1pdmen38m.apps.googleusercontent.com",
 		"COOKING_GOOGLE_CLIENT_ID": "830424649655-57o4h68g081g64bv7eq77822fh27r9ff.apps.googleusercontent.com",

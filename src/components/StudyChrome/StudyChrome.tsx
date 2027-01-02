@@ -55,6 +55,7 @@ function isEtchRoute(pathname: string): boolean {
     'literature',
     'art',
     'faithtech',
+    'life',
     'earth-astronomy',
     'physics',
     'economics',
@@ -117,6 +118,10 @@ function isArtRoute(pathname: string): boolean {
 
 function isFaithTechRoute(pathname: string): boolean {
   return pathname === '/faithtech' || pathname.startsWith('/faithtech/')
+}
+
+function isLifeRoute(pathname: string): boolean {
+  return pathname === '/life' || pathname.startsWith('/life/')
 }
 
 /** Routes that only exist on physics-serving hosts. */
@@ -1223,6 +1228,46 @@ function MathFooter({
   )
 }
 
+function LifeNav({ parentSite, homeHref }: { parentSite: ParentSite; homeHref: string }) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) { setMenuPathname(pathname); setMenuOpen(false) }
+  const homeActive = pathname === homeHref
+  return (
+    <nav className="site-nav study-nav life-nav" aria-label="Practical Life"
+      onKeyDown={(e) => { if (e.key === 'Escape') setMenuOpen(false) }}>
+      <Link href={homeHref} className={`site-wordmark${homeActive ? ' active' : ''}`} aria-current={homeActive ? 'page' : undefined}>Practical Life</Link>
+      <span id="life-nav-menu" className={`site-links${menuOpen ? ' open' : ''}`} onClick={() => setMenuOpen(false)}>
+        <Link href={homeHref} aria-current={homeActive ? 'page' : undefined} className={[homeActive ? 'active' : '', 'collapsible'].join(' ').trim()}>Tracks</Link>
+        <Link href="/life/review" className="collapsible">Review</Link>
+        <Link href="/life/sources" className="collapsible">Sources</Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>{parentSite.hubLabel} <span aria-hidden="true">↗</span></a>
+      </span>
+      <button type="button" className="nav-toggle" aria-expanded={menuOpen} aria-controls="life-nav-menu" onClick={() => setMenuOpen((o) => !o)}>
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function LifeFooter({ parentSite, homeHref, mainSite }: { parentSite: ParentSite; homeHref: string; mainSite: MainSite }) {
+  return (
+    <footer className="site-footer study-footer life-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="Practical Life home">Practical Life</Link>
+      <nav className="site-links" aria-label="Practical Life footer">
+        <Link href={homeHref}>Tracks</Link>
+        <Link href="/life/review">Review</Link>
+        <Link href="/life/sources">Sources</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={parentSite.href}>{parentSite.hubLabel} <span aria-hidden="true">↗</span></a>
+      </nav>
+    </footer>
+  )
+}
+
 function EconomicsNav({
   parentSite,
   homeHref,
@@ -1819,6 +1864,8 @@ export default function SiteChrome({
   artHomeHref,
   faithtechHost,
   faithtechHomeHref,
+  lifeHost,
+  lifeHomeHref,
   physicsHost,
   physicsHomeHref,
   economicsHost,
@@ -1862,6 +1909,8 @@ export default function SiteChrome({
   artHomeHref: string
   faithtechHost: boolean
   faithtechHomeHref: string
+  lifeHost: boolean
+  lifeHomeHref: string
   physicsHost: boolean
   /** Physics home: `/` on its hosts, `/physics` on previews. */
   physicsHomeHref: string
@@ -1878,18 +1927,22 @@ export default function SiteChrome({
   const travel = travelHost || isTravelRoute(pathname)
   const cooking = !travel && (cookingHost || isCookingRoute(pathname))
   const writing = !cooking && (writingHost || isWritingRoute(pathname))
+  const life =
+    !cooking && !writing && (lifeHost || isLifeRoute(pathname))
   const faithtech =
-    !cooking && !writing && (faithtechHost || isFaithTechRoute(pathname))
+    !cooking && !writing && !life && (faithtechHost || isFaithTechRoute(pathname))
   const physics =
     !cooking &&
     !writing &&
+    !life &&
     !faithtech &&
     (physicsHost || isPhysicsRoute(pathname))
   const apologetics =
-    !cooking && !writing && !faithtech && !physics && (apologeticsHost || isApologeticsRoute(pathname))
+    !cooking && !writing && !life && !faithtech && !physics && (apologeticsHost || isApologeticsRoute(pathname))
   const earthAstronomy =
     !cooking &&
     !writing &&
+    !life &&
     !faithtech &&
     !physics &&
     !apologetics &&
@@ -1897,6 +1950,7 @@ export default function SiteChrome({
   const geography =
     !cooking &&
     !writing &&
+    !life &&
     !faithtech &&
     !physics &&
     !apologetics &&
@@ -1905,6 +1959,7 @@ export default function SiteChrome({
   const history =
     !cooking &&
     !writing &&
+    !life &&
     !faithtech &&
     !physics &&
     !apologetics &&
@@ -1914,6 +1969,7 @@ export default function SiteChrome({
   const math =
     !cooking &&
     !writing &&
+    !life &&
     !faithtech &&
     !physics &&
     !apologetics &&
@@ -1924,6 +1980,7 @@ export default function SiteChrome({
   const biology =
     !cooking &&
     !writing &&
+    !life &&
     !faithtech &&
     !physics &&
     !apologetics &&
@@ -1934,6 +1991,7 @@ export default function SiteChrome({
   const literature =
     !cooking &&
     !writing &&
+    !life &&
     !faithtech &&
     !physics &&
     !apologetics &&
@@ -1945,6 +2003,7 @@ export default function SiteChrome({
   const art =
     !cooking &&
     !writing &&
+    !life &&
     !faithtech &&
     !physics &&
     !apologetics &&
@@ -1957,11 +2016,13 @@ export default function SiteChrome({
   const economics =
     !cooking &&
     !writing &&
+    !life &&
     !apologetics &&
     (economicsHost || isEconomicsRoute(pathname))
   const etch =
     !cooking &&
     !writing &&
+    !life &&
     !faithtech &&
     !physics &&
     !apologetics &&
@@ -1977,6 +2038,7 @@ export default function SiteChrome({
   const study =
     !cooking &&
     !writing &&
+    !life &&
     !faithtech &&
     !physics &&
     !apologetics &&
@@ -1998,6 +2060,8 @@ export default function SiteChrome({
         <CookingNav parentSite={parentSite} />
       ) : writing ? (
         <WritingNav parentSite={parentSite} homeHref={writingHomeHref} />
+      ) : life ? (
+        <LifeNav parentSite={parentSite} homeHref={lifeHomeHref} />
       ) : faithtech ? (
         <FaithTechNav parentSite={parentSite} homeHref={faithtechHomeHref} />
       ) : physics ? (
@@ -2037,6 +2101,8 @@ export default function SiteChrome({
         <CookingFooter parentSite={parentSite} />
       ) : writing ? (
         <WritingFooter parentSite={parentSite} homeHref={writingHomeHref} />
+      ) : life ? (
+        <LifeFooter parentSite={parentSite} homeHref={lifeHomeHref} mainSite={mainSite} />
       ) : faithtech ? (
         <FaithTechFooter parentSite={parentSite} homeHref={faithtechHomeHref} mainSite={mainSite} />
       ) : physics ? (

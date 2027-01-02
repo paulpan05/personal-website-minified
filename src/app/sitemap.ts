@@ -12,6 +12,7 @@ import {
   isMathHost,
   isLiteratureHost,
   isFaithTechHost,
+  isLifeHost,
   isApologeticsHost,
   isTravelHost,
   isPhysicsHost,
@@ -50,5 +51,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   )
     return []
   const { domain } = mainSiteForHost(host)
+  if (isLifeHost(host)) {
+    // Practical Life is public and indexable (owner-approved plan
+    // default): its sitemap names the life origin paired with the
+    // serving domain, derived from the registry summaries.
+    const { LIFE_SUMMARIES, LIFE_TRACKS } = await import('@/lib/life/content')
+    const origin = `https://life.${domain}`
+    return [
+      { url: origin },
+      { url: `${origin}/life/review` },
+      { url: `${origin}/life/sources` },
+      ...LIFE_TRACKS.map((t) => ({ url: `${origin}/life/${t.slug}` })),
+      ...LIFE_SUMMARIES.map((m) => ({ url: `${origin}/life/${m.trackSlug}/${m.id}` })),
+    ]
+  }
   return [{ url: `https://${domain}` }, { url: `https://${domain}/sites` }]
 }

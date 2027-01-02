@@ -353,6 +353,16 @@ export const LITERATURE_DEF = {
 } as const
 
 
+export const LIFE_DEF = {
+  id: 'life',
+  label: 'Practical Life',
+  navLabel: 'Practical Life',
+  route: '/',
+  navGroup: 'Practical Life',
+  blurb:
+    'The practical competence of adult life: health, money, home, work, law and safety, relationships, digital life, and life administration.',
+} as const
+
 export const FAITHTECH_DEF = {
   id: 'faithtech',
   label: 'Faith Tech',
@@ -455,6 +465,7 @@ export type AssessmentSection =
   // src/lib/economics/sections.ts; never in Study nav/hub). Each
   // live section is its own progress key, like a Study section.
   | EconomicsSection
+  | typeof LIFE_DEF.id
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   ...STUDY_SECTIONS,
@@ -472,6 +483,7 @@ export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   EARTH_ASTRONOMY_DEF.id,
   PHYSICS_DEF.id,
   ...(ECONOMICS_SECTION_IDS as EconomicsSection[]),
+  LIFE_DEF.id,
 ]
 
 export function isAssessmentSection(
@@ -492,7 +504,8 @@ export function isAssessmentSection(
     value === FAITHTECH_DEF.id ||
     value === EARTH_ASTRONOMY_DEF.id ||
     value === PHYSICS_DEF.id ||
-    isEconomicsSection(value)
+    isEconomicsSection(value) ||
+    value === LIFE_DEF.id
   )
 }
 
