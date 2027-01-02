@@ -5830,7 +5830,7 @@
    "accelerated": false,
    "entry": {
     "why": "Whether returns are predictable — and whether predictability means mispricing or varying risk compensation — is asset pricing's longest argument.",
-    "plainAnswer": "Expected bond term premiums and equity risk premiums appear to vary over time with yields and valuation ratios — expected returns, which are not directly observed, must be distinguished from realised returns, which mix expected return with news. Forecast performance is judged out of sample, not by in-sample fit. The evidence is real but fragile: in-sample fits flatter, out-of-sample performance is modest, and rational discount-rate variation can explain predictability without inefficiency — one side of a live debate, not a settled fact.",
+    "plainAnswer": "Expected bond term premiums and equity risk premiums appear to vary over time with yields and valuation ratios — expected returns, which are not directly observed, must be distinguished from realised returns, which mix expected return with news. Forecast performance is judged out of sample, not by in-sample fit. The evidence is real but fragile: fits on the same data used to discover them flatter, out-of-sample performance is modest, and rational discount-rate variation can explain predictability without inefficiency — one side of a live debate.",
     "canSay": [
      "Decompose yields into expected rates and term premium",
      "Evaluate return-predictability regressions with proper scepticism",
@@ -5857,7 +5857,7 @@
        ]
       },
       {
-       "text": "Forward rates equal expected future spot rates only if term premiums are zero, which evidence rejects as a general claim.",
+       "text": "A given forward rate equals the expected future spot rate only if that forward’s own forward premium is zero; yield term premiums at other maturities can be nonzero while one forward premium is zero, and evidence rejects zero premiums as a general claim.",
        "sourceRefs": [
         {
          "sourceId": "bkm",
@@ -5898,7 +5898,7 @@
        ]
       },
       {
-       "text": "A single factor summarising forward rates captures much of that in-sample predictability in the cited research tradition.",
+       "text": "A single factor summarising forward rates captures much of that in-sample predictability in the Cochrane and Piazzesi (2005) forward-rate factor research.",
        "sourceRefs": [
         {
          "sourceId": "cochrane",
@@ -5948,7 +5948,7 @@
        ]
       },
       {
-       "text": "Persistent predictors with persistent errors bias conventional significance tests, overstating predictability evidence.",
+       "text": "Persistence combined with correlation between predictor innovations and return errors can bias finite-sample slope estimates and distort conventional significance tests (the Stambaugh bias), sometimes overstating predictability.",
        "sourceRefs": [
         {
          "sourceId": "bkm",
@@ -6017,7 +6017,7 @@
      ]
     },
     {
-     "text": "Forward rates equal expected future spot rates only if term premiums are zero, which evidence rejects as a general claim.",
+     "text": "A given forward rate equals the expected future spot rate only if that forward’s own forward premium is zero; yield term premiums at other maturities can be nonzero while one forward premium is zero, and evidence rejects zero premiums as a general claim.",
      "sourceRefs": [
       {
        "sourceId": "bkm",
@@ -6053,7 +6053,7 @@
      ]
     },
     {
-     "text": "A single factor summarising forward rates captures much of that in-sample predictability in the cited research tradition.",
+     "text": "A single factor summarising forward rates captures much of that in-sample predictability in the Cochrane and Piazzesi (2005) forward-rate factor research.",
      "sourceRefs": [
       {
        "sourceId": "cochrane",
@@ -6098,7 +6098,7 @@
      ]
     },
     {
-     "text": "Persistent predictors with persistent errors bias conventional significance tests, overstating predictability evidence.",
+     "text": "Persistence combined with correlation between predictor innovations and return errors can bias finite-sample slope estimates and distort conventional significance tests (the Stambaugh bias), sometimes overstating predictability.",
      "sourceRefs": [
       {
        "sourceId": "bkm",
@@ -6157,7 +6157,7 @@
      }
     },
     {
-     "text": "Long-horizon predictability is stronger statistically and less actionable practically",
+     "text": "Long-horizon regressions show higher R-squared, but overlapping returns leave few independent observations, so the apparent strength is fragile",
      "synthesis": {
       "justification": "Original synthesis of the trade-offs in unit 13.12 (Term-structure & risk premia in equities/bonds), drawn from its cited reading."
      }
@@ -6204,13 +6204,13 @@
     {
      "tex": "r_{t+1}=\\alpha+\\beta x_t+\\varepsilon_{t+1}",
      "spoken": "next return equals alpha plus beta times predictor plus error",
-     "meaning": "Predictive regression; persistence in x biases naive inference."
+     "meaning": "Predictive regression; persistence in x plus innovation correlation with return errors biases naive inference."
     }
    ],
    "figure": {
     "kind": "diagram",
-    "description": "Yield curve decomposition: observed curve versus expected-short-rate component, gap labelled term premium.",
-    "alt": "Two curves over maturity with shaded gap between them.",
+    "description": "Hypothetical yield curve decomposition (illustrative numbers, not observed data): yield versus expected-short-rate component, gap labelled term premium.",
+    "alt": "Hypothetical two curves over maturity (1, 5, 10 years) with the gap between yield and expected average short rate labelled term premium (0.0, 0.5, 0.8 percentage points).",
     "dataTable": [
      [
       "Maturity years",
@@ -6278,7 +6278,7 @@
      "assessedBy": "c7"
     },
     {
-     "claim": "What broke dividend-yield relations?",
+     "claim": "What can break dividend-yield relations?",
      "assessedBy": "c8"
     },
     {
@@ -6290,7 +6290,7 @@
      "assessedBy": "q2"
     },
     {
-     "claim": "In-sample return predictability with a persistent predictor often overstates evidence because:",
+     "claim": "In-sample return predictability with a persistent predictor can overstate evidence because:",
      "assessedBy": "q3"
     },
     {
@@ -6306,11 +6306,11 @@
      "assessedBy": "q6"
     },
     {
-     "claim": "Calculation: one-year forward rates for years 1-3 are 3%, 4%, 5%; a hypothetical expected short-rate path is 3%, 3.5%, 4%. Compute implied term premiums by year and state model-dependence caveats.",
+     "claim": "Calculation: one-year forward rates for years 1-3 are 3%, 4%, 5%; a hypothetical expected short-rate path is 3%, 3.5%, 4%. Compute implied forward premiums by year and the matching yield term premiums, and state model-dependence caveats.",
      "assessedBy": "p1"
     },
     {
-     "claim": "Code (Python, standard library): simulate returns with a persistent predictor unrelated to returns and show how often predictive regressions falsely reach significance.",
+     "claim": "Code (Python, standard library): simulate returns with a persistent predictor with true slope zero and innovation correlation -0.9, compared with a zero-correlation control and show how often predictive regressions falsely reach significance.",
      "assessedBy": "p2"
     }
    ],
@@ -8416,7 +8416,7 @@
    "id": "term-structure-risk-premia-c2",
    "unitId": "term-structure-risk-premia",
    "front": "When do forward rates equal expected spot rates?",
-   "back": "Only if term premiums are zero, which evidence rejects generally.",
+   "back": "Only if that forward’s own premium is zero, which evidence rejects generally.",
    "sourceRefs": [
     {
      "sourceId": "bkm",
@@ -8452,7 +8452,7 @@
    "id": "term-structure-risk-premia-c5",
    "unitId": "term-structure-risk-premia",
    "front": "Why do persistent predictors bias tests?",
-   "back": "Predictor persistence correlates with return errors, inflating t-statistics.",
+   "back": "Persistence plus innovation correlation can bias slope estimates and distort t-statistics, sometimes overstating predictability (Stambaugh bias).",
    "sourceRefs": [
     {
      "sourceId": "bkm",
@@ -8487,8 +8487,8 @@
   {
    "id": "term-structure-risk-premia-c8",
    "unitId": "term-structure-risk-premia",
-   "front": "What broke dividend-yield relations?",
-   "back": "Payout shifting from dividends toward buybacks changed what yields measure.",
+   "front": "What can break dividend-yield relations?",
+   "back": "Structural breaks, such as payout shifting from dividends toward buybacks, which change what the yield measures.",
    "sourceRefs": [
     {
      "sourceId": "bkm",
@@ -8692,7 +8692,7 @@
     "A contractual claim to specified payments ahead of shareholders",
     "A pooled claim whose value depends on a fund manager's skill",
     "A claim guaranteed against inflation by the issuing company",
-    "A residual claim paid after all other claimants in liquidation "
+    "A residual claim paid after all other claimants in liquidation"
    ],
    "correct": 0,
    "explanation": "Bonds are contractual and senior to equity; residual, pooled, and inflation-guaranteed describe other claims.",
@@ -9920,12 +9920,12 @@
    "question": "An upward-sloping yield curve by itself establishes that:",
    "options": [
     "Bond prices will fall over the coming year",
-    "The sum of expected-rate changes and term premium is positive",
+    "Expected average short rates relative to today's short rate, plus the long yield's term premium, sum to a positive amount",
     "The expectations hypothesis holds exactly",
-    "Short rates are certain to rise in future years regardless"
+    "Short rates are certain to rise in future years"
    ],
    "correct": 1,
-   "explanation": "An upward slope pins down only the sum: expected future short rates plus term premium. Either component alone could be negative if the other is larger; the slope by itself does not identify each part.",
+   "explanation": "Against today's short rate, an upward slope pins down only the sum of expected average short rates relative to today's rate plus the term premium. Either component alone could be negative if the other is larger; the slope by itself does not identify each part.",
    "sourceRefs": [
     {
      "sourceId": "bkm",
@@ -9941,10 +9941,10 @@
     "Inflation expectations are perfectly anchored",
     "Bonds are issued by a sovereign government",
     "The yield curve slopes upward at all maturities",
-    "Term premiums are zero across the curve"
+    "The forward premium for that specific forward is zero"
    ],
    "correct": 3,
-   "explanation": "Forwards embed term premium; equality needs that premium to vanish.",
+   "explanation": "A forward embeds its own forward premium; equality with the expected spot rate needs that forward's premium to vanish.",
    "sourceRefs": [
     {
      "sourceId": "bkm",
@@ -9955,7 +9955,7 @@
   {
    "id": "term-structure-risk-premia-q3",
    "unitId": "term-structure-risk-premia",
-   "question": "In-sample return predictability with a persistent predictor often overstates evidence because:",
+   "question": "In-sample return predictability with a persistent predictor can overstate evidence because:",
    "options": [
     "Conventional tests are biased when errors correlate with predictor innovations",
     "R-squared mechanically falls as samples grow longer over time",
@@ -9963,7 +9963,7 @@
     "Persistent predictors cannot be observed in real time"
    ],
    "correct": 0,
-   "explanation": "Stambaugh-type bias inflates predictive-regression significance.",
+   "explanation": "Stambaugh-type bias can distort predictive-regression inference, sometimes overstating significance; direction depends on the covariance structure.",
    "sourceRefs": [
     {
      "sourceId": "bkm",
@@ -11065,7 +11065,7 @@
    "difficulty": "calculation",
    "clarifying": [],
    "outline": [
-    "Term premiums by year from forwards 3%/4%/5% versus expected path 3%/3.5%/4%",
+    "Forward premiums by year from forwards 3%/4%/5% versus expected path 3%/3.5%/4%, reported separately from yield term premiums",
     "Forward-minus-expected-short-rate decomposition shown",
     "Model-dependence caveat stated: premiums are not directly observed"
    ],
@@ -11092,7 +11092,7 @@
    "synthesis": {
     "justification": "Original calculation practice problem applying unit 13.12 (Term-structure & risk premia in equities/bonds); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Calculation: one-year forward rates for years 1-3 are 3%, 4%, 5%; a hypothetical expected short-rate path is 3%, 3.5%, 4%. Compute implied term premiums by year and state model-dependence caveats."
+   "promptText": "Calculation: one-year forward rates for years 1-3 are 3%, 4%, 5%; a hypothetical expected short-rate path is 3%, 3.5%, 4%. Compute implied forward premiums by year and the matching yield term premiums, and state model-dependence caveats."
   },
   {
    "id": "term-structure-risk-premia-p2",
@@ -11101,7 +11101,7 @@
    "difficulty": "code",
    "clarifying": [],
    "outline": [
-    "Seeded persistent-predictor simulation unrelated to returns",
+    "Seeded simulation: true slope zero, persistent predictor, innovation correlation -0.9 versus a zero-correlation control",
     "False-significance frequency in predictive regressions reported",
     "Stambaugh/persistence bias named in interpretation"
    ],
@@ -11129,7 +11129,7 @@
    "synthesis": {
     "justification": "Original code practice problem applying unit 13.12 (Term-structure & risk premia in equities/bonds); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Code (Python, standard library): simulate returns with a persistent predictor unrelated to returns and show how often predictive regressions falsely reach significance."
+   "promptText": "Code (Python, standard library): simulate returns with a persistent predictor with true beta = 0 whose innovations correlate about -0.9 with return errors, and compare with a zero-correlation case and show how often predictive regressions falsely reach significance."
   },
   {
    "id": "alternative-investments-p1",

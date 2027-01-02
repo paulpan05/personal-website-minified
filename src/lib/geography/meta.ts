@@ -8,7 +8,7 @@ import type { GeographySectionMeta } from './types'
 
 export const GEOGRAPHY_CONTENT_PIN: ContentPin = {
  "surface": "geography",
- "version": "5c445fc3d2dbeed3",
+ "version": "872d7f6c2c4c3fe3",
  "counts": {
   "sections": 28,
   "units": 202,
@@ -17,148 +17,148 @@ export const GEOGRAPHY_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "africa": {
-   "sha256": "663fc60de1044cd233f7ea461dc431bb7700bd74a5a090dcfe408475ad1abf07",
-   "bytes": 501091,
+   "sha256": "3c84c19703b79e1e3779e617f6184863ce1d76b5c8f9139b5b2e4545431a3643",
+   "bytes": 533259,
    "units": 12
   },
   "americas": {
-   "sha256": "e2dd893f427bbae487976c0ff42c9fd5e639fa183132ad82f1a8e359141039b1",
-   "bytes": 339611,
+   "sha256": "9befc2c9436a9f150c0842ab9a165640c044f5a4f2bd5f91ab14a6db7ca37a72",
+   "bytes": 358621,
    "units": 8
   },
   "asia": {
-   "sha256": "7fdbb9590b87b83cc43146d81479b014275b6f5be989a1ee58150491e846ed8b",
-   "bytes": 637972,
+   "sha256": "6e24ecb6f87097385660ee7f87686aec8b0f8afaa9e5e38a7a547d319b538499",
+   "bytes": 672298,
    "units": 15
   },
   "atmosphere-climate": {
-   "sha256": "a8daa39da01c7d4c17c4c1d6367a215f02bdad6cf87f123da0b4c95556d5350e",
-   "bytes": 277401,
+   "sha256": "aa7011b7cb940aee0d0610308367b472f81baea7f04e5862fdde4df456a17a0f",
+   "bytes": 293500,
    "units": 9
   },
   "cartography": {
-   "sha256": "200cb1b3dcafd6b5d5499b2868a3fe7ff61794300937662852eecc903dcf1f38",
-   "bytes": 266781,
+   "sha256": "b22bb04dfed270f0639ad0b0d289d2f68c81378bc15e80af073bc677d1d94e81",
+   "bytes": 278993,
    "units": 7
   },
   "climate-change": {
-   "sha256": "062e887afa6c3af9eb329186feddec16b770a49664906c2617d6e71247968df5",
-   "bytes": 235110,
+   "sha256": "0d26ff46deff4be5cd31b5a22e699cde47ab6473e6ea5446f1dfa78bb3310601",
+   "bytes": 246825,
    "units": 7
   },
   "cultural-place": {
-   "sha256": "b5e0a96ee4e4cf436cc6617b6ceb718795510fa91ce88ea8ac221c03c0793e64",
-   "bytes": 296532,
+   "sha256": "4ede2ec5f33a14a351ee982fa4b3c7677bf8b7b366393302705070afcc96e535",
+   "bytes": 303557,
    "units": 7
   },
   "development-globalization": {
-   "sha256": "d2945a4aaf89424df175e1bbfe91bad542fb1df092418ca98352706c5788cc59",
-   "bytes": 299603,
+   "sha256": "9c7ba233e0da51db27de01339c2c22c612262262a26ea8e63398937f8aae4221",
+   "bytes": 308566,
    "units": 7
   },
   "economic-food": {
-   "sha256": "713f78efc3aba07ba0dce070c4492d291bb526a2d72d11532ec7b4dddb8e0412",
-   "bytes": 369431,
+   "sha256": "be263711a4c1fd11d1157c79e2fe46cb0c0785f32dd60a84aa74cf9bd2f1ea44",
+   "bytes": 379989,
    "units": 9
   },
   "europe": {
-   "sha256": "d8c3f957c76bd38456f351c118baf2160e9d8c696c24bc2b3233c6859bf3df25",
-   "bytes": 297749,
+   "sha256": "987ddf72082c20989513c991caa08c3b9e6e33d9a57d4da1eba90557e78f9a4f",
+   "bytes": 313446,
    "units": 7
   },
   "fieldwork-capstone": {
-   "sha256": "75f8caee3209d298c15a45a118bb10b81f085ae2797317f44de65184a52daf06",
-   "bytes": 261794,
+   "sha256": "776e665866d7899fdcd2836e23f7646258ab49644197a44f609bc00d5fcb3efa",
+   "bytes": 272370,
    "units": 6
   },
   "foundations-thought": {
-   "sha256": "0256f23b727cd8c03a074238bb839dfd9429b9e52394cd17444d4998c3458339",
-   "bytes": 243185,
+   "sha256": "f8f5237f1d3f3ca645d555130d96d78470fa7bf14f29b9c5ee3eabf5f58cfa11",
+   "bytes": 258344,
    "units": 6
   },
   "geomorphology": {
-   "sha256": "483e99898f97cd9273f81350db4002298ebcdb176ab4d7558a7ab833521fa60d",
-   "bytes": 286691,
+   "sha256": "05416d12a0e3e9eca5003edd7ec282347ca5c9c0fcdae8cd3351241576dd4e16",
+   "bytes": 299723,
    "units": 8
   },
   "gis-spatial-data": {
-   "sha256": "f0e4019b80eda33de49c220b6b82f27c1cfab900618ff858afc44f1673908f65",
-   "bytes": 299189,
+   "sha256": "1684dab5b080ce01416a0ee54347ab39575b4d2cff2a5c8b72ce5452b10047ac",
+   "bytes": 311929,
    "units": 8
   },
   "hazards-risk": {
-   "sha256": "eac64185af0784a1e6444c19c564c3cd435034f89c35a3bdf618d5bed5b34c0a",
-   "bytes": 213496,
+   "sha256": "3704a36acc2bf232aff82ea9982ea4f3d5d8bb335280b8a2a055b06b3611c9ec",
+   "bytes": 223794,
    "units": 6
   },
   "health-geography": {
-   "sha256": "2059a8b8b1b079ba8f3858ae532fac36b7ce18c3c7f82cad3750ddb684bf6ae5",
-   "bytes": 275321,
+   "sha256": "6d2233356ba0515f05a936f4b6be83c26ee6d9005e9fd074212cf1bf7c8f476a",
+   "bytes": 273074,
    "units": 6
   },
   "hydrology-water": {
-   "sha256": "e899e649128c59aafeb3a11f852e81117d2f6a0674ce30d357337946e72f43ba",
-   "bytes": 243900,
+   "sha256": "61a2b161c82d0a53576caf2126bf800db20041537aabf247e8d8311a5162b378",
+   "bytes": 254667,
    "units": 7
   },
   "oceania": {
-   "sha256": "09f95f9ea0ac19c742f626d0f6ea1a4dd7a531805e3545981b78c8a18d61a73c",
-   "bytes": 167225,
+   "sha256": "90a1e127c8c4480ed5c962e4e53d79635aebad6e3913ee4ff216fd418b93b0cd",
+   "bytes": 179429,
    "units": 4
   },
   "oceans-coasts-cryosphere": {
-   "sha256": "b82e96b808b0287867a309e0c50022a7d49494be1d2b45812860240542e49978",
-   "bytes": 243347,
+   "sha256": "6670f66ea4f57c9eb9626d4b6d1a5cd930726ce5dce0f2024747df5ae2a2a5f5",
+   "bytes": 254644,
    "units": 7
   },
   "oceans-polar": {
-   "sha256": "5aef218e6f36569cee0aeaf107f13cfbbd88d755cc3e3821007b670ac04e0fbb",
-   "bytes": 83792,
+   "sha256": "f5c8e058a5873036ee598b3465d3b94a7becc9b34106bd3c212965ba1bb3e101",
+   "bytes": 91553,
    "units": 2
   },
   "political-borders": {
-   "sha256": "073943c58be9c8ba1798a88443374d5d78bfd88d4d923e79e0ebd05ac0fa2eac",
-   "bytes": 264293,
+   "sha256": "a97ef4c713e8cb0dbe43b4d606649231208ba60b7ad3c2a8b0a7e03dfeb7c9ce",
+   "bytes": 274715,
    "units": 7
   },
   "population-migration": {
-   "sha256": "474eb4e350ac88fdb6bfc3f73482ebca54c632ffe118ba0b7b604436fdc72933",
-   "bytes": 315963,
+   "sha256": "20f291f93d0416c076bea05f02737e55f5e68b707f0be2c84fef45bb2f6bc0f5",
+   "bytes": 329207,
    "units": 8
   },
   "regional-framing": {
-   "sha256": "b2c67b09cd6763b38f40178c0bdddbe9d929c1b86087e8019050799168a93e1b",
-   "bytes": 82483,
+   "sha256": "afe03c5163585bb55958567443245941d8be277ee3851dbd6b020e718287ed39",
+   "bytes": 85786,
    "units": 2
   },
   "remote-sensing": {
-   "sha256": "f827c0e5c4cb8dd768c7ee0cf512245aea61e6eeb26dd5e4918cb2ac2419bc8e",
-   "bytes": 205713,
+   "sha256": "544953598fcb3c6d37c95329702f35617233376ff7e3a4274e85eb7e341d4d51",
+   "bytes": 208337,
    "units": 6
   },
   "soils-biogeography": {
-   "sha256": "457f97b759e8de27f864ff26fefbfce5ddaf449819d33cfa581ebbc759350e63",
-   "bytes": 257387,
+   "sha256": "7ab915f1eecddbaaa3bc0e3319179e70be0c72cb974bad04000899d50c2b7af2",
+   "bytes": 269579,
    "units": 8
   },
   "spatial-statistics": {
-   "sha256": "f7ac231bd4ae2b7eb367b1e5fa54a5047ae0e63088d8423da8759940c2b6779a",
-   "bytes": 287728,
+   "sha256": "efe4926bc22d25e26d9be73a9a07a16d2a1d8d27da4c0bfe3781286b03c58b0e",
+   "bytes": 299133,
    "units": 7
   },
   "transport-mobility": {
-   "sha256": "00db7967b92be680cd021680cd52e7129a7c4c06549e5d90d9672b6cfe92cd26",
-   "bytes": 255262,
+   "sha256": "fc37a8cbc56db01bd1de732ebc748245f47c91b505a5ec5f8afaebe8cf052fee",
+   "bytes": 262559,
    "units": 7
   },
   "urban-housing": {
-   "sha256": "e73ebf15f2a018cf99a43f62a49370144f95f55282da85867c7671436de33393",
-   "bytes": 316793,
+   "sha256": "c4fda49af1f75b71f8fc4d0ef3c0ad37c4528923f6c50b719ee6fe3f2419afa8",
+   "bytes": 327707,
    "units": 9
   },
   "map-data": {
-   "sha256": "15566e61f6087895d72a449a18571fc23364e944ce51d0a36cada54dc0a3a2ff",
-   "bytes": 165854,
+   "sha256": "22f3885276c1d88058af24f8c653e421232631b127ed7117a033513696b8ace5",
+   "bytes": 187389,
    "units": 0
   }
  }
@@ -335,7 +335,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
    },
    {
     "id": "choropleths-done-honestly",
-    "title": "Thematic mapping I: choropleths done honestly (normalization, breaks, MAUP)",
+    "title": "Thematic mapping I: choropleths done honestly (normalisation, breaks, MAUP)",
     "section": "cartography",
     "order": 5,
     "accelerated": true,
@@ -769,7 +769,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
     "accelerated": true,
     "hoursNormal": 4,
     "hoursAccelerated": 2.6,
-    "entryLead": "Every geographic dataset is about someone's home, livelihood, ancestors, or movements, and collecting it creates obligations that outlast the project",
+    "entryLead": "Geographic data can bear on someone's home, livelihood, ancestors, or movements even when collected for physical or environmental research, and where it does, collecting it creates obligations that outlast the project; the obligations depend on context",
     "cards": 10,
     "quiz": 8,
     "practice": 2,
@@ -1908,7 +1908,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
     "accelerated": false,
     "hoursNormal": 4.5,
     "hoursAccelerated": 0,
-    "entryLead": "Most jobs in most economies are now in services, from street retail to global finance, yet services differ enormously in pay, tradability and geography",
+    "entryLead": "Services span most of the jobs learners will meet, from street retail to global finance — a claim about employment that needs employment-by-sector data, not the value-added share quoted below — yet services differ enormously in pay, tradability and geography",
     "cards": 10,
     "quiz": 8,
     "practice": 3,
@@ -2500,7 +2500,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
   "units": [
    {
     "id": "what-a-region-is-formal-functional-vernacular",
-    "title": "What a Region Is: Formal, Functional, and Vernacular Regions on Real Maps",
+    "title": "What a Region Is: Formal, Functional, and Vernacular Regions",
     "section": "regional-framing",
     "order": 1,
     "accelerated": true,
@@ -2514,7 +2514,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
    },
    {
     "id": "reading-regional-data-density-hierarchies-flows",
-    "title": "Reading Regional Data: Population Density, Urban Hierarchies, and Flow Maps Without Being Misled",
+    "title": "Reading Regional Data: Population Density, Urban Hierarchies, and Flows Without Being Misled",
     "section": "regional-framing",
     "order": 2,
     "accelerated": true,
@@ -2593,7 +2593,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
    },
    {
     "id": "western-africa-niger-delta-upper-guinea",
-    "title": "Western Africa III — Rivers, Forests, and Resources: Niger Delta to the Upper Guinea Highlands",
+    "title": "Western Africa III — Niger Delta to Upper Guinea: Rivers, Forests and Coastal Settings",
     "section": "africa",
     "order": 5,
     "accelerated": false,
@@ -2621,7 +2621,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
    },
    {
     "id": "middle-africa-resource-frontiers",
-    "title": "Middle Africa II — Resource Frontiers: Copper, Oil, and Mining Towns in the Congo–Angola–Gabon Arc",
+    "title": "Middle Africa II — Resource Frontiers: Local Purchasing and Enclave Tests in the Congo–Angola–Gabon Arc",
     "section": "africa",
     "order": 7,
     "accelerated": false,
@@ -2635,7 +2635,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
    },
    {
     "id": "eastern-africa-highlands",
-    "title": "Eastern Africa I — Ethiopian and East African Highlands: Altitude, Density, and Coffee Economies",
+    "title": "Eastern Africa I — Ethiopian and East African Highlands: Altitude, Density, and Coffee Yield",
     "section": "africa",
     "order": 8,
     "accelerated": true,
@@ -2784,7 +2784,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
    },
    {
     "id": "south-america-andes-altitude-mining-highland-cities",
-    "title": "South America I — Andes: Altitude Zonation, Mining, and Highland Cities from Bogotá to La Paz",
+    "title": "South America I — Andes: Altitude Zonation, Highland Livelihoods, and Highland Cities from Bogotá to La Paz",
     "section": "americas",
     "order": 6,
     "accelerated": false,
@@ -2798,7 +2798,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
    },
    {
     "id": "south-america-amazon-basin-deforestation-indigenous-territories",
-    "title": "South America II — Amazon Basin: Deforestation Fronts, River Cities, and Indigenous Territories",
+    "title": "South America II — Amazon Basin: Forest-Cover Change, River Cities, and Indigenous Territories",
     "section": "americas",
     "order": 7,
     "accelerated": true,
@@ -3054,7 +3054,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
   "units": [
    {
     "id": "northern-europe-nordic-baltic-systems",
-    "title": "Northern Europe — Nordic and Baltic Systems: Sparse Settlement, Welfare-State Urbanism, Baltic Sea Links",
+    "title": "Northern Europe — Nordic and Baltic Systems: Sparse Settlement, Services, and Baltic Sea Links",
     "section": "europe",
     "order": 1,
     "accelerated": true,
@@ -3124,7 +3124,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
    },
    {
     "id": "eastern-europe-poland-baltic-black-sea-corridor",
-    "title": "Eastern Europe I — Poland to the Baltic–Black Sea Corridor: Transition Economies and New Industrial Geographies",
+    "title": "Eastern Europe I — Poland to the Baltic–Black Sea Corridor: Industrial Districts and Freight Links",
     "section": "europe",
     "order": 6,
     "accelerated": true,
@@ -3138,13 +3138,13 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
    },
    {
     "id": "eastern-europe-ukraine-belarus-moldova-european-russia",
-    "title": "Eastern Europe II — Ukraine, Belarus, Moldova, and European Russia: Grain Belts, Energy Transit, War-Disrupted Systems",
+    "title": "Eastern Europe II — Ukraine, Belarus, Moldova, and European Russia: Grain, Freight and Boundary Representation",
     "section": "europe",
     "order": 7,
     "accelerated": false,
     "hoursNormal": 4,
     "hoursAccelerated": 0,
-    "entryLead": "Russia’s invasion of Ukraine disrupted lives and trade",
+    "entryLead": "Russia’s full-scale invasion of Ukraine, launched on 24 February 2022, disrupted lives and trade",
     "cards": 10,
     "quiz": 8,
     "practice": 3,
@@ -3181,7 +3181,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
     "accelerated": false,
     "hoursNormal": 3.5,
     "hoursAccelerated": 0,
-    "entryLead": "How far does Auckland’s influence extend? Compare its settlement footprint with Christchurch, then follow farm products to a port",
+    "entryLead": "How far does Auckland’s influence extend? Compare its estimated population with Christchurch under the same city definition, then follow farm products to a port",
     "cards": 10,
     "quiz": 8,
     "practice": 2,
@@ -3226,7 +3226,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
   "units": [
    {
     "id": "arctic-sea-ice-indigenous-homelands-shipping-resources",
-    "title": "The Arctic — Sea Ice, Indigenous Homelands, Shipping Routes, and Resource Frontiers",
+    "title": "The Arctic — Sea Ice, Indigenous Homelands, Shipping Distinctions and Access",
     "section": "oceans-polar",
     "order": 1,
     "accelerated": true,
@@ -3240,7 +3240,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
    },
    {
     "id": "antarctica-southern-ocean-ice-sheet-stations-treaty",
-    "title": "Antarctica and the Southern Ocean — Ice Sheet, Research Stations, Fisheries, and Treaty Geography",
+    "title": "Antarctica and the Southern Ocean — Ice Sheet, Treaty Rules and Fisheries Measurement",
     "section": "oceans-polar",
     "order": 2,
     "accelerated": false,

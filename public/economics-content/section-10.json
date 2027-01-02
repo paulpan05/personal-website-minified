@@ -4502,8 +4502,8 @@
    "normalWeek": 4,
    "accelerated": true,
    "entry": {
-    "why": "Housing is most households' largest expense and most cities' binding constraint on growth. Land economics, zoning incidence and rent-control evidence by design are where spatial equilibrium meets policy most consequentially.",
-    "plainAnswer": "Land near productive centers is valuable because access is valuable, so rents fall with distance to compensate households for rising transport costs, until bid rent reaches the agricultural rent at the city fringe. Restricting building where demand is high raises prices and transfers wealth to incumbent owners. Rent control protects sitting tenants and, depending on design, discourages maintenance and new supply; the design details decide the size of each effect.",
+    "why": "Housing is the largest expense for many households, and in high-demand cities limited building can restrict growth; in low-demand or shrinking cities it does not bind in the same way. Land economics, zoning incidence and rent-control evidence by design are where spatial equilibrium meets policy most consequentially.",
+    "plainAnswer": "Land near productive centers is valuable because access is valuable, so in the simplified single-centre city model, rents fall with distance to compensate households for rising transport costs (multiple centres and amenities can change the gradient), until bid rent reaches the agricultural rent at the city fringe. Restricting building where demand is high raises prices and can raise the scarcity value of existing housing while reducing some development rights. Rent control protects sitting tenants and, depending on design, discourages maintenance and new supply; the design details decide the size of each effect.",
     "canSay": [
      "Derive the bid-rent gradient from commuting costs and land substitution.",
      "Trace zoning incidence: who gains and who loses when supply is restricted in high-demand places.",
@@ -4512,7 +4512,7 @@
     "shouldNotClaim": [
      "That rent control has one effect regardless of design; coverage and vacancy decontrol change the predictions.",
      "That zoning restrictions are costless because they preserve neighborhood character; costs fall on excluded households measurably.",
-     "That historical land values before 1820 are precisely measured; Maddison-era reconstructions carry wide uncertainty."
+     "That rent-control effects estimated in one city and design transfer unchanged to another design or horizon."
     ],
     "whereItLands": "Transport investment in Unit 10.10 shifts these gradients, and regional policy in Unit 10.11 inherits the housing-supply constraint on where growth can go."
    },
@@ -4548,7 +4548,7 @@
        ]
       },
       {
-       "text": "The fringe is where household bid rent falls to agricultural rent; beyond it farming outbids housing, which is why the data table extends past the crossing instead of stopping inside the city.",
+       "text": "The fringe is where household bid rent falls to agricultural rent; beyond it farming outbids housing.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4571,7 +4571,7 @@
        ]
       },
       {
-       "text": "Restricting supply in high-productivity places imposes costs beyond the city: workers who would move to higher-productivity jobs cannot, lowering aggregate output as well as raising local rents. The excluded households are invisible in local politics.",
+       "text": "Restricting supply in high-productivity places imposes costs beyond the city: workers who would be more productive in those jobs cannot move, which can lower aggregate output as well as raising local rents. The excluded households are invisible in local politics.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4580,7 +4580,7 @@
        ]
       },
       {
-       "text": "Incidence falls predictably: incumbent owners gain scarcity value, renters and would-be entrants lose, and employers face higher wage demands to compensate for housing costs.",
+       "text": "Incidence is predictable in direction only with care: owners of existing housing can gain scarcity value, while owners of developable land can lose redevelopment rights, renters and would-be entrants lose, and employers face higher wage demands to compensate for housing costs.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4612,7 +4612,7 @@
        ]
       },
       {
-       "text": "Design changes predictions: vacancy decontrol lets rents reset between tenancies in existing units, which protects maintenance and turnover incentives there; a separate new-construction exemption is what preserves incentives to supply new units, and tying allowed increases to costs protects maintenance. Evaluating 'rent control' without design is meaningless.",
+       "text": "Design changes predictions: vacancy decontrol lets rents reset between tenancies, which strengthens landlords’ incentive to obtain vacant possession while incumbent tenants still have strong incentives to stay, so mobility effects are ambiguous; maintenance effects depend on enforcement and vacancy incentives. A separate new-construction exemption preserves incentives to supply new units, and tying allowed increases to qualifying costs can mitigate maintenance disincentives depending on compliance. Evaluating 'rent control' without design is meaningless.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4621,7 +4621,7 @@
        ]
       },
       {
-       "text": "In the design-conditional studies summarized in urban-economics texts, evidence patterns match the design logic: sitting tenants gain stability and lower rents, mobility falls as tenants hold controlled units, and supply and maintenance effects grow with coverage breadth and horizon.",
+       "text": "In named design-conditional studies — Diamond, McQuade and Qian on San Francisco rent control (2019), and Autor, Palmer and Pathak on Cambridge, Massachusetts decontrol (2014) — sitting tenants gain stability and lower rents and mobility falls (Diamond, McQuade and Qian, San Francisco); decontrol raised nearby property values (Autor, Palmer and Pathak, Cambridge). Supply and maintenance effects more broadly depend on coverage breadth, design and horizon.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4644,7 +4644,7 @@
      "heading": "Housing policy margins compared",
      "bullets": [
       {
-       "text": "Supply expansion, demand subsidies and tenant protection act on different margins: building lowers market rents broadly but slowly, subsidies help recipients and partly capitalize into rents where supply is inelastic, protection helps incumbents at entrants' expense.",
+       "text": "Supply expansion, demand subsidies and tenant protection act on different margins: building lowers market rents broadly but slowly, subsidies help recipients and partly capitalize into rents where supply is inelastic, protection can benefit covered incumbents while imposing costs on entrants, depending on design and supply responses.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4662,7 +4662,7 @@
        ]
       },
       {
-       "text": "Affordability is a ratio, not a price: incomes, transport costs and unit size belong in the measure, since cheap housing far from jobs can be expensive access.",
+       "text": "Affordability is usually measured as a housing-cost-to-income ratio or by income left after housing costs, not by price alone: incomes, transport costs and unit size belong in the measure, since cheap housing far from jobs can be expensive access.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4711,7 +4711,7 @@
      ]
     },
     {
-     "text": "The fringe is where household bid rent falls to agricultural rent; beyond it farming outbids housing, which is why the data table extends past the crossing instead of stopping inside the city.",
+     "text": "The fringe is where household bid rent falls to agricultural rent; beyond it farming outbids housing.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4729,7 +4729,7 @@
      ]
     },
     {
-     "text": "Restricting supply in high-productivity places imposes costs beyond the city: workers who would move to higher-productivity jobs cannot, lowering aggregate output as well as raising local rents. The excluded households are invisible in local politics.",
+     "text": "Restricting supply in high-productivity places imposes costs beyond the city: workers who would be more productive in those jobs cannot move, which can lower aggregate output as well as raising local rents. The excluded households are invisible in local politics.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4738,7 +4738,7 @@
      ]
     },
     {
-     "text": "Incidence falls predictably: incumbent owners gain scarcity value, renters and would-be entrants lose, and employers face higher wage demands to compensate for housing costs.",
+     "text": "Incidence is predictable in direction only with care: owners of existing housing can gain scarcity value, while owners of developable land can lose redevelopment rights, renters and would-be entrants lose, and employers face higher wage demands to compensate for housing costs.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4765,7 +4765,7 @@
      ]
     },
     {
-     "text": "Design changes predictions: vacancy decontrol lets rents reset between tenancies in existing units, which protects maintenance and turnover incentives there; a separate new-construction exemption is what preserves incentives to supply new units, and tying allowed increases to costs protects maintenance. Evaluating 'rent control' without design is meaningless.",
+     "text": "Design changes predictions: vacancy decontrol lets rents reset between tenancies, which strengthens landlords’ incentive to obtain vacant possession while incumbent tenants still have strong incentives to stay, so mobility effects are ambiguous; maintenance effects depend on enforcement and vacancy incentives. A separate new-construction exemption preserves incentives to supply new units, and tying allowed increases to qualifying costs can mitigate maintenance disincentives depending on compliance. Evaluating 'rent control' without design is meaningless.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4774,7 +4774,7 @@
      ]
     },
     {
-     "text": "In the design-conditional studies summarized in urban-economics texts, evidence patterns match the design logic: sitting tenants gain stability and lower rents, mobility falls as tenants hold controlled units, and supply and maintenance effects grow with coverage breadth and horizon.",
+     "text": "In named design-conditional studies — Diamond, McQuade and Qian on San Francisco rent control (2019), and Autor, Palmer and Pathak on Cambridge, Massachusetts decontrol (2014) — sitting tenants gain stability and lower rents and mobility falls (Diamond, McQuade and Qian, San Francisco); decontrol raised nearby property values (Autor, Palmer and Pathak, Cambridge). Supply and maintenance effects more broadly depend on coverage breadth, design and horizon.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4792,7 +4792,7 @@
      ]
     },
     {
-     "text": "Supply expansion, demand subsidies and tenant protection act on different margins: building lowers market rents broadly but slowly, subsidies help recipients and partly capitalize into rents where supply is inelastic, protection helps incumbents at entrants' expense.",
+     "text": "Supply expansion, demand subsidies and tenant protection act on different margins: building lowers market rents broadly but slowly, subsidies help recipients and partly capitalize into rents where supply is inelastic, protection can benefit covered incumbents while imposing costs on entrants, depending on design and supply responses.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4810,7 +4810,7 @@
      ]
     },
     {
-     "text": "Affordability is a ratio, not a price: incomes, transport costs and unit size belong in the measure, since cheap housing far from jobs can be expensive access.",
+     "text": "Affordability is usually measured as a housing-cost-to-income ratio or by income left after housing costs, not by price alone: incomes, transport costs and unit size belong in the measure, since cheap housing far from jobs can be expensive access.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4888,7 +4888,7 @@
     {
      "tex": "\\text{Excess demand at ceiling}=D(\\bar r)-S(\\bar r)>0",
      "spoken": "demand minus supply at the controlled rent",
-     "meaning": "Queues and misallocation scale with the gap between ceiling and market rent."
+     "meaning": "A binding ceiling creates excess demand in the model; queues, misallocation and maintenance responses depend on rationing, regulation and enforcement."
     }
    ],
    "figure": {
@@ -4943,7 +4943,7 @@
    "workedExample": {
     "title": "Supply elasticity decides prices versus building",
     "steps": [
-     "Demand for housing in a city rises 10 percent at constant prices. Demand elasticity is -0.5 in absolute value 0.5.",
+     "Demand for housing in a city rises 10 percent at constant prices. Demand elasticity is -0.5 (absolute value 0.5).",
      "With supply elasticity 2.0 (elastic), price rises about 10/(2.0+0.5)=4 percent and quantity grows strongly.",
      "With supply elasticity 0.2 (constrained), price rises about 10/(0.2+0.5)=14.3 percent and quantity barely grows."
     ],
@@ -4996,7 +4996,7 @@
      "assessedBy": "10.9-quiz-3"
     },
     {
-     "claim": "Restricting housing in high-productivity cities lowers aggregate output by:",
+     "claim": "Restricting housing in high-productivity cities can lower aggregate output through which mechanism?",
      "assessedBy": "10.9-quiz-4"
     },
     {
@@ -6876,7 +6876,7 @@
    "id": "housing-land-zoning-rent-control-10.9-card-3",
    "unitId": "housing-land-zoning-rent-control",
    "front": "How does supply elasticity change demand-shock outcomes?",
-   "back": "Elastic supply yields building at stable prices; inelastic supply yields price growth with little building.",
+   "back": "Elastic supply produces relatively more construction and smaller price increases; inelastic supply yields price growth with little building.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -6888,7 +6888,7 @@
    "id": "housing-land-zoning-rent-control-10.9-card-4",
    "unitId": "housing-land-zoning-rent-control",
    "front": "Who gains and loses from supply restriction in productive places?",
-   "back": "Incumbent owners gain scarcity value; renters, entrants and aggregate productivity lose.",
+   "back": "Owners of existing housing can gain scarcity value, some development rights lose value, and renters and entrants lose.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -6912,7 +6912,7 @@
    "id": "housing-land-zoning-rent-control-10.9-card-6",
    "unitId": "housing-land-zoning-rent-control",
    "front": "What evidence pattern matches rent-control design logic?",
-   "back": "Sitting tenants gain stability, mobility falls, and supply or maintenance effects grow with coverage and horizon.",
+   "back": "In the cited San Francisco study, covered tenants gained stability and mobility fell; supply and maintenance responses depend on coverage, vacancy rules, exemptions, enforcement and horizon.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -7807,7 +7807,7 @@
    "question": "Import substitution tends to preserve foreign-exchange scarcity because:",
    "options": [
     "Protected firms refuse to use any imported inputs",
-    "Tariffs automatically raise export earnings abroad, in this model",
+    "Tariffs automatically raise export earnings abroad,",
     "Industry imports machinery and inputs while exports are penalized",
     "Consumers stop buying manufactured goods entirely"
    ],
@@ -8033,11 +8033,11 @@
    "options": [
     "Excess supply of rental units at the ceiling",
     "Immediate construction of many new units",
-    "Excess demand, queues and maintenance pressure",
+    "Excess demand, potentially producing queues and maintenance pressure",
     "Perfect allocation to highest-value tenants"
    ],
    "correct": 2,
-   "explanation": "Price ceilings create shortages and quality margins.",
+   "explanation": "A binding price ceiling creates excess demand; rationing and quality responses depend on design and enforcement.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -8056,7 +8056,7 @@
     "Queues for controlled units"
    ],
    "correct": 1,
-   "explanation": "Exemption keeps the building margin profitable.",
+   "explanation": "Exemption preserves building incentives relative to coverage; profitability remains conditional.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -8072,10 +8072,10 @@
     "Residents there have higher incomes by definition",
     "Transport costs are always higher there",
     "Demand elasticity is zero in constrained cities",
-    "Supply elasticity is low, so quantity cannot respond"
+    "Supply elasticity is low, so quantity responds relatively little"
    ],
    "correct": 3,
-   "explanation": "Price change scales inversely with supply elasticity.",
+   "explanation": "Price change scales inversely with the sum of supply elasticity and absolute demand elasticity.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -8086,15 +8086,15 @@
   {
    "id": "housing-land-zoning-rent-control-10.9-quiz-4",
    "unitId": "housing-land-zoning-rent-control",
-   "question": "Restricting housing in high-productivity cities lowers aggregate output by:",
+   "question": "Restricting housing in high-productivity cities can lower aggregate output through which mechanism?",
    "options": [
-    "Forcing workers into lower-productivity places",
+    "Preventing workers from accessing jobs where they would be more productive",
     "Raising measured GDP through higher rents",
     "Increasing labor mobility between regions",
     "Reducing congestion everywhere at once"
    ],
    "correct": 0,
-   "explanation": "Excluded workers cannot take higher-productivity jobs.",
+   "explanation": "Excluded workers cannot access jobs where they would be more productive; the net effect also depends on congestion, externalities and alternative employment.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -8107,7 +8107,7 @@
    "unitId": "housing-land-zoning-rent-control",
    "question": "The bid-rent gradient is steeper when:",
    "options": [
-    "Commuting is cheap and lots are large, in this model",
+    "Commuting is cheap and lots are large",
     "Agricultural land is very valuable",
     "Firms value central access at zero",
     "Transport cost per mile is high relative to lot size"
@@ -8128,11 +8128,11 @@
    "options": [
     "Supply is highly elastic",
     "Recipients can move freely between cities",
-    "Supply is inelastic and cannot expand",
+    "Supply is relatively inelastic and expands only a little",
     "Land values are taxed at high rates"
    ],
    "correct": 2,
-   "explanation": "Fixed quantity means subsidy bids up price.",
+   "explanation": "When quantity responds little, more of the subsidy shows up in rents.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -8357,7 +8357,7 @@
     "Lowers aggregate output and narrows gaps",
     "Raises aggregate output and widens regional gaps",
     "Has no effect on either margin",
-    "Equalizes rents across all places, in this model"
+    "Equalizes rents across all places,"
    ],
    "correct": 1,
    "explanation": "Efficiency and spatial equity trade off.",

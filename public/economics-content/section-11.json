@@ -4603,12 +4603,12 @@
    "normalWeek": 4,
    "accelerated": false,
    "entry": {
-    "why": "In a panic, the central bank is the only institution that can create the settlement asset everyone is demanding. How it lends then decides whether a liquidity scramble becomes a depression — and what risks institutions take beforehand.",
+    "why": "In a panic, the domestic central bank is the only institution that can create domestic settlement balances (foreign-currency runs are a different problem). How it lends then decides whether a liquidity scramble becomes a depression — and what risks institutions take beforehand.",
     "plainAnswer": "The classic doctrine, associated with Bagehot, is to lend freely in a panic, at a penalty rate, against good collateral, to solvent institutions. Modern practice adds broad facilities for markets as well as banks, because runs now occur in repo and money markets; every extension trades crisis containment against moral hazard and fiscal entanglement.",
     "canSay": [
      "State the classic lender-of-last-resort doctrine and its rationale.",
      "Explain why solvency is hard to judge in a panic and why collateral policy is the practical screen.",
-     "Anatomise crisis lending in 2008, 2020, and 2023 at the level of mechanism."
+     "Anatomise United States crisis lending in 2008, 2020, and 2023 at the level of mechanism (the 2023 Bank Term Funding Program stopped new lending in March 2024)."
     ],
     "shouldNotClaim": [
      "Claim crisis lending is costless because loans are repaid; risk and incentives are real costs.",
@@ -4655,6 +4655,15 @@
          "locator": "lender of last resort and discount lending"
         }
        ]
+      },
+      {
+       "text": "Stigma also suppresses take-up: borrowing from a last-resort facility can signal weakness to markets and supervisors, so banks may avoid it even when eligible — one reason broad-based facilities and delayed disclosure are used to encourage use.",
+       "sourceRefs": [
+        {
+         "sourceId": "mishkin",
+         "locator": "lender of last resort and discount lending"
+        }
+       ]
       }
      ]
     },
@@ -4691,7 +4700,7 @@
      "heading": "From banks to markets: 2008 and 2020",
      "bullets": [
       {
-       "text": "In 2008 runs centred on repo, money-market funds, and dealer funding, so facilities were extended beyond depository institutions to markets and non-banks.",
+       "text": "In the United States in 2008, runs centred on repo, money-market funds, and dealer funding, so facilities were extended beyond depository institutions to markets and non-banks.",
        "sourceRefs": [
         {
          "sourceId": "mishkin",
@@ -4700,7 +4709,7 @@
        ]
       },
       {
-       "text": "In 2020 a dash for cash strained even government-bond market liquidity, and large-scale purchases plus facilities restored functioning.",
+       "text": "In the United States in 2020 a dash for cash strained even Treasury market liquidity; large-scale purchases plus facilities are credited with restoring functioning, though concurrent interventions make separate effects hard to identify.",
        "sourceRefs": [
         {
          "sourceId": "mishkin",
@@ -4750,7 +4759,7 @@
        ]
       },
       {
-       "text": "Valuing collateral at par rather than market in such a facility is a deliberate, debatable choice: it stops fire sales but subsidizes interest-rate risk taken earlier.",
+       "text": "Valuing below-par collateral at par rather than market in such a facility is a deliberate, debatable choice: it raises borrowing capacity (holding haircuts fixed), which can reduce forced selling, and it can subsidize interest-rate risk taken earlier — though the subsidy size depends on pricing, credit risk and recourse, not on the capacity increase alone.",
        "sourceRefs": [
         {
          "sourceId": "fed-btfp-2023",
@@ -4808,6 +4817,15 @@
      ]
     },
     {
+     "text": "Stigma also suppresses take-up: borrowing from a last-resort facility can signal weakness to markets and supervisors, so banks may avoid it even when eligible — one reason broad-based facilities and delayed disclosure are used to encourage use.",
+     "sourceRefs": [
+      {
+       "sourceId": "mishkin",
+       "locator": "lender of last resort and discount lending"
+      }
+     ]
+    },
+    {
      "text": "In a panic, market prices reflect forced selling, so balance sheets valued at those prices make sound institutions look insolvent.",
      "synthesis": {
       "justification": "synthesis of illiquidity-versus-insolvency identification under panic pricing (the solvency problem in real time); derived mechanism, no new empirical claim."
@@ -4832,7 +4850,7 @@
      }
     },
     {
-     "text": "In 2008 runs centred on repo, money-market funds, and dealer funding, so facilities were extended beyond depository institutions to markets and non-banks.",
+     "text": "In the United States in 2008, runs centred on repo, money-market funds, and dealer funding, so facilities were extended beyond depository institutions to markets and non-banks.",
      "sourceRefs": [
       {
        "sourceId": "mishkin",
@@ -4841,7 +4859,7 @@
      ]
     },
     {
-     "text": "In 2020 a dash for cash strained even government-bond market liquidity, and large-scale purchases plus facilities restored functioning.",
+     "text": "In the United States in 2020 a dash for cash strained even Treasury market liquidity; large-scale purchases plus facilities are credited with restoring functioning, though concurrent interventions make separate effects hard to identify.",
      "sourceRefs": [
       {
        "sourceId": "mishkin",
@@ -4886,7 +4904,7 @@
      ]
     },
     {
-     "text": "Valuing collateral at par rather than market in such a facility is a deliberate, debatable choice: it stops fire sales but subsidizes interest-rate risk taken earlier.",
+     "text": "Valuing below-par collateral at par rather than market in such a facility is a deliberate, debatable choice: it raises borrowing capacity (holding haircuts fixed), which can reduce forced selling, and it can subsidize interest-rate risk taken earlier — though the subsidy size depends on pricing, credit risk and recourse, not on the capacity increase alone.",
      "sourceRefs": [
       {
        "sourceId": "fed-btfp-2023",
@@ -4982,7 +5000,7 @@
     "steps": [
      "A bank pledges securities with market value 100; haircut 10% gives maximum borrowing of 90.",
      "If those securities are valued at par 110 instead, borrowing capacity rises to 99 at the same haircut.",
-     "The extra 9 is precisely the policy choice: more containment now, more subsidy to prior rate risk."
+     "The extra 9 of borrowing capacity is precisely the policy choice: potentially greater containment of forced selling, with any subsidy to prior rate risk depending on pricing, credit risk and recourse."
     ],
     "result": "Collateral valuation is where doctrine meets distributional choice."
    },
@@ -5012,7 +5030,7 @@
      "assessedBy": "11.10-card-4"
     },
     {
-     "claim": "Why is low facility take-up not failure?",
+     "claim": "Why is low facility take-up not necessarily failure?",
      "assessedBy": "11.10-card-5"
     },
     {
@@ -6968,8 +6986,8 @@
   {
    "id": "lender-of-last-resort-crisis-lending-11.10-card-5",
    "unitId": "lender-of-last-resort-crisis-lending",
-   "front": "Why is low facility take-up not failure?",
-   "back": "A credible promise can stop the scramble, so little borrowing is needed.",
+   "front": "Why is low facility take-up not necessarily failure?",
+   "back": "A credible promise can stop the scramble, so little borrowing is needed; stigma can also depress take-up, so usage alone is a poor metric.",
    "sourceRefs": [
     {
      "sourceId": "mishkin",
@@ -6981,7 +6999,7 @@
    "id": "lender-of-last-resort-crisis-lending-11.10-card-6",
    "unitId": "lender-of-last-resort-crisis-lending",
    "front": "What did 2023 change about run assumptions?",
-   "back": "Uninsured deposits flee electronically within hours, demanding pre-positioned collateral and ready access.",
+   "back": "Uninsured deposits can flee electronically within hours, demanding pre-positioned collateral and ready access.",
    "sourceRefs": [
     {
      "sourceId": "mishkin",
@@ -6993,7 +7011,7 @@
    "id": "lender-of-last-resort-crisis-lending-11.10-card-7",
    "unitId": "lender-of-last-resort-crisis-lending",
    "front": "Valuing collateral at par rather than market does what?",
-   "back": "Raises borrowing capacity and stops fire sales, but subsidizes interest-rate risk taken earlier.",
+   "back": "For below-par securities, raises borrowing capacity and can reduce fire sales; any subsidy to prior rate risk depends on pricing and recourse",
    "sourceRefs": [
     {
      "sourceId": "mishkin",
@@ -8239,12 +8257,12 @@
    "question": "Penalty-rate lending in a panic is intended to:",
    "options": [
     "Replace deposit insurance",
-    "Last resort, not subsidy",
+    "Serve as a last resort, not a subsidy",
     "Punish bankers",
     "Raise inflation"
    ],
    "correct": 1,
-   "explanation": "Pricing above normal market rates ensures return to private funding when calm returns.",
+   "explanation": "Pricing at a penalty relative to normal times encourages return to private funding when calm returns; the policy-rate-plus-spread formula here is a stylized rule, not a guarantee of being above comparable private rates.",
    "sourceRefs": [
     {
      "sourceId": "mishkin",
@@ -8276,10 +8294,10 @@
    "unitId": "lender-of-last-resort-crisis-lending",
    "question": "A facility announced but barely used may indicate:",
    "options": [
-    "Excessive haircuts as the only possible explanation",
-    "Proof that no crisis existed in funding markets",
+    "Excessive haircuts as a complete explanation on their own",
+    "Evidence that funding markets were already calm",
     "Credible insurance that stopped the scramble",
-    "Certain failure of the facility to restore confidence"
+    "Failure of the facility to restore confidence"
    ],
    "correct": 2,
    "explanation": "The promise itself can restore confidence, so take-up is a poor success metric.",
@@ -8297,7 +8315,7 @@
    "options": [
     "Is standard market practice",
     "Eliminates moral hazard",
-    "Increases capacity and subsidizes prior rate risk",
+    "Increases capacity for below-par collateral; subsidy depends on pricing and recourse",
     "Reduces borrowing capacity"
    ],
    "correct": 2,
@@ -8339,7 +8357,7 @@
     "A fiscal/resolution decision, not liquidity support"
    ],
    "correct": 3,
-   "explanation": "Solvency support allocates losses to the public and belongs to fiscal authorities and resolution.",
+   "explanation": "Solvency support involves loss allocation and may expose public funds; it belongs within fiscal and resolution decisions, where shareholders and creditors can also bear losses.",
    "sourceRefs": [
     {
      "sourceId": "mishkin",
@@ -9216,7 +9234,7 @@
    "outline": [
     "Loan 460 at market; 496.8 at par",
     "Backstop rate 4.5% (hypothetical, dated as such)",
-    "Subsidy difference identified"
+    "Additional borrowing capacity identified, with subsidy implications discussed qualitatively"
    ],
    "sources": [
     {

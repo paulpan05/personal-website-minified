@@ -47,8 +47,9 @@ import type {
  * Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo;
  * Somaliland/Northern Cyprus highlights follow Somalia/Cyprus,
  * the others never inherit but may be directly highlighted with
- * hatching retained), dashed schematic claim lines (Kashmir
- * Line of Control, Crimea/Donbas inside recognised boundaries),
+ * hatching retained), a dash-dot schematic Kashmir Line of
+ * Control (a line of control, not a claim line), dashed schematic
+ * claim lines (Crimea/Donbas inside recognised boundaries),
  * and a schematic Crimea fill override (Crimea lies in the
  * basemap Russia polygon; the override gives it Ukraine's fill,
  * never Russia's). Overlay geometry is original, drawn for this
@@ -987,9 +988,17 @@ export default function MapFigure({
                   return `${i === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`
                 })
                 .join('')}
-              className="geo-map-claim-line"
+              className={
+                line.id === 'kashmir-loc'
+                  ? 'geo-map-control-line'
+                  : 'geo-map-claim-line'
+              }
             >
-              <title>{`${line.label} (dashed, schematic): ${line.note}`}</title>
+              <title>
+                {line.id === 'kashmir-loc'
+                  ? `${line.label} (dash-dot, schematic; a line of control, not a claim line): ${line.note}`
+                  : `${line.label} (dashed claim line, schematic): ${line.note}`}
+              </title>
             </path>
           ))}
           {flowArcs.map((arc) => {
@@ -1213,20 +1222,25 @@ export default function MapFigure({
             <dt>Rendered boundaries</dt>
             <dd>
               Basemap geometry is Natural Earth 110m Admin 0
-              Countries (public domain, dataset version not
-              recorded), a de facto depiction; no United Nations
+              Countries (public domain; pinned to
+              nvkelso/natural-earth-vector commit ca96624a of
+              2 June 2022), a de facto depiction; no United Nations
               map geometry is used and no United Nations
-              presentation is claimed. Dashed lines, hatching and
-              the Crimea fill override are original schematic
+              presentation is claimed. Dashed claim lines, the
+              dash-dot line of control, hatching and the Crimea
+              fill override are original schematic
               geometry drawn for this course. Presentation implies
               no opinion on legal status and positions are
               attributed in the unit prose.{' '}
               {visibleContested.length > 0
                 ? `Dashed outline and hatching in frame mark contested status: ${visibleContested.map((e) => `${e.label} (${e.note})`).join('; ')}. `
                 : 'No contested-status polygon is in frame. '}
-              {visibleClaimLines.length > 0
-                ? `Dashed claim lines drawn in frame (schematic at this scale, not surveyed boundaries): ${visibleClaimLines.map((l) => `${l.label} (${l.note})`).join('; ')}. `
+              {visibleClaimLines.filter((l) => l.id !== 'kashmir-loc').length > 0
+                ? `Dashed claim lines drawn in frame (schematic at this scale, not surveyed boundaries): ${visibleClaimLines.filter((l) => l.id !== 'kashmir-loc').map((l) => `${l.label} (${l.note})`).join('; ')}. `
                 : 'No dashed claim line is in frame. '}
+              {visibleClaimLines.some((l) => l.id === 'kashmir-loc')
+                ? `Dash-dot line in frame (schematic at this scale, not a surveyed boundary): ${visibleClaimLines.filter((l) => l.id === 'kashmir-loc').map((l) => `${l.label}, a line of control, not a claim line (${l.note})`).join('; ')}. `
+                : ''}
               {visibleFillOverrides.length > 0
                 ? `Schematic fill override in frame: ${visibleFillOverrides.map((e) => `${e.label} (${e.note})`).join('; ')}. `
                 : ''}

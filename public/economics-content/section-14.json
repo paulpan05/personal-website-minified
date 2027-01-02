@@ -144,7 +144,7 @@
    "accelerated": true,
    "entry": {
     "why": "Every bond, loan and derivative price in this section is a claim about discount rates at different maturities; the yield curve is where those rates live.",
-    "plainAnswer": "A yield curve plots the interest rate for each maturity. Spot rates discount a single future payment; forward rates are the future short rates implied by today's spot rates; bootstrapping extracts spot rates one maturity at a time from traded bond prices. An upward slope mixes expected future short rates with a term premium for holding long bonds; evidence that forwards over-predict future spot rates counts against the pure-expectations reading, while the size of the term premium remains model-dependent and must be argued, not read off the chart.",
+    "plainAnswer": "A yield curve plots the interest rate for each maturity. Spot rates discount a single future payment; forward rates are break-even future borrowing rates implied by today's spot rates, not forecasts of realised rates; bootstrapping extracts spot rates one maturity at a time from traded bond prices. An upward slope mixes expected future short rates with a term premium for holding long bonds; evidence that forwards over-predict future spot rates counts against the pure-expectations reading, while the size of the term premium remains model-dependent and must be argued, not read off the chart.",
     "canSay": [
      "I can bootstrap spot rates from par-bond prices and derive implied forwards.",
      "I can separate the expectations and term-premium readings of a curve slope."
@@ -283,7 +283,7 @@
      "heading": "Curve shapes and what moves them",
      "bullets": [
       {
-       "text": "Normal (upward), flat and inverted curves are descriptions, not diagnoses. Define the spread before citing the record: the FRED T10Y2Y series is the daily 10-year minus 2-year Treasury constant-maturity spread, and T10Y3M is the corresponding 10-year minus 3-month spread. On sustained daily-close inversion, 10y-2y was inverted roughly July 2022 to August 2024 and 10y-3m roughly October 2022 to December 2024, after brief earlier dips. In US samples since the late 1960s such sustained inversions preceded NBER-dated recessions within a following window of roughly one to two years, but as of end-2026 no recession had been NBER-dated after the 2022-24 inversion — 'no NBER-dated recession' is the precise claim, since dating lags and revisions mean it is not proof no recession occurred. The regularity is spread-, threshold-, and sample-dependent, not a law.",
+       "text": "Normal (upward), flat and inverted curves are descriptions, not diagnoses. Define the spread before citing the record: the FRED T10Y2Y series is the daily 10-year minus 2-year Treasury constant-maturity spread, and T10Y3M is the corresponding 10-year minus 3-month spread. On sustained daily-close inversion, 10y-2y was inverted roughly July 2022 to August 2024 and 10y-3m roughly October 2022 to December 2024, after brief earlier dips. In US samples over the available FRED series (T10Y2Y from 1976, T10Y3M from 1982; longer Treasury samples reach back further) such sustained inversions preceded NBER-dated recessions within a following window of roughly one to two years, but as of end-2026 no recession had been NBER-dated after the 2022-24 inversion — 'no NBER-dated recession' is the precise claim, since dating lags and revisions mean it is not proof no recession occurred. The regularity is spread-, threshold-, and sample-dependent, not a law.",
        "sourceRefs": [
         {
          "sourceId": "fred-t10y2y",
@@ -476,7 +476,7 @@
      ]
     },
     {
-     "text": "Normal (upward), flat and inverted curves are descriptions, not diagnoses. Define the spread before citing the record: the FRED T10Y2Y series is the daily 10-year minus 2-year Treasury constant-maturity spread, and T10Y3M is the corresponding 10-year minus 3-month spread. On sustained daily-close inversion, 10y-2y was inverted roughly July 2022 to August 2024 and 10y-3m roughly October 2022 to December 2024, after brief earlier dips. In US samples since the late 1960s such sustained inversions preceded NBER-dated recessions within a following window of roughly one to two years, but as of end-2026 no recession had been NBER-dated after the 2022-24 inversion — 'no NBER-dated recession' is the precise claim, since dating lags and revisions mean it is not proof no recession occurred. The regularity is spread-, threshold-, and sample-dependent, not a law.",
+     "text": "Normal (upward), flat and inverted curves are descriptions, not diagnoses. Define the spread before citing the record: the FRED T10Y2Y series is the daily 10-year minus 2-year Treasury constant-maturity spread, and T10Y3M is the corresponding 10-year minus 3-month spread. On sustained daily-close inversion, 10y-2y was inverted roughly July 2022 to August 2024 and 10y-3m roughly October 2022 to December 2024, after brief earlier dips. In US samples over the available FRED series (T10Y2Y from 1976, T10Y3M from 1982; longer Treasury samples reach back further) such sustained inversions preceded NBER-dated recessions within a following window of roughly one to two years, but as of end-2026 no recession had been NBER-dated after the 2022-24 inversion — 'no NBER-dated recession' is the precise claim, since dating lags and revisions mean it is not proof no recession occurred. The regularity is spread-, threshold-, and sample-dependent, not a law.",
      "sourceRefs": [
       {
        "sourceId": "fred-t10y2y",
@@ -554,7 +554,7 @@
    ],
    "tradeoffs": [
     {
-     "text": "Bootstrapping exact instruments versus smoothing: exactness preserves arbitrage consistency but passes quote noise into forwards.",
+     "text": "Bootstrapping exact instruments versus smoothing: exact repricing establishes calibration to the input prices; arbitrage consistency also needs coherent inputs and valid discount factors and interpolation but interpolation passes quote noise into forwards.",
      "synthesis": {
       "justification": "Original synthesis of the trade-offs in unit 14.1 (Yield curves — spot/forward rates, bootstrapping, expectations vs term premium), drawn from its cited reading."
      }
@@ -657,7 +657,7 @@
      "One-year spot rate is 3.00% and two-year spot rate is 4.00%, annual compounding.",
      "No-arbitrage: (1.04)^2 = (1.03)(1+f), so 1+f = 1.0816/1.03 = 1.0501.",
      "The implied one-year forward rate for year two is about 5.01%.",
-     "Interpretation: 5.01% is the break-even future one-year rate, not a guaranteed forecast; it embeds any term premium."
+     "Interpretation: The 5.01% forward is the break-even future one-year rate, not a guaranteed forecast; its difference from the expected future one-year spot rate is that forward's own premium."
     ],
     "result": "Forward rate f ≈ 5.01%."
    },
@@ -10198,13 +10198,13 @@
    "unitId": "yield-curves-spot-forward-bootstrapping",
    "question": "Evidence that forward rates systematically over-predict future spot rates supports:",
    "options": [
-    "A positive term premium on long bonds",
+    "Positive forward premiums (forwards systematically above expected future spot rates)",
     "The pure expectations hypothesis exactly",
     "Arbitrage between spot and forward markets",
     "That long bonds are riskless to hold"
    ],
    "correct": 0,
-   "explanation": "If forwards embed compensation for duration risk, they sit above expected future spot rates. Pure expectations predicts unbiased forwards.",
+   "explanation": "A positive forward premium places the forward above the expected future spot rate; persistent overprediction supports that interpretation, subject to expectation errors and sample uncertainty. Pure expectations predicts unbiased forwards.",
    "sourceRefs": [
     {
      "sourceId": "fabozzi9",
@@ -10219,7 +10219,7 @@
    "options": [
     "Raise the 30-year yield relative to neighbours",
     "Leave every yield on the curve unchanged",
-    "Invert the entire curve at every maturity point",
+    "Invert the entire curve at all maturities shown",
     "Lower the 30-year yield relative to neighbours"
    ],
    "correct": 3,
@@ -10242,7 +10242,7 @@
     "A forecast of the bond's holding return"
    ],
    "correct": 2,
-   "explanation": "Yield to maturity is defined from that bond's own price; using it to discount different cash flows misprices them when the curve is not flat.",
+   "explanation": "Yield to maturity is defined from that bond's own price; using it to discount different cash flows can misprice them when the curve is not flat.",
    "sourceRefs": [
     {
      "sourceId": "fabozzi9",

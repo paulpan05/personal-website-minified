@@ -92,8 +92,10 @@ value as a labelled stat, and an all-value-1 set as schematic
 categories, never equal bars. Boundaries follow the single
 spec in `~/workspace/geography-site/build/boundary-spec.md`
 (gate: `build/boundary-gate.py`): the 110m basemap is a Natural
-Earth de facto depiction (public domain, dataset version not
-recorded; identity pinned by sha256 in the spec), no United
+Earth de facto depiction (public domain; pinned to
+nvkelso/natural-earth-vector commit ca96624a of 2 June 2022,
+geometry reproduced from that commit; identity also pinned by
+sha256 in the spec), no United
 Nations map geometry is used and no United Nations
 presentation is claimed. The overlay registry
 the `contested` key of `map-data.json` adds dashed outline +
@@ -101,10 +103,11 @@ hatching on contested-status polygons (Western Sahara,
 Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo);
 Somaliland/Northern Cyprus highlights follow Somalia/Cyprus,
 the others never inherit a highlight (direct highlight allowed,
-hatching retained). Dashed schematic claim lines (original
-geometry drawn for this course) mark the Kashmir Line of
-Control and the Crimea/Donbas claims inside recognised
-boundaries; a schematic Crimea fill override gives Crimea
+hatching retained). A dash-dot schematic line (original
+geometry drawn for this course) marks the Kashmir Line of
+Control (a line of control, not a claim line); dashed
+schematic claim lines mark the Crimea/Donbas claims inside
+recognised boundaries; a schematic Crimea fill override gives Crimea
 Ukraine's fill, never Russia's (Crimea lies in the basemap
 Russia polygon); Antarctic claim sectors are not drawn. Every caption states
 what is drawn in frame vs not, positions are attributed in

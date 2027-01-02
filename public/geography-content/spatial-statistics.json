@@ -69,7 +69,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Mapping counts as if they were risk, so population density masquerades as danger. Reporting a mean for heavily skewed data without the median or spread. Dividing by a denominator from a different year, boundary set, or age group than the numerator. Ranking small areas by raw rates and treating the top of the list as a discovery rather than expected noise. Smoothing rates without disclosing the model, or standardising without naming the reference population. Each error is cheap to prevent: state the question, the denominator and its vintage, the distribution summary, and the uncertainty, on the map itself rather than in a separate document nobody opens.",
+     "body": "Mapping counts as if they were risk, so population size masquerades as danger. Reporting a mean for heavily skewed data without the median or spread. Dividing by a denominator from a different year, boundary set, or age group than the numerator. Ranking small areas by raw rates and treating the top of the list as a discovery rather than expected noise. Smoothing rates without disclosing the model, or standardising without naming the reference population. Each error is cheap to prevent: state the question, the denominator and its vintage, the distribution summary, and the uncertainty, on the map itself rather than in a separate document nobody opens.",
      "sourceRefs": [
       "osullivan2010"
      ]
@@ -125,7 +125,7 @@
     },
     {
      "term": "Empirical Bayes smoothing",
-     "definition": "Shrinking unstable local rates toward a regional mean, weighted by population.",
+     "definition": "Shrinking unstable local rates toward a regional mean, with model-based weights that reflect each rate's precision, to which population size contributes.",
      "sourceRefs": [
       "marshall1991",
       "osullivan2010"
@@ -150,7 +150,7 @@
       "Indonesia"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
@@ -158,7 +158,7 @@
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "The locator shows Peru and Indonesia for the examples in the text.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -260,7 +260,7 @@
     },
     {
      "front": "What is empirical bayes smoothing?",
-     "back": "Shrinking unstable local rates toward a regional mean, weighted by population.",
+     "back": "Shrinking unstable local rates toward a regional mean, with model-based weights that reflect each rate's precision, to which population size contributes.",
      "sourceRefs": [
       "osullivan2010",
       "pebesma2023"
@@ -496,9 +496,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
-     "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     },
     {
      "id": "spiegelhalter2005",
@@ -568,7 +568,7 @@
         "Rate: Events divided by the population at risk over a stated period, often rescaled.",
         "Denominator: The population, area, or exposure base that a count is divided by.",
         "Small-number problem: Volatility of rates in small populations, where one event swings the value.",
-        "Empirical Bayes smoothing: Shrinking unstable local rates toward a regional mean, weighted by population.",
+        "Empirical Bayes smoothing: Shrinking unstable local rates toward a regional mean, with model-based weights that reflect each rate's precision, to which population size contributes.",
         "Standardised ratio: Observed events divided by events expected under reference rates and local structure."
        ]
       }
@@ -629,7 +629,7 @@
       {
        "heading": "Common errors",
        "bullets": [
-        "Mapping counts as if they were risk, so population density masquerades as danger.",
+        "Mapping counts as if they were risk, so population size masquerades as danger.",
         "Reporting a mean for heavily skewed data without the median or spread."
        ]
       },
@@ -658,7 +658,7 @@
         "Rate: Events divided by the population at risk over a stated period, often rescaled.",
         "Denominator: The population, area, or exposure base that a count is divided by.",
         "Small-number problem: Volatility of rates in small populations, where one event swings the value.",
-        "Empirical Bayes smoothing: Shrinking unstable local rates toward a regional mean, weighted by population.",
+        "Empirical Bayes smoothing: Shrinking unstable local rates toward a regional mean, with model-based weights that reflect each rate's precision, to which population size contributes.",
         "Standardised ratio: Observed events divided by events expected under reference rates and local structure."
        ]
       }
@@ -679,7 +679,7 @@
     "Brazil",
     "Morocco"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "point-patterns-clustering-nearest-neighbour-kernel-density",
@@ -824,7 +824,7 @@
       "Nepal"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
@@ -832,7 +832,7 @@
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "The locator shows Kenya, Ethiopia and Nepal for the examples in the text.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -1164,9 +1164,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
-     "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -1339,7 +1339,7 @@
     "Nepal",
     "Ghana"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "spatial-autocorrelation-morans-i-lisa-cluster-claims",
@@ -1401,7 +1401,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Reporting Moran's I without the weights definition, or choosing weights after seeing which gives significance. Treating the expected value under randomness as zero. Reading a significant global statistic as proof of neighbour-to-neighbour causation rather than shared causes. Publishing LISA or Gi star maps with no multiple-testing correction and narrating every coloured district. Neighbour-based smoothing of rates first and then testing the smoothed surface for clusters, which builds autocorrelation in by construction (global shrinkage toward a regional mean does not necessarily do so). Confusing high-high clusters with hotspots from a different statistic. The defences are procedural: pre-state weights, permute for significance, correct for multiplicity, and test unsmoothed data or model the smoothing explicitly.",
+     "body": "Reporting Moran's I without the weights definition, or choosing weights after seeing which gives significance. Treating the expected value under randomness as zero. Reading a significant global statistic as proof of neighbour-to-neighbour causation rather than shared causes. Publishing LISA or Gi star maps with no multiple-testing correction and narrating every coloured district. Neighbour-based smoothing of rates first and then testing the smoothed surface for clusters, which can build autocorrelation in where averaging windows overlap or share inputs (global shrinkage toward a regional mean does not necessarily do so, and neighbours-only averaging on some layouts shares no inputs between adjacent areas). Confusing high-high clusters with hotspots from a different statistic. The defences are procedural: pre-state weights, permute for significance, correct for multiplicity, and test unsmoothed data or model the smoothing explicitly.",
      "sourceRefs": [
       "osullivan2010",
       "anselin1995"
@@ -1482,7 +1482,7 @@
       "Indonesia"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
@@ -1490,7 +1490,7 @@
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "The locator shows India, Nigeria and Indonesia for the examples in the text.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -1531,9 +1531,9 @@
      "projection": "Not applicable: chart",
      "normalization": "Dimensionless Moran statistics and permutation expectations for the stated examples.",
      "classBreaks": "No class breaks: continuous computed values",
-     "claim": "Arrangement, not the value distribution, drives autocorrelation.",
+     "claim": "With the same four values held fixed, arrangement alone changes Moran's I in this demonstration.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Moran's I for teaching arrangements. Arrangement, not the value distribution, drives autocorrelation. Chart values: Clustered line I: 0.33 Moran I; Alternating line I: -1.0 Moran I; Expected under random n=4: -0.33 Moran I; Expected under random n=100: -0.01 Moran I.",
+     "altText": "Moran's I for teaching arrangements. With the same four values held fixed, arrangement alone changes Moran's I in this demonstration. Chart values: Clustered line I: 0.33 Moran I; Alternating line I: -1.0 Moran I; Expected under random n=4: -0.33 Moran I; Expected under random n=100: -0.01 Moran I.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "sourceRefs": [
       "moran1950"
@@ -1721,11 +1721,11 @@
      "options": [
       "Averaging changes the district boundaries",
       "Smoothing removes the need for weights",
-      "Neighbouring averages share input data",
+      "Smoothing can induce spatial dependence",
       "Averaging reduces the number of sites"
      ],
      "answerIndex": 2,
-     "explanation": "Shared observations can induce spatial dependence. The null procedure needs to account for the smoothing step.",
+     "explanation": "Where averaging windows overlap or share inputs, smoothed values become dependent even if the raw values were not; the null procedure must account for the smoothing step and whether focal values are included.",
      "claimRef": "spatial-autocorrelation-morans-i-lisa-cluster-claims:common-errors",
      "sourceRefs": [
       "osullivan2010",
@@ -1834,9 +1834,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
-     "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -1882,7 +1882,7 @@
       {
        "heading": "Moran's I for teaching arrangements",
        "bullets": [
-        "Arrangement, not the value distribution, drives autocorrelation.",
+        "With the same four values held fixed, arrangement alone changes Moran's I in this demonstration.",
         "Dimensionless Moran statistics and permutation expectations for the stated examples."
        ],
        "mapRef": "u3-chart"
@@ -1972,7 +1972,7 @@
       {
        "heading": "Moran's I for teaching arrangements",
        "bullets": [
-        "Arrangement, not the value distribution, drives autocorrelation.",
+        "With the same four values held fixed, arrangement alone changes Moran's I in this demonstration.",
         "Dimensionless Moran statistics and permutation expectations for the stated examples."
        ],
        "mapRef": "u3-chart"
@@ -2009,7 +2009,7 @@
     "Colombia",
     "Vietnam"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "areal-data-maup-aggregation-zoning-ecological-fallacy",
@@ -2155,7 +2155,7 @@
       "India"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
@@ -2163,7 +2163,7 @@
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "The locator shows Philippines, Brazil and India for the examples in the text.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -2508,9 +2508,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
-     "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -2683,7 +2683,7 @@
     "Peru",
     "Indonesia"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "interpolation-idw-kriging-honest-uncertainty-surfaces",
@@ -2693,7 +2693,7 @@
    "accelerated": false,
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
-   "entry": "Rain gauges, air-quality monitors, and soil samples measure points, but decisions need surfaces: flood risk between gauges in Bangladesh, pasture condition between stations in Mongolia, pollution between monitors in Santiago. Interpolation estimates values where nothing was measured, and every method smuggles in assumptions about how the phenomenon varies between points. Inverse distance weighting assumes nearer measurements matter more, by a power the analyst chooses. Kriging estimates that decay from the data through a fitted variogram model and, crucially, returns an uncertainty surface alongside the estimate. This unit compares the methods, introduces the variogram, and insists that an interpolated map without its error map is half a result. Rainfall, soil, and pollution examples recur throughout, since each exposes a different failure mode when surfaces outrun their observations.",
+   "entry": "Rain gauges, air-quality monitors, and soil samples measure points, but decisions need surfaces: flood risk between gauges in Bangladesh, pasture condition between stations in Mongolia, pollution between monitors in Santiago. Interpolation estimates values where nothing was measured, and every method rests on assumptions about how the phenomenon varies between points. Inverse distance weighting assumes nearer measurements matter more, by a power the analyst chooses. Kriging estimates that decay from the data through a fitted variogram model and, crucially, returns an uncertainty surface alongside the estimate. This unit compares the methods, introduces the variogram, and insists that an interpolated map without its error map is half a result. Rainfall, soil, and pollution examples recur throughout, since each exposes a different failure mode when surfaces outrun their observations.",
    "study": [
     {
      "heading": "Interpolation is estimation, not measurement",
@@ -2827,7 +2827,7 @@
       "Nigeria"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
@@ -2835,7 +2835,7 @@
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "The locator shows Mongolia and Nigeria for the examples in the text.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -3017,15 +3017,15 @@
      ]
     },
     {
-     "question": "What can ordinary kriging weights account for that a distance-to-target rule alone misses?",
+     "question": "Two gauges are the same distance from a target, but one sits beside another gauge and the other is isolated. With an isotropic variogram, what can ordinary kriging weights account for that a distance-to-target rule alone misses?",
      "options": [
       "Spatial covariance between gauges",
-      "Distance to the nearest gauge",
+      "Distance from the target to the nearest gauge",
       "Distance to the edge of the map",
-      "Direction of the prevailing wind"
+      "Elevation of the target location"
      ],
      "answerIndex": 0,
-     "explanation": "The variogram describes spatial dependence. Two nearby gauges need not contribute as much distinct information as two widely separated gauges.",
+     "explanation": "The variogram describes spatial dependence between gauges. Two nearby gauges need not contribute as much distinct information as two widely separated gauges, even at equal distance from the target.",
      "claimRef": "interpolation-idw-kriging-honest-uncertainty-surfaces:kriging-best-linear-unbiased-prediction-with-variance",
      "sourceRefs": [
       "cressie1993",
@@ -3179,9 +3179,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
-     "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     }
    ],
    "lecture": {
@@ -3192,7 +3192,7 @@
        "heading": "Interpolation: IDW, kriging concepts, and honest uncertainty surfaces",
        "bullets": [
         "Rain gauges, air-quality monitors, and soil samples measure points, but decisions need surfaces: flood risk between gauges in Bangladesh, pasture condition between stations in Mongolia, pollution between monitors in Santiago.",
-        "Interpolation estimates values where nothing was measured, and every method smuggles in assumptions about how the phenomenon varies between points."
+        "Interpolation estimates values where nothing was measured, and every method rests on assumptions about how the phenomenon varies between points."
        ]
       },
       {
@@ -3254,7 +3254,7 @@
        "heading": "Interpolation: IDW, kriging concepts, and honest uncertainty surfaces",
        "bullets": [
         "Rain gauges, air-quality monitors, and soil samples measure points, but decisions need surfaces: flood risk between gauges in Bangladesh, pasture condition between stations in Mongolia, pollution between monitors in Santiago.",
-        "Interpolation estimates values where nothing was measured, and every method smuggles in assumptions about how the phenomenon varies between points."
+        "Interpolation estimates values where nothing was measured, and every method rests on assumptions about how the phenomenon varies between points."
        ]
       },
       {
@@ -3354,7 +3354,7 @@
     "Brazil",
     "Vietnam"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "spatial-regression-ols-assumptions-lag-error-models",
@@ -3364,7 +3364,7 @@
    "accelerated": false,
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
-   "entry": "Regressing an outcome on its supposed drivers is the workhorse of quantitative geography, and ordinary least squares is where most analyses start. Spatial dependence can violate its assumptions in two distinct ways when the model is not specified for it. OLS itself remains valid where its assumptions hold. Outcomes may spill across borders, so a district's value depends on its neighbours' values. Or the unexplained part may be spatially patterned because an omitted driver varies smoothly across the map. Those failures have different remedies, spatial lag and spatial error models, and confusing them produces confident, wrong coefficients. This preview unit teaches diagnosis before remedy: residual maps, Moran's I on residuals, and Lagrange multiplier tests, then the logic of the two model families without requiring graduate econometrics. Disease, housing, and policy examples keep the preview grounded in geographic processes rather than abstract estimator theory.",
+   "entry": "Regressing an outcome on its supposed drivers is the workhorse of quantitative geography, and ordinary least squares is where most analyses start. Spatial dependence can violate its assumptions in two distinct ways when the model is not specified for it. OLS itself remains valid where its assumptions hold. Outcomes may spill across borders, so a district's value depends on its neighbours' values. Or the unexplained part may be spatially patterned because an omitted driver varies smoothly across the map. Those failures point to different model specifications, spatial lag and spatial error models, and confusing them produces confident, wrong coefficients; neither specification by itself establishes what an intervention would do. This preview unit teaches diagnosis before remedy: residual maps, Moran's I on residuals, and Lagrange multiplier tests, then the logic of the two model families without requiring graduate econometrics. Disease, housing, and policy examples keep the preview grounded in geographic processes rather than abstract estimator theory.",
    "study": [
     {
      "heading": "OLS in space: what is being assumed",
@@ -3409,7 +3409,7 @@
     },
     {
      "heading": "Worked example: reading a diagnosis",
-     "body": "In a fictional Colombian survey year, regress new recorded dengue cases per 100,000 midyear district residents on rainfall, elevation and housing quality. Residuals map into a coherent northern cluster of under-prediction, Moran's I on residuals is positive and significant, and robust Lagrange multiplier tests favour error over lag dependence. One hypothesis consistent with that pattern is an omitted, spatially patterned driver, perhaps vector-control coverage or water-storage practice; district-to-district spillover of incidence itself, and other misspecification, remain rival explanations the diagnostics alone do not exclude. The analyst refits a spatial error model, reports that coefficients move modestly while standard errors widen, and, more importantly, goes looking for the omitted variable — because if that omitted driver (say vector-control coverage) is correlated with housing quality, the housing coefficient itself is biased, and an error model, which only re-weights the residual pattern, does not repair that omitted-variable bias. If instead theory and tests favoured lag dependence, the report would centre on rho and direct-indirect effect decomposition. Same data, same first model, different diagnosis, different science. Model comparison completes the preview. Spatial specifications should be compared on diagnostics, information criteria, out-of-sample prediction, and process plausibility together, not on any single number, and sensitivity to the weights matrix belongs in the results rather than a footnote. Where lag and error models both fit, theory and study design must arbitrate, because the two imply different interventions: spillover models suggest treating neighbours, error models suggest finding the omitted driver. Reporting that ambiguity honestly, with both fits shown, serves decision-makers better than a forced winner. Graduate extensions, Bayesian hierarchical models, space-time specifications, and endogenous weights, build directly on the diagnostic habits established here.\n\nThe diagnosis chart for this unit uses stated scenario inputs, not estimates from this example: an OLS slope of 2.0 units, residual Moran's I of 0.42, a lag coefficient rho of 0.35 and an error coefficient lambda of 0.48. Rho and lambda belong to rival models — a lag model and an error model respectively — and are not fitted together here; they illustrate the kinds of quantities each remedy would report if that remedy were chosen.",
+     "body": "In a fictional Colombian survey year, regress new recorded dengue cases per 100,000 midyear district residents on rainfall, elevation and housing quality. Residuals map into a coherent northern cluster of under-prediction, Moran's I on residuals is positive and significant, and robust Lagrange multiplier tests favour error over lag dependence. One hypothesis consistent with that pattern is an omitted, spatially patterned driver, perhaps vector-control coverage or water-storage practice; district-to-district spillover of incidence itself, and other misspecification, remain rival explanations the diagnostics alone do not exclude. The analyst refits a spatial error model, reports that coefficients move modestly while standard errors widen, and, more importantly, goes looking for the omitted variable — because if that omitted driver (say vector-control coverage) is correlated with housing quality, the housing coefficient itself is biased, and an error model, which only re-weights the residual pattern, does not repair that omitted-variable bias. If instead theory and tests favoured lag dependence, the report would centre on rho and direct-indirect effect decomposition. Same data, same first model, different diagnosis, different science. Model comparison completes the preview. Spatial specifications should be compared on diagnostics, information criteria, out-of-sample prediction, and process plausibility together, not on any single number, and sensitivity to the weights matrix belongs in the results rather than a footnote. Where lag and error models both fit, theory and study design must arbitrate, because the two imply different accounts of the dependence: a lag specification models spillover between neighbours, an error specification models a spatially patterned omitted driver, and neither fit alone proves that treating neighbours or removing a driver would change the outcome. Reporting that ambiguity honestly, with both fits shown, serves decision-makers better than a forced winner. Graduate extensions, Bayesian hierarchical models, space-time specifications, and endogenous weights, build directly on the diagnostic habits established here.\n\nThe diagnosis chart for this unit uses stated scenario inputs, not estimates from this example: an OLS slope of 2.0 units, residual Moran's I of 0.42, a lag coefficient rho of 0.35 and an error coefficient lambda of 0.48. Rho and lambda belong to rival models — a lag model and an error model respectively — and are not fitted together here; they illustrate the kinds of quantities each remedy would report if that remedy were chosen.",
      "sourceRefs": [
       "anselin1988",
       "lesage2009",
@@ -3500,7 +3500,7 @@
       "Colombia"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
@@ -3508,7 +3508,7 @@
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: Colombia forms a single highlight class; other countries are unhighlighted basemap.",
      "claim": "Colombia is a setting for examples in this lesson. The locator shows geography alone.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -3861,9 +3861,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
-     "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     },
     {
      "id": "anselin-etal-1996",
@@ -4041,7 +4041,7 @@
     "Ethiopia",
     "Vietnam"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   },
   {
    "id": "sampling-in-space-survey-design-nonresponse-geography",
@@ -4125,7 +4125,7 @@
     },
     {
      "term": "Design weight",
-     "definition": "Inverse of inclusion probability; reconstructs population from sample.",
+     "definition": "Inverse of inclusion probability; supports population estimates under the sampling and response assumptions.",
      "sourceRefs": [
       "clifford2016",
       "osullivan2010"
@@ -4192,7 +4192,7 @@
       "Peru"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
@@ -4200,7 +4200,7 @@
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
      "claim": "The locator shows Nigeria and Peru for the examples in the text.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -4241,9 +4241,9 @@
      "projection": "Not applicable: chart",
      "normalization": "Households represented per sampled household and mean expenditure per household for the same month in currency units.",
      "classBreaks": "No class breaks: continuous computed values",
-     "claim": "Weights, not sample counts, reconstruct the population.",
+     "claim": "Weights, not sample counts, support population estimates under the design.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Oversampling and weights in the teaching example. Weights, not sample counts, reconstruct the population. Chart values: City weight: 900 households represented; Remote weight: 100 households represented; Unweighted mean: 14 units; Weighted mean: 18.8 units.",
+     "altText": "Oversampling and weights in the teaching example. Weights, not sample counts, support population estimates under the design. Chart values: City weight: 900 households represented; Remote weight: 100 households represented; Unweighted mean: 14 units; Weighted mean: 18.8 units.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "chartNote": "Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units. Inputs: city stratum 90,000 households, 100 sampled, sample mean 20 units; remote stratum 10,000 households, 100 sampled, sample mean 8 units; design weights 900 and 100, as in the worked example. One-stage simple random samples without replacement within strata, complete response. Means are monthly water expenditure in currency units per household for the same month.",
      "sourceRefs": [
@@ -4263,7 +4263,7 @@
     },
     {
      "front": "What is design weight?",
-     "back": "Inverse of inclusion probability; reconstructs population from sample.",
+     "back": "Inverse of inclusion probability; supports population estimates under the sampling and response assumptions.",
      "sourceRefs": [
       "clifford2016",
       "stevensolsen2004"
@@ -4353,10 +4353,10 @@
      ]
     },
     {
-     "question": "At a fixed sample size, what can fall when households are sampled in clusters with positive within-village correlation?",
+     "question": "With sample size, marginal variance, frame, and stratum allocation held fixed, positive within-village correlation reduces what?",
      "options": [
       "Representation of urban strata",
-      "The need for documented probabilities",
+      "The need for documented selection probabilities",
       "Statistical precision of the estimates",
       "Coverage of remote population groups"
      ],
@@ -4542,9 +4542,9 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
-     "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+     "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     },
     {
      "id": "dhs-sampling-manual",
@@ -4605,7 +4605,7 @@
       {
        "heading": "Oversampling and weights in the teaching example",
        "bullets": [
-        "Weights, not sample counts, reconstruct the population.",
+        "Weights, not sample counts, support population estimates under the design.",
         "Households represented per sampled household and mean expenditure per household for the same month in currency units."
        ],
        "mapRef": "u7-chart"
@@ -4614,7 +4614,7 @@
        "heading": "Key concepts",
        "bullets": [
         "Inclusion probability: Known chance that a population member is selected into the sample.",
-        "Design weight: Inverse of inclusion probability; reconstructs population from sample.",
+        "Design weight: Inverse of inclusion probability; supports population estimates under the sampling and response assumptions.",
         "Stratification: Dividing population into homogeneous groups sampled separately.",
         "Cluster sampling: Selecting groups and observing all or some members. Where neighbours resemble one another, clustering can reduce precision at a given sample size.",
         "Design effect: Sampling variance of an estimator divided by the variance under simple random sampling at the same sample size for the same target.",
@@ -4695,7 +4695,7 @@
       {
        "heading": "Oversampling and weights in the teaching example",
        "bullets": [
-        "Weights, not sample counts, reconstruct the population.",
+        "Weights, not sample counts, support population estimates under the design.",
         "Households represented per sampled household and mean expenditure per household for the same month in currency units."
        ],
        "mapRef": "u7-chart"
@@ -4704,7 +4704,7 @@
        "heading": "Key concepts",
        "bullets": [
         "Inclusion probability: Known chance that a population member is selected into the sample.",
-        "Design weight: Inverse of inclusion probability; reconstructs population from sample.",
+        "Design weight: Inverse of inclusion probability; supports population estimates under the sampling and response assumptions.",
         "Stratification: Dividing population into homogeneous groups sampled separately.",
         "Cluster sampling: Selecting groups and observing all or some members. Where neighbours resemble one another, clustering can reduce precision at a given sample size.",
         "Design effect: Sampling variance of an estimator divided by the variance under simple random sampling at the same sample size for the same target.",
@@ -4730,7 +4730,7 @@
     "Brazil",
     "Nepal"
    ],
-   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+   "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
   }
  ]
 }

@@ -4607,7 +4607,7 @@
    "accelerated": true,
    "entry": {
     "why": "Immigration's labor-market effects depend on who competes with whom, how places adjust, and over what horizon capital responds.",
-    "plainAnswer": "New arrivals add workers and also consumers, renters, and entrepreneurs. The substitution channel predicts effects on native wages concentrate among workers with similar skills, subject to empirical qualification and production complementarities that can offset it, while places adjust through prices, housing, and native mobility, which spreads effects beyond gateway cities.",
+    "plainAnswer": "New arrivals add workers and also consumers, renters, and entrepreneurs. The substitution channel predicts effects on native wages concentrate among workers with similar skills, though in practice complementary work and extra spending can offset part of it, while places adjust through prices, housing, and native mobility, which spreads effects beyond gateway cities.",
     "canSay": [
      "Apply supply-demand logic by skill cell",
      "Explain spatial equilibrium and native mobility responses",
@@ -4615,7 +4615,7 @@
     ],
     "shouldNotClaim": [
      "That immigration has one wage effect for all natives",
-     "Do not treat gateway-city estimates as national effects without mobility adjustment"
+     "That gateway-city estimates are national effects without mobility adjustment"
     ],
     "whereItLands": "Skill-cell logic from wage distribution meets place-based adjustment here."
    },
@@ -4683,7 +4683,7 @@
        ]
       },
       {
-       "text": "Housing supply elasticity decides how much adjustment falls on rents versus population.",
+       "text": "Housing supply elasticity influences how adjustment divides between rents and population, holding other determinants fixed; both margins can move.",
        "sourceRefs": [
         {
          "sourceId": "borjas",
@@ -4715,7 +4715,7 @@
        ]
       },
       {
-       "text": "Long run, capital accumulates and the capital-labor ratio recovers, muting average wage effects while relative skill effects persist.",
+       "text": "Long run, capital accumulation can mute average wage effects and, under full adjustment, restores the capital-labor ratio, while relative skill effects persist; product-mix adjustment is a separate absorption mechanism.",
        "sourceRefs": [
         {
          "sourceId": "borjas",
@@ -4756,7 +4756,7 @@
        ]
       },
       {
-       "text": "Immigrants lower prices of immigrant-intensive services, benefiting consumers including low-income natives.",
+       "text": "In the substitution model, immigration puts downward pressure on prices of immigrant-intensive services, which can benefit consumers including low-income natives; measured price effects vary by market and period.",
        "sourceRefs": [
         {
          "sourceId": "borjas",
@@ -4788,7 +4788,7 @@
      "heading": "Evidence weighting",
      "bullets": [
       {
-       "text": "Natural experiments, such as sudden refugee inflows to a city, identify local effects for that shock and place.",
+       "text": "Natural experiments, such as sudden refugee inflows to a city, can identify local effects for that shock and place when a credible comparison group and identification assumptions hold; a sudden inflow alone does not establish causality.",
        "sourceRefs": [
         {
          "sourceId": "borjas",
@@ -4882,7 +4882,7 @@
      ]
     },
     {
-     "text": "Housing supply elasticity decides how much adjustment falls on rents versus population.",
+     "text": "Housing supply elasticity influences how adjustment divides between rents and population, holding other determinants fixed; both margins can move.",
      "sourceRefs": [
       {
        "sourceId": "borjas",
@@ -4909,7 +4909,7 @@
      ]
     },
     {
-     "text": "Long run, capital accumulates and the capital-labor ratio recovers, muting average wage effects while relative skill effects persist.",
+     "text": "Long run, capital accumulation can mute average wage effects and, under full adjustment, restores the capital-labor ratio, while relative skill effects persist; product-mix adjustment is a separate absorption mechanism.",
      "sourceRefs": [
       {
        "sourceId": "borjas",
@@ -4945,7 +4945,7 @@
      ]
     },
     {
-     "text": "Immigrants lower prices of immigrant-intensive services, benefiting consumers including low-income natives.",
+     "text": "In the substitution model, immigration puts downward pressure on prices of immigrant-intensive services, which can benefit consumers including low-income natives; measured price effects vary by market and period.",
      "sourceRefs": [
       {
        "sourceId": "borjas",
@@ -4972,7 +4972,7 @@
      ]
     },
     {
-     "text": "Natural experiments, such as sudden refugee inflows to a city, identify local effects for that shock and place.",
+     "text": "Natural experiments, such as sudden refugee inflows to a city, can identify local effects for that shock and place when a credible comparison group and identification assumptions hold; a sudden inflow alone does not establish causality.",
      "sourceRefs": [
       {
        "sourceId": "borjas",
@@ -5057,8 +5057,8 @@
    "formulas": [
     {
      "tex": "\\Delta \\ln w_{cell}\\approx -\\frac{1}{\\sigma}\\Delta \\ln L_{cell}",
-     "spoken": "cell wage change falls with cell supply growth over substitution elasticity",
-     "meaning": "Skill-cell supply logic, capital fixed."
+     "spoken": "relative cell wage change falls with relative cell supply growth over substitution elasticity, holding aggregates constant",
+     "meaning": "Relative skill-cell supply logic (relative wages, aggregates held constant)."
     },
     {
      "tex": "\\text{utility}=f(w,\\text{rent},\\text{amenities})",
@@ -5066,15 +5066,15 @@
      "meaning": "Mobility arbitrages wage and rent differences."
     },
     {
-     "tex": "\\Delta \\ln (K/L)\\to 0 \\text{ long run}",
-     "spoken": "capital-labor ratio recovers in the long run",
+     "tex": "K/L \\to (K/L)^{*} \\text{ only under full capital adjustment}",
+     "spoken": "capital-labor ratio recovers only under full capital adjustment",
      "meaning": "Why average wage effects mute over time."
     }
    ],
    "figure": {
     "kind": "chart",
     "description": "Illustrative supply increase in one skill cell: wage falls short run, partially recovers as capital adjusts.",
-    "alt": "Supply shift diagram described by wage-employment points.",
+    "alt": "Wage-index path for one skill cell: 100 before, 94 in the short run, 98 in the long run after capital adjustment (illustrative; the worked example approximates a 5% relative fall, this chart shows a 6-point level fall).",
     "dataTable": [
      [
       "scenario",
@@ -5098,32 +5098,36 @@
     "title": "Cell supply arithmetic",
     "steps": [
      "A skill cell's labor supply rises 10 percent; substitution elasticity is 2.",
-     "Approximate wage change is -10/2 = -5 percent with capital fixed.",
-     "Capital adjustment would offset part of this over time."
+     "Approximate relative wage change is -10/2 = -5 percent, holding aggregates constant (relative supply up 10%, elasticity 2).",
+     "Capital adjustment can restore the average wage level over time; it does not erase this relative skill-cell term, which is why relative effects can persist."
     ],
-    "result": "The -5 percent is a short-run, within-cell, fixed-capital figure, not a national average effect."
+    "result": "The -5 percent is a relative-wage figure holding aggregates constant, not a national average wage effect; capital adjustment can restore the average level without erasing this relative term."
    },
    "datedFacts": [],
    "coverage": [
     {
      "claim": "Skill cells and complementarity",
-     "assessedBy": "quiz q1 and card c1"
+     "assessedBy": "quiz q1 and card c1, card c2"
     },
     {
      "claim": "Spatial equilibrium and mobility",
-     "assessedBy": "quiz q2 and card c2"
+     "assessedBy": "quiz q2 and card c3"
+    },
+    {
+     "claim": "Relative wage elasticity, aggregates held constant",
+     "assessedBy": "quiz q3 and practice p1"
     },
     {
      "claim": "Capital adjustment and horizon",
-     "assessedBy": "quiz q3 and card c3"
+     "assessedBy": "quiz q4 and card c5, card c6"
     },
     {
      "claim": "Fiscal and price effects",
-     "assessedBy": "quiz q4 and card c4"
+     "assessedBy": "quiz q5 and card c7, card c8"
     },
     {
      "claim": "Evidence weighting",
-     "assessedBy": "practice p2"
+     "assessedBy": "quiz q6, quiz q7 and practice p2"
     }
    ],
    "prerequisites": [
@@ -8400,7 +8404,7 @@
   {
    "id": "immigration-mobility-local-labor-markets-c3",
    "unitId": "immigration-mobility-local-labor-markets",
-   "front": "Why do local estimates understate national supply effects?",
+   "front": "Why can local estimates understate national supply effects when mobility spreads the shock?",
    "back": "Native mobility spreads the shock across places.",
    "sourceRefs": [
     {
@@ -8412,8 +8416,8 @@
   {
    "id": "immigration-mobility-local-labor-markets-c4",
    "unitId": "immigration-mobility-local-labor-markets",
-   "front": "Housing supply elasticity decides what?",
-   "back": "Whether adjustment falls on rents or population.",
+   "front": "Housing supply elasticity influences what?",
+   "back": "How adjustment divides between rents and population, other determinants fixed; both can move.",
    "sourceRefs": [
     {
      "sourceId": "borjas",
@@ -8425,7 +8429,7 @@
    "id": "immigration-mobility-local-labor-markets-c5",
    "unitId": "immigration-mobility-local-labor-markets",
    "front": "Long-run capital adjustment does what to average wages?",
-   "back": "Restores capital-labor ratio, muting average effects.",
+   "back": "Under full adjustment, restores the capital-labor ratio, muting average effects.",
    "sourceRefs": [
     {
      "sourceId": "borjas",
@@ -8461,7 +8465,7 @@
    "id": "immigration-mobility-local-labor-markets-c8",
    "unitId": "immigration-mobility-local-labor-markets",
    "front": "Price effect of immigration on services?",
-   "back": "Lowers prices of immigrant-intensive services.",
+   "back": "Puts downward pressure on prices of immigrant-intensive services in the substitution model; measured effects vary.",
    "sourceRefs": [
     {
      "sourceId": "borjas",
@@ -9075,7 +9079,7 @@
    "unitId": "labor-supply-taxes-transfers",
    "question": "Fixed childcare costs most directly affect which decision?",
    "options": [
-    "The wage elasticity of firms in the cases studied",
+    "The wage elasticity of firms",
     "The slope of labor demand",
     "The level of nonlabor income",
     "Whether to participate at all"
@@ -9151,7 +9155,7 @@
    "unitId": "labor-demand-elasticity-automation",
    "question": "Automation cheapens one task. Displacement refers to what?",
    "options": [
-    "New tasks created for workers in the settings studied",
+    "New tasks created for workers",
     "Lower prices expanding demand",
     "Machines taking over that task",
     "Workers moving to other firms"
@@ -9344,7 +9348,7 @@
     "Years of schooling completed",
     "Post-school investment intensity",
     "The price of leisure only",
-    "Employer demand for experience without exception"
+    "Employer demand for experience"
    ],
    "correct": 1,
    "explanation": "Age-earnings profiles flatten because post-school investment intensity declines as the payoff horizon shortens. Schooling completed, leisure prices, and employer demand for experience are not the main mechanism.",
@@ -9513,7 +9517,7 @@
    "question": "Under monopsony, floor between monopsony and competitive wages can do what?",
    "options": [
     "Raise pay and employment together",
-    "Raise pay and cut employment in general",
+    "Raise pay and cut employment",
     "Cut pay and raise employment",
     "Leave both fully unchanged"
    ],
@@ -9572,7 +9576,7 @@
     "Fringe-benefit offsets to higher wages",
     "Bunching above the new minimum",
     "Long-run relocation of firms",
-    "Teenage headcount in border counties in the settings studied"
+    "Teenage headcount in border counties"
    ],
    "correct": 0,
    "explanation": "Clemens, Kahn and Meer study fringe-benefit offsets, which headcount studies miss. Teenage border-county headcount, bunching, and firm relocation are other designs and margins.",
@@ -9745,7 +9749,7 @@
    "question": "Customer discrimination predicts firms may do what?",
    "options": [
     "Hire only the disfavored group",
-    "Pay above marginal product in general",
+    "Pay above marginal product",
     "Ignore customer preferences fully",
     "Segregate customer-facing roles"
    ],
@@ -9821,7 +9825,7 @@
    "question": "Coverage exceeding density usually reflects what institution?",
    "options": [
     "Every worker joining a union",
-    "Employers refusing all bargaining at the values given in the prompt",
+    "Employers refusing all bargaining",
     "Extension of agreements to nonmembers",
     "Government setting every wage"
    ],
@@ -9859,7 +9863,7 @@
    "question": "Raw union-nonunion wage gaps overstate causal premia when what holds?",
    "options": [
     "Union workers differ in unobserved skill",
-    "Firms are identical in productivity in the benchmark model described",
+    "Firms are identical in productivity",
     "Wages are measured without error",
     "Coverage equals density exactly"
    ],
@@ -9877,7 +9881,7 @@
    "unitId": "unions-bargaining-strikes",
    "question": "Coordinated bargaining can internalize which externality?",
    "options": [
-    "Individual workers' commuting costs holding other margins constant",
+    "Individual workers' commuting costs",
     "Wage pushes raising economy-wide unemployment",
     "Firm-level product design choices",
     "Household saving decisions made"
@@ -9972,7 +9976,7 @@
    "unitId": "unemployment-search-matching",
    "question": "An outward Beveridge shift at given vacancies means unemployment is what?",
    "options": [
-    "Unchanged by construction in general",
+    "Unchanged by construction",
     "Equal to the vacancy rate",
     "Lower for that vacancy level",
     "Higher for that vacancy level"
@@ -9994,7 +9998,7 @@
     "Benefits have no effect on search",
     "Cash constraints, not incentives, bind",
     "Employers pay all benefit costs",
-    "Duration never responds to benefits in the cases studied"
+    "Duration never responds to benefits"
    ],
    "correct": 1,
    "explanation": "Liquidity effects arise when cash constraints bind, so benefits let constrained workers search longer without a pure incentive distortion. Benefits do affect search, and duration does respond.",
@@ -10046,7 +10050,7 @@
   {
    "id": "immigration-mobility-local-labor-markets-q1",
    "unitId": "immigration-mobility-local-labor-markets",
-   "question": "Immigration wage effects concentrate most among natives who are what?",
+   "question": "In the substitution model, immigration wage pressure concentrates most among natives who are:",
    "options": [
     "Complements in different tasks",
     "Employers of immigrant labor",
@@ -10065,9 +10069,9 @@
   {
    "id": "immigration-mobility-local-labor-markets-q2",
    "unitId": "immigration-mobility-local-labor-markets",
-   "question": "Native out-migration from gateway cities implies local wage estimates do what?",
+   "question": "Under a spatial-equilibrium mechanism where native out-migration spreads a local labour-supply shock across cities, holding other adjustments fixed, local wage estimates tend to:",
    "options": [
-    "Overstate the national supply effect in the cases studied",
+    "Overstate the national supply effect",
     "Measure fiscal effects exactly",
     "Understate the national supply effect",
     "Prove no wage effect anywhere"
@@ -10084,15 +10088,15 @@
   {
    "id": "immigration-mobility-local-labor-markets-q3",
    "unitId": "immigration-mobility-local-labor-markets",
-   "question": "With capital fixed, a 10 percent cell supply rise and elasticity 2 implies wages do what?",
+   "question": "Holding aggregates constant, a 10 percent relative cell supply rise with substitution elasticity 2 implies the relative wage does what?",
    "options": [
-    "Fall about 5 percent in that cell",
-    "Fall about 20 percent in that cell",
-    "Rise about 5 percent in that cell",
-    "Stay exactly unchanged in that cell"
+    "Fall about 5 percent relative to other cells",
+    "Fall about 20 percent relative to other cells",
+    "Rise about 5 percent relative to other cells",
+    "Stay unchanged relative to other cells"
    ],
    "correct": 0,
-   "explanation": "With capital fixed, wage change is minus supply change over substitution elasticity: 10 percent over 2 is about a 5 percent fall. Twenty percent multiplies instead of dividing, and a rise gets the sign wrong.",
+   "explanation": "In the CES skill-cell model, the relative wage change between two cells is minus their relative supply change over the elasticity of substitution, holding aggregates constant: 10 percent over 2 is about a 5 percent fall. Twenty percent multiplies instead of dividing, and a rise gets the sign wrong.",
    "sourceRefs": [
     {
      "sourceId": "borjas",
@@ -10111,7 +10115,7 @@
     "Capital stock and product mix"
    ],
    "correct": 3,
-   "explanation": "Long-run effects mute because capital stock and product mix adjust, restoring capital per worker. Immigrant skills do not disappear, natives need not leave, and rents do not fall to zero.",
+   "explanation": "Long-run average effects can mute as capital accumulates toward full adjustment; product-mix adjustment absorbs labour separately. Immigrant skills do not disappear, natives need not leave, and rents do not fall to zero.",
    "sourceRefs": [
     {
      "sourceId": "borjas",
@@ -10125,9 +10129,9 @@
    "question": "Fiscal effects should be stated separately by what?",
    "options": [
     "Level of government and arrival age",
-    "Only by gateway city rents",
-    "Only by immigrant origin country as a general rule",
-    "Only by national average wage"
+    "Gateway-city rents and housing tenure",
+    "Immigrant origin country and language",
+    "National average wage and employment rate"
    ],
    "correct": 0,
    "explanation": "Fiscal effects differ by level of government and arrival age, since taxes and spending sit in different budgets across the lifecycle. National average wage, gateway rents, or origin alone do not capture that.",
@@ -10141,7 +10145,7 @@
   {
    "id": "immigration-mobility-local-labor-markets-q6",
    "unitId": "immigration-mobility-local-labor-markets",
-   "question": "A refugee inflow natural experiment identifies effects for what?",
+   "question": "A credibly identified refugee-inflow natural experiment identifies effects for what?",
    "options": [
     "All immigration in all countries",
     "Only fiscal balances nationally",
@@ -10149,7 +10153,7 @@
     "That place, shock, and horizon"
    ],
    "correct": 3,
-   "explanation": "A refugee inflow identifies effects for that place, shock, and horizon. It does not estimate all immigration everywhere, only national fiscal balances, or long-run effects with full adjustment.",
+   "explanation": "A credibly identified refugee-inflow natural experiment estimates effects for that place, shock and horizon. It does not estimate all immigration everywhere, only national fiscal balances, or long-run effects with full adjustment.",
    "sourceRefs": [
     {
      "sourceId": "borjas",
@@ -10220,7 +10224,7 @@
    "question": "Charter lottery estimates generalize most directly to whom?",
    "options": [
     "Students who never apply anywhere",
-    "Private school students nationally at the values given in the prompt",
+    "Private school students nationally",
     "Applicants to those oversubscribed schools",
     "All students in the whole system"
    ],
@@ -10258,7 +10262,7 @@
    "question": "Equalization aid capitalized into house prices benefits whom partly?",
    "options": [
     "Renters with no lease protection",
-    "Districts that lose funding instead in the benchmark model described",
+    "Districts that lose funding instead",
     "Only future students who move in",
     "Existing homeowners in receiving districts"
    ],
@@ -10373,7 +10377,7 @@
    "options": [
     "The patient pays any copayment",
     "Its value is below resource cost",
-    "It was not used while uninsured without exception",
+    "It was not used while uninsured",
     "A doctor recommended the care"
    ],
    "correct": 1,
@@ -10450,7 +10454,7 @@
     "Refusing all enrolled patients care",
     "Stinting and selecting healthy patients",
     "Billing each service separately",
-    "Ordering excessive procedures daily without exception"
+    "Ordering excessive procedures daily"
    ],
    "correct": 1,
    "explanation": "Capitation pays a fixed amount per patient, rewarding stinting and selecting healthy patients. Excessive procedures and billing each service are fee-for-service incentives, and refusing all care is not the margin.",
@@ -10486,7 +10490,7 @@
    "question": "Patent markup over marginal cost exists primarily to do what?",
    "options": [
     "Cover the cost of producing pills",
-    "Pay hospital administrative expenses at the values given in the prompt",
+    "Pay hospital administrative expenses",
     "Reward research and development investment",
     "Fund insurance loading costs charged"
    ],
@@ -10507,7 +10511,7 @@
     "Administered rather than negotiated",
     "Freely negotiated by each insurer",
     "Set by hospitals without constraint",
-    "Equal to marginal cost in general"
+    "Equal to marginal cost"
    ],
    "correct": 0,
    "explanation": "Hospital competition improves quality most plausibly when prices are administered, making quality the competitive margin. Freely negotiated or unconstrained prices let competition run through price instead.",
@@ -10524,7 +10528,7 @@
    "question": "Generic competition is weaker for biologics mainly because what holds?",
    "options": [
     "Demand for biologics is zero",
-    "Production cost equals the patent price in the benchmark model described",
+    "Production cost equals the patent price",
     "Patents never expire for biologics",
     "Biosimilars are costlier to develop and substitute imperfectly"
    ],
@@ -10543,7 +10547,7 @@
    "question": "Comparing health systems fairly requires first doing what?",
    "options": [
     "Ranking by one satisfaction survey",
-    "Picking total spending as sole measure holding other margins constant",
+    "Picking total spending as sole measure",
     "Assuming outcomes reflect care only",
     "Stating criteria and reporting them separately"
    ],
@@ -11269,7 +11273,7 @@
    "synthesis": {
     "justification": "Original calculation practice problem applying unit 7.9 (Immigration, mobility & local labor markets); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Cell supply rises 8 percent, substitution elasticity 4. Compute short-run wage effect and state two long-run offsets."
+   "promptText": "Relative cell supply rises 8 percent; substitution elasticity is 4. Compute the relative wage change holding aggregates constant. Then name two long-run adjustments affecting average wages and explain why the relative effect can persist."
   },
   {
    "id": "immigration-mobility-local-labor-markets-p2",

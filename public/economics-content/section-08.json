@@ -5239,7 +5239,7 @@
    "normalWeek": 5,
    "accelerated": false,
    "entry": {
-    "why": "Resource economics asks how fast to use a finite stock, how to manage a self-renewing one, and why resource wealth so often fails to make countries rich.",
+    "why": "Resource economics asks how fast to use a finite stock, how to manage a self-renewing one, and why resource wealth sometimes fails to make countries rich.",
     "plainAnswer": "For an exhaustible resource, using a unit today means not selling it tomorrow, so in the simplest model the net price (price minus extraction cost) must rise at the interest rate: the Hotelling rule. For fisheries and forests, growth replenishes the stock, and the danger is harvesting faster than regeneration. Resource-rich countries can suffer Dutch disease and rent-seeking.",
     "canSay": [
      "Derive and interpret the Hotelling rule for exhaustible resource prices.",
@@ -5249,7 +5249,7 @@
     ],
     "shouldNotClaim": [
      "That Hotelling price paths describe actual commodity prices without extraction costs, substitutes, and market power.",
-     "Do not equate maximum sustainable yield with economic efficiency.",
+     "That maximum sustainable yield equals economic efficiency.",
      "That resource abundance mechanically causes poor outcomes; institutions mediate the mechanisms."
     ],
     "whereItLands": "You can model extraction and harvest decisions and diagnose why resource wealth helps some countries and harms others."
@@ -5259,7 +5259,7 @@
      "heading": "Hotelling rule for exhaustible resources",
      "bullets": [
       {
-       "text": "The owner of a finite stock compares selling a unit now and investing proceeds at the interest rate against selling later; equilibrium requires the net price (price minus extraction cost) to rise at the interest rate.",
+       "text": "The owner of a finite stock compares selling a unit now and investing proceeds at the interest rate against selling later; in the basic competitive model with interior extraction and stock-independent marginal extraction cost, equilibrium requires the net price (price minus marginal extraction cost) to rise at the interest rate.",
        "sourceRefs": [
         {
          "sourceId": "gruber-2022",
@@ -5268,7 +5268,7 @@
        ]
       },
       {
-       "text": "Scarcity rent is the gap between price and extraction cost; it is the opportunity cost of using the stock today.",
+       "text": "Scarcity rent is the gap between price and marginal extraction cost in the basic competitive model; it is the opportunity cost of using the stock today.",
        "sourceRefs": [
         {
          "sourceId": "core-economy",
@@ -5286,7 +5286,7 @@
        ]
       },
       {
-       "text": "Market power slows extraction relative to competition in the basic model, because a monopolist internalizes price effects of its sales.",
+       "text": "Market power can slow extraction relative to competition — for example with linear demand — because a monopolist compares intertemporal marginal revenues; with constant-elasticity demand and zero extraction cost, marginal revenue is proportional to price and the two extraction paths can coincide.",
        "synthesis": {
         "justification": "Monopoly versus competitive extraction comparison."
        }
@@ -5297,7 +5297,7 @@
      "heading": "Renewable resources: fisheries and forests",
      "bullets": [
       {
-       "text": "A renewable stock grows logistically: growth is fastest at intermediate stock and zero at carrying capacity and at zero stock.",
+       "text": "A renewable stock is modelled here as growing logistically, G(S)=gS(1-S/K) — an illustrative biological model, not a law: growth is fastest at intermediate stock and zero at carrying capacity and at zero stock.",
        "sourceRefs": [
         {
          "sourceId": "gruber-2022",
@@ -5359,7 +5359,7 @@
        ]
       },
       {
-       "text": "Secure tenure lengthens horizons; insecure tenure accelerates extraction regardless of formal rules.",
+       "text": "Secure tenure lengthens horizons; insecure tenure can accelerate extraction when holders expect to lose access, with the size of the effect depending on enforcement and alternative livelihoods.",
        "sourceRefs": [
         {
          "sourceId": "core-economy",
@@ -5382,7 +5382,7 @@
        ]
       },
       {
-       "text": "Revenue volatility makes public spending pro-cyclical unless stabilization funds and fiscal rules smooth it.",
+       "text": "Revenue volatility can make public spending pro-cyclical, conditional on fiscal institutions, borrowing access and political incentives; stabilization funds and fiscal rules can smooth it.",
        "sourceRefs": [
         {
          "sourceId": "gruber-2022",
@@ -5410,7 +5410,7 @@
    ],
    "notes": [
     {
-     "text": "The owner of a finite stock compares selling a unit now and investing proceeds at the interest rate against selling later; equilibrium requires the net price (price minus extraction cost) to rise at the interest rate.",
+     "text": "The owner of a finite stock compares selling a unit now and investing proceeds at the interest rate against selling later; in the basic competitive model with interior extraction and stock-independent marginal extraction cost, equilibrium requires the net price (price minus marginal extraction cost) to rise at the interest rate.",
      "sourceRefs": [
       {
        "sourceId": "gruber-2022",
@@ -5419,7 +5419,7 @@
      ]
     },
     {
-     "text": "Scarcity rent is the gap between price and extraction cost; it is the opportunity cost of using the stock today.",
+     "text": "Scarcity rent is the gap between price and marginal extraction cost in the basic competitive model; it is the opportunity cost of using the stock today.",
      "sourceRefs": [
       {
        "sourceId": "core-economy",
@@ -5437,13 +5437,13 @@
      ]
     },
     {
-     "text": "Market power slows extraction relative to competition in the basic model, because a monopolist internalizes price effects of its sales.",
+     "text": "Market power can slow extraction relative to competition — for example with linear demand — because a monopolist compares intertemporal marginal revenues; with constant-elasticity demand and zero extraction cost, marginal revenue is proportional to price and the two extraction paths can coincide.",
      "synthesis": {
       "justification": "Monopoly versus competitive extraction comparison."
      }
     },
     {
-     "text": "A renewable stock grows logistically: growth is fastest at intermediate stock and zero at carrying capacity and at zero stock.",
+     "text": "A renewable stock is modelled here as growing logistically, G(S)=gS(1-S/K) — an illustrative biological model, not a law: growth is fastest at intermediate stock and zero at carrying capacity and at zero stock.",
      "sourceRefs": [
       {
        "sourceId": "gruber-2022",
@@ -5500,7 +5500,7 @@
      ]
     },
     {
-     "text": "Secure tenure lengthens horizons; insecure tenure accelerates extraction regardless of formal rules.",
+     "text": "Secure tenure lengthens horizons; insecure tenure can accelerate extraction when holders expect to lose access, with the size of the effect depending on enforcement and alternative livelihoods.",
      "sourceRefs": [
       {
        "sourceId": "core-economy",
@@ -5518,7 +5518,7 @@
      ]
     },
     {
-     "text": "Revenue volatility makes public spending pro-cyclical unless stabilization funds and fiscal rules smooth it.",
+     "text": "Revenue volatility can make public spending pro-cyclical, conditional on fiscal institutions, borrowing access and political incentives; stabilization funds and fiscal rules can smooth it.",
      "sourceRefs": [
       {
        "sourceId": "gruber-2022",
@@ -5586,7 +5586,7 @@
     {
      "tex": "\\frac{\\dot p^{net}}{p^{net}}=r",
      "spoken": "net price, price minus extraction cost, grows at the interest rate",
-     "meaning": "Hotelling rule: net price (scarcity rent) grows at the interest rate; with zero extraction cost this is the price itself."
+     "meaning": "Hotelling rule (basic competitive model): net price, price minus marginal extraction cost, grows at the interest rate; under monopoly the condition concerns net marginal revenue instead."
     },
     {
      "tex": "\\dot S=G(S)-H",
@@ -5608,8 +5608,16 @@
       "0"
      ],
      [
+      "10",
+      "9"
+     ],
+     [
       "20",
       "16"
+     ],
+     [
+      "30",
+      "21"
      ],
      [
       "40",
@@ -5624,8 +5632,16 @@
       "24"
      ],
      [
+      "70",
+      "21"
+     ],
+     [
       "80",
       "16"
+     ],
+     [
+      "90",
+      "9"
      ],
      [
       "100",
@@ -5637,8 +5653,8 @@
     "title": "Open access versus managed fishery",
     "steps": [
      "Stock growth peaks at 25 per year when stock is 50 (illustrative logistic).",
-     "A manager targeting maximum sustainable yield sets harvest 25 and holds stock at 50.",
-     "Under open access, boats enter while revenue exceeds cost; effort expands, stock falls below 50, and rents dissipate.",
+     "A manager targeting maximum sustainable yield sets harvest 25 and holds stock at 50 if the stock starts there; a fixed catch of 25 depletes the stock further if it falls below 50, which is why fixed MSY quotas are fragile to adverse shocks.",
+     "Under open access, boats enter while revenue exceeds cost and rents dissipate. Where the stock settles depends on price, cost and catchability: with harvest H=qES, the zero-profit stock is c/(pq), which is below the MSY stock of 50 only when price is high relative to cost — for example with price p=1, effort cost c=2 and catchability q=0.05, the zero-profit stock is c/(pq)=40, below 50.",
      "With costly harvesting, the economic optimum holds stock above the open-access level, possibly above or below 50 depending on prices, costs, and discounting."
     ],
     "result": "Biology sets the growth curve; economics and institutions decide where on it the fishery sits."
@@ -7163,7 +7179,7 @@
    "id": "exhaustible-renewable-resources-c1",
    "unitId": "exhaustible-renewable-resources",
    "front": "Hotelling rule statement?",
-   "back": "Net price of an exhaustible resource rises at the interest rate in equilibrium.",
+   "back": "In the basic competitive Hotelling model, net price rises at the interest rate in equilibrium.",
    "sourceRefs": [
     {
      "sourceId": "gruber-2022",
@@ -7175,7 +7191,7 @@
    "id": "exhaustible-renewable-resources-c2",
    "unitId": "exhaustible-renewable-resources",
    "front": "Scarcity rent definition?",
-   "back": "Price minus extraction cost: opportunity cost of using stock today.",
+   "back": "Price minus marginal extraction cost: opportunity cost of using stock today in the basic competitive model.",
    "sourceRefs": [
     {
      "sourceId": "core-economy",
@@ -7208,7 +7224,7 @@
    "id": "exhaustible-renewable-resources-c5",
    "unitId": "exhaustible-renewable-resources",
    "front": "Open-access fishery outcome?",
-   "back": "Entry dissipates rents; stock driven below economic optimum.",
+   "back": "In an active open-access fishery, entry dissipates rents and typically drives stock below the economic optimum.",
    "sourceRefs": [
     {
      "sourceId": "gruber-2022",
@@ -7413,7 +7429,7 @@
    "unitId": "public-goods-externalities",
    "question": "In an open-access fishery, equilibrium catch exceeds the efficient catch mainly because:",
    "options": [
-    "Fish prices are set by government rather than by the market in the cases studied",
+    "Fish prices are set by government rather than by the market",
     "Each fisher's extra catch lowers the stock for everyone else",
     "Demand for fish is perfectly inelastic at the going price",
     "Fishers are irrational and ignore their own future income"
@@ -8263,7 +8279,7 @@
    "options": [
     "Identical, because expectation and median coincide under risk",
     "Higher, because low-probability large damages weigh heavily",
-    "Undefined, because fat tails make all moments infinite in general",
+    "Undefined, because fat tails make all moments infinite",
     "Lower, because extreme outcomes are discounted most heavily"
    ],
    "correct": 1,
@@ -8328,7 +8344,7 @@
     "Grid operators refuse to dispatch solar at positive prices",
     "Demand for electricity falls whenever the sun is shining",
     "Solar output concentrates in hours when prices are depressed",
-    "Panels become less efficient when many are installed nearby without exception"
+    "Panels become less efficient when many are installed nearby"
    ],
    "correct": 2,
    "explanation": "Correlated output depresses prices exactly when solar generates: cannibalization. It is a timing effect, not panel efficiency.",
@@ -8403,7 +8419,7 @@
   {
    "id": "exhaustible-renewable-resources-q1",
    "unitId": "exhaustible-renewable-resources",
-   "question": "In the basic Hotelling model with no extraction cost, the resource price path satisfies:",
+   "question": "In the basic competitive Hotelling model with no extraction cost, the resource price path satisfies:",
    "options": [
     "Price falls at the interest rate as substitutes are developed",
     "Price rises at the interest rate along the equilibrium path",
@@ -8413,7 +8429,7 @@
    "correct": 1,
    "explanation": "Arbitrage between selling now and later forces price growth at the interest rate. Constant price would make owners sell immediately.",
    "synthesis": {
-    "justification": "Derived in this unit from its stated definitions and worked example, applied to: In the basic Hotelling model with no extraction cost, the resource price path satisfies:"
+    "justification": "Derived in this unit from its stated definitions and worked example, applied to: In the basic competitive Hotelling model with no extraction cost, the resource price path satisfies:"
    }
   },
   {
@@ -8456,7 +8472,7 @@
     "Direct physical damage from extraction to nearby industries",
     "Governments banning non-resource exports during the boom",
     "Real exchange-rate appreciation squeezing other tradable sectors",
-    "Workers leaving the country to work in foreign resource sectors in the settings studied"
+    "Workers leaving the country to work in foreign resource sectors"
    ],
    "correct": 2,
    "explanation": "Spending and resource-movement effects appreciate the real exchange rate. The other options are not the mechanism.",
@@ -9495,7 +9511,7 @@
    "clarifying": [],
    "outline": [
     "10 years: 40*1.05^10, about 65.2",
-    "20 years: 40*1.05^20, about 106.1",
+    "20 years uncapped: 40*1.05^20, about 106.1; with the 90 backstop the price is capped at 90 once reached (about year 16.6)",
     "Reach 90 when 1.05^t=2.25, t about 16.6 years",
     "Notes backstop caps price thereafter in simple model"
    ],
@@ -9527,7 +9543,7 @@
    "synthesis": {
     "justification": "Original calculation practice problem applying unit 8.12 (Exhaustible & renewable resources); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Net resource price today is 40, interest rate 5%. Under the Hotelling rule, what is net price in 10 and 20 years? A backstop substitute costs 90; when does price reach it?"
+   "promptText": "Net resource price today is 40, interest rate 5%. Assume zero extraction cost and annual compounding. Ignoring any backstop, what is the price in 10 and 20 years? If a backstop substitute is available at 90, when is it reached, and what does that imply for the 20-year figure?"
   },
   {
    "id": "exhaustible-renewable-resources-p2",
@@ -9570,7 +9586,7 @@
    "synthesis": {
     "justification": "Original code practice problem applying unit 8.12 (Exhaustible & renewable resources); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Write Python (standard library only) simulating logistic stock growth G(S)=rS(1-S/K) under constant harvest, reporting stock path and whether it collapses."
+   "promptText": "Write Python (standard library only) simulating logistic stock growth G(S)=gS(1-S/K) under constant harvest, with g the biological growth rate, reporting stock path and whether it collapses."
   },
   {
    "id": "political-economy-of-policy-p1",
