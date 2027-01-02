@@ -8,7 +8,7 @@ import type { GeographySectionMeta } from './types'
 
 export const GEOGRAPHY_CONTENT_PIN: ContentPin = {
  "surface": "geography",
- "version": "872d7f6c2c4c3fe3",
+ "version": "7e59561ae2ae2ed2",
  "counts": {
   "sections": 28,
   "units": 202,
@@ -17,143 +17,143 @@ export const GEOGRAPHY_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "africa": {
-   "sha256": "3c84c19703b79e1e3779e617f6184863ce1d76b5c8f9139b5b2e4545431a3643",
-   "bytes": 533259,
+   "sha256": "7c5236d8dcb0eed73142548e9edd47c35c70f60490ca018b294e3935636fff3b",
+   "bytes": 538441,
    "units": 12
   },
   "americas": {
-   "sha256": "9befc2c9436a9f150c0842ab9a165640c044f5a4f2bd5f91ab14a6db7ca37a72",
-   "bytes": 358621,
+   "sha256": "a5c15d4b0f1a6fffc7c7daaba00f15142afe40d40ee1a6c9d39bd701d69a3291",
+   "bytes": 362559,
    "units": 8
   },
   "asia": {
-   "sha256": "6e24ecb6f87097385660ee7f87686aec8b0f8afaa9e5e38a7a547d319b538499",
-   "bytes": 672298,
+   "sha256": "8b0f7330e4a6958dd7412a8e4d4a9cefddb51da7aa6eba00efbfda51e9112a69",
+   "bytes": 679781,
    "units": 15
   },
   "atmosphere-climate": {
-   "sha256": "aa7011b7cb940aee0d0610308367b472f81baea7f04e5862fdde4df456a17a0f",
-   "bytes": 293500,
+   "sha256": "ef3daf180566d7bf3138926e7e61ea5fadfc24d99c7ed44278c3bc9bf806d643",
+   "bytes": 307019,
    "units": 9
   },
   "cartography": {
-   "sha256": "b22bb04dfed270f0639ad0b0d289d2f68c81378bc15e80af073bc677d1d94e81",
-   "bytes": 278993,
+   "sha256": "9f400b91ab78e5b7a6c54be278aa0d2fef14e25467bafec0fcad58b471379763",
+   "bytes": 289192,
    "units": 7
   },
   "climate-change": {
-   "sha256": "0d26ff46deff4be5cd31b5a22e699cde47ab6473e6ea5446f1dfa78bb3310601",
-   "bytes": 246825,
+   "sha256": "4df28a2f4154a513e5bc2aec31c3751379c7cd7b26cd1eb06139b2bb6ab6769e",
+   "bytes": 262127,
    "units": 7
   },
   "cultural-place": {
-   "sha256": "4ede2ec5f33a14a351ee982fa4b3c7677bf8b7b366393302705070afcc96e535",
-   "bytes": 303557,
+   "sha256": "822e82114aba0da85b8731dd5615a783f4eca66b7c60db12425ab23d1c269d2b",
+   "bytes": 309352,
    "units": 7
   },
   "development-globalization": {
-   "sha256": "9c7ba233e0da51db27de01339c2c22c612262262a26ea8e63398937f8aae4221",
-   "bytes": 308566,
+   "sha256": "57a185e99d214ad08f932889e99f0eaf2da8c489cb9b5a868902b05e7b450385",
+   "bytes": 314925,
    "units": 7
   },
   "economic-food": {
-   "sha256": "be263711a4c1fd11d1157c79e2fe46cb0c0785f32dd60a84aa74cf9bd2f1ea44",
-   "bytes": 379989,
+   "sha256": "4078dde370260636b5a40bf25bd824340b73a7136ca70625a6bde795d89b4a0e",
+   "bytes": 386915,
    "units": 9
   },
   "europe": {
-   "sha256": "987ddf72082c20989513c991caa08c3b9e6e33d9a57d4da1eba90557e78f9a4f",
-   "bytes": 313446,
+   "sha256": "b656b78dd46c773b5c522b37026fcfd5a53cbdf76cbd77db2c18638a1007c44e",
+   "bytes": 317334,
    "units": 7
   },
   "fieldwork-capstone": {
-   "sha256": "776e665866d7899fdcd2836e23f7646258ab49644197a44f609bc00d5fcb3efa",
-   "bytes": 272370,
+   "sha256": "698cc8686315671cf3d7a3ab95ee108d8fd08db98243aa256eb2cbe5cc68a5e9",
+   "bytes": 285470,
    "units": 6
   },
   "foundations-thought": {
-   "sha256": "f8f5237f1d3f3ca645d555130d96d78470fa7bf14f29b9c5ee3eabf5f58cfa11",
-   "bytes": 258344,
+   "sha256": "98ef378ce2f7225c7f1b8c6a72132da8342895c6ee594e155813667d5b1740ba",
+   "bytes": 274477,
    "units": 6
   },
   "geomorphology": {
-   "sha256": "05416d12a0e3e9eca5003edd7ec282347ca5c9c0fcdae8cd3351241576dd4e16",
-   "bytes": 299723,
+   "sha256": "7496d11095dec2d932fdfa8113293c6f9fcb40d394237f7ee399a445b7fa7b97",
+   "bytes": 319682,
    "units": 8
   },
   "gis-spatial-data": {
-   "sha256": "1684dab5b080ce01416a0ee54347ab39575b4d2cff2a5c8b72ce5452b10047ac",
-   "bytes": 311929,
+   "sha256": "d1eb9007820e6aff6970979081d811a944f572364c136f2117c3b888a75a4df0",
+   "bytes": 326439,
    "units": 8
   },
   "hazards-risk": {
-   "sha256": "3704a36acc2bf232aff82ea9982ea4f3d5d8bb335280b8a2a055b06b3611c9ec",
-   "bytes": 223794,
+   "sha256": "c8110bb120275a5be1ddce45b97def28b340ff0022427ad93ede3542c3363ab0",
+   "bytes": 235360,
    "units": 6
   },
   "health-geography": {
-   "sha256": "6d2233356ba0515f05a936f4b6be83c26ee6d9005e9fd074212cf1bf7c8f476a",
-   "bytes": 273074,
+   "sha256": "403b75cfeeb2233133fbb8073ef9bd9b3c7696637d85153a5294b44e091c0305",
+   "bytes": 282873,
    "units": 6
   },
   "hydrology-water": {
-   "sha256": "61a2b161c82d0a53576caf2126bf800db20041537aabf247e8d8311a5162b378",
-   "bytes": 254667,
+   "sha256": "4926f14d23f6fbfcac22840b59e2ba1f1aea10f3dbd92045b26341736445949b",
+   "bytes": 266806,
    "units": 7
   },
   "oceania": {
-   "sha256": "90a1e127c8c4480ed5c962e4e53d79635aebad6e3913ee4ff216fd418b93b0cd",
-   "bytes": 179429,
+   "sha256": "11cd90e5ae4cbb4ded3f097d55674604b5589d12516bffd49fd15a50107ccb13",
+   "bytes": 180528,
    "units": 4
   },
   "oceans-coasts-cryosphere": {
-   "sha256": "6670f66ea4f57c9eb9626d4b6d1a5cd930726ce5dce0f2024747df5ae2a2a5f5",
-   "bytes": 254644,
+   "sha256": "ee6382713d4f7667e375126190e315740509507e4ca0107f81b588c36c969a8e",
+   "bytes": 266744,
    "units": 7
   },
   "oceans-polar": {
-   "sha256": "f5c8e058a5873036ee598b3465d3b94a7becc9b34106bd3c212965ba1bb3e101",
-   "bytes": 91553,
+   "sha256": "d51d59075ad3234685f0f599be251002c287cd7da4916d32affa8735dad64d60",
+   "bytes": 92682,
    "units": 2
   },
   "political-borders": {
-   "sha256": "a97ef4c713e8cb0dbe43b4d606649231208ba60b7ad3c2a8b0a7e03dfeb7c9ce",
-   "bytes": 274715,
+   "sha256": "fd5d2625e344149d971b08ef4b40a668a8b990cb0ba6f90c3694b13562039d70",
+   "bytes": 283326,
    "units": 7
   },
   "population-migration": {
-   "sha256": "20f291f93d0416c076bea05f02737e55f5e68b707f0be2c84fef45bb2f6bc0f5",
-   "bytes": 329207,
+   "sha256": "7a131ab6aeec47ed06ba9870157f4c96d6d6e69bfd48aec478335c6bcb5e9216",
+   "bytes": 334913,
    "units": 8
   },
   "regional-framing": {
-   "sha256": "afe03c5163585bb55958567443245941d8be277ee3851dbd6b020e718287ed39",
-   "bytes": 85786,
+   "sha256": "a9cc4f01a8a21510d86af3f56115c762b60e660a1dd9c3183461e1a615731a19",
+   "bytes": 87189,
    "units": 2
   },
   "remote-sensing": {
-   "sha256": "544953598fcb3c6d37c95329702f35617233376ff7e3a4274e85eb7e341d4d51",
-   "bytes": 208337,
+   "sha256": "7cd865f274553ca5275f1d5ffc7511acd8c2a92940d25c209b3022241798f66b",
+   "bytes": 209803,
    "units": 6
   },
   "soils-biogeography": {
-   "sha256": "7ab915f1eecddbaaa3bc0e3319179e70be0c72cb974bad04000899d50c2b7af2",
-   "bytes": 269579,
+   "sha256": "ce7f0d19993450dc5de5fa57821d40297bdf985c20649ad3c74147e270eeb748",
+   "bytes": 280919,
    "units": 8
   },
   "spatial-statistics": {
-   "sha256": "efe4926bc22d25e26d9be73a9a07a16d2a1d8d27da4c0bfe3781286b03c58b0e",
-   "bytes": 299133,
+   "sha256": "d183c52b4923639a90ed236a8c5f67325afc516982e68d715705ebbfd0b64e1d",
+   "bytes": 313752,
    "units": 7
   },
   "transport-mobility": {
-   "sha256": "fc37a8cbc56db01bd1de732ebc748245f47c91b505a5ec5f8afaebe8cf052fee",
-   "bytes": 262559,
+   "sha256": "ce0847cdb318e29ddabe0baef0a934c515e3ff68f1cd470dff238f083b7ada8e",
+   "bytes": 268214,
    "units": 7
   },
   "urban-housing": {
-   "sha256": "c4fda49af1f75b71f8fc4d0ef3c0ad37c4528923f6c50b719ee6fe3f2419afa8",
-   "bytes": 327707,
+   "sha256": "9198f2b88de8177bb8801fcdcfb67a3323b3ac11ff34ac67ac99aba3b25583f5",
+   "bytes": 332741,
    "units": 9
   },
   "map-data": {
@@ -1908,7 +1908,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
     "accelerated": false,
     "hoursNormal": 4.5,
     "hoursAccelerated": 0,
-    "entryLead": "Services span most of the jobs learners will meet, from street retail to global finance — a claim about employment that needs employment-by-sector data, not the value-added share quoted below — yet services differ enormously in pay, tradability and geography",
+    "entryLead": "Services span a large part of economic life in many economies, from street retail to global finance",
     "cards": 10,
     "quiz": 8,
     "practice": 3,
@@ -2278,7 +2278,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
    },
    {
     "id": "sdgs-indicator-geographies",
-    "title": "Sustainable development and the SDGs: indicator geographies, trade-offs mapped (causal-identification preview)",
+    "title": "Sustainable development and the SDGs: indicator geographies, trade-off cases for evaluation (causal-identification preview)",
     "section": "development-globalization",
     "order": 7,
     "accelerated": false,
@@ -2335,7 +2335,7 @@ export const GEOGRAPHY_SECTION_META: GeographySectionMeta[] = [
     "accelerated": true,
     "hoursNormal": 3.5,
     "hoursAccelerated": 2.3,
-    "entryLead": "People in some neighbourhoods die years earlier than people a few kilometres away, in cities from Glasgow to Johannesburg to São Paulo",
+    "entryLead": "Whether people in some neighbourhoods die years earlier than people a few kilometres away, and through which mechanisms, is a comparison to design and test in cities from Glasgow to Johannesburg to São Paulo",
     "cards": 10,
     "quiz": 8,
     "practice": 3,

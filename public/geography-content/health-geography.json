@@ -8,7 +8,7 @@
   "hoursNormal": 21,
   "hoursAccelerated": 6.9,
   "description": "Disease diffusion and spatial patterns; environment, exposure, and environmental justice; health inequalities through place and composition; access to care and distance decay centred on rural sub-Saharan Africa and South Asia; global health programme geography from eradication to vaccine delivery; and mobility, ageing, and care geographies. Access is the through-line: who is exposed, who is reached, and who does the caring, with African, Asian, Latin American, and Middle Eastern cases as core material.",
-  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, basemap file identified by SHA-256 in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines, drawn for this course and not taken from a separate geometry dataset, use a different style for each status, and the legend must label each style by name: a long-dashed line marks the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line); a short-dashed line separates Crimea (Russia announced its annexation in 2014, a status Ukraine rejects) inside Ukraine's recognised boundary; and a dotted line approximates the western and northern administrative limits of Donetsk and Luhansk oblasts (Russia claimed their annexation in September 2022, a status Ukraine rejects). These are selected separations, not an exhaustive inventory of claims: Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022 and likewise rejected by Ukraine, have no separate line drawn, and the absence of a line does not mean the absence of a claim. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
   "acceleratedUnitIds": [
    "geographies-of-disease-diffusion",
    "health-inequalities-place-composition",
@@ -45,8 +45,8 @@
     },
     {
      "heading": "Diffusion: contagious, hierarchical, and network spread",
-     "body": "Classical diffusion models distinguish contagious spread to nearby places, hierarchical spread through a ranked system of settlements, and relocation spread when carriers move. A village-to-village wave fits contagious diffusion; influenza arriving first in capital and hub cities, then smaller towns, fits hierarchical diffusion; infected travellers seeding distant ports is relocation. Real outbreaks mix all three. Dengue in Southeast Asia spreads through mosquito habitat in dense cities and through human movement between them, while cholera around the Bay of Bengal follows water systems, seasonal flooding, and migration for work. The model's value is diagnostic: the observed sequence of places affected is evidence about which connections may matter, subject to detection and reporting bias and to competing network mechanisms that can produce similar sequences. Model choice has operational consequences. If spread is hierarchical, surveillance and vaccination at transport hubs and large cities buy protection for connected smaller places. If spread is contagious, buffer measures around affected settlements matter more. If relocation dominates, border and travel-related measures, port health, and migrant-worker health services become relevant. Fitting the wrong model wastes the interval when intervention is cheapest, which is why reconstructing the sequence of first cases, with dates and travel histories, is a core geographical skill in outbreak investigation.",
-     "text": "Classical diffusion models distinguish contagious spread to nearby places, hierarchical spread through a ranked system of settlements, and relocation spread when carriers move. A village-to-village wave fits contagious diffusion; influenza arriving first in capital and hub cities, then smaller towns, fits hierarchical diffusion; infected travellers seeding distant ports is relocation. Real outbreaks mix all three. Dengue in Southeast Asia spreads through mosquito habitat in dense cities and through human movement between them, while cholera around the Bay of Bengal follows water systems, seasonal flooding, and migration for work. The model's value is diagnostic: the observed sequence of places affected is evidence about which connections may matter, subject to detection and reporting bias and to competing network mechanisms that can produce similar sequences. Model choice has operational consequences. If spread is hierarchical, surveillance and vaccination at transport hubs and large cities buy protection for connected smaller places. If spread is contagious, buffer measures around affected settlements matter more. If relocation dominates, border and travel-related measures, port health, and migrant-worker health services become relevant. Fitting the wrong model wastes the interval when intervention is cheapest, which is why reconstructing the sequence of first cases, with dates and travel histories, is a core geographical skill in outbreak investigation.",
+     "body": "Classical diffusion models distinguish contagious spread to nearby places, hierarchical spread through a ranked system of settlements, and relocation spread when carriers move. A village-to-village wave fits contagious diffusion; influenza arriving first in capital and hub cities, then smaller towns, fits hierarchical diffusion; infected travellers seeding distant ports is relocation. Real outbreaks mix all three. Dengue in Southeast Asia spreads through mosquito habitat in dense cities and through human movement between them, while cholera transmission follows water systems, seasonal flooding, and migration for work, including around the Bay of Bengal. The model's value is diagnostic: the observed sequence of places affected is evidence about which connections may matter, subject to detection and reporting bias and to competing network mechanisms that can produce similar sequences. Model choice has operational consequences. If spread is hierarchical, surveillance and vaccination at transport hubs and large cities buy protection for connected smaller places. If spread is contagious, buffer measures around affected settlements matter more. If relocation dominates, border and travel-related measures, port health, and migrant-worker health services become relevant. Fitting the wrong model wastes the interval when intervention is cheapest, which is why reconstructing the sequence of first cases, with dates and travel histories, is a core geographical skill in outbreak investigation.",
+     "text": "Classical diffusion models distinguish contagious spread to nearby places, hierarchical spread through a ranked system of settlements, and relocation spread when carriers move. A village-to-village wave fits contagious diffusion; influenza arriving first in capital and hub cities, then smaller towns, fits hierarchical diffusion; infected travellers seeding distant ports is relocation. Real outbreaks mix all three. Dengue in Southeast Asia spreads through mosquito habitat in dense cities and through human movement between them, while cholera transmission follows water systems, seasonal flooding, and migration for work, including around the Bay of Bengal. The model's value is diagnostic: the observed sequence of places affected is evidence about which connections may matter, subject to detection and reporting bias and to competing network mechanisms that can produce similar sequences. Model choice has operational consequences. If spread is hierarchical, surveillance and vaccination at transport hubs and large cities buy protection for connected smaller places. If spread is contagious, buffer measures around affected settlements matter more. If relocation dominates, border and travel-related measures, port health, and migrant-worker health services become relevant. Fitting the wrong model wastes the interval when intervention is cheapest, which is why reconstructing the sequence of first cases, with dates and travel histories, is a core geographical skill in outbreak investigation.",
      "takeaway": "Arrival order suggests possible routes. Compare travel links and reporting delays before inferring transmission.",
      "sourceRefs": [
       "gatrell-elliott-2015",
@@ -58,7 +58,7 @@
      "heading": "Disease ecology: agent, host, vector, environment",
      "body": "For vector-borne disease the map is an ecology. Bhatt and colleagues mapped Plasmodium falciparum malaria in Africa and showed transmission intensity varying sharply with climate suitability, intervention coverage, and local conditions rather than following national borders. Temperature limits parasite development inside the mosquito, rainfall creates breeding sites, housing quality changes exposure at night, and bed-net and treatment access change outcomes for the same exposure. Aedes mosquitoes transmit dengue and Zika in many tropical and subtropical cities, a vector ecology distinct from malaria transmission. Exposure and vulnerability must be mapped as separate layers. Climate suitability is necessary but not sufficient. Highland areas of Ethiopia and Kenya experience epidemic malaria when warm, wet years extend mosquito habitat into populations with little acquired immunity, so the same rainfall anomaly has different effects depending on prior exposure. Urbanisation can reduce malaria where housing and drainage improve, yet increase dengue where water storage and dense housing favour Aedes. Disease ecology therefore predicts direction only when vector behaviour, housing, immunity, and services are specified together for the place in question.",
      "text": "For vector-borne disease the map is an ecology. Bhatt and colleagues mapped Plasmodium falciparum malaria in Africa and showed transmission intensity varying sharply with climate suitability, intervention coverage, and local conditions rather than following national borders. Temperature limits parasite development inside the mosquito, rainfall creates breeding sites, housing quality changes exposure at night, and bed-net and treatment access change outcomes for the same exposure. Aedes mosquitoes transmit dengue and Zika in many tropical and subtropical cities, a vector ecology distinct from malaria transmission. Exposure and vulnerability must be mapped as separate layers. Climate suitability is necessary but not sufficient. Highland areas of Ethiopia and Kenya experience epidemic malaria when warm, wet years extend mosquito habitat into populations with little acquired immunity, so the same rainfall anomaly has different effects depending on prior exposure. Urbanisation can reduce malaria where housing and drainage improve, yet increase dengue where water storage and dense housing favour Aedes. Disease ecology therefore predicts direction only when vector behaviour, housing, immunity, and services are specified together for the place in question.",
-     "takeaway": "Transmission maps layer ecology, housing, and intervention coverage, not borders.",
+     "takeaway": "Transmission maps layer ecology and intervention coverage, not borders.",
      "sourceRefs": [
       "bhatt-2015",
       "who-malaria-2024",
@@ -77,8 +77,8 @@
     },
     {
      "heading": "Worked cases: malaria, dengue, cholera",
-     "body": "Malaria control in Rwanda and Zambia shows burden falling where indoor spraying, nets, and prompt treatment coincide, and rebounding where coverage lapses or insecticide resistance grows. For dengue in Brazil or Vietnam, compare seasonal patterns with mosquito habitat, population immunity and reporting effort. A time series alone cannot separate their contributions. Cholera is the worked example to investigate for how water and sanitation breakdown can convert an endemic hazard into epidemic spread — Yemen and the Bay of Bengal are candidate cases whose outbreak evidence must be identified before either is cited as showing it — with displacement camps concentrating risk. In each case the spatial pattern is produced jointly by biology, infrastructure, and policy, and no single-layer explanation survives comparison across the three. Comparing the three cases yields a transferable checklist: identify the agent and any vector, map exposure and susceptibility separately, reconstruct the sequence of places affected, check denominators and surveillance effort, and name the infrastructure or policy lever that could change the pattern. Applied to a new disease in a new region, that checklist prevents the two most common failures, biological determinism that ignores services and housing, and policy optimism that ignores ecology, immunity, and seasonality.",
-     "text": "Malaria control in Rwanda and Zambia shows burden falling where indoor spraying, nets, and prompt treatment coincide, and rebounding where coverage lapses or insecticide resistance grows. For dengue in Brazil or Vietnam, compare seasonal patterns with mosquito habitat, population immunity and reporting effort. A time series alone cannot separate their contributions. Cholera is the worked example to investigate for how water and sanitation breakdown can convert an endemic hazard into epidemic spread — Yemen and the Bay of Bengal are candidate cases whose outbreak evidence must be identified before either is cited as showing it — with displacement camps concentrating risk. In each case the spatial pattern is produced jointly by biology, infrastructure, and policy, and no single-layer explanation survives comparison across the three. Comparing the three cases yields a transferable checklist: identify the agent and any vector, map exposure and susceptibility separately, reconstruct the sequence of places affected, check denominators and surveillance effort, and name the infrastructure or policy lever that could change the pattern. Applied to a new disease in a new region, that checklist prevents the two most common failures, biological determinism that ignores services and housing, and policy optimism that ignores ecology, immunity, and seasonality.",
+     "body": "Malaria control in Rwanda and Zambia shows burden falling where indoor spraying, nets, and prompt treatment coincide, and rebounding where coverage lapses or insecticide resistance grows. For dengue in Brazil or Vietnam, compare seasonal patterns with mosquito habitat, population immunity and reporting effort. A time series alone cannot separate their contributions. Cholera illustrates how water and sanitation breakdown can convert an endemic hazard into epidemic spread: transmission follows contaminated water and food, so the geography of water systems, flooding and displacement — including camps where water and sanitation are overstretched — shapes where outbreaks take hold. In each case the spatial pattern is produced jointly by biology, infrastructure, and policy, and no single-layer explanation survives comparison across the three. Comparing the three cases yields a transferable checklist: identify the agent and any vector, map exposure and susceptibility separately, reconstruct the sequence of places affected, check denominators and surveillance effort, and name the infrastructure or policy lever that could change the pattern. Applied to a new disease in a new region, that checklist prevents the two most common failures, biological determinism that ignores services and housing, and policy optimism that ignores ecology, immunity, and seasonality.",
+     "text": "Malaria control in Rwanda and Zambia shows burden falling where indoor spraying, nets, and prompt treatment coincide, and rebounding where coverage lapses or insecticide resistance grows. For dengue in Brazil or Vietnam, compare seasonal patterns with mosquito habitat, population immunity and reporting effort. A time series alone cannot separate their contributions. Cholera illustrates how water and sanitation breakdown can convert an endemic hazard into epidemic spread: transmission follows contaminated water and food, so the geography of water systems, flooding and displacement — including camps where water and sanitation are overstretched — shapes where outbreaks take hold. In each case the spatial pattern is produced jointly by biology, infrastructure, and policy, and no single-layer explanation survives comparison across the three. Comparing the three cases yields a transferable checklist: identify the agent and any vector, map exposure and susceptibility separately, reconstruct the sequence of places affected, check denominators and surveillance effort, and name the infrastructure or policy lever that could change the pattern. Applied to a new disease in a new region, that checklist prevents the two most common failures, biological determinism that ignores services and housing, and policy optimism that ignores ecology, immunity, and seasonality.",
      "takeaway": "Biology, infrastructure, and policy jointly produce each disease pattern.",
      "sourceRefs": [
       "who-malaria-2024",
@@ -165,7 +165,7 @@
      "license": "Natural Earth public domain (base geometry). Course-drawn schematic overlay including claim and control lines, hatching and Crimea fill override is original course work.",
      "attribution": "Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override. Case selection by the course.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Countries locate the examples. No quantity is encoded. Marker positions are approximate. Rwanda — average of the vertices of each largest basemap polygon.",
+     "normalization": "Countries locate the examples. No quantity is encoded. Marker positions are approximate. Rwanda — centre of its largest basemap ring (circular-mean longitude, mean latitude).",
      "classBreaks": "Location highlights without thematic classes.",
      "claim": "Country locations provide context for studying malaria transmission within Africa.",
      "highlightRegions": [
@@ -195,13 +195,13 @@
     },
     {
      "id": "diffusion-sequence-diagram",
-     "title": "Diffusion model counts compared: contagious wave and hierarchical jump (teaching model)",
+     "title": "Limits of aggregate counts: contagious and hierarchical diffusion counts compared (teaching model; no adjacency, rank or arrival order plotted)",
      "kind": "diagram",
      "dataSource": "Original teaching-model counts for contagious and hierarchical sequences; diffusion types after Cliff et al. (1993).",
      "license": "Original course diagram with constructed counts. No external illustration is reproduced.",
      "attribution": "Original model counts illustrating diffusion types after Cliff, Haggett and Smallman-Raynor (1993); the counts are teaching-model values, not their measured case data, and no relocation sequence is plotted.",
      "projection": "Schematic diagram — no geographic projection",
-     "normalization": "Schematic model counts for teaching sequence shape; not empirical case data",
+     "normalization": "Aggregate model counts only: they cannot show adjacency, settlement rank, arrival order or sequence shape, and are not empirical case data",
      "classBreaks": "Three labelled counts in a teaching model.",
      "claim": "Illustrative counts for one model sequence only: contagious spread is defined by contact between nearby places; no distances or arrival order are plotted, while a hierarchical jump is represented by a single week-4 count. One count cannot show ranked hubs being reached early, and no hub, rank or settlement-size data are plotted.",
      "highlightRegions": [],
@@ -326,11 +326,11 @@
      "question": "Cases rising sharply above the expected level define:",
      "options": [
       "Endemic transmission",
-      "An epidemic",
       "Imported cases",
+      "An epidemic",
       "A seasonal cycle"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Epidemic is judged against expectation for place and period.",
      "claimRef": "geographies-of-disease-diffusion:endemic-epidemic-pandemic-levels-not-just-sizes",
      "sourceRefs": [
@@ -375,12 +375,12 @@
      "question": "Falciparum malaria intensity in Africa varies mainly with:",
      "options": [
       "Distance from the coast and elevation",
-      "Climate, housing and intervention coverage",
+      "Climate suitability, vectors and intervention coverage",
       "National income level of the country",
       "Latitude band and season of measurement"
      ],
      "answerIndex": 1,
-     "explanation": "Ecology and intervention coverage produce the pattern, per Bhatt et al.",
+     "explanation": "Ecology and intervention coverage produce the pattern, per Bhatt et al.: climate suitability for the parasite and mosquito, vector presence, and coverage of interventions such as bed nets and treatment.",
      "claimRef": "geographies-of-disease-diffusion:disease-ecology-agent-host-vector-environment",
      "sourceRefs": [
       "bhatt-2015"
@@ -422,18 +422,18 @@
      "mapRef": null
     },
     {
-     "question": "Which change after a flood directly supports faecal–oral transmission of cholera?",
+     "question": "After a flood, which finding most directly indicates a plausible faecal–oral transmission pathway for cholera?",
      "options": [
-      "Contamination of drinking water",
-      "Increased animal bites in shelters",
-      "Expansion of mosquito breeding sites",
-      "Crowding on evacuation transport"
+      "Faecal contamination of drinking water people actually drink",
+      "Increased animal bites among people sleeping in flood shelters",
+      "Expansion of mosquito breeding sites in standing flood water",
+      "Crowding of evacuees on transport away from flooded areas"
      ],
      "answerIndex": 0,
-     "explanation": "Cholera spreads by the faecal–oral route, so contaminated drinking water is the direct evidence; a named outbreak study is needed before claiming system breakdown drove spread in a particular place.",
+     "explanation": "Cholera spreads by ingestion of water or food contaminated with Vibrio cholerae, so faecally contaminated drinking water that people drink indicates a plausible pathway. It indicates a pathway, not proof that cholera transmission occurred; confirming an outbreak requires identifying the organism in cases.",
      "claimRef": "geographies-of-disease-diffusion:worked-cases-malaria-dengue-cholera",
      "sourceRefs": [
-      "who-gho"
+      "who-cholera"
      ],
      "mapRef": null
     }
@@ -506,7 +506,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -520,6 +520,12 @@
      "citation": "World Health Organization. “Dengue and severe dengue.” Fact sheet, updated 2024.",
      "locator": "Aedes aegypti and Aedes albopictus as dengue and Zika vectors; urban water storage and container breeding sites.",
      "vintage": "2024"
+    },
+    {
+     "id": "who-cholera",
+     "citation": "World Health Organization. “Cholera.” Fact sheet.",
+     "locator": "Cholera is transmitted through ingestion of food or water contaminated with Vibrio cholerae; faecal contamination of drinking water indicates a plausible transmission pathway, while attribution in a named outbreak requires organism-specific evidence.",
+     "vintage": "fact sheet, updated periodically"
     }
    ],
    "commonErrors": [
@@ -563,7 +569,7 @@
       {
        "heading": "Disease ecology: agent, host, vector, environment",
        "bullets": [
-        "Transmission maps layer ecology, housing, and intervention coverage, not borders."
+        "Transmission maps layer ecology and intervention coverage, not borders."
        ],
        "mapRef": null,
        "sourceRefs": [
@@ -627,7 +633,7 @@
       {
        "heading": "Disease ecology: agent, host, vector, environment",
        "bullets": [
-        "Transmission maps layer ecology, housing, and intervention coverage, not borders."
+        "Transmission maps layer ecology and intervention coverage, not borders."
        ],
        "mapRef": null,
        "sourceRefs": [
@@ -740,8 +746,8 @@
     },
     {
      "heading": "Worked cases: delta, megacity, mining frontier",
-     "body": "In the Niger Delta, oil infrastructure, gas flaring, and spills overlay fishing and farming livelihoods, and health claims there require exposure histories, not just distance to a flow station. For a Dhaka neighbourhood, test whether traffic, kiln emissions and household smoke overlap. Measure each source before attributing symptoms to one. In artisanal gold regions of Ghana and the Amazon, mercury exposure follows migration and gold prices as much as geology. Each case rewards cumulative-exposure mapping and punishes one-pollutant, one-source reasoning. Cumulative mapping changes intervention priorities. Where exposures stack, the gain from removing one source depends on the causal structure, interactions and model specification; it is not automatically smaller than single-pollutant models suggest, and combined packages such as clean cooking plus ventilation plus water and sanitation address several pathways at once. This is one reason WHO and Lancet Commission analyses emphasise pollution as a whole rather than chemical by chemical. If one source is controlled but others persist, measure the residual exposure before concluding that the intervention failed.",
-     "text": "In the Niger Delta, oil infrastructure, gas flaring, and spills overlay fishing and farming livelihoods, and health claims there require exposure histories, not just distance to a flow station. For a Dhaka neighbourhood, test whether traffic, kiln emissions and household smoke overlap. Measure each source before attributing symptoms to one. In artisanal gold regions of Ghana and the Amazon, mercury exposure follows migration and gold prices as much as geology. Each case rewards cumulative-exposure mapping and punishes one-pollutant, one-source reasoning. Cumulative mapping changes intervention priorities. Where exposures stack, the gain from removing one source depends on the causal structure, interactions and model specification; it is not automatically smaller than single-pollutant models suggest, and combined packages such as clean cooking plus ventilation plus water and sanitation address several pathways at once. This is one reason WHO and Lancet Commission analyses emphasise pollution as a whole rather than chemical by chemical. If one source is controlled but others persist, measure the residual exposure before concluding that the intervention failed.",
+     "body": "In the Niger Delta, oil infrastructure, gas flaring, and spills overlay fishing and farming livelihoods, and health claims there require exposure histories, not just distance to a flow station. For a Dhaka neighbourhood, test whether traffic, kiln emissions and household smoke overlap. Measure each source before attributing symptoms to one. In artisanal gold regions of Ghana and the Amazon, mercury exposure can follow migration and gold prices as well as geology — a comparative magnitude this unit does not measure. Each case rewards cumulative-exposure mapping and punishes one-pollutant, one-source reasoning. Cumulative mapping changes intervention priorities. Where exposures stack, the gain from removing one source depends on the causal structure, interactions and model specification, and single-pollutant models cannot simply be added together to estimate it; and combined packages such as clean cooking plus ventilation plus water and sanitation address several pathways at once. This is one reason WHO and Lancet Commission analyses emphasise pollution as a whole rather than chemical by chemical. If one source is controlled but others persist, measure the residual exposure before concluding that the intervention failed.",
+     "text": "In the Niger Delta, oil infrastructure, gas flaring, and spills overlay fishing and farming livelihoods, and health claims there require exposure histories, not just distance to a flow station. For a Dhaka neighbourhood, test whether traffic, kiln emissions and household smoke overlap. Measure each source before attributing symptoms to one. In artisanal gold regions of Ghana and the Amazon, mercury exposure can follow migration and gold prices as well as geology — a comparative magnitude this unit does not measure. Each case rewards cumulative-exposure mapping and punishes one-pollutant, one-source reasoning. Cumulative mapping changes intervention priorities. Where exposures stack, the gain from removing one source depends on the causal structure, interactions and model specification, and single-pollutant models cannot simply be added together to estimate it; and combined packages such as clean cooking plus ventilation plus water and sanitation address several pathways at once. This is one reason WHO and Lancet Commission analyses emphasise pollution as a whole rather than chemical by chemical. If one source is controlled but others persist, measure the residual exposure before concluding that the intervention failed.",
      "takeaway": "Where exposures overlap, assess each pathway and measure what remains after intervention.",
      "sourceRefs": [
       "landrigan-2018",
@@ -820,7 +826,7 @@
    "maps": [
     {
      "id": "household-fuel-exposure",
-     "title": "Household-fuel and ambient-air case locator (two exposures, no combined shading drawn)",
+     "title": "Exposure case locator: household fuel, ambient air, waste and mining siting (no combined shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries. Course selection of locations for the named examples.",
      "license": "Natural Earth public domain (base geometry). Course-drawn schematic overlay including claim and control lines, hatching and Crimea fill override is original course work.",
@@ -828,7 +834,7 @@
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Countries locate the examples. No quantity is encoded.",
      "classBreaks": "Location highlights without thematic classes.",
-     "claim": "Compare household cooking smoke and ambient air using separate exposure measures.",
+     "claim": "Household cooking smoke and ambient air are separate exposure measures; Egypt and Peru locate waste- and mining-siting cases (a landfill near Cairo and a mine in the Peruvian Andes), not fuel or air measurements.",
      "highlightRegions": [
       "Malawi",
       "Nigeria",
@@ -842,7 +848,7 @@
       "naturalearth"
      ],
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Country locator. Highlights: Malawi, Nigeria, Bangladesh, India, Egypt and Peru, locating the household-fuel and ambient-air cases discussed.",
+     "altText": "Country locator. Highlights: Malawi, Nigeria, Bangladesh, India, Egypt and Peru, locating the exposure cases discussed, including household-fuel and ambient-air cases and the waste and mining siting cases (a landfill near Cairo and a mine in the Peruvian Andes).",
      "chartNote": "The selection locates examples at country scale. City boundaries and routes are omitted."
     },
     {
@@ -1145,7 +1151,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     }
    ],
@@ -1313,7 +1319,7 @@
    "accelerated": true,
    "hoursNormal": 3.5,
    "hoursAccelerated": 2.3,
-   "entry": "People in some neighbourhoods die years earlier than people a few kilometres away, in cities from Glasgow to Johannesburg to São Paulo. Is that because of who lives there, or because of what the place does to them? Composition effects reflect the characteristics of residents: income, education, occupation, age. Place effects reflect context: pollution, food and alcohol environments, safety, services, social networks, and stress. Separating the two decides policy, because moving resources to people and changing places are different interventions. This unit shows how small-area health variation is measured, why crude rates mislead, and how multilevel evidence from Africa, Asia, and Latin America disciplines the place-versus-composition debate. Consider a neighbourhood where housing costs sort households and infrastructure varies from street to street. What data would help separate the effects of place and population composition?",
+   "entry": "Whether people in some neighbourhoods die years earlier than people a few kilometres away, and through which mechanisms, is a comparison to design and test in cities from Glasgow to Johannesburg to São Paulo. Is that because of who lives there, or because of what the place does to them? Composition effects reflect the characteristics of residents: income, education, occupation, age. Place effects reflect context: pollution, food and alcohol environments, safety, services, social networks, and stress. Separating the two decides policy, because moving resources to people and changing places are different interventions. This unit shows how small-area health variation is measured, why crude rates mislead, and how multilevel evidence from Africa, Asia, and Latin America disciplines the place-versus-composition debate. Consider a neighbourhood where housing costs sort households and infrastructure varies from street to street. What data would help separate the effects of place and population composition?",
    "entrySourceRefs": [
     "gatrell-elliott-2015",
     "diez-roux-2001"
@@ -1321,8 +1327,8 @@
    "study": [
     {
      "heading": "Small areas, big gaps: measuring variation honestly",
-     "body": "Small-area variation means health outcomes differ between neighbourhoods, districts, or municipalities far more than national averages suggest. Measurement comes first. Crude death rates confound age structure: a retirement district looks unhealthy on crude mortality and healthy after age standardisation, while a young informal settlement can hide high age-specific risk behind a low crude rate. Rates from small populations are also unstable, so a handful of deaths swings a village rate wildly; smoothing, pooling years, and uncertainty intervals are standard responses. The Global Burden of Disease studies and WHO estimates model subnational patterns where registration is incomplete, and their uncertainty must travel with the map. Uncertainty is not a footnote in small-area work. Modelled subnational estimates borrow strength from neighbouring areas and covariates, which stabilises rates but can smooth away genuine local extremes, exactly the places policy most needs to see. Presenting intervals, pooling several years, and flagging modelled versus counted data are therefore part of the finding. Where vital registration is strong, as in parts of Latin America and East Asia, counted small-area data can test the models; where it is weak, survey clusters and facility data triangulate.",
-     "text": "Small-area variation means health outcomes differ between neighbourhoods, districts, or municipalities far more than national averages suggest. Measurement comes first. Crude death rates confound age structure: a retirement district looks unhealthy on crude mortality and healthy after age standardisation, while a young informal settlement can hide high age-specific risk behind a low crude rate. Rates from small populations are also unstable, so a handful of deaths swings a village rate wildly; smoothing, pooling years, and uncertainty intervals are standard responses. The Global Burden of Disease studies and WHO estimates model subnational patterns where registration is incomplete, and their uncertainty must travel with the map. Uncertainty is not a footnote in small-area work. Modelled subnational estimates borrow strength from neighbouring areas and covariates, which stabilises rates but can smooth away genuine local extremes, exactly the places policy most needs to see. Presenting intervals, pooling several years, and flagging modelled versus counted data are therefore part of the finding. Where vital registration is strong, as in parts of Latin America and East Asia, counted small-area data can test the models; where it is weak, survey clusters and facility data triangulate.",
+     "body": "Small-area variation means health outcomes differ between neighbourhoods, districts, or municipalities far more than national averages suggest. Measurement comes first. Crude death rates confound age structure: a retirement district may look unhealthy on crude mortality and healthier after age standardisation — standardisation can reduce, remove, preserve or reverse a crude comparison depending on the age-specific rates, so it does not guarantee a favourable result, while a young informal settlement can hide high age-specific risk behind a low crude rate. Rates from small populations are also unstable, so a handful of deaths swings a village rate wildly; smoothing, pooling years, and uncertainty intervals are standard responses. The Global Burden of Disease studies and WHO estimates model subnational patterns where registration is incomplete, and their uncertainty must travel with the map. Uncertainty is not a footnote in small-area work. Modelled subnational estimates borrow strength from neighbouring areas and covariates, which stabilises rates but can smooth away genuine local extremes, exactly the places policy most needs to see. Presenting intervals, pooling several years, and flagging modelled versus counted data are therefore part of the finding. Where vital registration is strong, as in parts of Latin America and East Asia, counted small-area data can test the models; where it is weak, survey clusters and facility data triangulate.",
+     "text": "Small-area variation means health outcomes differ between neighbourhoods, districts, or municipalities far more than national averages suggest. Measurement comes first. Crude death rates confound age structure: a retirement district may look unhealthy on crude mortality and healthier after age standardisation — standardisation can reduce, remove, preserve or reverse a crude comparison depending on the age-specific rates, so it does not guarantee a favourable result, while a young informal settlement can hide high age-specific risk behind a low crude rate. Rates from small populations are also unstable, so a handful of deaths swings a village rate wildly; smoothing, pooling years, and uncertainty intervals are standard responses. The Global Burden of Disease studies and WHO estimates model subnational patterns where registration is incomplete, and their uncertainty must travel with the map. Uncertainty is not a footnote in small-area work. Modelled subnational estimates borrow strength from neighbouring areas and covariates, which stabilises rates but can smooth away genuine local extremes, exactly the places policy most needs to see. Presenting intervals, pooling several years, and flagging modelled versus counted data are therefore part of the finding. Where vital registration is strong, as in parts of Latin America and East Asia, counted small-area data can test the models; where it is weak, survey clusters and facility data triangulate.",
      "takeaway": "Age standardisation and uncertainty intervals come before any gap claim.",
      "sourceRefs": [
       "gbd-2019",
@@ -1331,8 +1337,8 @@
     },
     {
      "heading": "Composition effects: who lives there",
-     "body": "Composition explains much neighbourhood variation. Income, education, occupation, smoking, and household crowding cluster spatially because housing markets sort people, so a map of mortality often resembles a map of poverty. In South African cities, apartheid-era spatial planning sorted residents by race and income, and present-day health gaps still trace those boundaries through both composition and inherited infrastructure. In Indian cities, caste, religion, and tenancy sort households into neighbourhoods with different water, sanitation, and crowding. Adjusting statistically for measured composition usually shrinks area gaps, which is evidence about mechanisms, not proof that place is irrelevant, because the sorting itself is a place process. Composition itself needs careful measurement. Income recorded at one survey misses wealth, debt, and remittances; education misses quality; occupation misses informal work. Residual gaps after adjustment may reflect unmeasured composition rather than place effects, which is why Diez Roux and Macintyre both demand mechanism evidence. Conversely, adjusting for behaviours such as smoking or diet can remove pathways through which place acts, since food and alcohol environments shape those behaviours. The adjustment set must follow the causal question, stated in advance.",
-     "text": "Composition explains much neighbourhood variation. Income, education, occupation, smoking, and household crowding cluster spatially because housing markets sort people, so a map of mortality often resembles a map of poverty. In South African cities, apartheid-era spatial planning sorted residents by race and income, and present-day health gaps still trace those boundaries through both composition and inherited infrastructure. In Indian cities, caste, religion, and tenancy sort households into neighbourhoods with different water, sanitation, and crowding. Adjusting statistically for measured composition usually shrinks area gaps, which is evidence about mechanisms, not proof that place is irrelevant, because the sorting itself is a place process. Composition itself needs careful measurement. Income recorded at one survey misses wealth, debt, and remittances; education misses quality; occupation misses informal work. Residual gaps after adjustment may reflect unmeasured composition rather than place effects, which is why Diez Roux and Macintyre both demand mechanism evidence. Conversely, adjusting for behaviours such as smoking or diet can remove pathways through which place acts, since food and alcohol environments shape those behaviours. The adjustment set must follow the causal question, stated in advance.",
+     "body": "Composition explains much neighbourhood variation. Income, education, occupation, smoking, and household crowding cluster spatially because housing markets sort people, so a map of mortality often resembles a map of poverty. In South African cities, apartheid-era spatial planning sorted residents by race and income, and whether present-day health gaps still trace those boundaries, through composition, inherited infrastructure or both, is a hypothesis to test with dated, place-specific evidence. In Indian cities, whether caste, religion, and tenancy sort households into neighbourhoods with different water, sanitation, and crowding in a named Indian city is a case to document with local evidence before asserting it. Adjusting statistically for measured composition usually shrinks area gaps, which is evidence about mechanisms, not proof that place is irrelevant, because the sorting itself is a place process. Composition itself needs careful measurement. Income recorded at one survey misses wealth, debt, and remittances; education misses quality; occupation misses informal work. Residual gaps after adjustment may reflect unmeasured composition rather than place effects, which is why Diez Roux and Macintyre both demand mechanism evidence. Conversely, adjusting for behaviours such as smoking or diet can remove pathways through which place acts, since food and alcohol environments shape those behaviours. The adjustment set must follow the causal question, stated in advance.",
+     "text": "Composition explains much neighbourhood variation. Income, education, occupation, smoking, and household crowding cluster spatially because housing markets sort people, so a map of mortality often resembles a map of poverty. In South African cities, apartheid-era spatial planning sorted residents by race and income, and whether present-day health gaps still trace those boundaries, through composition, inherited infrastructure or both, is a hypothesis to test with dated, place-specific evidence. In Indian cities, whether caste, religion, and tenancy sort households into neighbourhoods with different water, sanitation, and crowding in a named Indian city is a case to document with local evidence before asserting it. Adjusting statistically for measured composition usually shrinks area gaps, which is evidence about mechanisms, not proof that place is irrelevant, because the sorting itself is a place process. Composition itself needs careful measurement. Income recorded at one survey misses wealth, debt, and remittances; education misses quality; occupation misses informal work. Residual gaps after adjustment may reflect unmeasured composition rather than place effects, which is why Diez Roux and Macintyre both demand mechanism evidence. Conversely, adjusting for behaviours such as smoking or diet can remove pathways through which place acts, since food and alcohol environments shape those behaviours. The adjustment set must follow the causal question, stated in advance.",
      "takeaway": "Sorting by housing markets makes composition itself a spatial process.",
      "sourceRefs": [
       "diez-roux-2001",
@@ -1351,8 +1357,8 @@
     },
     {
      "heading": "Multilevel thinking and the ecological fallacy",
-     "body": "People are nested in households, neighbourhoods, districts, and countries, and variation exists at every level. Multilevel models estimate how much variation sits at each level before and after adjusting for composition. The ecological fallacy is inferring individual risk from area averages: a district with high average income and high diabetes prevalence does not show that richer individuals are the ones with diabetes. The reverse error, atomistic fallacy, ignores context entirely. Boundary choice also matters, because redrawing neighbourhood units changes measured gaps, the modifiable areal unit problem met in cartography. Robust claims survive reasonable boundary and scale choices. Boundary sensitivity should be reported, not feared. If a gap survives ward, district, and grid-based geographies, it is more credible than one appearing under a single convenient boundary. Grid-based population data now allow health surfaces independent of administrative units across much of Africa and Asia, though outcome data usually remain tied to facilities or surveys. The modifiable areal unit problem is thus a diagnostic tool: results that flip with boundaries are telling the analyst that aggregation, not necessarily health, is driving the pattern.",
-     "text": "People are nested in households, neighbourhoods, districts, and countries, and variation exists at every level. Multilevel models estimate how much variation sits at each level before and after adjusting for composition. The ecological fallacy is inferring individual risk from area averages: a district with high average income and high diabetes prevalence does not show that richer individuals are the ones with diabetes. The reverse error, atomistic fallacy, ignores context entirely. Boundary choice also matters, because redrawing neighbourhood units changes measured gaps, the modifiable areal unit problem met in cartography. Robust claims survive reasonable boundary and scale choices. Boundary sensitivity should be reported, not feared. If a gap survives ward, district, and grid-based geographies, it is more credible than one appearing under a single convenient boundary. Grid-based population data now allow health surfaces independent of administrative units across much of Africa and Asia, though outcome data usually remain tied to facilities or surveys. The modifiable areal unit problem is thus a diagnostic tool: results that flip with boundaries are telling the analyst that aggregation, not necessarily health, is driving the pattern.",
+     "body": "People are nested in households, neighbourhoods, districts, and countries, and variation exists at every level. Multilevel models estimate how much variation sits at each level before and after adjusting for composition. The ecological fallacy is inferring individual risk from area averages: a district with high average income and high diabetes prevalence does not show that richer individuals are the ones with diabetes. The reverse error, the atomistic fallacy, draws conclusions about higher-level (place or group) relationships from individual-level evidence alone — for example, inferring that districts with more individual clinic visits must have better district health, without measuring district provision or composition. Ignoring context is related, but the fallacy is specifically that upward inference. Boundary choice also matters, because redrawing neighbourhood units changes measured gaps, the modifiable areal unit problem met in cartography. Robust claims survive reasonable boundary and scale choices. Boundary sensitivity should be reported, not feared. If a gap survives ward, district, and grid-based geographies, it is more credible than one appearing under a single convenient boundary. Grid-based population data now allow health surfaces independent of administrative units across much of Africa and Asia, though outcome data usually remain tied to facilities or surveys. The modifiable areal unit problem is thus a diagnostic tool: results that flip with boundaries are telling the analyst that aggregation, not necessarily health, is driving the pattern.",
+     "text": "People are nested in households, neighbourhoods, districts, and countries, and variation exists at every level. Multilevel models estimate how much variation sits at each level before and after adjusting for composition. The ecological fallacy is inferring individual risk from area averages: a district with high average income and high diabetes prevalence does not show that richer individuals are the ones with diabetes. The reverse error, the atomistic fallacy, draws conclusions about higher-level (place or group) relationships from individual-level evidence alone — for example, inferring that districts with more individual clinic visits must have better district health, without measuring district provision or composition. Ignoring context is related, but the fallacy is specifically that upward inference. Boundary choice also matters, because redrawing neighbourhood units changes measured gaps, the modifiable areal unit problem met in cartography. Robust claims survive reasonable boundary and scale choices. Boundary sensitivity should be reported, not feared. If a gap survives ward, district, and grid-based geographies, it is more credible than one appearing under a single convenient boundary. Grid-based population data now allow health surfaces independent of administrative units across much of Africa and Asia, though outcome data usually remain tied to facilities or surveys. The modifiable areal unit problem is thus a diagnostic tool: results that flip with boundaries are telling the analyst that aggregation, not necessarily health, is driving the pattern.",
      "takeaway": "Variation lives at every level; area averages do not describe individuals.",
      "sourceRefs": [
       "gatrell-elliott-2015",
@@ -1566,12 +1572,12 @@
     {
      "question": "Two districts each have only two age bands, younger and older, with identical death rates in each band and the older band's rate higher. One district has a larger older share. Why is its crude death rate higher?",
      "options": [
-      "Age groups receive different weights",
+      "The case definitions vary by district",
       "The underlying age-specific risks rise",
       "The reference period changes by area",
-      "The case definitions vary by district"
+      "Age groups receive different weights"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "The crude rate weights each age-specific rate by the local population share.",
      "claimRef": "health-inequalities-place-composition:small-areas-big-gaps-measuring-variation-honestly",
      "sourceRefs": [
@@ -1646,15 +1652,15 @@
      ]
     },
     {
-     "question": "Johannesburg health gradients still trace apartheid planning through:",
+     "question": "A study tests whether Johannesburg health gradients trace apartheid planning. Which design would test that mechanism rather than assume it?",
      "options": [
-      "Sorting and inherited infrastructure",
-      "Language of clinic signage",
-      "Climate zones within the city",
-      "Distance from the nearest coast"
+      "Compare dated outcomes across former planning boundaries, adjusting for composition and infrastructure",
+      "Assume the boundary explains the gap and map only present-day household income by district",
+      "Compare clinic signage languages and opening hours across districts on both sides of the boundary",
+      "Rank districts by distance from the nearest coast and compare that ranking with health outcomes"
      ],
      "answerIndex": 0,
-     "explanation": "Historical sorting and infrastructure backlogs are candidate mechanisms for present gaps, to be tested",
+     "explanation": "Historical planning, income sorting and infrastructure backlogs are candidate mechanisms to be tested with dated, place-specific evidence; the stem must not assert the result the design is meant to establish.",
      "claimRef": "health-inequalities-place-composition:worked-cases-johannesburg-sao-paulo-dhaka",
      "sourceRefs": [
       "gatrell-elliott-2015"
@@ -1762,7 +1768,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     }
    ],
@@ -2206,11 +2212,11 @@
      "question": "A staffed clinic that poor households cannot afford to use fails on:",
      "options": [
       "Accessibility in space",
-      "Affordability of care",
       "Availability of services",
+      "Affordability of care",
       "Accommodation of hours"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Fees and transport costs block use despite physical presence.",
      "claimRef": "access-to-care-distance-decay:five-dimensions-of-access",
      "sourceRefs": [
@@ -2402,7 +2408,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -2583,8 +2589,8 @@
    "study": [
     {
      "heading": "Eradication, elimination, control: goals with geographies",
-     "body": "Eradication means permanent global zero, as achieved for smallpox, certified eradicated in December 1979 and declared eradicated in May 1980 after the WHO programme documented by Fenner and colleagues. Elimination means zero in a defined area with continued measures against reimportation, as with measles in some regions. Control means reducing burden to an accepted level, as with malaria in most endemic countries. The geography tightens as the goal rises: control can tolerate uneven coverage, elimination cannot tolerate reservoirs, and eradication must find the last cases in the hardest places, where surveillance is weakest and conflict or remoteness concentrates. Dowdle's criteria for eradicability, including no animal reservoir and an effective intervention, explain why few diseases qualify. Goal choice also shapes financing and accountability. Eradication can justify intensive, time-limited spending because routine intervention can eventually stop, although post-eradication containment, vaccine stockpiles and surveillance obligations can remain; that prospect sustained smallpox and polio financing. Control requires indefinite recurrent budgets, competing with other services every year. Elimination sits between, with continuing guard costs that are easy to cut once cases disappear, inviting resurgence. Programme geography therefore includes budget geography: who pays, for how long, and what happens to staff and surveillance when a campaign ends or a donor leaves.",
-     "text": "Eradication means permanent global zero, as achieved for smallpox, certified eradicated in December 1979 and declared eradicated in May 1980 after the WHO programme documented by Fenner and colleagues. Elimination means zero in a defined area with continued measures against reimportation, as with measles in some regions. Control means reducing burden to an accepted level, as with malaria in most endemic countries. The geography tightens as the goal rises: control can tolerate uneven coverage, elimination cannot tolerate reservoirs, and eradication must find the last cases in the hardest places, where surveillance is weakest and conflict or remoteness concentrates. Dowdle's criteria for eradicability, including no animal reservoir and an effective intervention, explain why few diseases qualify. Goal choice also shapes financing and accountability. Eradication can justify intensive, time-limited spending because routine intervention can eventually stop, although post-eradication containment, vaccine stockpiles and surveillance obligations can remain; that prospect sustained smallpox and polio financing. Control requires indefinite recurrent budgets, competing with other services every year. Elimination sits between, with continuing guard costs that are easy to cut once cases disappear, inviting resurgence. Programme geography therefore includes budget geography: who pays, for how long, and what happens to staff and surveillance when a campaign ends or a donor leaves.",
+     "body": "Eradication means permanent global zero, as achieved for smallpox, certified eradicated in December 1979 and declared eradicated in May 1980 after the WHO programme documented by Fenner and colleagues. Elimination, in the sense taught here, means interruption of sustained endemic transmission in a defined area — not zero cases of any kind with continued measures against reimportation, as with measles in some regions. Control means reducing burden to an accepted level, as with malaria in most endemic countries. The geography tightens as the goal rises: control can tolerate uneven coverage, elimination cannot tolerate reservoirs, and eradication must find the last cases in the hardest places, where surveillance is weakest and conflict or remoteness concentrates. Dowdle's criteria for eradicability, including no animal reservoir and an effective intervention, explain why few diseases qualify. Goal choice also shapes financing and accountability. Eradication can justify intensive, time-limited spending because routine intervention can eventually stop, although post-eradication containment, vaccine stockpiles and surveillance obligations can remain; that prospect sustained smallpox and polio financing. Control requires indefinite recurrent budgets, competing with other services every year. Elimination sits between, with continuing guard costs that are easy to cut once cases disappear, inviting resurgence. Programme geography therefore includes budget geography: who pays, for how long, and what happens to staff and surveillance when a campaign ends or a donor leaves.",
+     "text": "Eradication means permanent global zero, as achieved for smallpox, certified eradicated in December 1979 and declared eradicated in May 1980 after the WHO programme documented by Fenner and colleagues. Elimination, in the sense taught here, means interruption of sustained endemic transmission in a defined area — not zero cases of any kind with continued measures against reimportation, as with measles in some regions. Control means reducing burden to an accepted level, as with malaria in most endemic countries. The geography tightens as the goal rises: control can tolerate uneven coverage, elimination cannot tolerate reservoirs, and eradication must find the last cases in the hardest places, where surveillance is weakest and conflict or remoteness concentrates. Dowdle's criteria for eradicability, including no animal reservoir and an effective intervention, explain why few diseases qualify. Goal choice also shapes financing and accountability. Eradication can justify intensive, time-limited spending because routine intervention can eventually stop, although post-eradication containment, vaccine stockpiles and surveillance obligations can remain; that prospect sustained smallpox and polio financing. Control requires indefinite recurrent budgets, competing with other services every year. Elimination sits between, with continuing guard costs that are easy to cut once cases disappear, inviting resurgence. Programme geography therefore includes budget geography: who pays, for how long, and what happens to staff and surveillance when a campaign ends or a donor leaves.",
      "takeaway": "Higher goals tolerate less unevenness and demand last-case surveillance.",
      "sourceRefs": [
       "fenner-1988",
@@ -2593,8 +2599,8 @@
     },
     {
      "heading": "Smallpox and polio: surveillance, containment, endgame problems",
-     "body": "Smallpox eradication shifted from mass vaccination to surveillance and containment: finding cases, ring-vaccinating contacts, and searching house to house in South Asia and the Horn of Africa. Polio's Global Polio Eradication Initiative, a WHO-led partnership, drove wild poliovirus to a small number of endemic areas in Afghanistan and Pakistan, while vaccine-derived poliovirus outbreaks in under-immunised populations in Africa created a second front. Endgame geography is paradoxical: as cases fall, cost per case rises, political attention fades, and the remaining transmission hides where access is hardest. Environmental surveillance of sewage now detects virus where case reporting misses it. Trust is endgame infrastructure. Repeated house-to-house campaigns in Afghanistan, Pakistan, and northern Nigeria generated fatigue and suspicion where communities saw polio teams frequently but little other healthcare, a grievance programme managers documented and addressed partly by bundling other services. Rumours travel along the same networks as viruses, through kinship, markets, and messaging groups. Geographers contribute by mapping missed settlements and the social routes along which both virus and mistrust move, rather than treating refusal as ignorance located in individuals.",
-     "text": "Smallpox eradication shifted from mass vaccination to surveillance and containment: finding cases, ring-vaccinating contacts, and searching house to house in South Asia and the Horn of Africa. Polio's Global Polio Eradication Initiative, a WHO-led partnership, drove wild poliovirus to a small number of endemic areas in Afghanistan and Pakistan, while vaccine-derived poliovirus outbreaks in under-immunised populations in Africa created a second front. Endgame geography is paradoxical: as cases fall, cost per case rises, political attention fades, and the remaining transmission hides where access is hardest. Environmental surveillance of sewage now detects virus where case reporting misses it. Trust is endgame infrastructure. Repeated house-to-house campaigns in Afghanistan, Pakistan, and northern Nigeria generated fatigue and suspicion where communities saw polio teams frequently but little other healthcare, a grievance programme managers documented and addressed partly by bundling other services. Rumours travel along the same networks as viruses, through kinship, markets, and messaging groups. Geographers contribute by mapping missed settlements and the social routes along which both virus and mistrust move, rather than treating refusal as ignorance located in individuals.",
+     "body": "Smallpox eradication shifted from mass vaccination to surveillance and containment: finding cases, ring-vaccinating contacts, and searching house to house in South Asia and the Horn of Africa. Polio's Global Polio Eradication Initiative, a WHO-led partnership, drove wild poliovirus to a small number of endemic areas in Afghanistan and Pakistan, while vaccine-derived poliovirus outbreaks in under-immunised populations in Africa created a second front. Endgame geography is paradoxical: as cases fall, cost per case rises, political attention fades, and the remaining transmission hides where access is hardest. Environmental surveillance of sewage now detects virus where case reporting misses it. Trust is endgame infrastructure. Where house-to-house campaigns repeat frequently while other healthcare is scarce, fatigue and suspicion can grow — a grievance programme managers have documented in polio campaigns and addressed partly by bundling other services. Rumours travel along the same networks as viruses, through kinship, markets, and messaging groups. Geographers contribute by mapping missed settlements and the social routes along which both virus and mistrust move, rather than treating refusal as ignorance located in individuals.",
+     "text": "Smallpox eradication shifted from mass vaccination to surveillance and containment: finding cases, ring-vaccinating contacts, and searching house to house in South Asia and the Horn of Africa. Polio's Global Polio Eradication Initiative, a WHO-led partnership, drove wild poliovirus to a small number of endemic areas in Afghanistan and Pakistan, while vaccine-derived poliovirus outbreaks in under-immunised populations in Africa created a second front. Endgame geography is paradoxical: as cases fall, cost per case rises, political attention fades, and the remaining transmission hides where access is hardest. Environmental surveillance of sewage now detects virus where case reporting misses it. Trust is endgame infrastructure. Where house-to-house campaigns repeat frequently while other healthcare is scarce, fatigue and suspicion can grow — a grievance programme managers have documented in polio campaigns and addressed partly by bundling other services. Rumours travel along the same networks as viruses, through kinship, markets, and messaging groups. Geographers contribute by mapping missed settlements and the social routes along which both virus and mistrust move, rather than treating refusal as ignorance located in individuals.",
      "takeaway": "Endgames concentrate transmission where access and surveillance are weakest.",
      "sourceRefs": [
       "fenner-1988",
@@ -2614,8 +2620,8 @@
     },
     {
      "heading": "Programme geography: vertical, horizontal, and targeted",
-     "body": "Vertical programmes target one disease with dedicated staff and supply chains, as in eradication campaigns. Horizontal approaches build general primary care. Most real programmes mix them, and the mix is spatial: mass drug administration for neglected tropical diseases follows disease maps district by district, malaria interventions are stratified by transmission intensity, and HIV programmes target geographies of incidence. Targeting improves efficiency but risks stigma and missing people outside mapped hotspots, while universal provision can spend on low-burden areas, it also maintains prevention and elimination and may be why observed burden is low. WHO regional offices and country programmes translate global strategies into national plans, and subnational data increasingly drive allocation within countries. Targeting by hotspot maps carries measurement risk. Incidence maps built from facility data reflect testing access as well as transmission, so targeting can chase surveillance rather than disease, a bias documented in malaria and HIV programming. Triangulating with prevalence surveys, environmental data, and community reporting reduces the risk. Targeting also needs an explicit rule for people outside hotspots, who may be fewer but equally entitled, and for places whose burden rises after resources move elsewhere.",
-     "text": "Vertical programmes target one disease with dedicated staff and supply chains, as in eradication campaigns. Horizontal approaches build general primary care. Most real programmes mix them, and the mix is spatial: mass drug administration for neglected tropical diseases follows disease maps district by district, malaria interventions are stratified by transmission intensity, and HIV programmes target geographies of incidence. Targeting improves efficiency but risks stigma and missing people outside mapped hotspots, while universal provision can spend on low-burden areas, it also maintains prevention and elimination and may be why observed burden is low. WHO regional offices and country programmes translate global strategies into national plans, and subnational data increasingly drive allocation within countries. Targeting by hotspot maps carries measurement risk. Incidence maps built from facility data reflect testing access as well as transmission, so targeting can chase surveillance rather than disease, a bias documented in malaria and HIV programming. Triangulating with prevalence surveys, environmental data, and community reporting reduces the risk. Targeting also needs an explicit rule for people outside hotspots, who may be fewer but equally entitled, and for places whose burden rises after resources move elsewhere.",
+     "body": "Vertical programmes target one disease with dedicated staff and supply chains, as in eradication campaigns. Horizontal approaches build general primary care. Most real programmes mix them, and the mix is spatial: mass drug administration for neglected tropical diseases follows disease maps district by district, malaria intervention packages are designed to be stratified by transmission intensity in WHO guidance (World Malaria Report 2024, cited in this unit), with the package in any place to be checked against its measured transmission, and HIV programmes target geographies of incidence. Targeting improves efficiency but risks stigma and missing people outside mapped hotspots, while universal provision can spend on low-burden areas, it also maintains prevention and elimination and may be why observed burden is low. WHO regional offices and country programmes translate global strategies into national plans, and subnational data increasingly drive allocation within countries. Targeting by hotspot maps carries measurement risk. Incidence maps built from facility data reflect testing access as well as transmission, so targeting can chase surveillance rather than disease, a bias documented in malaria and HIV programming. Triangulating with prevalence surveys, environmental data, and community reporting reduces the risk. Targeting also needs an explicit rule for people outside hotspots, who may be fewer but equally entitled, and for places whose burden rises after resources move elsewhere.",
+     "text": "Vertical programmes target one disease with dedicated staff and supply chains, as in eradication campaigns. Horizontal approaches build general primary care. Most real programmes mix them, and the mix is spatial: mass drug administration for neglected tropical diseases follows disease maps district by district, malaria intervention packages are designed to be stratified by transmission intensity in WHO guidance (World Malaria Report 2024, cited in this unit), with the package in any place to be checked against its measured transmission, and HIV programmes target geographies of incidence. Targeting improves efficiency but risks stigma and missing people outside mapped hotspots, while universal provision can spend on low-burden areas, it also maintains prevention and elimination and may be why observed burden is low. WHO regional offices and country programmes translate global strategies into national plans, and subnational data increasingly drive allocation within countries. Targeting by hotspot maps carries measurement risk. Incidence maps built from facility data reflect testing access as well as transmission, so targeting can chase surveillance rather than disease, a bias documented in malaria and HIV programming. Triangulating with prevalence surveys, environmental data, and community reporting reduces the risk. Targeting also needs an explicit rule for people outside hotspots, who may be fewer but equally entitled, and for places whose burden rises after resources move elsewhere.",
      "takeaway": "Targeting by mapped burden trades efficiency against stigma and misses.",
      "sourceRefs": [
       "who-gho",
@@ -2624,13 +2630,14 @@
     },
     {
      "heading": "Worked cases: polio endgame, measles, malaria stratification",
-     "body": "Polio in Afghanistan and Pakistan shows access negotiated around conflict and mistrust, with house-to-house campaigns repeatedly missing the same settlements. Measles outbreaks in under-vaccinated districts of the Philippines, Madagascar, and parts of Europe show clustered susceptibility when coverage slips below herd-immunity thresholds; an outbreak alone does not show that elimination status was previously achieved and then lost, which requires a prior verification decision and evidence of re-established sustained endemic transmission. Malaria is the stratification case to design: because transmission varies subnationally, a programme should justify where spraying, nets and chemoprevention are targeted from subnational transmission data rather than applying uniform national policy — the intervention guidance for a named country must be cited before its actual stratification is described. In each case the operative map is subnational and current; national averages mislead programme managers as surely as they mislead students. The cases converge on a management lesson: stratify, verify locally, and plan for the tail. Stratification directs intensity by burden, local verification corrects maps with settlement knowledge, and tail planning budgets for the last, hardest-to-reach populations from the start rather than discovering them at the end. Programmes that report only national coverage cannot do any of the three, which is why subnational estimates, where published, need their uncertainty stated; the national coverage series cited here does not by itself establish subnational publication practice.",
-     "text": "Polio in Afghanistan and Pakistan shows access negotiated around conflict and mistrust, with house-to-house campaigns repeatedly missing the same settlements. Measles outbreaks in under-vaccinated districts of the Philippines, Madagascar, and parts of Europe show clustered susceptibility when coverage slips below herd-immunity thresholds; an outbreak alone does not show that elimination status was previously achieved and then lost, which requires a prior verification decision and evidence of re-established sustained endemic transmission. Malaria is the stratification case to design: because transmission varies subnationally, a programme should justify where spraying, nets and chemoprevention are targeted from subnational transmission data rather than applying uniform national policy — the intervention guidance for a named country must be cited before its actual stratification is described. In each case the operative map is subnational and current; national averages mislead programme managers as surely as they mislead students. The cases converge on a management lesson: stratify, verify locally, and plan for the tail. Stratification directs intensity by burden, local verification corrects maps with settlement knowledge, and tail planning budgets for the last, hardest-to-reach populations from the start rather than discovering them at the end. Programmes that report only national coverage cannot do any of the three, which is why subnational estimates, where published, need their uncertainty stated; the national coverage series cited here does not by itself establish subnational publication practice.",
+     "body": "Polio in Afghanistan and Pakistan shows access negotiated around conflict and mistrust, with house-to-house campaigns repeatedly missing the same settlements. Measles outbreaks in under-vaccinated districts of the Philippines, Madagascar, and parts of Europe show clustered susceptibility when coverage slips below herd-immunity thresholds; an outbreak alone does not show that elimination status was previously achieved and then lost, which requires a prior verification decision and evidence of re-established sustained endemic transmission. Malaria is the stratification case: because transmission varies subnationally, spraying, nets and chemoprevention are targeted by subnational transmission level rather than applied as one uniform national policy. Which intervention goes where in a given country follows that country's current guidance and transmission map, so a national average cannot describe the programme. In each case the operative map is subnational and current; national averages mislead programme managers as surely as they mislead students. The cases converge on a management lesson: stratify, verify locally, and plan for the tail. Stratification directs intensity by burden, local verification corrects maps with settlement knowledge, and tail planning budgets for the last, hardest-to-reach populations from the start rather than discovering them at the end. Programmes that report only national coverage cannot do any of the three, which is why subnational estimates, where published, need their uncertainty stated; the national coverage series cited here does not by itself establish subnational publication practice.",
+     "text": "Polio in Afghanistan and Pakistan shows access negotiated around conflict and mistrust, with house-to-house campaigns repeatedly missing the same settlements. Measles outbreaks in under-vaccinated districts of the Philippines, Madagascar, and parts of Europe show clustered susceptibility when coverage slips below herd-immunity thresholds; an outbreak alone does not show that elimination status was previously achieved and then lost, which requires a prior verification decision and evidence of re-established sustained endemic transmission. Malaria is the stratification case: because transmission varies subnationally, spraying, nets and chemoprevention are targeted by subnational transmission level rather than applied as one uniform national policy. Which intervention goes where in a given country follows that country's current guidance and transmission map, so a national average cannot describe the programme. In each case the operative map is subnational and current; national averages mislead programme managers as surely as they mislead students. The cases converge on a management lesson: stratify, verify locally, and plan for the tail. Stratification directs intensity by burden, local verification corrects maps with settlement knowledge, and tail planning budgets for the last, hardest-to-reach populations from the start rather than discovering them at the end. Programmes that report only national coverage cannot do any of the three, which is why subnational estimates, where published, need their uncertainty stated; the national coverage series cited here does not by itself establish subnational publication practice.",
      "takeaway": "The operative programme map is subnational and current.",
      "sourceRefs": [
       "gpei-2024",
       "who-immunization-2024",
-      "who-measles-2024"
+      "who-measles-2024",
+      "who-malaria-2024"
      ]
     },
     {
@@ -2654,9 +2661,11 @@
     },
     {
      "term": "Elimination",
-     "definition": "Zero in a defined area, with measures against reimportation continuing.",
+     "definition": "Interruption of sustained endemic transmission in a defined area, with measures against re-establishment after reimportation continuing; imported cases and contained outbreaks do not by themselves end elimination status, which is lost on evidence of re-established sustained endemic transmission. Disease-specific frameworks also define elimination of infection and elimination as a public-health problem differently, so name which definition is in use.",
      "sourceRefs": [
-      "dowdle-1998"
+      "dowdle-1998",
+      "who-malaria-2024",
+      "who-measles-2024"
      ]
     },
     {
@@ -2698,7 +2707,9 @@
      "term": "Stratification",
      "definition": "Tailoring interventions by subnational burden or transmission level.",
      "sourceRefs": [
-      "who-gho"
+      "who-gho",
+      "who-malaria-2024",
+      "who-measles-2024"
      ]
     }
    ],
@@ -2708,8 +2719,8 @@
      "title": "Zero-dose share of surviving infants by country, 2023 (100 minus DTP1 coverage; highlighted countries shaded)",
      "kind": "choropleth",
      "dataSource": "Natural Earth 110m base joined on ISO3 to WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) DTP1 coverage among surviving infants, reference year 2023, fetched from the WHO Global Health Observatory OData API (indicator VACCINECOVERAGE_DTP1) on 2026-12-31; the API records are dated 2026-07-14, so 2023 values are as revised in that later WUENIC round, not the 2023 estimates first released in 2024. Zero-dose share is calculated here as 100 minus DTP1 coverage.",
-     "license": "Natural Earth public domain (base geometry); WHO/UNICEF WUENIC country estimates via the WHO Global Health Observatory, cited with attribution as factual values; no licence grant for the underlying dataset is asserted here; original chart of cited values; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: World Health Organization and UNICEF, WHO/UNICEF Estimates of National Immunization Coverage (WUENIC), DTP1 coverage 2023 via WHO Global Health Observatory; zero-dose share derived as 100 minus DTP1. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); WHO/UNICEF WUENIC country estimates via the WHO Global Health Observatory, cited with attribution as factual values; original chart of cited values; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: World Health Organization and UNICEF, WHO/UNICEF Estimates of National Immunization Coverage (WUENIC), DTP1 coverage 2023 via WHO Global Health Observatory; zero-dose share derived as 100 minus DTP1. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Zero-dose share = 100 minus DTP1 coverage (percent of surviving infants without a first DTP-containing dose in the first year of life), 2023; a rate, never a count fill. Absolute numbers concentrate in large birth cohorts and would need proportional symbols, which are not plotted here.",
      "classBreaks": "Fixed reading classes: under 5, 5 to under 10, 10 to under 20, 20 to under 35, 35 percent and over. Rendered fill opacity is continuous (darker means larger); the fixed classes are reading classes, each class includes its lower bound and excludes its upper bound except the top class, which is open-ended. Unhighlighted countries are outside the labelled comparison and are unshaded for that reason; a highlighted country with no observation is labelled no data, never zero. Direct labels carry the values, so identification does not rest on colour alone.",
@@ -2889,10 +2900,10 @@
      "options": [
       "Suppression",
       "Elimination",
-      "Eradication",
-      "Control"
+      "Control",
+      "Eradication"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Eradication is permanent global zero; containment, stockpiles and surveillance may still be required afterwards, as with smallpox.",
      "claimRef": "global-health-programme-geography:eradication-elimination-control-goals-with-geographies",
      "sourceRefs": [
@@ -2952,21 +2963,22 @@
     {
      "question": "Malaria stratification means interventions are:",
      "options": [
-      "Varied by transmission intensity",
       "Allocated by administrative area",
+      "Varied by transmission intensity",
       "Distributed equally across clinics",
       "Selected by national population size"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Subnational burden guides which interventions go where.",
      "claimRef": "global-health-programme-geography:worked-cases-polio-endgame-measles-malaria-stratification",
      "sourceRefs": [
-      "who-gho"
+      "who-gho",
+      "who-malaria-2024"
      ],
      "mapRef": null
     },
     {
-     "question": "Two provinces have the same DTP1 coverage overall. Which comparison would reveal whether missed infants are concentrated locally?",
+     "question": "Which comparison would reveal whether high missed-first-dose rates are clustered locally, as distinct from where the largest numbers of missed infants live?",
      "options": [
       "The number of provincial vaccine depots",
       "District rates of missed first doses",
@@ -2974,7 +2986,7 @@
       "The number of doses purchased nationally"
      ],
      "answerIndex": 1,
-     "explanation": "Calculate missed first doses as a share of surviving infants in each district, using the same cohort and year.",
+     "explanation": "District rates of missed first doses show clustering of high rates. Absolute concentration by number needs district counts of missed infants, since a low-rate district with a large cohort can contain more missed children than a small high-rate district.",
      "claimRef": "global-health-programme-geography:routine-immunisation-the-cold-chain-and-the-last-mile",
      "sourceRefs": [
       "who-immunization-2024",
@@ -3089,7 +3101,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -3103,6 +3115,12 @@
      "citation": "World Health Organization. “Measles.” Fact sheet, updated 2024; WHO/UNICEF estimates of measles-containing-vaccine coverage.",
      "locator": "Measles outbreaks follow clustered under-vaccination; elimination status requires sustained interruption of endemic transmission verified through surveillance, and the United Kingdom lost elimination status in 2019 after re-established transmission in 2018.",
      "vintage": "2024"
+    },
+    {
+     "id": "who-malaria-2024",
+     "citation": "World Health Organization, World Malaria Report 2024.",
+     "locator": "Country burden estimates and intervention coverage; 2023 data vintage",
+     "vintage": "2024 (2023 data)"
     }
    ],
    "commonErrors": [
@@ -3291,12 +3309,13 @@
     },
     {
      "heading": "Care migration chains: who cares for the carers' families",
-     "body": "Yeates and others describe global care chains: a care worker migrates, her own dependants are cared for by relatives or poorer paid workers, and care deficits cascade down income and geography. Filipino nurses and domestic workers in the Gulf states, North America, and East Asia; Indonesian and Sri Lankan domestic workers in Malaysia and the Middle East; and Latin American care workers in Spain and the United States exemplify the pattern. Remittances fund schooling and healthcare at home, but hands-on care, especially for older parents and young children, cannot be remitted. Sending places thus export care labour while their own populations age, a structural tension migration policy rarely prices. Receiving countries face mirror problems. Gulf states, Singapore, and East Asian economies import care and domestic labour while restricting settlement and family reunion, separating workers from their own dependants for years. European and North American health systems recruit nurses from the Philippines, India, and sub-Saharan Africa, easing their shortages while deepening those at origin, which is why WHO maintains a health workforce migration code and safeguard list for countries with critical shortages. Care chains are thus governed, or left ungoverned, by explicit policy choices.",
-     "text": "Yeates and others describe global care chains: a care worker migrates, her own dependants are cared for by relatives or poorer paid workers, and care deficits cascade down income and geography. Filipino nurses and domestic workers in the Gulf states, North America, and East Asia; Indonesian and Sri Lankan domestic workers in Malaysia and the Middle East; and Latin American care workers in Spain and the United States exemplify the pattern. Remittances fund schooling and healthcare at home, but hands-on care, especially for older parents and young children, cannot be remitted. Sending places thus export care labour while their own populations age, a structural tension migration policy rarely prices. Receiving countries face mirror problems. Gulf states, Singapore, and East Asian economies import care and domestic labour while restricting settlement and family reunion, separating workers from their own dependants for years. European and North American health systems recruit nurses from the Philippines, India, and sub-Saharan Africa, easing their shortages while deepening those at origin, which is why WHO maintains a health workforce migration code and safeguard list for countries with critical shortages. Care chains are thus governed, or left ungoverned, by explicit policy choices.",
+     "body": "Yeates and others describe global care chains: a care worker migrates, her own dependants are cared for by relatives or poorer paid workers, and care deficits cascade down income and geography. Filipino nurses and domestic workers in the Gulf states, North America, and East Asia; Indonesian and Sri Lankan domestic workers in Malaysia and the Middle East; and Latin American care workers in Spain and the United States exemplify the pattern. Remittances fund schooling and healthcare at home and can pay relatives or poorer paid workers to provide hands-on care; what money alone cannot supply is the migrant's own physical presence and personal caregiving, especially for older parents and young children. Sending places thus export care labour while their own populations age, a structural tension migration policy rarely prices. Receiving countries face mirror problems. Gulf states, Singapore, and East Asian economies import care and domestic labour while restricting settlement and family reunion, separating workers from their own dependants for years. European and North American health systems recruit nurses from the Philippines, India, and sub-Saharan Africa, easing their shortages while deepening those at origin, which is why WHO maintains a Global Code of Practice on the International Recruitment of Health Personnel (adopted 2010) and a Health Workforce Support and Safeguards List for countries with critical shortages (cited in this unit). Care chains are thus governed, or left ungoverned, by explicit policy choices.",
+     "text": "Yeates and others describe global care chains: a care worker migrates, her own dependants are cared for by relatives or poorer paid workers, and care deficits cascade down income and geography. Filipino nurses and domestic workers in the Gulf states, North America, and East Asia; Indonesian and Sri Lankan domestic workers in Malaysia and the Middle East; and Latin American care workers in Spain and the United States exemplify the pattern. Remittances fund schooling and healthcare at home and can pay relatives or poorer paid workers to provide hands-on care; what money alone cannot supply is the migrant's own physical presence and personal caregiving, especially for older parents and young children. Sending places thus export care labour while their own populations age, a structural tension migration policy rarely prices. Receiving countries face mirror problems. Gulf states, Singapore, and East Asian economies import care and domestic labour while restricting settlement and family reunion, separating workers from their own dependants for years. European and North American health systems recruit nurses from the Philippines, India, and sub-Saharan Africa, easing their shortages while deepening those at origin, which is why WHO maintains a Global Code of Practice on the International Recruitment of Health Personnel (adopted 2010) and a Health Workforce Support and Safeguards List for countries with critical shortages (cited in this unit). Care chains are thus governed, or left ungoverned, by explicit policy choices.",
      "takeaway": "Care deficits cascade along migration chains; money cannot remit hands-on care.",
      "sourceRefs": [
       "yeates-2004",
-      "ilo-care-2018"
+      "ilo-care-2018",
+      "who-health-workforce-code"
      ]
     },
     {
@@ -3406,8 +3425,8 @@
      "title": "Population aged 65 and over as share of total population by country, 2024 (highlighted countries shaded)",
      "kind": "choropleth",
      "dataSource": "Natural Earth 110m base joined on ISO3 to World Bank World Development Indicators series SP.POP.65UP.TO.ZS (population ages 65 and above, % of total population; underlying UN DESA World Population Prospects), reference year 2024, WDI vintage last updated 2026-12-16, fetched from the World Bank API 2026-12-31. Only the eight highlighted countries are shaded.",
-     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0 (The World Bank: World Development Indicators: data source as named in attribution); original rendering; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: The World Bank: World Development Indicators: United Nations Population Division, World Population Prospects (series SP.POP.65UP.TO.ZS), CC BY 4.0. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0 (The World Bank: World Development Indicators: data source as named in attribution); original rendering; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: The World Bank: World Development Indicators: United Nations Population Division, World Population Prospects (series SP.POP.65UP.TO.ZS), CC BY 4.0. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Share of total population aged 65 and over, 2024 (percent); a single-year share shows level, not speed of ageing. Values rounded to one decimal place.",
      "classBreaks": "Fixed reading classes: under 5, 5 to under 10, 10 to under 15, 15 to under 20, 20 percent and over. Rendered fill opacity is continuous (darker means larger); the fixed classes are reading classes, each class includes its lower bound and excludes its upper bound except the top class, which is open-ended. Unhighlighted countries are outside the labelled comparison and are unshaded for that reason; a highlighted country with no observation is labelled no data, never zero. Direct labels carry the values, so identification does not rest on colour alone.",
@@ -3483,15 +3502,15 @@
     },
     {
      "id": "care-chain-flows",
-     "title": "Care-migration corridor schematic: Philippines, Indonesia and Sri Lanka to Gulf states and Malaysia (equal width)",
+     "title": "Hypothetical care-chain schematic: seven invented country pairs (equal width; not measured corridors)",
      "kind": "flow",
-     "dataSource": "Natural Earth 110m base; ILO care-work and migration reporting, flows redrawn schematically",
+     "dataSource": "Natural Earth 110m base; Original course teaching example: seven hypothetical country pairs illustrating care-chain directions; not ILO flow data and not redrawn from any dataset",
      "license": "Natural Earth public domain (base geometry). Course-drawn schematic overlay including claim and control lines, hatching and Crimea fill override is original course work. Route selection and schematic connections are original course illustrations.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: International Labour Organization, Care Work and Care Jobs for the Future of Decent Work, 2018.; Yeates, N. Global care chains: critical reflections and lines of enquiry. International Feminist Journal of Politics 6, 2004, 369-391. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "attribution": "Conceptual framework: International Labour Organization, Care Work and Care Jobs for the Future of Decent Work, 2018; Yeates, N. Global care chains: critical reflections and lines of enquiry. International Feminist Journal of Politics 6, 2004, 369-391. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Equal-width arcs identify selected pairs. Width carries no quantity. Arc endpoints use the mean of the vertices of the largest country polygon, or an approximate course point where there is no polygon. They do not trace actual journeys. Marker positions are approximate. Singapore (103.85°E, 1.29°N).",
+     "normalization": "Equal-width arcs identify hypothetical pairs. Width carries no quantity. Arc endpoints use the centre of the largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices), or an approximate course point where there is no polygon. They do not trace actual journeys.",
      "classBreaks": "Equal-width schematic arcs; labels identify endpoints only and no stock values are displayed.",
-     "claim": "Equal-width schematic pairs name care-migration corridors from the Philippines, Indonesia and Sri Lanka to Saudi Arabia, the United Arab Emirates and Malaysia; width does not encode migrant numbers. The seven country pairs are hypothetical schematic connections illustrating care-chain directions; they are not measured bilateral corridors and no corridor magnitudes are shown.",
+     "claim": "Seven hypothetical, equal-width country pairs illustrate the direction of a care chain — from the Philippines, Indonesia and Sri Lanka toward Saudi Arabia, the United Arab Emirates and Malaysia. The pairs are invented for teaching: they are not measured bilateral corridors, carry no migrant numbers or dates, and are not evidence that any named pair currently operates as shown.",
      "highlightRegions": [
       "Philippines",
       "Indonesia",
@@ -3503,58 +3522,57 @@
      "sourceRefs": [
       "ilo-care-2018",
       "yeates-2004",
-      "naturalearth"
+      "naturalearth",
+      "course-hypothetical-care-pairs"
      ],
-     "pointMarkers": [
-      "Singapore"
-     ],
+     "pointMarkers": [],
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Schematic links of equal width. Philippines → Saudi Arabia. Philippines → United Arab Emirates. Indonesia → Malaysia. Indonesia → Saudi Arabia. Indonesia → United Arab Emirates. Sri Lanka → Saudi Arabia. Sri Lanka → United Arab Emirates. Point markers: Singapore. The pairs are hypothetical schematic connections, not measured bilateral corridors.",
+     "altText": "Hypothetical schematic links of equal width, invented for teaching and not measured corridors. Philippines → Saudi Arabia. Philippines → United Arab Emirates. Indonesia → Malaysia. Indonesia → Saudi Arabia. Indonesia → United Arab Emirates. Sri Lanka → Saudi Arabia. Sri Lanka → United Arab Emirates.",
      "chartData": [
       {
        "label": "Philippines → Saudi Arabia",
        "value": "Schematic link",
        "unit": "route",
-       "sourceRef": "ilo-care-2018"
+       "sourceRef": "course-hypothetical-care-pairs"
       },
       {
        "label": "Philippines → United Arab Emirates",
        "value": "Schematic link",
        "unit": "route",
-       "sourceRef": "ilo-care-2018"
+       "sourceRef": "course-hypothetical-care-pairs"
       },
       {
        "label": "Indonesia → Malaysia",
        "value": "Schematic link",
        "unit": "route",
-       "sourceRef": "ilo-care-2018"
+       "sourceRef": "course-hypothetical-care-pairs"
       },
       {
        "label": "Indonesia → Saudi Arabia",
        "value": "Schematic link",
        "unit": "route",
-       "sourceRef": "ilo-care-2018"
+       "sourceRef": "course-hypothetical-care-pairs"
       },
       {
        "label": "Indonesia → United Arab Emirates",
        "value": "Schematic link",
        "unit": "route",
-       "sourceRef": "ilo-care-2018"
+       "sourceRef": "course-hypothetical-care-pairs"
       },
       {
        "label": "Sri Lanka → Saudi Arabia",
        "value": "Schematic link",
        "unit": "route",
-       "sourceRef": "ilo-care-2018"
+       "sourceRef": "course-hypothetical-care-pairs"
       },
       {
        "label": "Sri Lanka → United Arab Emirates",
        "value": "Schematic link",
        "unit": "route",
-       "sourceRef": "ilo-care-2018"
+       "sourceRef": "course-hypothetical-care-pairs"
       }
      ],
-     "chartNote": "Arrows indicate the direction of each example. Intermediate stops are omitted. Singapore is marked separately without an arc."
+     "chartNote": "Arrows indicate the direction of each hypothetical example. Intermediate stops are omitted, and no pair is dated or quantified."
     }
    ],
    "cards": [
@@ -3633,12 +3651,12 @@
     {
      "question": "In ten years the share aged 65 and over rises from 10% to 14% in A and stays at 20% in B. Which statement follows?",
      "options": [
-      "B has the larger increase",
       "A ages faster from a lower level",
+      "B has the larger increase",
       "A ends with the higher share",
       "Both change at the same pace"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "A gains 0.4 percentage points a year on average while B stays at 20%.",
      "claimRef": "mobility-ageing-care-geographies:ageing-geographies-and-the-difference-between-level-and-change",
      "sourceRefs": [
@@ -3697,15 +3715,15 @@
      "mapRef": null
     },
     {
-     "question": "If younger residents leave a rural area while older residents stay, its older share rises because:",
+     "question": "A village of 1,000 residents includes 200 people aged 65 and over. Then 200 younger residents leave and no older resident moves. What is the share aged 65 and over afterwards?",
      "options": [
-      "Older people move to farms",
-      "Clinics attract older patients",
-      "Younger people migrate out",
-      "Birth rates rise in villages"
+      "About 17 percent",
+      "20 percent",
+      "25 percent",
+      "40 percent"
      ],
      "answerIndex": 2,
-     "explanation": "Removing younger residents shrinks the denominator's younger part, so the older share rises even if the number of older residents is unchanged. Whether rural areas age faster than cities in a given country needs rural–urban data.",
+     "explanation": "The older population is unchanged at 200, but the total falls to 800, so the older share rises from 20 percent to 200/800 = 25 percent. A rising older share can come from younger people leaving, not only from more older people arriving.",
      "claimRef": "mobility-ageing-care-geographies:ageing-geographies-and-the-difference-between-level-and-change",
      "sourceRefs": [
       "gatrell-elliott-2015"
@@ -3713,15 +3731,15 @@
      "mapRef": null
     },
     {
-     "question": "Remittances from care migrants can fund schooling but cannot provide:",
+     "question": "A care migrant sends remittances that fund schooling, food, clinic fees and paid help at home. What can the transfer alone not supply?",
      "options": [
-      "Household food purchases",
-      "Clinic fees for relatives",
-      "Housing repairs at home",
-      "Hands-on daily care"
+      "Household food purchases for relatives at home",
+      "Clinic fees for relatives needing treatment at home",
+      "Housing repairs at home for older parents",
+      "The migrant's own physical presence and daily care"
      ],
      "answerIndex": 3,
-     "explanation": "Money transfers do not replace physical presence and care.",
+     "explanation": "Remittances can fund paid hands-on care by relatives or other workers. What money alone cannot supply is the migrant's own physical presence and personal caregiving.",
      "claimRef": "mobility-ageing-care-geographies:care-migration-chains-who-cares-for-the-carers-families",
      "sourceRefs": [
       "yeates-2004"
@@ -3842,8 +3860,20 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
+    },
+    {
+     "id": "course-hypothetical-care-pairs",
+     "citation": "Original course teaching example: seven hypothetical country pairs illustrating care-chain directions.",
+     "locator": "Philippines, Indonesia and Sri Lanka to Gulf states and Malaysia as invented schematic connections; no flow magnitudes, route inventory or external dataset is represented. ILO (2018) and Yeates (2004) support the conceptual framework only.",
+     "vintage": "course-drawn"
+    },
+    {
+     "id": "who-health-workforce-code",
+     "citation": "World Health Organization (2010) WHO Global Code of Practice on the International Recruitment of Health Personnel; WHO Health Workforce Support and Safeguards List.",
+     "locator": "Code adopted by the World Health Assembly in 2010; safeguards list identifies countries with critical health-workforce shortages where active recruitment should be discouraged. Recruitment effects on origin shortages vary by occupation and country and must be checked case by case.",
+     "vintage": "2010 code; safeguards list as updated"
     }
    ],
    "commonErrors": [

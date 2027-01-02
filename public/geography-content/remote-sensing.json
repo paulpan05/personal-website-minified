@@ -99,8 +99,8 @@
      ]
     },
     {
-     "term": "Radiance",
-     "definition": "Radiant power per unit projected area, solid angle, and wavelength interval (for example W m⁻² sr⁻¹ µm⁻¹); calibration converts a detector’s digital numbers into estimates of spectral radiance.",
+     "term": "Spectral radiance",
+     "definition": "Radiant power per unit projected area, solid angle, and wavelength interval (for example W m⁻² sr⁻¹ µm⁻¹); calibration converts a detector's digital numbers into estimates of spectral radiance in its band. Band-integrated radiance would omit the per-wavelength-interval term.",
      "sourceRefs": [
       "jensen2016"
      ]
@@ -582,12 +582,13 @@
     },
     {
      "heading": "Sentinel-2: finer and more frequent optical data",
-     "body": "Sentinel-2 measures thirteen bands with pixel sizes of ten, twenty or sixty metres. A two-satellite constellation has a nominal five-day equatorial revisit. Overlap can shorten the interval to two or three days at mid-latitudes. Sentinel-2A launched in 2015 and Sentinel-2B in 2017; Sentinel-2C launched on 5 September 2024 and took over Sentinel-2A's place in the operational two-satellite constellation on 21 January 2025, so current acquisitions come from Sentinel-2B and Sentinel-2C while the archive record still begins with Sentinel-2A in 2015. Check acquisition dates and cloud cover for the site before planning a time series. Ten-metre visible and near-infrared bands can distinguish field boundaries, narrow rivers and settlement edges that blend in a thirty-metre pixel, which matters for mapping irrigation in Morocco or informal settlement growth outside Nairobi. Extra red-edge bands help separate vegetation types and crop stress. That record cannot answer questions about the 1990s, and a finer grid needs more cells for the same footprint. When distributing Sentinel observations, use the relevant source notice: 'Copernicus Sentinel data [Year]' for unmodified data, or 'Contains modified Copernicus Sentinel data [Year]' for adapted products.",
+     "body": "Sentinel-2 measures thirteen bands with pixel sizes of ten, twenty or sixty metres. A two-satellite constellation has a nominal five-day equatorial revisit. Overlap can shorten the interval to two or three days at mid-latitudes. Sentinel-2A launched in 2015 and Sentinel-2B in 2017; Sentinel-2C launched on 5 September 2024 and took over Sentinel-2A's place in the operational two-satellite constellation on 21 January 2025, so the nominal operational pair became Sentinel-2B and Sentinel-2C, while the archive record still begins with Sentinel-2A in 2015. That is not the whole acquisition picture: from March 2025 ESA extended Sentinel-2A's mission for one year to complement the nominal pair, improving revisit over Europe and the tropics. Which satellite acquired a given scene is therefore a metadata question — check the acquisition's platform, date and cloud cover before planning a time series, and do not assume the nominal pair alone. Ten-metre visible and near-infrared bands can distinguish field boundaries, narrow rivers and settlement edges that blend in a thirty-metre pixel, which matters for mapping irrigation in Morocco or informal settlement growth outside Nairobi. Extra red-edge bands help separate vegetation types and crop stress. That record cannot answer questions about the 1990s, and a finer grid needs more cells for the same footprint. When distributing Sentinel observations, use the relevant source notice: 'Copernicus Sentinel data [Year]' for unmodified data, or 'Contains modified Copernicus Sentinel data [Year]' for adapted products.",
      "sourceRefs": [
       "esa-sentinel2",
       "drusch2012",
       "copernicus-legal-notice",
-      "copernicus-sentinel2c-2025"
+      "copernicus-sentinel2c-2025",
+      "copernicus-sentinel2a-extension-2025"
      ]
     },
     {
@@ -1009,6 +1010,11 @@
      "id": "copernicus-sentinel2c-2025",
      "citation": "Copernicus Data Space Ecosystem (2025). Copernicus Sentinel-2 Mission Update: Transfer of Duty from Sentinel-2A to Sentinel-2C on 21 January 2025, 8 January 2025. https://dataspace.copernicus.eu/news/2025-1-8-copernicus-sentinel-2-mission-update-transfer-duty-sentinel-2a-sentinel-2c-21-january",
      "locator": "Sentinel-2C launched 5 September 2024, completed in-orbit commissioning in late December 2024, and replaced Sentinel-2A in the operational constellation on 21 January 2025, with Sentinel-2A then moving to an in-orbit standby position."
+    },
+    {
+     "id": "copernicus-sentinel2a-extension-2025",
+     "citation": "Copernicus Data Space Ecosystem (2025) Sentinel-2A view over Kufra after mission extension, 25 March 2025. https://dataspace.copernicus.eu/gallery/2025-3-14-sentinel2a-view-over-kufra-after-mission-extension",
+     "locator": "ESA extended the Sentinel-2A mission for one year from March 2025 to complement the nominal Sentinel-2B/2C constellation, improving revisit over Europe and the tropics."
     }
    ],
    "prerequisites": [
@@ -1180,7 +1186,7 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 2.9,
    "title": "Image correction and indices: reflectance, NDVI/NDWI, band math",
-   "entry": "Raw satellite numbers are not yet geography. Before comparing a Sahel pasture in June with the same pasture in October, the measurements must be corrected for the sensor, the Sun angle, and the atmosphere, then combined into indices. Those indices highlight vegetation or water. Band math sounds trivial, a subtraction here and a division there, but each index encodes assumptions about how surfaces reflect light, and each fails in known ways. You will learn about correction levels and two indices, NDVI for vegetation and NDWI for water. You can check the worked calculations by hand. Soil brightness beneath sparse plants and saturation in dense forest complicate NDVI. Turbid water can confuse NDWI. You will learn which checks apply to each index, so those differences are exposed before they become published claims.",
+   "entry": "Raw satellite numbers are not yet geography. Before comparing a Sahel pasture in June with the same pasture in October, the measurements must be corrected for the sensor, the Sun angle, and the atmosphere; corrected measurements may then be compared directly or combined into indices where an index suits the question. Those indices highlight vegetation or water. Band math sounds trivial, a subtraction here and a division there, but each index encodes assumptions about how surfaces reflect light, and each fails in known ways. You will learn about correction levels and two indices, NDVI for vegetation and NDWI for water. You can check the worked calculations by hand. Soil brightness beneath sparse plants and saturation in dense forest complicate NDVI. Turbid water can confuse NDWI. You will learn which checks apply to each index, so those differences are exposed before they become published claims.",
    "study": [
     {
      "heading": "From counts to reflectance: correction levels",
@@ -1310,9 +1316,9 @@
      "id": "ndvi-ndwi-worked-values",
      "title": "NDVI and NDWI for worked surface reflectances",
      "kind": "diagram",
-     "dataSource": "Illustrative surface reflectances computed from the stated teaching values",
+     "dataSource": "Stated illustrative surface reflectances (teaching values); index values computed from them",
      "license": "Original teaching values/diagram — no third-party data reproduced; method after Rouse et al. (1974); no open licence is granted for the original diagram itself, so reuse beyond this course requires the publisher's permission.",
-     "attribution": "Original worked example computed from the stated teaching values; no satellite imagery is reproduced.",
+     "attribution": "Original worked example: index values computed from the stated illustrative reflectances; no satellite imagery is reproduced.",
      "projection": "Not applicable: schematic diagram (no locator geometry plotted)",
      "normalization": "Indices are normalised differences, dimensionless; they lie between −1 and 1 when reflectances are non-negative and their sum is not zero",
      "classBreaks": "None; computed index values at stated reflectances",
@@ -2371,7 +2377,7 @@
     },
     {
      "heading": "Worked synthesis: a change claim that survives scrutiny",
-     "body": "Suppose a report claims rapid deforestation in a Congo Basin province and rapid settlement growth outside Lagos. Scrutiny begins with basics: are the scenes season-matched, co-registered to well under a pixel, corrected to surface reflectance, and classified with identical definitions? If not, phenology, edge stripes, and definition drift can manufacture both headlines. Next, is change validated by reference samples of change and no-change, rather than by the maps' individual accuracies, and are areas adjusted with confidence intervals? A time-series check asks whether forest loss persists in later observations or was a cloudy, shadowed, or harvested scene, and whether settlement growth is built-up land under a stated definition or peri-urban plots newly included. Flood claims face the parallel test of timing against peak and permanent-water masking. Dramatic change figures can shrink under these controls, and the surviving signal is the geography worth acting on.\n\nThe methods in this unit are therefore not bureaucratic caution; they are the difference between measuring the Earth's surface and measuring the artefacts of one's own processing chain. State the controls, report the uncertainty, and let the change map earn its claim. Notice the pattern across the cases: deforestation, urban growth, and flood extent fail in different technical ways but for the same underlying reason, namely that the processing chain changed while the landscape was blamed. Season, geometry, definition, threshold, and timing are all parts of the measurement instrument. Hold the instrument constant, validate the change itself, and report uncertainty, and satellite archives become strong, checkable evidence of change. Neglect those controls, and the same archives manufacture change on demand. Transferring a workflow between deforestation, urban-growth and flood settings means rechecking season, geometry, definition, threshold and timing for each; noticing what must change is part of the method.",
+     "body": "Suppose a report claims rapid deforestation in a Congo Basin province and rapid settlement growth outside Lagos. Scrutiny begins with basics: are the scenes season-matched, co-registered to well under a pixel, corrected to surface reflectance, and classified with identical definitions? If not, phenology, edge stripes, and definition drift can manufacture both headlines. Next, is change validated by reference samples of change and no-change, rather than by the maps' individual accuracies, and are areas adjusted with confidence intervals? A time-series check asks whether forest loss persists in later observations or was a cloudy, shadowed, or harvested scene, and whether settlement growth is built-up land under a stated definition or peri-urban plots newly included. Flood claims face the parallel test of timing against peak and permanent-water masking. Dramatic change figures can shrink under these controls, and the surviving signal is the geography worth acting on.\n\nThe methods in this unit are therefore not bureaucratic caution; they are the difference between measuring the Earth's surface and measuring the artefacts of one's own processing chain. State the controls, report the uncertainty, and let the change map earn its claim. Notice the pattern across the cases: deforestation, urban growth, and flood extent fail in different technical ways, but share one failure: not distinguishing the targeted change from observational, environmental and processing effects. Phenology and acquisition timing, wind roughening water, or misclassification can each mimic change even with an unchanged processing chain, just as a changed chain can manufacture it. Season, geometry, definition, threshold, and timing are all parts of the measurement instrument. Hold the instrument constant, validate the change itself, and report uncertainty, and satellite archives become strong, checkable evidence of change. Neglect those controls, and the same archives manufacture change on demand. Transferring a workflow between deforestation, urban-growth and flood settings means rechecking season, geometry, definition, threshold and timing for each; noticing what must change is part of the method.",
      "sourceRefs": [
       "olofsson2014",
       "hansen2013",
@@ -2451,7 +2457,7 @@
      "kind": "diagram",
      "dataSource": "Illustrative accuracy and index-change arithmetic from the stated teaching inputs in the chart note; method after Olofsson et al. (2014)",
      "license": "Original teaching values/diagram — no third-party data reproduced; method after Olofsson et al. (2014); no open licence is granted for the original diagram itself, so reuse beyond this course requires the publisher's permission.",
-     "attribution": "Original worked example computed from the stated teaching values; no satellite imagery is reproduced.",
+     "attribution": "Original worked example: index values computed from the stated illustrative reflectances; no satellite imagery is reproduced.",
      "projection": "Not applicable: schematic diagram (no locator geometry plotted)",
      "normalization": "Accuracies are proportions under the stated independence illustration; 81 percent is the joint both-correct share under independence and a lower bound for overall binary change accuracy; changed-class precision and recall can still be poor",
      "classBreaks": "None; computed values at stated accuracies",
@@ -2995,14 +3001,14 @@
     },
     {
      "term": "Data cube",
-     "definition": "Analysis-ready archive organised by space, time, and band with consistent geometry and masking.",
+     "definition": "Analysis-ready archive organised by space, time, and measurement variable (band, polarisation, or elevation) with consistent geometry and masking.",
      "sourceRefs": [
       "lewis2017"
      ]
     },
     {
      "term": "Analysis-ready data",
-     "definition": "Imagery preprocessed to consistent reflectance, geometry, and masks so analysis can begin immediately.",
+     "definition": "Data preprocessed to consistent, documented, measurement-specific calibration, geometry, and quality masks so analysis can begin immediately: surface reflectance for optical imagery, calibrated backscatter or phase for SAR, elevation for lidar.",
      "sourceRefs": [
       "lewis2017"
      ]

@@ -16,7 +16,7 @@
    "study": [
     {
      "heading": "Morphological city — Sydney",
-     "body": "Sydney, Melbourne and Perth offer three coastal settings. Compare estimated populations under one city definition before asking which city serves a larger market or governs a wider territory. A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries.\n\nImagine tracing the outer limit of Sydney by moving across a grid from cell to cell. A settlement can extend across an administrative line and still belong to a single cluster of densely settled cells. A commuter from a village across a broad gap can contribute to the city economy while living outside that cluster. Try both boundaries on a sketch. Which would you choose to plan refuse collection under a municipal budget, and which to plan rail services? A discriminating test: apply the same cell rule to both cities before ranking them; a municipal total for one and a dense-cluster total for the other is not a comparison.",
+     "body": "Sydney, Melbourne and Perth offer three coastal settings. Compare estimated populations under one city definition before asking which city serves a larger market or governs a wider territory. A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries.\n\nImagine tracing the outer limit of Sydney by moving across a grid from cell to cell. A settlement can extend across an administrative line and still belong to a single cluster of densely settled cells. A commuter from a village across a broad gap can contribute to the city economy while living outside that cluster. Try both boundaries on a sketch. Which would you choose to plan refuse collection under a municipal budget, and which to plan rail services? Apply the same cell rule to all three cities before ranking them; a municipal total for one and a dense-cluster total for the other is not a comparison.",
      "takeaway": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries.",
      "sourceRefs": [
       "un-wup-2025",
@@ -25,7 +25,7 @@
     },
     {
      "heading": "Dry spell — the Australian interior",
-     "body": "Large parts of the interior are arid. The subtropical circulation matters at continental scale, while a mountain rain shadow can help explain a local contrast between slopes. A dry spell is a run of consecutive days below a stated daily rainfall cutoff — in this course, days with less than 1 mm of rain — and such runs can interrupt a growing season even when seasonal totals look favourable. A dry-spell count records rainfall occurrence; whether rain was effective for a crop also depends on runoff, infiltration and stored soil moisture.\n\nImagine that the Australian interior receives its usual seasonal rainfall, but it arrives in two bursts with a long gap between them. A seedling can run short of water during the gap even though the total looks reassuring. Mark the dates of planting and establishment on a daily rainfall record. Then look at soil moisture and rooting depth. Water that runs off during an intense storm is unavailable to a crop unless it is captured and stored. Worked check with invented numbers: with a cutoff of less than 1 mm, daily falls of 0, 0.4, 3, 0 and 0 mm contain a two-day and a two-day dry spell separated by one wet day; stored soil moisture decides how the crop experiences them.",
+     "body": "Large parts of the interior are arid. The subtropical circulation matters at continental scale, while a mountain rain shadow can help explain a local contrast between slopes. A dry spell is a run of consecutive days below a stated daily rainfall cutoff — in this course, days with less than 1 mm of rain — and such runs can interrupt a growing season even when seasonal totals look favourable. A dry-spell count records rainfall occurrence; whether rain was effective for a crop also depends on runoff, infiltration and stored soil moisture.\n\nImagine that the Australian interior receives its usual seasonal rainfall, but it arrives in two bursts with a long gap between them. A seedling can run short of water during the gap even though the total looks reassuring. Mark the dates of planting and establishment on a daily rainfall record. Then look at soil moisture and rooting depth. Water that runs off during an intense storm is unavailable to a crop unless it is captured and stored. Worked check with invented numbers: with a cutoff of less than 1 mm, daily falls of 0, 0.4, 3, 0 and 0 mm contain two two-day dry spells separated by one wet day; stored soil moisture decides how the crop experiences them.",
      "takeaway": "A dry spell is a run of consecutive days below a stated daily rainfall cutoff — in this course, days with less than 1 mm of rain — and such runs can interrupt a growing season even when seasonal totals look favourable. A dry-spell count records rainfall occurrence; whether rain was effective for a crop also depends on runoff, infiltration and stored soil moisture.",
      "sourceRefs": [
       "ipcc-ar6-australasia-2022",
@@ -45,7 +45,7 @@
     },
     {
      "heading": "Use right — Australia",
-     "body": "Country encompasses relationships between Indigenous peoples, land and waters. Native title can involve particular rights and interests. A national outline cannot locate those rights or identify who exercises them. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.\n\nTake one parcel in Australia. A household may use it in one season, another group may cross it and an agency may issue permits. Record each activity separately, with the people involved and the basis on which they describe their rights. A fence shows a physical barrier. Whether it marks an agreed limit requires different evidence. Ask which rights would be affected by a proposed change, including those exercised intermittently. A discriminating test: record each activity, who carries it out and the basis claimed for it separately; a fence or a land-cover map cannot settle entitlement.",
+     "body": "Country encompasses relationships between Indigenous peoples, land and waters. Native title can involve particular rights and interests. A national outline cannot locate those rights or identify who exercises them. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.\n\nTake one parcel in Australia. A household may use it in one season, another group may cross it and an agency may issue permits. Record each activity separately, with the people involved and the basis on which they describe their rights. A fence shows a physical barrier. Whether it marks an agreed limit requires different evidence. Ask which rights would be affected by a proposed change, including those exercised intermittently. Record each activity, who carries it out and the basis claimed for it separately; a fence or a land-cover map cannot settle entitlement.",
      "takeaway": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.",
      "sourceRefs": [
       "aiatsis-native-title",
@@ -55,7 +55,7 @@
     },
     {
      "heading": "Exposure — the Australian urban fringe",
-     "body": "Where housing meets flammable vegetation, a fire can affect both homes and escape routes. Locate the people within a possible fire footprint before estimating damage. People and assets within the reach of a hazard are exposed regardless of how well they resist damage.\n\nHold the strength of an event in the Australian urban fringe fixed and move a proposed building from outside the affected area to a site inside it. The change concerns exposure. Now keep the site fixed and strengthen the building. That changes its susceptibility to damage. Record the time of day as well. A school, a market and a home can contain different numbers of people during the same event even if their floor areas match. A discriminating test: hold the hazard footprint fixed and add buildings inside it — exposure rises even if construction standards improve; then hold buildings fixed and strengthen them — susceptibility falls while exposure stays.",
+     "body": "Where housing meets flammable vegetation, a fire can affect both homes and escape routes. Locate the people within a possible fire footprint before estimating damage. People and assets within the reach of a hazard are exposed regardless of how well they resist damage.\n\nHold the strength of an event in the Australian urban fringe fixed and move a proposed building from outside the affected area to a site inside it. The change concerns exposure. Now keep the site fixed and strengthen the building. That changes its susceptibility to damage. Record the time of day as well. A school, a market and a home can contain different numbers of people during the same event even if their floor areas match. Hold the hazard footprint fixed and add buildings inside it — exposure rises even if construction standards improve; then hold buildings fixed and strengthen them — susceptibility falls while exposure stays.",
      "takeaway": "People and assets within the reach of a hazard are exposed regardless of how well they resist damage.",
      "sourceRefs": [
       "ipcc-ar6-australasia-2022",
@@ -65,7 +65,7 @@
     },
     {
      "heading": "Heat duration — the Great Barrier Reef",
-     "body": "On the Great Barrier Reef, marine heat can contribute to coral bleaching. A brief temperature peak and sustained heat pose different questions about the conditions corals experience. A run of consecutive days above a specified temperature threshold measures persistence.\n\nChoose a local temperature threshold for the Great Barrier Reef and count consecutive days above it. Two summers can have the same hottest day but differ in the duration of heat. State the reference climatology before calling a summer anomalous: a temperature anomaly is measured against a stated baseline period, not against the hottest day on record. Repeat observations at comparable reef sites and depths before attributing a contrast in bleaching to local conditions, and separate a brief peak from sustained thermal stress accumulated over consecutive days above the threshold. A discriminating test: two summers with the same hottest day can differ in consecutive days above the threshold; report the threshold and reference period with any anomaly.",
+     "body": "On the Great Barrier Reef, marine heat can contribute to coral bleaching. A brief temperature peak and sustained heat pose different questions about the conditions corals experience. A run of consecutive days above a specified temperature threshold measures persistence.\n\nChoose a local temperature threshold for the Great Barrier Reef and count consecutive days above it. Two summers can have the same hottest day but differ in the duration of heat. State the reference climatology before calling a summer anomalous: a temperature anomaly is measured against a stated baseline period, not against the hottest day on record. Repeat observations at comparable reef sites and depths before attributing a contrast in bleaching to local conditions, and separate a brief peak from sustained thermal stress accumulated over consecutive days above the threshold. Two summers with the same hottest day can differ in consecutive days above the threshold; report the threshold and reference period with any anomaly.",
      "takeaway": "A run of consecutive days above a specified temperature threshold measures persistence.",
      "sourceRefs": [
       "hughes-2017",
@@ -74,7 +74,7 @@
     },
     {
      "heading": "Common errors — From coastal capitals to Country",
-     "body": "Relationships to places and waters can involve knowledge, responsibilities and practice that a legal parcel cannot fully describe. Ask the people concerned which information may be shared and how it should be presented.\n\nReading the figures. Both locators use the same selection of places — Australia. The two questions call for different observations within that frame. Read the highlight as a choice of places. The colours give no scale of intensity. Read the separate bars as mid-2025 estimates in millions of residents. The figures are Sydney 4.15, Melbourne 3.64, Perth 1.08. The bars are mid-2025 Degree of Urbanization estimates in millions of residents (File 21, converted from thousands and rounded to the nearest hundredth of a million). A difference between bars compares the selected cities at one date; it says nothing about growth, commuting extent or distribution within a city.",
+     "body": "Relationships to places and waters can involve knowledge, responsibilities and practice that a legal parcel cannot fully describe. Ask the people concerned which information may be shared and how it should be presented.\n\nReading the figures. Both locators use the same selection of places — Australia. The two questions call for different observations within that frame. Read the highlight as a choice of places. The colours give no scale of intensity. Read the separate bars as mid-2025 estimates in millions of residents. The figures are Sydney 4.15, Melbourne 3.64, Perth 1.08. The bars are mid-2025 Degree of Urbanization estimates in millions of residents. A difference between bars compares the selected cities at one date; it says nothing about growth, commuting extent or distribution within a city.",
      "takeaway": "Relationships to places and waters can involve knowledge, responsibilities and practice that a legal parcel cannot fully describe.",
      "sourceRefs": [
       "aiatsis-native-title",
@@ -88,7 +88,7 @@
    "concepts": [
     {
      "term": "Morphological city",
-     "definition": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries. It is delineated by the density-and-contiguity rule, not by a municipal boundary, a commuting catchment or a fare zone; changing the cell threshold changes the cluster.",
+     "definition": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries. It is delineated by the density-and-contiguity rule, not by a municipal boundary, a commuting catchment or a fare zone; changing the cell threshold can change the cluster, and leaves it unchanged if no cell crosses the cutoff.",
      "sourceRefs": [
       "un-wup-2025",
       "rowntree-2018"
@@ -139,7 +139,7 @@
      ]
     },
     {
-     "term": "Locator selection",
+     "term": "Highlighted places",
      "definition": "A set of places identified for orientation. Both locators use the same selection of places — Australia. The two questions call for different observations within that frame.",
      "sourceRefs": [
       "natural-earth"
@@ -156,7 +156,7 @@
    "maps": [
     {
      "id": "australia-density-water",
-     "title": "Australian coastal settlement — locator and mid-2025 city population estimates",
+     "title": "Australia — country locator and mid-2025 city population estimates (city locations not plotted)",
      "kind": "locator",
      "highlightRegions": [
       "Australia"
@@ -181,13 +181,13 @@
        "unit": "million residents, mid-2025 (Degree of Urbanization)"
       }
      ],
-     "claim": "Locator selection — Australia. The separate bars compare estimated city populations. Where would a coast to interior survey start?",
+     "claim": "Highlighted places — Australia. The separate bars compare estimated city populations. Where would a coast to interior survey start?",
      "sourceRef": "un-wup-2025",
      "dataSource": "Natural Earth 110m Admin 0 Countries, simplified de facto polygons. Course schematic overlays and approximate point locators where applicable. UN DESA Population Division, World Urbanization Prospects 2025, File 21.",
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work. City population data CC BY 3.0 IGO.",
      "attribution": "Made with Natural Earth (public domain). Boundary overlay geometry is course-drawn original work. Approximate point locators compiled for this course. Population estimates converted from thousands and rounded to hundredths of a million from United Nations DESA, Population Division (2025), World Urbanization Prospects 2025, File 21, CC BY 3.0 IGO.",
      "projection": "Albers Equal Area (standard parallels and central meridian derived from the highlighted extent)",
-     "normalization": "Locator highlights show the selected places without measuring a variable. Separate bars use estimated mid-2025 residents in millions for cities defined by contiguous dense grid cells under the Degree of Urbanization. City limits and locations are not plotted.",
+     "normalization": "Locator highlights show the selected places without measuring a variable. Separate bars use estimated mid-2025 residents in millions for cities defined by contiguous dense grid cells under the Degree of Urbanization. City limits and locations are not plotted. Bar values are read to two decimal places, in hundredths of a million.",
      "classBreaks": "None. No quantitative classes.",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -198,7 +198,7 @@
      "highlightDisplayNames": {
       "Australia": "Australia"
      },
-     "altText": "Locator selection — Australia. Separate chart of estimated city residents in millions at mid-2025 under the Degree of Urbanization definition — Sydney 4.15, Melbourne 3.64, Perth 1.08."
+     "altText": "Highlighted places — Australia. Separate chart of estimated city residents in millions at mid-2025 under the Degree of Urbanization definition — Sydney 4.15, Melbourne 3.64, Perth 1.08."
     },
     {
      "id": "australia-indigenous-tenure",
@@ -208,7 +208,7 @@
       "Australia"
      ],
      "chartData": [],
-     "claim": "Locator selection — Australia. Which records would locate Indigenous land interests within this outline?",
+     "claim": "Highlighted places — Australia. Which records would locate Indigenous land interests within this outline?",
      "sourceRef": "natural-earth",
      "dataSource": "Natural Earth 110m Admin 0 Countries, simplified de facto polygons. Course schematic overlays and approximate point locators where applicable.",
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
@@ -224,7 +224,7 @@
      "highlightDisplayNames": {
       "Australia": "Australia"
      },
-     "altText": "Locator selection — Australia."
+     "altText": "Highlighted places — Australia."
     }
    ],
    "cards": [
@@ -237,7 +237,7 @@
      ]
     },
     {
-     "front": "Which record identifies rainless intervals during a growing season in the interior?",
+     "front": "Which record identifies runs of dry days, each under 1 mm, during a growing season in the interior?",
      "back": "Sequence of dry spells. A dry spell is a run of consecutive days below a stated daily rainfall cutoff — in this course, days with less than 1 mm of rain — and such runs can interrupt a growing season even when seasonal totals look favourable. A dry-spell count records rainfall occurrence; whether rain was effective for a crop also depends on runoff, infiltration and stored soil moisture.",
      "sourceRefs": [
       "ipcc-ar6-australasia-2022",
@@ -297,7 +297,7 @@
      ]
     },
     {
-     "front": "What does the highlight in “Australian coastal settlement — locator and mid-2025 city population estimates” encode?",
+     "front": "What does the highlight in “Australia — country locator and mid-2025 city population estimates (city locations not plotted)” encode?",
      "back": "It selects Australia. The fill carries no quantitative value.",
      "sourceRefs": [
       "natural-earth",
@@ -317,13 +317,13 @@
     {
      "question": "What area follows connected dense population cells around Sydney?",
      "options": [
-      "A municipal district",
       "A dense urban cluster",
+      "A municipal district",
       "A housing market area",
       "An electoral district"
      ],
-     "answerIndex": 1,
-     "explanation": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries. That is why “A dense urban cluster” fits the morphological city question; “A municipal district”, “A housing market area” and “An electoral district” name different measures, places or processes.",
+     "answerIndex": 0,
+     "explanation": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries. That is why “A dense urban cluster” fits the morphological city question.",
      "claimRef": "australia-arid-interior-coastal-capitals-indigenous-land:morphological-city-sydney",
      "mapRef": null,
      "sourceRefs": [
@@ -332,15 +332,15 @@
      ]
     },
     {
-     "question": "Which record identifies rainless intervals during a growing season in the interior?",
+     "question": "Which record identifies runs of dry days, each under 1 mm, during a growing season in the interior?",
      "options": [
+      "Sequence of dry spells",
       "Seasonal rainfall sum",
       "Typical storm duration",
-      "Sequence of dry spells",
       "Peak daily rainfall"
      ],
-     "answerIndex": 2,
-     "explanation": "A dry spell is a run of consecutive days below a stated daily rainfall cutoff — in this course, days with less than 1 mm of rain — and such runs can interrupt a growing season even when seasonal totals look favourable. A dry-spell count records rainfall occurrence; whether rain was effective for a crop also depends on runoff, infiltration and stored soil moisture. That is why “Sequence of dry spells” fits the dry spell question; “Seasonal rainfall sum”, “Typical storm duration” and “Peak daily rainfall” name different measures, places or processes.",
+     "answerIndex": 0,
+     "explanation": "A dry spell is a run of consecutive days below a stated daily rainfall cutoff — in this course, days with less than 1 mm of rain — and such runs can interrupt a growing season even when seasonal totals look favourable. A dry-spell count records rainfall occurrence; whether rain was effective for a crop also depends on runoff, infiltration and stored soil moisture. That is why “Sequence of dry spells” fits the dry spell question.",
      "claimRef": "australia-arid-interior-coastal-capitals-indigenous-land:dry-spell-the-australian-interior",
      "mapRef": null,
      "sourceRefs": [
@@ -354,11 +354,11 @@
      "options": [
       "Mean annual inflow",
       "Planned releases",
-      "Usable storage",
-      "Peak spillway flow"
+      "Peak spillway flow",
+      "Usable storage"
      ],
-     "answerIndex": 2,
-     "explanation": "Water available between operating limits determines how much a reservoir can release from its existing reserve. That is why “Usable storage” fits the active storage question; “Mean annual inflow”, “Planned releases” and “Peak spillway flow” name different measures, places or processes.",
+     "answerIndex": 3,
+     "explanation": "Water available between operating limits determines how much a reservoir can release from its existing reserve. That is why “Usable storage” fits the active storage question.",
      "claimRef": "australia-arid-interior-coastal-capitals-indigenous-land:active-storage-a-coastal-catchment",
      "mapRef": null,
      "sourceRefs": [
@@ -372,11 +372,11 @@
      "options": [
       "Physical ability to reach the site",
       "Familiarity with local conditions",
-      "A recent rise in land values",
-      "Documented use rights"
+      "Documented use rights",
+      "A recent rise in land values"
      ],
-     "answerIndex": 3,
-     "explanation": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. That is why “Documented use rights” fits the use right question; “Physical ability to reach the site”, “Familiarity with local conditions” and “A recent rise in land values” name different measures, places or processes.",
+     "answerIndex": 2,
+     "explanation": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. That is why “Documented use rights” fits the use right question.",
      "claimRef": "australia-arid-interior-coastal-capitals-indigenous-land:use-right-australia",
      "mapRef": null,
      "sourceRefs": [
@@ -390,11 +390,11 @@
      "options": [
       "Forecast accuracy",
       "Structural vulnerability",
-      "Recovery capacity",
-      "Exposure"
+      "Exposure",
+      "Recovery capacity"
      ],
-     "answerIndex": 3,
-     "explanation": "People and assets within the reach of a hazard are exposed regardless of how well they resist damage. That is why “Exposure” fits the exposure question; “Forecast accuracy”, “Structural vulnerability” and “Recovery capacity” name different measures, places or processes.",
+     "answerIndex": 2,
+     "explanation": "People and assets within the reach of a hazard are exposed regardless of how well they resist damage. That is why “Exposure” fits the exposure question.",
      "claimRef": "australia-arid-interior-coastal-capitals-indigenous-land:exposure-the-australian-urban-fringe",
      "mapRef": null,
      "sourceRefs": [
@@ -406,13 +406,13 @@
     {
      "question": "Which property distinguishes sustained marine heat from a brief temperature peak on the reef?",
      "options": [
-      "The length of the hot spell",
       "The highest night reading",
       "The range within a day",
-      "The daily peak temperature"
+      "The daily peak temperature",
+      "The length of the hot spell"
      ],
-     "answerIndex": 0,
-     "explanation": "A run of consecutive days above a specified temperature threshold measures persistence. That is why “The length of the hot spell” fits the heat duration question; “The highest night reading”, “The range within a day” and “The daily peak temperature” name different measures, places or processes.",
+     "answerIndex": 3,
+     "explanation": "A run of consecutive days above a specified temperature threshold measures persistence. That is why “The length of the hot spell” fits the heat duration question.",
      "claimRef": "australia-arid-interior-coastal-capitals-indigenous-land:heat-duration-the-great-barrier-reef",
      "mapRef": null,
      "sourceRefs": [
@@ -444,7 +444,7 @@
       "That both use the same city definition",
       "Which city is growing faster",
       "The mid-2025 estimate for each city",
-      "Which city has more residents in mid-2025"
+      "Which city has the larger mid-2025 population estimate"
      ],
      "answerIndex": 1,
      "explanation": "The bars compare Sydney (4.15 million) and Perth (1.08 million) at one date, mid-2025, under one Degree of Urbanization definition. A single-date comparison cannot show which city is growing faster; that needs an earlier estimate on a consistent definition for each city.",
@@ -507,14 +507,14 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Natural Earth de facto country polygons, simplified for the course. Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. Schematic overlay coordinates (lon, lat), drawn for this course: Kashmir Line of Control (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); Crimea claim line (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); Donbas claim line (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); Crimea fill override (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). https://www.naturalearthdata.com/",
+     "locator": "Natural Earth de facto country polygons, simplified for the course from the pinned commit (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places). Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. Schematic overlay coordinates (lon, lat), drawn for this course: Kashmir Line of Control (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05); Crimea claim line (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); Donbas claim line (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05); Crimea fill override (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). The Line of Control is drawn dash-dot and the Crimea and Donbas claim lines dashed; the lines are schematic at 110m, not surveyed boundaries, and do not clip the basemap fills. The Crimea fill override is drawn over the basemap fill and under the contested-status hatching and claim lines. Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning. Point locators use approximate course coordinates (capital or island locations) from the course registry and mark location only, not boundaries. Historical dates in the boundary note are documented in United Nations General Assembly resolution 68/262 (2014, Crimea) and resolution ES-11/4 (2022, Donetsk, Luhansk, Kherson and Zaporizhzhia claims); the basemap commit predates the September 2022 claims, which is why those lines are course-drawn overlays. https://www.naturalearthdata.com/",
      "vintage": "110m Admin 0 Countries, pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022",
      "url": "https://www.naturalearthdata.com/"
     },
     {
      "id": "un-wup-2025",
      "citation": "United Nations, Department of Economic and Social Affairs, Population Division (2025). World Urbanization Prospects: The 2025 Revision, Online Edition.",
-     "locator": "File 21, POP/DB/WUP/Rev.2025/F21, Data sheet, 2025 column. Mid-year population in thousands, Degree of Urbanization. City_Code — Sydney 2139, Melbourne 1634, Perth 330. Divide by 1,000 and round to hundredths of a million. See info sheet for definition and CC BY 3.0 IGO. Displayed values were checked cell-by-cell against the Data sheet 2025 column for the City_Codes listed.",
+     "locator": "File 21, POP/DB/WUP/Rev.2025/F21, Data sheet, 2025 column. Mid-year population in thousands, Degree of Urbanization. City_Code — Sydney 2139, Melbourne 1634, Perth 330. Divide by 1,000 and round to hundredths of a million. See info sheet for definition and CC BY 3.0 IGO.",
      "vintage": "2025 revision, mid-2025",
      "url": "https://population.un.org/wup/assets/Download/Cities/WUP2025-F21-DEGURBA-Cities_Pop.xlsx"
     },
@@ -614,7 +614,7 @@
        "mapRef": "australia-density-water"
       },
       {
-       "heading": "Australian coastal settlement — locator and mid-2025 city population estimates",
+       "heading": "Australia — country locator and mid-2025 city population estimates (city locations not plotted)",
        "bullets": [
         "Locator highlights show the selected places without measuring a variable. Separate bars use estimated mid-2025 residents in millions for cities defined by contiguous dense grid cells under the Degree of Urbanization. City limits and locations are not plotted.",
         "Where would a coast to interior survey start?"
@@ -716,7 +716,7 @@
    "study": [
     {
      "heading": "Morphological city — Auckland",
-     "body": "Under the common city rule in the figure, Auckland has more residents than Christchurch. The bars allow a comparison of resident numbers. The comparison leaves freight and political influence open. A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries.\n\nImagine tracing the outer limit of Auckland by moving across a grid from cell to cell. A settlement can extend across an administrative line and still belong to a single cluster of densely settled cells. A commuter from a village across a broad gap can contribute to the city economy while living outside that cluster. Try both boundaries on a sketch. Which would you choose to plan refuse collection under a municipal budget, and which to plan rail services? A discriminating test: apply the same cell rule to both cities before ranking them; a municipal total for one and a dense-cluster total for the other is not a comparison.",
+     "body": "Under the common city rule in the figure, Auckland has more residents than Christchurch. The bars allow a comparison of resident numbers. The comparison leaves freight and political influence open. A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries.\n\nImagine tracing the outer limit of Auckland by moving across a grid from cell to cell. A settlement can extend across an administrative line and still belong to a single cluster of densely settled cells. A commuter from a village across a broad gap can contribute to the city economy while living outside that cluster. Try both boundaries on a sketch. Which would you choose to plan refuse collection under a municipal budget, and which to plan rail services? Apply the same cell rule to each city compared before ranking them; a municipal total for one and a dense-cluster total for the other is not a comparison. Dominance in this unit is tested only as population scale under one city definition; it does not by itself establish economic or political dominance, which would need separate flow and institution evidence.",
      "takeaway": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries.",
      "sourceRefs": [
       "un-wup-2025",
@@ -725,7 +725,7 @@
     },
     {
      "heading": "Orographic rainfall — the South Island",
-     "body": "Moist westerly winds meet the Southern Alps. Rain on the western slopes and drying during descent help explain why farming conditions change across the island. Moist air forced up a slope expands and cools, which can cause condensation and precipitation.\n\nFollow a moist air mass towards high ground in the South Island. As it rises it expands and cools. Condensation can produce cloud and rain before the air crosses the crest. Descending air warms and its relative humidity can fall. Compare gauges on both sides during winds from the same direction. An apparent contrast could also arise from different station heights, so pair sites of similar elevation and check how the wind changes between seasons. A discriminating test: pair gauges on both sides at similar elevation during the same wind direction; a contrast could otherwise reflect station height or season.",
+     "body": "Moist westerly winds meet the Southern Alps. Rain on the western slopes and drying during descent help explain why farming conditions change across the island. Moist air forced up a slope expands and cools, which can cause condensation and precipitation.\n\nFollow a moist air mass towards high ground in the South Island. As it rises it expands and cools. Condensation can produce cloud and rain before the air crosses the crest. Descending air warms and its relative humidity can fall. Compare gauges on both sides during winds from the same direction. An apparent contrast could also arise from different station heights, so pair sites of similar elevation and check how the wind changes between seasons. Pair gauges on both sides at similar elevation during the same wind direction; a contrast could otherwise reflect station height or season.",
      "takeaway": "Moist air forced up a slope expands and cools, which can cause condensation and precipitation.",
      "sourceRefs": [
       "relief-rain",
@@ -734,7 +734,7 @@
     },
     {
      "heading": "Generalised freight cost — New Zealand",
-     "body": "A refrigerated export shipment can link a dairy district to distant customers. Missed sailings and spoilage enter the decision about which port to use. Add charges, handling, the value of time and expected losses across the journey in a common monetary unit.\n\nFor a shipment through New Zealand, write down each transfer between road, rail or ship. Add handling charges, the value of time spent waiting and losses from damage to the quoted freight price. A detour could save money if it avoids a slow transfer. Repeat the exercise for a perishable load and for a durable bulk commodity. The same delay can matter differently when spoilage is possible or when storage is relatively cheap. Worked check with invented numbers: a quoted rate of 400 plus handling of 60, waiting valued at 90 and expected damage of 30 gives a generalised cost of 580 in the same currency; a cheaper rate with a slow transfer can cost more overall.",
+     "body": "A refrigerated export shipment can link a dairy district to distant customers. Missed sailings and spoilage enter the decision about which port to use. Add charges, handling, the value of time and expected losses across the journey in a common monetary unit.\n\nFor a shipment through New Zealand, write down each transfer between road, rail or ship. Add handling charges, the value of time spent waiting and losses from damage to the quoted freight price. A detour could save money if it avoids a slow transfer. Repeat the exercise for a perishable load and for a durable bulk commodity. The same delay can matter differently when spoilage is possible or when storage is relatively cheap. Worked check with invented numbers: a quoted rate of 330 plus handling of 60, waiting valued at 40 and expected damage of 20 gives a generalised cost of 450 in the same currency; a cheaper rate with a slow transfer can cost more overall.",
      "takeaway": "Add charges, handling, the value of time and expected losses across the journey in a common monetary unit.",
      "sourceRefs": [
       "transport-cost",
@@ -743,7 +743,7 @@
     },
     {
      "heading": "Network redundancy — the Cook Strait crossing",
-     "body": "Road journeys between the North and South Islands require a sea connection. Two ferry services might use the same landside approach and be vulnerable to the same closure. Independent alternatives let traffic bypass a failed link. Routes sharing a single crossing can fail together.\n\nTrace two routes that appear independent in the Cook Strait crossing. Now check whether they share a final approach, terminal, crossing or other single point of failure. A common segment can bring both routes to a halt if it closes. Draw the network again without that link and try to reach the destination. An alternative counts for practical purposes if it can handle the vehicle, load and timing in question. Two lines on a timetable might share a single vulnerable piece of infrastructure. A discriminating test: remove the shared link on paper and see whether any route still reaches the destination with the required vehicle, load and timing.",
+     "body": "Road journeys between the North and South Islands require a sea connection. Two ferry services might use the same landside approach and be vulnerable to the same closure. Independent alternatives let traffic bypass a failed link. Routes sharing a single crossing can fail together.\n\nTrace two routes that appear independent in the Cook Strait crossing. Now check whether they share a final approach, terminal, crossing or other single point of failure. A common segment can bring both routes to a halt if it closes. Draw the network again without that link and try to reach the destination. An alternative counts for practical purposes if it can handle the vehicle, load and timing in question. Two lines on a timetable might share a single vulnerable piece of infrastructure. Remove the shared link on paper and see whether any route still reaches the destination with the required vehicle, load and timing.",
      "takeaway": "Independent alternatives let traffic bypass a failed link. Routes sharing a single crossing can fail together.",
      "sourceRefs": [
       "resilience",
@@ -752,8 +752,8 @@
     },
     {
      "heading": "Physical vulnerability — Christchurch",
-     "body": "Earthquake damage can vary across a city. Compare sites with similar shaking before relating building losses to design. Ground conditions and building age may vary together. At a fixed hazard intensity, the fraction of replacement value lost measures susceptibility to physical damage.\n\nTake two buildings in Christchurch hit by the same event at the same local intensity. Compare the share of replacement value lost. Different construction or maintenance could help explain a difference between them. To move from this comparison to an estimate of expected losses across a town, add the distribution of possible events and an inventory of property in their paths. Include infrequent events if a severe loss would matter for the decision. Worked check with invented numbers: a building worth 100,000 losing 10,000 loses a tenth of its value; a building worth 20,000 losing 5,000 loses a quarter and is more susceptible at the same intensity.",
-     "takeaway": "At a fixed hazard intensity, the fraction of replacement value lost measures susceptibility to physical damage.",
+     "body": "Earthquake damage can vary across a city. Compare sites with similar shaking before relating building losses to design. Ground conditions and building age may vary together. At a fixed hazard intensity, the share of value lost measures susceptibility to physical damage.\n\nTake two buildings in Christchurch hit by the same event at the same local intensity. Compare the share of replacement value lost. Different construction or maintenance could help explain a difference between them. To move from this comparison to an estimate of expected losses across a town, add the distribution of possible events and an inventory of property in their paths. Include infrequent events if a severe loss would matter for the decision. Worked check with invented numbers: a building worth 100,000 losing 10,000 loses a tenth of its value; a building worth 20,000 losing 5,000 loses a quarter and is more susceptible at the same intensity.",
+     "takeaway": "At a fixed hazard intensity, the share of value lost measures susceptibility to physical damage.",
      "sourceRefs": [
       "gns-science",
       "method-risk",
@@ -762,7 +762,7 @@
     },
     {
      "heading": "Use right — New Zealand",
-     "body": "Māori knowledge of waterways can inform decisions about ecosystem management. A study of access should distinguish knowledge, responsibilities and authority to use a place. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.\n\nTake one parcel in New Zealand. A household may use it in one season, another group may cross it and an agency may issue permits. Record each activity separately, with the people involved and the basis on which they describe their rights. A fence shows a physical barrier. Whether it marks an agreed limit requires different evidence. Ask which rights would be affected by a proposed change, including those exercised intermittently. A discriminating test: record each activity, who carries it out and the basis claimed for it separately; a fence or a land-cover map cannot settle entitlement.",
+     "body": "Māori knowledge of waterways can inform decisions about ecosystem management. A study of access should distinguish knowledge, responsibilities and authority to use a place. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.\n\nTake one parcel in New Zealand. A household may use it in one season, another group may cross it and an agency may issue permits. Record each activity separately, with the people involved and the basis on which they describe their rights. A fence shows a physical barrier. Whether it marks an agreed limit requires different evidence. Ask which rights would be affected by a proposed change, including those exercised intermittently. Record each activity, who carries it out and the basis claimed for it separately; a fence or a land-cover map cannot settle entitlement.",
      "takeaway": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.",
      "sourceRefs": [
       "harmsworth-awatere-2013",
@@ -772,7 +772,7 @@
     },
     {
      "heading": "Common errors — Auckland and the export routes",
-     "body": "The two population estimates use a common city definition and year. A density needs area, growth needs another date, and freight requires a separate record of shipments.\n\nReading the figures. Use the two locators to choose the extent of a field study. The first selection includes New Zealand. The second includes New Zealand, Australia. A place in both selections, such as New Zealand, provides a starting point for tracing how a change of study area affects the question. Read the highlight as a choice of places. The colours give no scale of intensity. Read the separate bars as mid-2025 estimates in millions of residents. The figures are Auckland 1.12, Christchurch 0.26. The bars are mid-2025 Degree of Urbanization estimates in millions of residents (File 21, converted from thousands and rounded to the nearest hundredth of a million). A difference between bars compares the selected cities at one date; it says nothing about growth, commuting extent or distribution within a city.",
+     "body": "The two population estimates use a common city definition and year. A density needs area, growth needs another date, and freight requires a separate record of shipments.\n\nReading the figures. Use the two locators to choose the extent of a field study. The first selection includes New Zealand. The second includes New Zealand, Australia. A place in both selections, such as New Zealand, provides a starting point for tracing how a change of study area affects the question. Read the highlight as a choice of places. The colours give no scale of intensity. Read the separate bars as mid-2025 estimates in millions of residents. The figures are Auckland 1.12, Christchurch 0.26. The bars are mid-2025 Degree of Urbanization estimates in millions of residents. A difference between bars compares the selected cities at one date; it says nothing about growth, commuting extent or distribution within a city.",
      "takeaway": "The two population estimates use a common city definition and year.",
      "sourceRefs": [
       "un-wup-2025",
@@ -783,7 +783,7 @@
    "concepts": [
     {
      "term": "Morphological city",
-     "definition": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries. It is delineated by the density-and-contiguity rule, not by a municipal boundary, a commuting catchment or a fare zone; changing the cell threshold changes the cluster.",
+     "definition": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries. It is delineated by the density-and-contiguity rule, not by a municipal boundary, a commuting catchment or a fare zone; changing the cell threshold can change the cluster, and leaves it unchanged if no cell crosses the cutoff.",
      "sourceRefs": [
       "un-wup-2025",
       "rowntree-2018"
@@ -807,7 +807,7 @@
     },
     {
      "term": "Network redundancy",
-     "definition": "Independent alternatives let traffic bypass a failed link. Count only alternatives that are independent in practice; routes sharing one crossing, berth or terminal can fail together, which is a lack of an independent alternative rather than a loss of one.",
+     "definition": "Independent alternatives let traffic bypass a failed link. Count only alternatives that are independent in practice; routes sharing one crossing, berth or terminal can fail together, which shows dependence on a shared link; whether a genuinely independent alternative exists elsewhere in the network is a separate question.",
      "sourceRefs": [
       "resilience",
       "rowntree-2018"
@@ -815,7 +815,7 @@
     },
     {
      "term": "Physical vulnerability",
-     "definition": "At a fixed hazard intensity, the fraction of replacement value lost measures susceptibility to physical damage. Compare the fraction of replacement value lost at the same hazard intensity; absolute loss also reflects how much value was exposed.",
+     "definition": "At a fixed hazard intensity, the share of value lost measures susceptibility to physical damage. Compare the share of value lost at the same hazard intensity; absolute loss also reflects how much value was exposed.",
      "sourceRefs": [
       "gns-science",
       "method-risk",
@@ -832,7 +832,7 @@
      ]
     },
     {
-     "term": "Locator selection",
+     "term": "Highlighted places",
      "definition": "A set of places identified for orientation. Use the two locators to choose the extent of a field study. The first selection includes New Zealand. The second includes New Zealand, Australia. A place in both selections, such as New Zealand, provides a starting point for tracing how a change of study area affects the question.",
      "sourceRefs": [
       "natural-earth"
@@ -840,7 +840,7 @@
     },
     {
      "term": "Mid-year population estimate",
-     "definition": "An estimate of residents at the middle of a specified year. The bars use the same grid-based city definition for Auckland, Christchurch.",
+     "definition": "An estimate of residents at the middle of a specified year. The bars use the same grid-based city definition for Auckland and Christchurch.",
      "sourceRefs": [
       "un-wup-2025"
      ]
@@ -868,13 +868,13 @@
        "unit": "million residents, mid-2025 (Degree of Urbanization)"
       }
      ],
-     "claim": "Locator selection — New Zealand. The separate bars compare estimated city populations. What crossing would you investigate between the two main islands?",
+     "claim": "Highlighted places — New Zealand. The separate bars compare estimated city populations. What crossing would you investigate between the two main islands?",
      "sourceRef": "un-wup-2025",
      "dataSource": "Natural Earth 110m Admin 0 Countries, simplified de facto polygons. Course schematic overlays and approximate point locators where applicable. UN DESA Population Division, World Urbanization Prospects 2025, File 21.",
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work. City population data CC BY 3.0 IGO.",
      "attribution": "Made with Natural Earth (public domain). Boundary overlay geometry is course-drawn original work. Approximate point locators compiled for this course. Population estimates converted from thousands and rounded to hundredths of a million from United Nations DESA, Population Division (2025), World Urbanization Prospects 2025, File 21, CC BY 3.0 IGO.",
-     "projection": "Transverse Mercator (spherical; central meridian derived from the highlighted extent; no equal-area inset is rendered)",
-     "normalization": "Locator highlights show the selected places without measuring a variable. Separate bars use estimated mid-2025 residents in millions for cities defined by contiguous dense grid cells under the Degree of Urbanization. City limits and locations are not plotted.",
+     "projection": "Transverse Mercator (spherical; central meridian derived from the highlighted extent)",
+     "normalization": "Locator highlights show the selected places without measuring a variable. Separate bars use estimated mid-2025 residents in millions for cities defined by contiguous dense grid cells under the Degree of Urbanization. City limits and locations are not plotted. Bar values are read to two decimal places, in hundredths of a million.",
      "classBreaks": "None. No quantitative classes.",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -885,7 +885,7 @@
      "highlightDisplayNames": {
       "New Zealand": "New Zealand"
      },
-     "altText": "Locator selection — New Zealand. Separate chart of estimated city residents in millions at mid-2025 under the Degree of Urbanization definition — Auckland 1.12, Christchurch 0.26."
+     "altText": "Highlighted places — New Zealand. Separate chart of estimated city residents in millions at mid-2025 under the Degree of Urbanization definition — Auckland 1.12, Christchurch 0.26."
     },
     {
      "id": "nz-hazards-exports",
@@ -896,7 +896,7 @@
       "Australia"
      ],
      "chartData": [],
-     "claim": "Locator selection — New Zealand, Australia. How would disruption to one port change the choice of an overseas route?",
+     "claim": "Highlighted places — New Zealand, Australia. How would disruption to one port change the choice of an overseas route?",
      "sourceRef": "natural-earth",
      "dataSource": "Natural Earth 110m Admin 0 Countries, simplified de facto polygons. Course schematic overlays and approximate point locators where applicable.",
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
@@ -913,7 +913,7 @@
       "New Zealand": "New Zealand",
       "Australia": "Australia"
      },
-     "altText": "Locator selection — New Zealand, Australia."
+     "altText": "Highlighted places — New Zealand, Australia."
     }
    ],
    "cards": [
@@ -943,7 +943,7 @@
     },
     {
      "front": "What weakness results from sharing one approach to the ferry terminal?",
-     "back": "No independent alternative route. Independent alternatives let traffic bypass a failed link. Routes sharing a single crossing can fail together.",
+     "back": "Dependence on a shared link. Independent alternatives let traffic bypass a failed link. Routes sharing a single crossing can fail together.",
      "sourceRefs": [
       "resilience",
       "rowntree-2018"
@@ -951,7 +951,7 @@
     },
     {
      "front": "Which observation measures physical vulnerability at a given shaking intensity?",
-     "back": "The fraction of replacement value lost at the same intensity. At a fixed hazard intensity, the fraction of replacement value lost measures susceptibility to physical damage.",
+     "back": "The share of value lost at the same intensity. At a fixed hazard intensity, the share of value lost measures susceptibility to physical damage.",
      "sourceRefs": [
       "gns-science",
       "method-risk",
@@ -960,7 +960,7 @@
     },
     {
      "front": "Which evidence bears directly on entitlement to use a riverside site?",
-     "back": "Use entitlement. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.",
+     "back": "A documented use right. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.",
      "sourceRefs": [
       "harmsworth-awatere-2013",
       "method-rights",
@@ -1002,13 +1002,13 @@
     {
      "question": "What does joining contiguous densely populated cells around Auckland delineate?",
      "options": [
+      "A dense-cell cluster",
       "A transit fare zone",
       "An electoral district",
-      "A municipal district",
-      "A dense-cell cluster"
+      "A municipal district"
      ],
-     "answerIndex": 3,
-     "explanation": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries. That is why “A dense-cell cluster” fits the morphological city question; “A transit fare zone”, “An electoral district” and “A municipal district” name different measures, places or processes.",
+     "answerIndex": 0,
+     "explanation": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries. That is why “A dense-cell cluster” fits the morphological city question.",
      "claimRef": "new-zealand-temperate-islands-auckland-exports-hazards:morphological-city-auckland",
      "mapRef": null,
      "sourceRefs": [
@@ -1020,12 +1020,12 @@
      "question": "What movement favours condensation as westerlies meet the Southern Alps?",
      "options": [
       "Airflow along a contour",
-      "Windward ascent",
       "Wind reversal",
-      "Lee-side descent"
+      "Lee-side descent",
+      "Windward ascent"
      ],
-     "answerIndex": 1,
-     "explanation": "Moist air forced up a slope expands and cools, which can cause condensation and precipitation. That is why “Windward ascent” fits the orographic rainfall question; “Airflow along a contour”, “Wind reversal” and “Lee-side descent” name different measures, places or processes.",
+     "answerIndex": 3,
+     "explanation": "Moist air forced up a slope expands and cools, which can cause condensation and precipitation. That is why “Windward ascent” fits the orographic rainfall question.",
      "claimRef": "new-zealand-temperate-islands-auckland-exports-hazards:orographic-rainfall-the-south-island",
      "mapRef": null,
      "sourceRefs": [
@@ -1036,13 +1036,13 @@
     {
      "question": "What combines freight charges, delay and spoilage for a dairy shipment?",
      "options": [
-      "Generalised cost",
       "Cargo loading charges",
+      "Generalised cost",
       "Fuel expenditure",
       "The advertised freight rate"
      ],
-     "answerIndex": 0,
-     "explanation": "Add charges, handling, the value of time and expected losses across the journey in a common monetary unit. That is why “Generalised cost” fits the generalised freight cost question; “Cargo loading charges”, “Fuel expenditure” and “The advertised freight rate” name different measures, places or processes.",
+     "answerIndex": 1,
+     "explanation": "Add charges, handling, the value of time and expected losses across the journey in a common monetary unit. That is why “Generalised cost” fits the generalised freight cost question.",
      "claimRef": "new-zealand-temperate-islands-auckland-exports-hazards:generalised-freight-cost-new-zealand",
      "mapRef": null,
      "sourceRefs": [
@@ -1053,13 +1053,13 @@
     {
      "question": "What weakness results from sharing one approach to the ferry terminal?",
      "options": [
-      "No independent alternative route",
+      "Dependence on a shared link",
       "Spare capacity on each route",
       "Lower travel demand outside peak hours",
       "Longer operating hours"
      ],
      "answerIndex": 0,
-     "explanation": "Independent alternatives let traffic bypass a failed link. Routes sharing a single crossing can fail together. That is why “No independent alternative route” fits the network redundancy question; “Spare capacity on each route”, “Lower travel demand outside peak hours” and “Longer operating hours” name different measures, places or processes.",
+     "explanation": "Independent alternatives let traffic bypass a failed link. Routes sharing a single crossing can fail together. That is why “Dependence on a shared link” fits the network redundancy question.",
      "claimRef": "new-zealand-temperate-islands-auckland-exports-hazards:network-redundancy-the-cook-strait-crossing",
      "mapRef": null,
      "sourceRefs": [
@@ -1070,13 +1070,13 @@
     {
      "question": "Which observation measures physical vulnerability at a given shaking intensity?",
      "options": [
-      "Event duration",
-      "Assets within reach",
-      "Share of replacement value lost under comparable shaking",
-      "Recovery time"
+      "Duration of the hazard event",
+      "Value of assets exposed",
+      "Share of value lost at fixed intensity",
+      "Time needed for recovery"
      ],
      "answerIndex": 2,
-     "explanation": "At a fixed hazard intensity, the fraction of replacement value lost measures susceptibility to physical damage. That is why “Share of replacement value lost under comparable shaking” fits the physical vulnerability question; “Event duration”, “Assets within reach” and “Recovery time” name different measures, places or processes.",
+     "explanation": "At a fixed hazard intensity, the share of value lost measures susceptibility to physical damage. That is why “Share of value lost at fixed intensity” fits the physical vulnerability question.",
      "claimRef": "new-zealand-temperate-islands-auckland-exports-hazards:physical-vulnerability-christchurch",
      "mapRef": null,
      "sourceRefs": [
@@ -1090,11 +1090,11 @@
      "options": [
       "A record of past visits",
       "Ownership of nearby equipment",
-      "Use entitlement",
+      "A documented use right",
       "Long residence nearby"
      ],
      "answerIndex": 2,
-     "explanation": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. That is why “Use entitlement” fits the use right question; “A record of past visits”, “Ownership of nearby equipment” and “Long residence nearby” name different measures, places or processes.",
+     "explanation": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. That is why “A documented use right” fits the use right question.",
      "claimRef": "new-zealand-temperate-islands-auckland-exports-hazards:use-right-new-zealand",
      "mapRef": null,
      "sourceRefs": [
@@ -1107,11 +1107,11 @@
      "question": "What do the New Zealand city estimates establish about Auckland compared with Christchurch?",
      "options": [
       "It handles more exports",
-      "It has faster growth",
       "It has more residents",
+      "It has faster growth",
       "It has higher density"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "The two population estimates use a common city definition and year. A density needs area, growth needs another date, and freight requires a separate record of shipments.",
      "claimRef": "new-zealand-temperate-islands-auckland-exports-hazards:common-errors-auckland-and-the-export-routes",
      "mapRef": "nz-urban-system",
@@ -1123,11 +1123,11 @@
      "question": "Using the chart, Auckland's mid-2025 estimate is closest to what share of the combined Auckland and Christchurch estimates?",
      "options": [
       "About 95 percent",
-      "About 81 percent",
       "About 69 percent",
-      "About 56 percent"
+      "About 56 percent",
+      "About 81 percent"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "The chart gives Auckland 1.12 million and Christchurch 0.26 million at mid-2025. 1.12 divided by the combined 1.38 million is about 81 percent.",
      "claimRef": "new-zealand-temperate-islands-auckland-exports-hazards:common-errors-auckland-and-the-export-routes",
      "mapRef": "nz-urban-system",
@@ -1181,14 +1181,14 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Natural Earth de facto country polygons, simplified for the course. Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. Schematic overlay coordinates (lon, lat), drawn for this course: Kashmir Line of Control (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); Crimea claim line (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); Donbas claim line (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); Crimea fill override (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). https://www.naturalearthdata.com/",
+     "locator": "Natural Earth de facto country polygons, simplified for the course from the pinned commit (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places). Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. Schematic overlay coordinates (lon, lat), drawn for this course: Kashmir Line of Control (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05); Crimea claim line (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); Donbas claim line (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05); Crimea fill override (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). The Line of Control is drawn dash-dot and the Crimea and Donbas claim lines dashed; the lines are schematic at 110m, not surveyed boundaries, and do not clip the basemap fills. The Crimea fill override is drawn over the basemap fill and under the contested-status hatching and claim lines. Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning. Point locators use approximate course coordinates (capital or island locations) from the course registry and mark location only, not boundaries. Historical dates in the boundary note are documented in United Nations General Assembly resolution 68/262 (2014, Crimea) and resolution ES-11/4 (2022, Donetsk, Luhansk, Kherson and Zaporizhzhia claims); the basemap commit predates the September 2022 claims, which is why those lines are course-drawn overlays. https://www.naturalearthdata.com/",
      "vintage": "110m Admin 0 Countries, pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022",
      "url": "https://www.naturalearthdata.com/"
     },
     {
      "id": "un-wup-2025",
      "citation": "United Nations, Department of Economic and Social Affairs, Population Division (2025). World Urbanization Prospects: The 2025 Revision, Online Edition.",
-     "locator": "File 21, POP/DB/WUP/Rev.2025/F21, Data sheet, 2025 column. Mid-year population in thousands, Degree of Urbanization. City_Code — Auckland 1005, Christchurch 336. Divide by 1,000 and round to hundredths of a million. See info sheet for definition and CC BY 3.0 IGO. Displayed values were checked cell-by-cell against the Data sheet 2025 column for the City_Codes listed.",
+     "locator": "File 21, POP/DB/WUP/Rev.2025/F21, Data sheet, 2025 column. Mid-year population in thousands, Degree of Urbanization. City_Code — Auckland 1005, Christchurch 336. Divide by 1,000 and round to hundredths of a million. See info sheet for definition and CC BY 3.0 IGO.",
      "vintage": "2025 revision, mid-2025",
      "url": "https://population.un.org/wup/assets/Download/Cities/WUP2025-F21-DEGURBA-Cities_Pop.xlsx"
     },
@@ -1266,7 +1266,7 @@
       {
        "heading": "Physical vulnerability — Christchurch",
        "bullets": [
-        "At a fixed hazard intensity, the fraction of replacement value lost measures susceptibility to physical damage."
+        "At a fixed hazard intensity, the share of value lost measures susceptibility to physical damage."
        ]
       },
       {
@@ -1342,7 +1342,7 @@
        "heading": "Physical vulnerability — Christchurch",
        "bullets": [
         "Earthquake damage can vary across a city.",
-        "At a fixed hazard intensity, the fraction of replacement value lost measures susceptibility to physical damage."
+        "At a fixed hazard intensity, the share of value lost measures susceptibility to physical damage."
        ]
       },
       {
@@ -1397,7 +1397,7 @@
    "study": [
     {
      "heading": "Road gradient — Papua New Guinea",
-     "body": "Highland valleys can support cultivation while steep slopes make transport between them difficult. Try planning a road along the valley and another across a divide. Vertical change divided by horizontal distance measures steepness along a particular route segment.\n\nDraw a profile along a proposed road in Papua New Guinea. Compare the height gained with the horizontal distance covered over each section. A winding alignment can reduce the steepest climb by spreading the ascent over a longer distance. For a loaded truck, a short steep ramp might matter more than average slope. Check the downhill journey too. A descent can impose a limit through braking and safety even if the engine copes with the climb. Worked check with invented numbers: a rise of 300 m over 6 km of horizontal distance gives an average gradient of 5 percent. If 120 m of that rise occurs in a single 1 km segment, that segment's gradient is 12 percent while the remaining 5 km average 3.6 percent. Average gradient, steepest segment gradient and total ascent are three different quantities; a winding alignment lengthens the horizontal path and can lower segment gradients without changing total ascent.",
+     "body": "Highland valleys can support cultivation while steep slopes make transport between them difficult. Try planning a road along the valley and another across a divide. Vertical change divided by horizontal distance measures steepness along a particular route segment.\n\nDraw a profile along a proposed road in Papua New Guinea. Compare the height gained with the horizontal distance covered over each section. A winding alignment can reduce the steepest climb by spreading the ascent over a longer distance. For a loaded truck, a short steep ramp might matter more than average slope. Check the downhill journey too. A descent can impose a limit through braking and safety even if the engine copes with the climb. Worked check with invented numbers: a rise of 150 m over 2.5 km of horizontal distance gives an average gradient of 6 percent. If 120 m of that rise occurs in a single 1 km segment, that segment's gradient is 12 percent while the remaining 5 km average 3.6 percent. Average gradient, steepest segment gradient and total ascent are three different quantities; a winding alignment lengthens the horizontal path and can lower segment gradients without changing total ascent.",
      "takeaway": "Vertical change divided by horizontal distance measures steepness along a particular route segment.",
      "sourceRefs": [
       "method-pass",
@@ -1406,7 +1406,7 @@
     },
     {
      "heading": "Home language — New Guinea",
-     "body": "New Guinea’s linguistic diversity poses a counting problem. Language classification and the number of languages a person uses are separate questions. The diversity is spread across many small speech communities, so any count depends on where language boundaries are drawn and which varieties are grouped together. Where ridges and valleys limit everyday contact, neighbouring communities can maintain distinct speech; trade, marriage and schooling create links across them. A school survey could miss languages used within families. A question about speech in the household measures use in that setting, distinct from schooling or nationality.\n\nFor a survey in New Guinea, decide whether a person can report several languages. A child might use one with a parent, another at school and a third with friends. A question about the home gives different information from a test of proficiency. Keep the wording of the question with the result. In a multiple-response survey, adding the numbers of speakers can count some residents twice and cannot establish the size of the population. A discriminating test: ask separately about language at home and language of instruction; one count cannot substitute for the other.",
+     "body": "New Guinea’s linguistic diversity poses a counting problem. Language classification and the number of languages a person uses are separate questions. The diversity is spread across many small speech communities, so any count depends on where language boundaries are drawn and which varieties are grouped together. Where ridges and valleys limit everyday contact, neighbouring communities can maintain distinct speech; trade, marriage and schooling create links across them. A school survey could miss languages used within families. A question about speech in the household measures use in that setting, distinct from schooling or nationality.\n\nFor a survey in New Guinea, decide whether a person can report several languages. A child might use one with a parent, another at school and a third with friends. A question about the home gives different information from a test of proficiency. Keep the wording of the question with the result. In a multiple-response survey, adding the numbers of speakers can count some residents twice and cannot establish the size of the population. Ask separately about language at home and language of instruction; one count cannot substitute for the other.",
      "takeaway": "A question about speech in the household measures use in that setting, distinct from schooling or nationality.",
      "sourceRefs": [
       "evans-2018",
@@ -1415,7 +1415,7 @@
     },
     {
      "heading": "Coverage bias — Melanesia",
-     "body": "A survey conducted through schools near coastal towns may overlook speech communities in inland valleys. Ask how the list of interview sites was assembled. A sample frame that excludes part of the target population can distort an estimate even with many responses.\n\nImagine interviewing people in Melanesia at a bus station on a weekday morning. Anyone who walks to work or stays home has little chance of being selected. More interviews at the same stop could give a precise picture of those passengers and still miss much of the population. Compare the sampling frame with the group the conclusions refer to. Plan a second round that reaches people overlooked by the original design. A discriminating test: compare the sampling frame with the population the conclusion names; precision inside the frame does not repair exclusion outside it.",
+     "body": "A survey conducted through schools near coastal towns may overlook speech communities in inland valleys. Ask how the list of interview sites was assembled. A sample frame that excludes part of the target population can distort an estimate even with many responses.\n\nKeep the same target population throughout: speech communities across coastal towns and inland valleys. Interviewing only through coastal schools would miss inland communities and languages used mainly at home, however many pupils were counted. Add inland settlements and household interviews to the frame, or narrow the conclusion to coastal school communities. Compare the sampling frame with the population the conclusion names; precision inside the frame does not repair exclusion outside it.",
      "takeaway": "A sample frame that excludes part of the target population can distort an estimate even with many responses.",
      "sourceRefs": [
       "evans-2018",
@@ -1434,7 +1434,7 @@
     },
     {
      "heading": "Network redundancy — Fiji",
-     "body": "A high island can have multiple valleys served by one coastal road. A landslide on a shared approach can separate several communities from a port. Independent alternatives let traffic bypass a failed link. Routes sharing a single crossing can fail together.\n\nTrace two routes that appear independent in Fiji. Now check whether they share a final approach, terminal, crossing or other single point of failure. A common segment can bring both routes to a halt if it closes. Draw the network again without that link and try to reach the destination. An alternative counts for practical purposes if it can handle the vehicle, load and timing in question. Two lines on a timetable might share a single vulnerable piece of infrastructure. A discriminating test: remove the shared link on paper and see whether any route still reaches the destination with the required vehicle, load and timing.",
+     "body": "A high island can have multiple valleys served by one coastal road. A landslide on a shared approach can separate several communities from a port. Independent alternatives let traffic bypass a failed link. Routes sharing a single crossing can fail together.\n\nTrace two routes that appear independent in Fiji. Now check whether they share a final approach, terminal, crossing or other single point of failure. A common segment can bring both routes to a halt if it closes. Draw the network again without that link and try to reach the destination. An alternative counts for practical purposes if it can handle the vehicle, load and timing in question. Two lines on a timetable might share a single vulnerable piece of infrastructure. Remove the shared link on paper and see whether any route still reaches the destination with the required vehicle, load and timing.",
      "takeaway": "Independent alternatives let traffic bypass a failed link. Routes sharing a single crossing can fail together.",
      "sourceRefs": [
       "resilience",
@@ -1443,7 +1443,7 @@
     },
     {
      "heading": "Overtopping — the Solomon Islands",
-     "body": "Melanesia also includes low reef islands. A shoreline survey and a study of water washing over an island measure different aspects of change. Waves passing over the crest of a shore can carry seawater inland from above.\n\nSketch the path of seawater across a low shore in the Solomon Islands during a storm. Waves can carry salt over the crest into gardens and wells even if the tide alone stays below that crest. Look for a deposit of sand and a sudden change in shallow well salinity along the same path. Sample again after rain. An island can retain its outline on a map while its drinking water temporarily becomes unusable. A discriminating test: look for a sand deposit and a sudden salinity rise along the wave path; that pattern points to water arriving over the crest rather than through the aquifer.",
+     "body": "Melanesia also includes low reef islands. A shoreline survey and a study of water washing over an island measure different aspects of change. Waves passing over the crest of a shore can carry seawater inland from above.\n\nSketch the path of seawater across a low shore in the Solomon Islands during a storm. Waves can carry salt over the crest into gardens and wells even if the tide alone stays below that crest. Look for a deposit of sand and a sudden change in shallow well salinity along the same path. Sample again after rain. An island can retain its outline on a map while its drinking water temporarily becomes unusable. Look for a sand deposit and a sudden salinity rise along the wave path; that pattern points to water arriving over the crest rather than through the aquifer.",
      "takeaway": "Waves passing over the crest of a shore can carry seawater inland from above.",
      "sourceRefs": [
       "albert-2016",
@@ -1481,7 +1481,7 @@
     },
     {
      "term": "Coverage bias",
-     "definition": "A sample frame that excludes part of the target population can distort an estimate even with many responses. A frame that excludes part of the target population distorts the estimate however many responses are collected inside the frame.",
+     "definition": "A sample frame that excludes part of the target population can distort an estimate even with many responses. A frame that excludes part of the target population can bias an estimate when the excluded and included groups differ on the measured outcome; adding responses inside the frame does not remove that risk.",
      "sourceRefs": [
       "evans-2018",
       "method-sample",
@@ -1498,7 +1498,7 @@
     },
     {
      "term": "Network redundancy",
-     "definition": "Independent alternatives let traffic bypass a failed link. Count only alternatives that are independent in practice; routes sharing one crossing, berth or terminal can fail together, which is a lack of an independent alternative rather than a loss of one.",
+     "definition": "Independent alternatives let traffic bypass a failed link. Count only alternatives that are independent in practice; routes sharing one crossing, berth or terminal can fail together, which shows dependence on a shared link; whether a genuinely independent alternative exists elsewhere in the network is a separate question.",
      "sourceRefs": [
       "resilience",
       "rowntree-2018"
@@ -1513,7 +1513,7 @@
      ]
     },
     {
-     "term": "Locator selection",
+     "term": "Highlighted places",
      "definition": "A set of places identified for orientation. Use the two locators to choose the extent of a field study. The first selection includes Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). The second includes Papua New Guinea, Solomon Islands, New Caledonia (France). A place in both selections, such as Papua New Guinea, provides a starting point for tracing how a change of study area affects the question.",
      "sourceRefs": [
       "natural-earth"
@@ -1540,7 +1540,7 @@
       "New Caledonia"
      ],
      "chartData": [],
-     "claim": "Locator selection — Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). Labelled points indicate location without outlining territory. What would you need to compare travel across a ridge and along a coast?",
+     "claim": "Highlighted places — Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). Labelled points indicate location without outlining territory. What would you need to compare travel across a ridge and along a coast?",
      "sourceRef": "natural-earth",
      "dataSource": "Natural Earth 110m Admin 0 Countries, simplified de facto polygons. Course schematic overlays and approximate point locators where applicable.",
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
@@ -1560,7 +1560,7 @@
       "Fiji": "Fiji",
       "New Caledonia": "New Caledonia (France)"
      },
-     "altText": "Locator selection — Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). Labelled points indicate location without outlining territory."
+     "altText": "Highlighted places — Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). Labelled points indicate location without outlining territory."
     },
     {
      "id": "melanesia-languages-resources",
@@ -1572,7 +1572,7 @@
       "New Caledonia"
      ],
      "chartData": [],
-     "claim": "Locator selection — Papua New Guinea, Solomon Islands, New Caledonia (France). Labelled points indicate location without outlining territory. How would you trace purchases from a mine to local villages?",
+     "claim": "Highlighted places — Papua New Guinea, Solomon Islands, New Caledonia (France). Labelled points indicate location without outlining territory. How would you trace purchases from a mine to local villages?",
      "sourceRef": "natural-earth",
      "dataSource": "Natural Earth 110m Admin 0 Countries, simplified de facto polygons. Course schematic overlays and approximate point locators where applicable.",
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
@@ -1590,7 +1590,7 @@
       "Solomon Is.": "Solomon Islands",
       "New Caledonia": "New Caledonia (France)"
      },
-     "altText": "Locator selection — Papua New Guinea, Solomon Islands, New Caledonia (France). Labelled points indicate location without outlining territory."
+     "altText": "Highlighted places — Papua New Guinea, Solomon Islands, New Caledonia (France). Labelled points indicate location without outlining territory."
     }
    ],
    "cards": [
@@ -1652,10 +1652,12 @@
      ]
     },
     {
-     "front": "The first Melanesian selection highlights Papua New Guinea, Solomon Islands, Vanuatu, Fiji and New Caledonia (France). Which island country from that list also appears on the second Melanesian locator?",
-     "back": "The places selected for the Melanesian resource settings are Papua New Guinea, Solomon Islands, New Caledonia (France). Compare the two lists of highlighted places, keeping country labels separate from the names of the study regions.",
+     "front": "Two villages are close on a map but separated by a ridge with no road. What best tests whether they are practically connected?",
+     "back": "Practical connection depends on the route that exists and how long it takes, not on straight-line distance across a barrier.",
      "sourceRefs": [
-      "natural-earth"
+      "evans-2018",
+      "method-sample",
+      "rowntree-2018"
      ]
     },
     {
@@ -1679,12 +1681,12 @@
      "question": "What measures how sharply a road climbs out of a highland valley?",
      "options": [
       "Mean vehicle speed",
+      "Gradient along the road",
       "Valley elevation",
-      "Width of the valley",
-      "Gradient along the road"
+      "Width of the valley"
      ],
-     "answerIndex": 3,
-     "explanation": "Vertical change divided by horizontal distance measures steepness along a particular route segment. That is why “Gradient along the road” fits the road gradient question; “Mean vehicle speed”, “Valley elevation” and “Width of the valley” name different measures, places or processes.",
+     "answerIndex": 1,
+     "explanation": "Vertical change divided by horizontal distance measures steepness along a particular route segment. That is why “Gradient along the road” fits the road gradient question.",
      "claimRef": "melanesia-papua-new-guinea-fiji-high-islands-languages:road-gradient-papua-new-guinea",
      "mapRef": null,
      "sourceRefs": [
@@ -1695,13 +1697,13 @@
     {
      "question": "Which variable directly describes speech within a household?",
      "options": [
-      "School language",
       "Home language",
+      "School language",
       "Legal nationality",
       "Place of residence"
      ],
-     "answerIndex": 1,
-     "explanation": "A question about speech in the household measures use in that setting, distinct from schooling or nationality. That is why “Home language” fits the home language question; “School language”, “Legal nationality” and “Place of residence” name different measures, places or processes.",
+     "answerIndex": 0,
+     "explanation": "A question about speech in the household measures use in that setting, distinct from schooling or nationality. That is why “Home language” fits the home language question.",
      "claimRef": "melanesia-papua-new-guinea-fiji-high-islands-languages:home-language-new-guinea",
      "mapRef": null,
      "sourceRefs": [
@@ -1718,7 +1720,7 @@
       "Sampling variability"
      ],
      "answerIndex": 2,
-     "explanation": "A sample frame that excludes part of the target population can distort an estimate even with many responses. That is why “Coverage error” fits the coverage bias question; “Recall bias”, “A conversion error” and “Sampling variability” name different measures, places or processes.",
+     "explanation": "A sample frame that excludes part of the target population can distort an estimate even with many responses. That is why “Coverage error” fits the coverage bias question.",
      "claimRef": "melanesia-papua-new-guinea-fiji-high-islands-languages:coverage-bias-melanesia",
      "mapRef": null,
      "sourceRefs": [
@@ -1732,11 +1734,11 @@
      "options": [
       "Processing capacity",
       "Output per worker",
-      "Export volumes",
-      "Local procurement"
+      "Local procurement",
+      "Export volumes"
      ],
-     "answerIndex": 3,
-     "explanation": "Orders placed with suppliers working in the area connect a producer to other local businesses. That is why “Local procurement” fits the local purchasing question; “Processing capacity”, “Output per worker” and “Export volumes” name different measures, places or processes.",
+     "answerIndex": 2,
+     "explanation": "Orders placed with suppliers working in the area connect a producer to other local businesses. That is why “Local procurement” fits the local purchasing question.",
      "claimRef": "melanesia-papua-new-guinea-fiji-high-islands-languages:local-purchasing-papua-new-guinea",
      "mapRef": null,
      "sourceRefs": [
@@ -1748,12 +1750,12 @@
      "question": "What network weakness appears when one road failure cuts several valleys off from the harbour?",
      "options": [
       "Growth in capacity",
-      "Dependence on a shared link",
       "More scheduled departures",
-      "Higher operating speed"
+      "Higher operating speed",
+      "Dependence on a shared link"
      ],
-     "answerIndex": 1,
-     "explanation": "Independent alternatives let traffic bypass a failed link. Routes sharing a single crossing can fail together. That is why “Dependence on a shared link” fits the network redundancy question; “Growth in capacity”, “More scheduled departures” and “Higher operating speed” name different measures, places or processes.",
+     "answerIndex": 3,
+     "explanation": "Independent alternatives let traffic bypass a failed link. Routes sharing a single crossing can fail together. That is why “Dependence on a shared link” fits the network redundancy question.",
      "claimRef": "melanesia-papua-new-guinea-fiji-high-islands-languages:network-redundancy-fiji",
      "mapRef": null,
      "sourceRefs": [
@@ -1770,7 +1772,7 @@
       "Groundwater pumping"
      ],
      "answerIndex": 1,
-     "explanation": "Waves passing over the crest of a shore can carry seawater inland from above. That is why “Wave overtopping” fits the overtopping question; “Tidal creek drainage”, “Slope runoff” and “Groundwater pumping” name different measures, places or processes.",
+     "explanation": "Waves passing over the crest of a shore can carry seawater inland from above. That is why “Wave overtopping” fits the overtopping question.",
      "claimRef": "melanesia-papua-new-guinea-fiji-high-islands-languages:overtopping-the-solomon-islands",
      "mapRef": null,
      "sourceRefs": [
@@ -1781,12 +1783,12 @@
     {
      "question": "A child speaks one language at home and another at school. What could a school-language count miss?",
      "options": [
-      "Household language use",
       "Language of instruction",
       "The education district",
-      "School enrolment totals"
+      "School enrolment totals",
+      "Household language use"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Instruction and home use refer to different settings. A multiple-response question can preserve several languages used within a family without assigning each person a single linguistic identity.",
      "claimRef": "melanesia-papua-new-guinea-fiji-high-islands-languages:common-errors-high-islands-and-local-connections",
      "mapRef": null,
@@ -1797,19 +1799,21 @@
      ]
     },
     {
-     "question": "The first Melanesian selection highlights Papua New Guinea, Solomon Islands, Vanuatu, Fiji and New Caledonia (France). Which island country from that list also appears on the second Melanesian locator?",
+     "question": "Two villages are close on a map but separated by a ridge with no road. What best tests whether they are practically connected?",
      "options": [
-      "Fiji",
-      "Vanuatu",
-      "Marshall Islands",
-      "Solomon Islands"
+      "Travel time and route conditions",
+      "Straight-line distance alone",
+      "The size of the island highlight",
+      "The language count in each village"
      ],
-     "answerIndex": 3,
-     "explanation": "The places selected for the Melanesian resource settings are Papua New Guinea, Solomon Islands, New Caledonia (France). Compare the two lists of highlighted places, keeping country labels separate from the names of the study regions.",
+     "answerIndex": 0,
+     "explanation": "Practical connection depends on the route that exists and how long it takes, not on straight-line distance across a barrier.",
      "claimRef": "melanesia-papua-new-guinea-fiji-high-islands-languages:common-errors-high-islands-and-local-connections",
-     "mapRef": "melanesia-languages-resources",
+     "mapRef": null,
      "sourceRefs": [
-      "natural-earth"
+      "evans-2018",
+      "method-sample",
+      "rowntree-2018"
      ]
     }
    ],
@@ -1848,7 +1852,7 @@
     {
      "id": "evans-2018",
      "citation": "Evans, N. (2018) The languages of Southern New Guinea. In Palmer, B. (ed.) The Languages and Linguistics of the New Guinea Area. De Gruyter Mouton.",
-     "locator": "New Guinea language diversity and classification",
+     "locator": "Southern New Guinea: language diversity and classification. Wider New Guinea generalisation, household survey design and school-language interpretation in this unit are course exercises built on that case, not Evans findings.",
      "vintage": "2018 chapter; language counts depend on criteria"
     },
     {
@@ -1860,7 +1864,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Natural Earth de facto country polygons, simplified for the course. Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. Schematic overlay coordinates (lon, lat), drawn for this course: Kashmir Line of Control (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); Crimea claim line (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); Donbas claim line (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); Crimea fill override (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). https://www.naturalearthdata.com/",
+     "locator": "Natural Earth de facto country polygons, simplified for the course from the pinned commit (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places). Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. Schematic overlay coordinates (lon, lat), drawn for this course: Kashmir Line of Control (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05); Crimea claim line (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); Donbas claim line (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05); Crimea fill override (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). The Line of Control is drawn dash-dot and the Crimea and Donbas claim lines dashed; the lines are schematic at 110m, not surveyed boundaries, and do not clip the basemap fills. The Crimea fill override is drawn over the basemap fill and under the contested-status hatching and claim lines. Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning. Point locators use approximate course coordinates (capital or island locations) from the course registry and mark location only, not boundaries. Historical dates in the boundary note are documented in United Nations General Assembly resolution 68/262 (2014, Crimea) and resolution ES-11/4 (2022, Donetsk, Luhansk, Kherson and Zaporizhzhia claims); the basemap commit predates the September 2022 claims, which is why those lines are course-drawn overlays. https://www.naturalearthdata.com/",
      "vintage": "110m Admin 0 Countries, pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022",
      "url": "https://www.naturalearthdata.com/"
     },
@@ -2060,7 +2064,7 @@
    "study": [
     {
      "heading": "Saltwater intrusion — Tuvalu",
-     "body": "Rain can collect underground as a freshwater lens above saline water. Pumping can thin that lens and draw salt water upwards before any change is visible at the shore. A drop in freshwater pressure can allow saline water to enter a coastal aquifer from the side or below.\n\nAcross Tuvalu, sample wells at comparable depths along a line inland from the coast. If pumping weakens the freshwater pressure that holds seawater back, salty water can move inland or rise beneath a well. Compare water levels and salinity before and after pumping changes. A salty sample by itself does not identify the cause. Flooding by waves can introduce salt from above, and recovery after flooding can depend on subsequent rain. A discriminating test: sample before and after pumping changes and after flooding; a salty sample alone does not identify whether salt arrived from below, from the side or from above.",
+     "body": "Rain can collect underground as a freshwater lens above saline water. Pumping can thin that lens and draw salt water upwards before any change is visible at the shore. A drop in freshwater pressure can allow saline water to enter a coastal aquifer from the side or below.\n\nAcross Tuvalu, sample wells at comparable depths along a line inland from the coast. If pumping weakens the freshwater pressure that holds seawater back, salty water can move inland or rise beneath a well. Compare water levels and salinity before and after pumping changes. A salty sample by itself does not identify the cause. Flooding by waves can introduce salt from above, and recovery after flooding can depend on subsequent rain. Sample before and after pumping changes and after flooding; a salty sample alone does not identify whether salt arrived from below, from the side or from above.",
      "takeaway": "A drop in freshwater pressure can allow saline water to enter a coastal aquifer from the side or below.",
      "sourceRefs": [
       "storlazzi-2018",
@@ -2070,7 +2074,7 @@
     },
     {
      "heading": "Overtopping — the Marshall Islands",
-     "body": "Wave-driven flooding can introduce salt into the soil and shallow wells. Trace the path from the shore before assuming that groundwater pumping caused the change. Waves passing over the crest of a shore can carry seawater inland from above.\n\nSketch the path of seawater across a low shore in the Marshall Islands during a storm. Waves can carry salt over the crest into gardens and wells even if the tide alone stays below that crest. Look for a deposit of sand and a sudden change in shallow well salinity along the same path. Sample again after rain. An island can retain its outline on a map while its drinking water temporarily becomes unusable. A discriminating test: look for a sand deposit and a sudden salinity rise along the wave path; that pattern points to water arriving over the crest rather than through the aquifer.",
+     "body": "Wave-driven flooding can introduce salt into the soil and shallow wells. Trace the path from the shore before assuming that groundwater pumping caused the change. Waves passing over the crest of a shore can carry seawater inland from above.\n\nSketch the path of seawater across a low shore in the Marshall Islands during a storm. Waves can carry salt over the crest into gardens and wells even if the tide alone stays below that crest. Look for a deposit of sand and a sudden change in shallow well salinity along the same path. Sample again after rain. An island can retain its outline on a map while its drinking water temporarily becomes unusable. Look for a sand deposit and a sudden salinity rise along the wave path; that pattern points to water arriving over the crest rather than through the aquifer.",
      "takeaway": "Waves passing over the crest of a shore can carry seawater inland from above.",
      "sourceRefs": [
       "storlazzi-2018",
@@ -2079,7 +2083,7 @@
     },
     {
      "heading": "Use right — Kiribati",
-     "body": "An exclusive economic zone lies beyond and adjacent to the territorial sea. Its outer limit is at most 200 nautical miles from the applicable baselines. Overlapping entitlements require delimitation. Coastal states have resource rights in this zone. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.\n\nDraw an imaginary line seaward from a lawful baseline and mark the outer edge of the territorial sea. Beyond that edge, sketch the maximum possible reach of the economic zone. Add a second coast with an overlapping entitlement. Identify where delimitation would be needed. A national locator gives neither the full baseline geometry nor a negotiated dividing line. To investigate permission to fish, identify the activity and the relevant jurisdiction before considering a vessel licence. A discriminating test: record each activity, who carries it out and the basis claimed for it separately; a fence or a land-cover map cannot settle entitlement.",
+     "body": "An exclusive economic zone lies beyond and adjacent to the territorial sea. Its outer limit is at most 200 nautical miles from the applicable baselines. Overlapping entitlements require delimitation. Coastal states have resource rights in this zone. An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.\n\nDraw an imaginary line seaward from a lawful baseline and mark the outer edge of the territorial sea. Beyond that edge, sketch the maximum possible reach of the economic zone. Add a second coast with an overlapping entitlement. Identify where delimitation would be needed. A national locator gives neither the full baseline geometry nor a negotiated dividing line. To investigate permission to fish, identify the activity and the relevant jurisdiction before considering a vessel licence. Record each activity, who carries it out, the maritime zone and the authorisation claimed for it separately; baselines, delimitation and licence records, not a national outline, settle permission to fish.",
      "takeaway": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell.",
      "sourceRefs": [
       "unclos-v"
@@ -2096,7 +2100,7 @@
     },
     {
      "heading": "Stock — Tuvalu",
-     "body": "The Falepili Union’s mobility pathway concerns Australia and Tuvalu. It cannot establish access for Kiribati citizens. A diaspora population includes people who travelled under different arrangements. An inventory counts what is present at an instant. Additions and departures are flows measured over intervals.\n\nDraw an imaginary line around Tuvalu and choose a date. The amount present inside at that instant is a stock. A delivery across the line adds to the stock, while a departure subtracts from it. Large additions and departures could leave the closing balance unchanged if they matched. To reconcile the accounts, check for internal gains or losses and for changes to the boundary itself. Record the opening balance before interpreting a difference. Worked check with invented numbers: an opening stock of 100, additions of 30 and departures of 30 leave a closing stock of 100; large flows in both directions left the stock unchanged.",
+     "body": "The Falepili Union’s mobility pathway concerns Australia and Tuvalu. It cannot establish access for Kiribati citizens. A diaspora population includes people who travelled under different arrangements. An inventory counts what is present at an instant. Additions and departures are flows measured over intervals.\n\nDraw an imaginary line around Tuvalu and choose a date. The amount present inside at that instant is a stock. Additions increase the stock and removals decrease it, whatever form they take. Large additions and departures could leave the closing balance unchanged if they matched. To reconcile the accounts, check for internal gains or losses and for changes to the boundary itself. Record the opening balance before interpreting a difference. Worked check with invented numbers: an opening stock of 100, additions of 30 and departures of 30 leave a closing stock of 100; large flows in both directions left the stock unchanged.",
      "takeaway": "An inventory counts what is present at an instant. Additions and departures are flows measured over intervals.",
      "sourceRefs": [
       "australia-tuvalu-falepili-2023",
@@ -2106,7 +2110,7 @@
     },
     {
      "heading": "Travel time — Samoa",
-     "body": "High islands and low atolls both occur in Polynesia. A traveller in Samoa may need a road journey as well as a crossing to reach a service on another island. The full time needed to reach a destination includes walking, waiting, riding and transfers.\n\nStart at a home in Samoa and try to reach a clinic before appointments close. Include the walk to a stop, time waiting and any change of vehicle. Now plan the return. A short outward trip has little practical value if the last return service leaves during the appointment. Repeat for a household without a car and for a traveller who cannot climb steps. The same road network can yield different usable catchments. Worked check with invented numbers: a 10-minute walk, 8 minutes waiting, a 25-minute ride and a 5-minute transfer give a 48-minute door-to-door journey, although the vehicle is moving for only 25 minutes.",
+     "body": "High islands and low atolls both occur in Polynesia. A traveller in Samoa may need a road journey as well as a crossing to reach a service on another island. The full time needed to reach a destination includes walking, waiting, riding and transfers.\n\nStart at a home in Samoa and try to reach a clinic before appointments close. Include the walk to a stop, time waiting and any change of vehicle. Now plan the return. A short outward trip has little practical value if the last return service leaves during the appointment. Repeat for a household without a car and for a traveller who cannot climb steps. The same road network can yield different usable catchments. Worked check with invented numbers: a 13-minute walk, 6 minutes waiting, a 32-minute ride and a 4-minute transfer give a 55-minute door-to-door journey, although the vehicle is moving for only 32 minutes.",
      "takeaway": "The full time needed to reach a destination includes walking, waiting, riding and transfers.",
      "sourceRefs": [
       "method-access",
@@ -2143,7 +2147,7 @@
     },
     {
      "term": "Use right",
-     "definition": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. An entitlement to carry out an activity is distinct from ownership, physical occupation or permission to sell; a specific activity may still need its own authorisation.",
+     "definition": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. An entitlement to carry out an activity is distinct from ownership, physical occupation or permission to sell; a specific activity may still need its own authorisation. Permission to fish in a particular exclusive economic zone is shown by a vessel licence issued under the coastal state's laws.",
      "sourceRefs": [
       "unclos-v"
      ]
@@ -2174,7 +2178,7 @@
      ]
     },
     {
-     "term": "Locator selection",
+     "term": "Highlighted places",
      "definition": "A set of places identified for orientation. Use the two locators to choose the extent of a field study. The first selection includes Kiribati, Tuvalu, Samoa, Tonga, Marshall Islands, Palau, Federated States of Micronesia, Nauru, French Polynesia. The second includes Kiribati, Tuvalu, Marshall Islands. A place in both selections, such as Kiribati, provides a starting point for tracing how a change of study area affects the question.",
      "sourceRefs": [
       "natural-earth"
@@ -2205,13 +2209,13 @@
       "Fr. Polynesia"
      ],
      "chartData": [],
-     "claim": "Locator selection — Kiribati, Tuvalu, Samoa, Tonga, Marshall Islands, Palau, Federated States of Micronesia, Nauru, French Polynesia. Labelled points indicate location without outlining territory. What information would define a maritime entitlement around an island?",
+     "claim": "Highlighted places — Kiribati, Tuvalu, Samoa, Tonga, Marshall Islands, Palau, Federated States of Micronesia, Nauru, French Polynesia. Labelled points indicate location without outlining territory. What information would define a maritime entitlement around an island?",
      "sourceRef": "natural-earth",
      "dataSource": "Natural Earth 110m Admin 0 Countries, simplified de facto polygons. Course schematic overlays and approximate point locators where applicable.",
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
      "attribution": "Made with Natural Earth (public domain). Boundary overlay geometry is course-drawn original work. Approximate point locators compiled for this course.",
      "projection": "Equal Earth (equal-area), Pacific-centred on 180°",
-     "normalization": "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
+     "normalization": "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note. Country keys match exactly one named state; 'Micronesia' in the title names the wider study area, while the highlighted state is the Federated States of Micronesia.",
      "classBreaks": "None. No quantitative classes.",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -2225,11 +2229,11 @@
       "Tonga": "Tonga",
       "Marshall Is.": "Marshall Islands",
       "Palau": "Palau",
-      "Micronesia": "Federated States of Micronesia",
       "Nauru": "Nauru",
-      "Fr. Polynesia": "French Polynesia"
+      "Fr. Polynesia": "French Polynesia",
+      "Micronesia": "Federated States of Micronesia"
      },
-     "altText": "Locator selection — Kiribati, Tuvalu, Samoa, Tonga, Marshall Islands, Palau, Federated States of Micronesia, Nauru, French Polynesia. Labelled points indicate location without outlining territory."
+     "altText": "Highlighted places — Kiribati, Tuvalu, Samoa, Tonga, Marshall Islands, Palau, Federated States of Micronesia, Nauru, French Polynesia. Labelled points indicate location without outlining territory."
     },
     {
      "id": "atoll-cross-section",
@@ -2241,7 +2245,7 @@
       "Marshall Is."
      ],
      "chartData": [],
-     "claim": "Locator selection — Kiribati, Tuvalu, Marshall Islands. Labelled points indicate location without outlining territory. Where would a well survey need to distinguish individual islets?",
+     "claim": "Highlighted places — Kiribati, Tuvalu, Marshall Islands. Labelled points indicate location without outlining territory. Where would a well survey need to distinguish individual islets?",
      "sourceRef": "natural-earth",
      "dataSource": "Natural Earth 110m Admin 0 Countries, simplified de facto polygons. Course schematic overlays and approximate point locators where applicable.",
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
@@ -2259,7 +2263,7 @@
       "Tuvalu": "Tuvalu",
       "Marshall Is.": "Marshall Islands"
      },
-     "altText": "Locator selection — Kiribati, Tuvalu, Marshall Islands. Labelled points indicate location without outlining territory."
+     "altText": "Highlighted places — Kiribati, Tuvalu, Marshall Islands. Labelled points indicate location without outlining territory."
     }
    ],
    "cards": [
@@ -2320,10 +2324,10 @@
      ]
     },
     {
-     "front": "Which country appears in the narrower atoll selection?",
-     "back": "The places selected for the Pacific atoll settings are Kiribati, Tuvalu, Marshall Islands. Compare the two lists of highlighted places, keeping country labels separate from the names of the study regions.",
+     "front": "Two island states' maritime zones overlap. What is needed before either can license fishing in the overlap with certainty?",
+     "back": "Overlapping entitlements call for delimitation. Until the boundary is settled, neither state's authority over the overlap is certain.",
      "sourceRefs": [
-      "natural-earth"
+      "unclos-v"
      ]
     },
     {
@@ -2335,7 +2339,7 @@
     },
     {
      "front": "Design a field test for Stock — Tuvalu. What would you record?",
-     "back": "Draw an imaginary line around Tuvalu and choose a date. The amount present inside at that instant is a stock. A delivery across the line adds to the stock, while a departure subtracts from it. Large additions and departures could leave the closing balance unchanged if they matched. To reconcile the accounts, check for internal gains or losses and for changes to the boundary itself. Record the opening balance before interpreting a difference.",
+     "back": "Draw an imaginary line around Tuvalu and choose a date. The amount present inside at that instant is a stock. Additions increase the stock and removals decrease it, whatever form they take. Large additions and departures could leave the closing balance unchanged if they matched. To reconcile the accounts, check for internal gains or losses and for changes to the boundary itself. Record the opening balance before interpreting a difference.",
      "sourceRefs": [
       "australia-tuvalu-falepili-2023",
       "method-stock",
@@ -2353,7 +2357,7 @@
       "Freshwater recharge"
      ],
      "answerIndex": 1,
-     "explanation": "A drop in freshwater pressure can allow saline water to enter a coastal aquifer from the side or below. That is why “Saltwater intrusion” fits the saltwater intrusion question; “Surface waterlogging”, “Sediment deposition” and “Freshwater recharge” name different measures, places or processes.",
+     "explanation": "A drop in freshwater pressure can allow saline water to enter a coastal aquifer from the side or below. That is why “Saltwater intrusion” fits the saltwater intrusion question.",
      "claimRef": "micronesia-polynesia-atolls-archipelagos-eezs-diaspora:saltwater-intrusion-tuvalu",
      "mapRef": null,
      "sourceRefs": [
@@ -2371,7 +2375,7 @@
       "Slope runoff"
      ],
      "answerIndex": 2,
-     "explanation": "Waves passing over the crest of a shore can carry seawater inland from above. That is why “Wave overtopping” fits the overtopping question; “Tidal creek drainage”, “River bank erosion” and “Slope runoff” name different measures, places or processes.",
+     "explanation": "Waves passing over the crest of a shore can carry seawater inland from above. That is why “Wave overtopping” fits the overtopping question.",
      "claimRef": "micronesia-polynesia-atolls-archipelagos-eezs-diaspora:overtopping-the-marshall-islands",
      "mapRef": null,
      "sourceRefs": [
@@ -2382,13 +2386,13 @@
     {
      "question": "What would directly establish permission to fish in a particular part of a maritime zone?",
      "options": [
+      "A vessel licence for that area",
       "Distance from the home port",
       "The size of the economic zone",
-      "Observed sea-surface temperature",
-      "A vessel licence for that area"
+      "Observed sea-surface temperature"
      ],
-     "answerIndex": 3,
-     "explanation": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. That is why “A vessel licence for that area” fits the use right question; “Distance from the home port”, “The size of the economic zone” and “Observed sea-surface temperature” name different measures, places or processes.",
+     "answerIndex": 0,
+     "explanation": "An entitlement to carry out an activity can be distinct from ownership, physical occupation or permission to sell. That is why “A vessel licence for that area” fits the use right question.",
      "claimRef": "micronesia-polynesia-atolls-archipelagos-eezs-diaspora:use-right-kiribati",
      "mapRef": null,
      "sourceRefs": [
@@ -2404,7 +2408,7 @@
       "Total landings"
      ],
      "answerIndex": 0,
-     "explanation": "Landings per unit effort divides landed mass by comparable fishing effort, adjusting for time or gear deployed. It is not total catch per unit effort: fish discarded or otherwise not landed are outside the numerator, so a change in retention can move the index without an equal change in catch. Catchability can still vary. An extensive sea area says little about fishing productivity. A study of tuna landings needs to consider the time vessels spent searching and the gear they used.",
+     "explanation": "Landings per unit effort divides landed mass by comparable fishing effort, adjusting for time or gear deployed. It is not total catch per unit effort: fish discarded or otherwise not landed are outside the numerator, so a change in retention can move the index without an equal change in catch. Catchability can still vary.",
      "claimRef": "micronesia-polynesia-atolls-archipelagos-eezs-diaspora:landings-per-unit-effort-kiribati",
      "mapRef": null,
      "sourceRefs": [
@@ -2421,7 +2425,7 @@
       "A stock at one date"
      ],
      "answerIndex": 3,
-     "explanation": "An inventory counts what is present at an instant. Additions and departures are flows measured over intervals. That is why “A stock at one date” fits the stock question; “A growth rate”, “An annual flow” and “A cumulative inflow” name different measures, places or processes.",
+     "explanation": "An inventory counts what is present at an instant. Additions and departures are flows measured over intervals. That is why “A stock at one date” fits the stock question.",
      "claimRef": "micronesia-polynesia-atolls-archipelagos-eezs-diaspora:stock-tuvalu",
      "mapRef": null,
      "sourceRefs": [
@@ -2434,12 +2438,12 @@
      "question": "Which measure includes travel to the harbour and waiting for a ferry?",
      "options": [
       "Running time",
+      "Door-to-door time",
       "Walking time at destination",
-      "Time in queues",
-      "Door-to-door time"
+      "Time in queues"
      ],
-     "answerIndex": 3,
-     "explanation": "The full time needed to reach a destination includes walking, waiting, riding and transfers. That is why “Door-to-door time” fits the travel time question; “Running time”, “Walking time at destination” and “Time in queues” name different measures, places or processes.",
+     "answerIndex": 1,
+     "explanation": "The full time needed to reach a destination includes walking, waiting, riding and transfers. That is why “Door-to-door time” fits the travel time question.",
      "claimRef": "micronesia-polynesia-atolls-archipelagos-eezs-diaspora:travel-time-samoa",
      "mapRef": null,
      "sourceRefs": [
@@ -2464,19 +2468,19 @@
      ]
     },
     {
-     "question": "Which country appears in the narrower atoll selection?",
+     "question": "Two island states' maritime zones overlap. What is needed before either can license fishing in the overlap with certainty?",
      "options": [
-      "Tonga",
-      "Samoa",
-      "Palau",
-      "Tuvalu"
+      "A larger island population",
+      "A new reef survey alone",
+      "Delimitation of the boundary between the zones",
+      "A change in sea level"
      ],
-     "answerIndex": 3,
-     "explanation": "The places selected for the Pacific atoll settings are Kiribati, Tuvalu, Marshall Islands. Compare the two lists of highlighted places, keeping country labels separate from the names of the study regions.",
+     "answerIndex": 2,
+     "explanation": "Overlapping entitlements call for delimitation. Until the boundary is settled, neither state's authority over the overlap is certain.",
      "claimRef": "micronesia-polynesia-atolls-archipelagos-eezs-diaspora:common-errors-water-distance-and-maritime-rights",
-     "mapRef": "atoll-cross-section",
+     "mapRef": null,
      "sourceRefs": [
-      "natural-earth"
+      "unclos-v"
      ]
     }
    ],
@@ -2520,7 +2524,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Natural Earth de facto country polygons, simplified for the course. Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. Schematic overlay coordinates (lon, lat), drawn for this course: Kashmir Line of Control (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); Crimea claim line (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); Donbas claim line (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); Crimea fill override (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). https://www.naturalearthdata.com/",
+     "locator": "Natural Earth de facto country polygons, simplified for the course from the pinned commit (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places). Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. Schematic overlay coordinates (lon, lat), drawn for this course: Kashmir Line of Control (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05); Crimea claim line (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); Donbas claim line (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05); Crimea fill override (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). The Line of Control is drawn dash-dot and the Crimea and Donbas claim lines dashed; the lines are schematic at 110m, not surveyed boundaries, and do not clip the basemap fills. The Crimea fill override is drawn over the basemap fill and under the contested-status hatching and claim lines. Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning. Point locators use approximate course coordinates (capital or island locations) from the course registry and mark location only, not boundaries. Historical dates in the boundary note are documented in United Nations General Assembly resolution 68/262 (2014, Crimea) and resolution ES-11/4 (2022, Donetsk, Luhansk, Kherson and Zaporizhzhia claims); the basemap commit predates the September 2022 claims, which is why those lines are course-drawn overlays. https://www.naturalearthdata.com/",
      "vintage": "110m Admin 0 Countries, pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022",
      "url": "https://www.naturalearthdata.com/"
     },
@@ -2562,7 +2566,7 @@
     {
      "id": "unclos-v",
      "citation": "United Nations Convention on the Law of the Sea (1982), Part V.",
-     "locator": "Articles 55–57 and 74. Extent of the exclusive economic zone, resource rights and delimitation.",
+     "locator": "Articles 55–57 (extent of the exclusive economic zone and coastal-state resource rights), Article 62(4)(a) (licensing of fishing vessels and fishermen as a condition of access to the zone) and Article 74 (delimitation). A specific vessel licence is issued under the coastal state's laws, not by the Convention itself.",
      "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part5.htm",
      "vintage": "1982"
     }

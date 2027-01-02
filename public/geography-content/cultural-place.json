@@ -8,7 +8,7 @@
   "hoursNormal": 28,
   "hoursAccelerated": 7.8,
   "description": "Place, space, and scale; cultural landscape reading; language and religion geographies with attributed counts; identity, ethnicity, and diaspora; heritage, memory, and contested landscapes; and everyday geographies of home, work, leisure, and digital place. Cases are global by construction, with African, Asian, Latin American, and Middle Eastern examples as core material.",
-  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, basemap file identified by SHA-256 in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines, drawn for this course and not taken from a separate geometry dataset, use a different style for each status, and the legend must label each style by name: a long-dashed line marks the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line); a short-dashed line separates Crimea (Russia announced its annexation in 2014, a status Ukraine rejects) inside Ukraine's recognised boundary; and a dotted line approximates the western and northern administrative limits of Donetsk and Luhansk oblasts (Russia claimed their annexation in September 2022, a status Ukraine rejects). These are selected separations, not an exhaustive inventory of claims: Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022 and likewise rejected by Ukraine, have no separate line drawn, and the absence of a line does not mean the absence of a claim. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
   "acceleratedUnitIds": [
    "place-space-scale",
    "cultural-landscape-reading",
@@ -69,8 +69,8 @@
     },
     {
      "heading": "Worked cases: a delta, a border market, a pilgrimage town",
-     "body": "Apply the three concepts together. In the Ganges–Brahmaputra delta, locale is embanked fields and homesteads on low land; location is downstream of Himalayan sediment and exposed to cyclones and storm surges from the Bay of Bengal; sense of place is carried in boat festivals, shrine visits, and memories of particular floods. At a Kenya–Uganda border market, locale is stalls straddling a line; location is a node in regional food trade; sense of place may be claimed by two national narratives at once. In a pilgrimage town such as Varanasi or Lalibela, seasonal flows of visitors remake the locale for weeks each year. In each case the place cannot be read from its boundary alone; it has to be read from its connections, its material setting, and its meanings together.",
-     "text": "Apply the three concepts together. In the Ganges–Brahmaputra delta, locale is embanked fields and homesteads on low land; location is downstream of Himalayan sediment and exposed to cyclones and storm surges from the Bay of Bengal; sense of place is carried in boat festivals, shrine visits, and memories of particular floods. At a Kenya–Uganda border market, locale is stalls straddling a line; location is a node in regional food trade; sense of place may be claimed by two national narratives at once. In a pilgrimage town such as Varanasi or Lalibela, seasonal flows of visitors remake the locale for weeks each year. In each case the place cannot be read from its boundary alone; it has to be read from its connections, its material setting, and its meanings together.",
+     "body": "Apply the three concepts together. In the Ganges–Brahmaputra delta, locale is embanked fields and homesteads on low land; location is downstream of Himalayan sediment and exposed to cyclones and storm surges from the Bay of Bengal; sense of place might, for example, be carried in boat festivals, shrine visits, and memories of particular floods — illustrative possibilities to document locally, not findings about this delta. At a Kenya–Uganda border market, locale is stalls straddling a line; location is a node in regional food trade; sense of place may be claimed by two national narratives at once. In a pilgrimage town such as Varanasi or Lalibela, seasonal flows of visitors can remake the locale for weeks each year, a pattern to document with local accounts before asserting it for a named town. In each case the place cannot be read from its boundary alone; it has to be read from its connections, its material setting, and its meanings together.",
+     "text": "Apply the three concepts together. In the Ganges–Brahmaputra delta, locale is embanked fields and homesteads on low land; location is downstream of Himalayan sediment and exposed to cyclones and storm surges from the Bay of Bengal; sense of place might, for example, be carried in boat festivals, shrine visits, and memories of particular floods — illustrative possibilities to document locally, not findings about this delta. At a Kenya–Uganda border market, locale is stalls straddling a line; location is a node in regional food trade; sense of place may be claimed by two national narratives at once. In a pilgrimage town such as Varanasi or Lalibela, seasonal flows of visitors can remake the locale for weeks each year, a pattern to document with local accounts before asserting it for a named town. In each case the place cannot be read from its boundary alone; it has to be read from its connections, its material setting, and its meanings together.",
      "takeaway": "Read locale, location, and meaning together; boundaries alone explain little.",
      "sourceRefs": [
       "cresswell-2015",
@@ -195,7 +195,7 @@
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Labelled categories with no numerical scale.",
      "classBreaks": "Qualitative categories without class intervals.",
-     "claim": "The diagram separates place, space and scale as three analytical lenses on the same setting; no quantities are plotted.",
+     "claim": "The diagram sets out Agnew's three aspects of place — locale, location and sense of place — alongside Massey's flows; it does not compare place, space and scale as three lenses, and no quantities are plotted.",
      "highlightRegions": [],
      "sourceRefs": [
       "massey-1994",
@@ -343,10 +343,10 @@
      "options": [
       "A single authentic past character",
       "Freedom from outside influence",
-      "A particular mix of connections",
-      "A common response to global markets"
+      "A common response to global markets",
+      "A particular mix of connections"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Identity comes from the specific constellation of flows meeting there.",
      "claimRef": "place-space-scale:massey-s-global-sense-of-place-places-are-open-not-sealed",
      "sourceRefs": [
@@ -358,7 +358,7 @@
      "question": "Marston's review argues that geographical scales are:",
      "options": [
       "Socially produced and contested",
-      "Mainly a matter of map ratios",
+      "A matter of map ratios only",
       "Similar in most countries",
       "Fixed by physical geography"
      ],
@@ -493,7 +493,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     }
    ],
@@ -702,7 +702,7 @@
        "heading": "Reading the maps",
        "bullets": [
         "The three worked cases sit in South Asia and East Africa, including Ethiopia; other examples in the unit (such as Kilburn, Valparaíso and Cusco) are not located by this locator.",
-        "The diagram separates place, space and scale as three analytical lenses on the same setting; no quantities are plotted."
+        "The diagram sets out Agnew's three aspects of place — locale, location and sense of place — alongside Massey's flows; it does not compare place, space and scale as three lenses, and no quantities are plotted."
        ],
        "mapRef": "place-case-locators",
        "sourceRefs": [
@@ -1203,7 +1203,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -1762,10 +1762,10 @@
      "options": [
       "The map projections use different scales",
       "Multilingual speakers live across borders",
-      "The language–dialect line is drawn differently",
-      "The same languages serve different social functions"
+      "The same languages serve different social functions",
+      "The language–dialect line is drawn differently"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Counting rules and political status change the total.",
      "claimRef": "language-geographies:where-diversity-is-concentrated-and-why-counts-disagree",
      "sourceRefs": [
@@ -1934,7 +1934,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     }
    ],
@@ -2483,12 +2483,12 @@
     {
      "question": "Pew's 'religiously unaffiliated' category means people who:",
      "options": [
-      "Practise folk traditions daily",
       "Claim no religious affiliation",
+      "Practise folk traditions daily",
       "Describe themselves as atheists",
       "Decline to answer the religion question"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "It is a self-identification category, not a belief measure.",
      "claimRef": "religion-geographies:distribution-attributed-estimates-not-headcounts-of-belief",
      "sourceRefs": [
@@ -2501,10 +2501,10 @@
      "options": [
       "Officially consecrated religious buildings and precincts",
       "Sites inscribed on international heritage lists",
-      "Ancient pilgrimage cities with historic shrines",
-      "Homes, streets, and procession routes"
+      "Homes, streets, and procession routes",
+      "Ancient pilgrimage cities with historic shrines"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Unofficial sacred space is a central theme of the review.",
      "claimRef": "religion-geographies:sacred-space-from-household-shrine-to-holy-city",
      "sourceRefs": [
@@ -2651,7 +2651,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -2971,8 +2971,8 @@
     },
     {
      "heading": "Common errors: ancestry as identity, diaspora as any migration, return as reversal",
-     "body": "Three errors recur. First, reading identity off ancestry or surname: belonging is practised and recognised, or not, in specific places and generations. Second, calling every migrant flow a diaspora, which empties the term Brubaker tried to discipline; dispersion without homeland orientation and boundary maintenance is migration. Third, treating return as going back to how things were, ignoring change in both place and person. A fourth, mapping error, shades whole countries as ethnic territories, erasing mixed cities and minorities. The corrective habits match earlier units: attribute identity claims to their makers, date census categories, follow corridors and institutions, and map proportions and places rather than blocs.",
-     "text": "Three errors recur. First, reading identity off ancestry or surname: belonging is practised and recognised, or not, in specific places and generations. Second, calling every migrant flow a diaspora, which empties the term Brubaker tried to discipline; dispersion without homeland orientation and boundary maintenance is migration. Third, treating return as going back to how things were, ignoring change in both place and person. A fourth, mapping error, shades whole countries as ethnic territories, erasing mixed cities and minorities. The corrective habits match earlier units: attribute identity claims to their makers, date census categories, follow corridors and institutions, and map proportions and places rather than blocs.",
+     "body": "Four errors recur. First, reading identity off ancestry or surname: belonging is practised and recognised, or not, in specific places and generations. Second, calling every migrant flow a diaspora, which empties the term Brubaker tried to discipline; dispersion without homeland orientation and boundary maintenance is migration. Third, treating return as going back to how things were, ignoring change in both place and person. A fourth, mapping error, shades whole countries as ethnic territories, erasing mixed cities and minorities. The corrective habits match earlier units: attribute identity claims to their makers, date census categories, follow corridors and institutions, and map proportions and places rather than blocs.",
+     "text": "Four errors recur. First, reading identity off ancestry or surname: belonging is practised and recognised, or not, in specific places and generations. Second, calling every migrant flow a diaspora, which empties the term Brubaker tried to discipline; dispersion without homeland orientation and boundary maintenance is migration. Third, treating return as going back to how things were, ignoring change in both place and person. A fourth, mapping error, shades whole countries as ethnic territories, erasing mixed cities and minorities. The corrective habits match earlier units: attribute identity claims to their makers, date census categories, follow corridors and institutions, and map proportions and places rather than blocs.",
      "takeaway": "Attribute identity, test diaspora by three elements, follow corridors.",
      "sourceRefs": [
       "brubaker-2005"
@@ -3003,7 +3003,7 @@
     },
     {
      "term": "Remittances",
-     "definition": "Money migrants send to households in their place of origin; recorded flows exclude informal channels.",
+     "definition": "Money migrants send to households in their place of origin; recorded flows may miss informal channels, so official totals can understate transfers.",
      "sourceRefs": [
       "world-bank-2024"
      ]
@@ -3087,7 +3087,7 @@
        "sourceRef": "world-bank-2024"
       }
      ],
-     "altText": "Bar chart of the largest remittance recipients in 2024: India 129, Mexico 68, China 48, Philippines 40 and Pakistan 33 billion US dollars. Recipient totals only; sending origins are not shown."
+     "altText": "Bar chart of the largest estimated remittance recipients in 2024: India 129, Mexico 68, China 48, Philippines 40 and Pakistan 33 billion US dollars. Recipient totals only; sending origins are not shown."
     },
     {
      "id": "diaspora-corridors-locator",
@@ -3228,11 +3228,11 @@
      "question": "A household sends cash home with a relative. What limitation of the World Bank’s $685 billion estimate for 2024 does this illustrate?",
      "options": [
       "Double counting of recipient households",
-      "Gaps in coverage of informal transfers",
+      "Inclusion of high-income destinations",
       "Valuation of flows at constant prices",
-      "Inclusion of high-income destinations"
+      "Gaps in coverage of informal transfers"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Official records can miss cash carried personally. The estimate refers to recorded inflows to low- and middle-income countries.",
      "claimRef": "identity-ethnicity-diaspora:transnational-communities-money-visits-and-dual-belonging",
      "mapRef": null,
@@ -3387,7 +3387,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -3650,8 +3650,8 @@
     },
     {
      "heading": "The World Heritage List: inscription is a political geography",
-     "body": "UNESCO inscription requires nomination by a state party, expert evaluation, and committee decision. After the 47th session in July 2025 the List held 1,248 properties: 581 in Europe and North America, 305 in Asia-Pacific, 153 in Latin America and the Caribbean, 112 in Africa, and 97 in the Arab States, by UNESCO's regional breakdown; after the 48th session in Busan in July 2026 it held 1,273 properties (991 cultural, 240 natural and 42 mixed). One explanation to test is unequal capacity to prepare nominations. To distinguish that effect from differences in surviving sites, compare applications as well as successful inscriptions. Inscription can bring visitors, conservation funding and planning controls, and can also bring none of them, and can coincide with rising land values around inscribed sites, benefiting some residents and displacing others; whether inscription caused the change in a named town is a local land-market question. The map of listed heritage is therefore also a map of state capacity and tourism markets, not only of significance.",
-     "text": "UNESCO inscription requires nomination by a state party, expert evaluation, and committee decision. After the 47th session in July 2025 the List held 1,248 properties: 581 in Europe and North America, 305 in Asia-Pacific, 153 in Latin America and the Caribbean, 112 in Africa, and 97 in the Arab States, by UNESCO's regional breakdown; after the 48th session in Busan in July 2026 it held 1,273 properties (991 cultural, 240 natural and 42 mixed). One explanation to test is unequal capacity to prepare nominations. To distinguish that effect from differences in surviving sites, compare applications as well as successful inscriptions. Inscription can bring visitors, conservation funding and planning controls, and can also bring none of them, and can coincide with rising land values around inscribed sites, benefiting some residents and displacing others; whether inscription caused the change in a named town is a local land-market question. The map of listed heritage is therefore also a map of state capacity and tourism markets, not only of significance.",
+     "body": "UNESCO inscription requires nomination by a state party, expert evaluation, and committee decision. After the 47th session in July 2025 the List held 1,248 properties: 581 in Europe and North America, 305 in Asia-Pacific, 153 in Latin America and the Caribbean, 112 in Africa, and 97 in the Arab States, by UNESCO's regional breakdown; after the 48th session in Busan in July 2026 it held 1,273 properties (991 cultural, 240 natural and 42 mixed). One explanation to test is unequal capacity to prepare nominations. To distinguish that effect from differences in surviving sites, compare applications as well as successful inscriptions. Inscription can bring visitors, conservation funding and planning controls, and can also bring none of them, and can coincide with rising land values around inscribed sites, benefiting some residents and displacing others; whether inscription caused the change in a named town is a local land-market question. The map of listed heritage therefore raises a hypothesis — that it is also a map of state capacity and tourism markets — which inscription counts alone do not establish without submission and staffing evidence, not only of significance.",
+     "text": "UNESCO inscription requires nomination by a state party, expert evaluation, and committee decision. After the 47th session in July 2025 the List held 1,248 properties: 581 in Europe and North America, 305 in Asia-Pacific, 153 in Latin America and the Caribbean, 112 in Africa, and 97 in the Arab States, by UNESCO's regional breakdown; after the 48th session in Busan in July 2026 it held 1,273 properties (991 cultural, 240 natural and 42 mixed). One explanation to test is unequal capacity to prepare nominations. To distinguish that effect from differences in surviving sites, compare applications as well as successful inscriptions. Inscription can bring visitors, conservation funding and planning controls, and can also bring none of them, and can coincide with rising land values around inscribed sites, benefiting some residents and displacing others; whether inscription caused the change in a named town is a local land-market question. The map of listed heritage therefore raises a hypothesis — that it is also a map of state capacity and tourism markets — which inscription counts alone do not establish without submission and staffing evidence, not only of significance.",
      "takeaway": "The List counts successful inscriptions. Assess nomination patterns separately from the distribution of listed properties.",
      "sourceRefs": [
       "unesco-whl-2025",
@@ -3703,8 +3703,8 @@
     },
     {
      "heading": "Common errors: heritage as old, lists as significance, removal as erasure of history",
-     "body": "Three errors recur. First, equating heritage with age: selection in the present, not survival alone, makes heritage. Second, reading the World Heritage map as a pure significance map, ignoring nomination capacity and tourism markets. Third, treating monument removal or renaming as either simple erasure or simple justice without examining the documented sequence: archives, museums, plaques, and oral memory may preserve what a plinth no longer asserts, while retention with reinterpretation changes meaning in place. Each outcome needs case evidence. The discipline is Harvey's: name the selectors, the reasons they state, the opponents they answer, the money that follows, and the pasts left unmarked.",
-     "text": "Three errors recur. First, equating heritage with age: selection in the present, not survival alone, makes heritage. Second, reading the World Heritage map as a pure significance map, ignoring nomination capacity and tourism markets. Third, treating monument removal or renaming as either simple erasure or simple justice without examining the documented sequence: archives, museums, plaques, and oral memory may preserve what a plinth no longer asserts, while retention with reinterpretation changes meaning in place. Each outcome needs case evidence. The discipline is Harvey's: name the selectors, the reasons they state, the opponents they answer, the money that follows, and the pasts left unmarked.",
+     "body": "Three errors recur. First, equating heritage with age: selection in the present, not survival alone, makes heritage. Second, reading the World Heritage map as a pure significance map, without asking how nomination capacity and tourism markets may have shaped it. Third, treating monument removal or renaming as either simple erasure or simple justice without examining the documented sequence: archives, museums, plaques, and oral memory may preserve what a plinth no longer asserts, while retention with reinterpretation changes meaning in place. Each outcome needs case evidence. The discipline is Harvey's: name the selectors, the reasons they state, the opponents they answer, the money that follows, and the pasts left unmarked.",
+     "text": "Three errors recur. First, equating heritage with age: selection in the present, not survival alone, makes heritage. Second, reading the World Heritage map as a pure significance map, without asking how nomination capacity and tourism markets may have shaped it. Third, treating monument removal or renaming as either simple erasure or simple justice without examining the documented sequence: archives, museums, plaques, and oral memory may preserve what a plinth no longer asserts, while retention with reinterpretation changes meaning in place. Each outcome needs case evidence. The discipline is Harvey's: name the selectors, the reasons they state, the opponents they answer, the money that follows, and the pasts left unmarked.",
      "takeaway": "Name selectors, stated reasons, opponents, money, and unmarked pasts.",
      "sourceRefs": [
       "harvey-2001",
@@ -3830,7 +3830,7 @@
      "license": "Natural Earth public domain (base geometry). Course-drawn schematic overlay including claim and control lines, hatching and Crimea fill override is original course work.",
      "attribution": "Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override. Case selection by the course.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Countries locate the examples. No quantity is encoded. Marker positions are approximate. Rwanda — average of the vertices of each largest basemap polygon.",
+     "normalization": "Countries locate the examples. No quantity is encoded. Marker positions are approximate. Rwanda — centre of its largest basemap ring (circular-mean longitude, mean latitude).",
      "classBreaks": "Location highlights without thematic classes.",
      "claim": "Cases span Africa, Asia, Latin America, and Europe; no single region sets the pattern.",
      "highlightRegions": [
@@ -4051,7 +4051,7 @@
       "Africa has fewer heritage sites than Europe"
      ],
      "answerIndex": 1,
-     "explanation": "112 of 1,248 is about 9 percent, far below an equal regional share; inscription counts reflect nomination capacity and selection processes, not a direct measure of significance.",
+     "explanation": "112 of 1,248 is about 9 percent, far below an equal regional share. The counts show inscriptions differ in number across regions; whether that reflects nomination capacity, documentation traditions, early criteria or surviving fabric is a hypothesis the counts alone cannot separate, and the share is not a direct measure of significance.",
      "claimRef": "heritage-memory-contested-landscapes:the-world-heritage-list-inscription-is-a-political-geography",
      "sourceRefs": [
       "unesco-whl-2025"
@@ -4117,7 +4117,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -4390,7 +4390,9 @@
      "takeaway": "Map institutional strategies and everyday tactics together, through the day.",
      "sourceRefs": [
       "decerteau-1984",
-      "cresswell-2015"
+      "cresswell-2015",
+      "hagerstrand1970",
+      "kwan1999"
      ]
     },
     {
@@ -4695,11 +4697,11 @@
      "question": "In time-use surveys, which calculation estimates women’s share of the total time spent on unpaid care?",
      "options": [
       "Women’s care time divided by women’s paid hours",
-      "Women’s care hours divided by total care hours",
       "Women caregivers divided by the adult population",
+      "Women’s care hours divided by total care hours",
       "Households with care duties divided by households"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Use weighted hours of unpaid care over the same period for both totals. A count of carers misses differences in duration.",
      "claimRef": "everyday-geographies:home-dwelling-care-and-the-geography-of-unpaid-work",
      "sourceRefs": [
@@ -4793,16 +4795,18 @@
      "question": "Two neighbours finish work at the same time. One must collect a child before the nursery closes. What would best explain their different feasible evening trips?",
      "options": [
       "Distances from home to each destination",
-      "Travel times between required stops",
+      "A fixed pickup deadline, with travel times between required stops",
       "Typical trip lengths in their district",
       "The density of shops around each home"
      ],
      "answerIndex": 1,
-     "explanation": "A fixed pickup deadline constrains which stops fit in the available time.",
+     "explanation": "The fixed nursery pickup deadline is a coupling constraint: it limits which stops fit in the available time, so the two neighbours' feasible trips differ even from the same workplace and finishing time.",
      "claimRef": "everyday-geographies:the-everyday-as-a-spatial-system",
      "sourceRefs": [
       "decerteau-1984",
-      "cresswell-2015"
+      "cresswell-2015",
+      "hagerstrand1970",
+      "kwan1999"
      ],
      "mapRef": null
     }
@@ -4858,7 +4862,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -4878,6 +4882,18 @@
      "citation": "Jack, W. and Suri, T., \"Risk sharing and transactions costs: evidence from Kenya's mobile money revolution\", American Economic Review 104(1) (2014), 183-223.",
      "locator": "M-Pesa access improved household risk-sharing and consumption smoothing after shocks in Kenya.",
      "vintage": "2014"
+    },
+    {
+     "id": "hagerstrand1970",
+     "citation": "Hägerstrand, T. (1970) What about people in regional science? Papers of the Regional Science Association 24, 7-21.",
+     "locator": "Paths, prisms, capability/coupling/authority constraints",
+     "vintage": "1970"
+    },
+    {
+     "id": "kwan1999",
+     "citation": "Kwan, M.-P. (1999) Gender, the home-work link, and space-time patterns of nonemployment activities. Economic Geography 75(4), 370-394.",
+     "locator": "Gendered activity spaces and trip chaining",
+     "vintage": "1999"
     }
    ],
    "commonErrors": [
