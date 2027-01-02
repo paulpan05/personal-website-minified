@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 import { LecturePlayer } from '@/components/Study/LecturePlayer'
 import {
   mathLectureFileUrl,
@@ -11,11 +12,13 @@ import {
 } from '@/lib/math/lecture'
 
 /**
- * Lecture slot for one math unit. Metadata comes from R2 sidecars
- * aggregated by /api/video-metadata; until a unit's lectures are
- * uploaded this renders nothing — never a broken empty player.
- * When tiers exist, the shared Study player provides tier toggle,
- * chapter seek, captions, transcript, and resume.
+ * Lecture slot for one math unit, played by the shared
+ * LecturePlayer (via the Study adapter). Metadata comes from
+ * R2 sidecars aggregated by /api/video-metadata; until a unit's
+ * lectures are uploaded this renders the shared honest
+ * placeholder — never a broken empty player, never silent
+ * absence. Keeps the /api/math-lecture endpoint, media-token
+ * scope, and progress id.
  */
 export function MathLecture({
   sectionId,
@@ -27,6 +30,7 @@ export function MathLecture({
   title: string
 }) {
   const [metadata, setMetadata] = useState<MathVideoMetadata | null>(null)
+  const [checked, setChecked] = useState(false)
   useEffect(() => {
     let cancelled = false
     fetch('/api/video-metadata?surface=math')
@@ -38,12 +42,22 @@ export function MathLecture({
       .catch(() => {
         if (!cancelled) setMetadata(null)
       })
+      .finally(() => {
+        if (!cancelled) setChecked(true)
+      })
     return () => {
       cancelled = true
     }
   }, [])
   const lectures = mathLecturesFor(metadata, sectionId, unitId)
-  if (!lectures) return null
+  if (!lectures) {
+    return (
+      <SharedLecturePlaceholder
+        sectionClassName="math-lecture"
+        state={checked ? 'missing' : 'loading'}
+      />
+    )
+  }
   return (
     <section className="math-lecture" aria-label="Lecture">
       <h2>Lecture</h2>

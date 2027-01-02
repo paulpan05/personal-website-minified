@@ -13,7 +13,7 @@ import {
   lifeHostForMainHost,
   mainSiteForHost,
 } from "../src/lib/study/hosts";
-import { publicSurfacesForHost } from "../src/lib/surfaces";
+import { allSurfacesForHost, publicSurfacesForHost } from "../src/lib/surfaces";
 
 function allModules(): LifeModule[] {
   const dir = join(process.cwd(), "public", "life-data");
@@ -39,14 +39,21 @@ test("life hosts pair by domain and guard both ways", () => {
   expect(lifeHomeHref("localhost")).toBe("/life");
   expect(mainSiteForHost("panpaul.com").lifeHref).toBe("https://life.panpaul.com");
   expect(mainSiteForHost("life.panpaul.com").domain).toBe("panpaul.com");
+  // Practical Life is registered but not-live (life.* domains
+  // unattached): the Sites Hub listing must hide it until launch,
+  // never link a dead host. Flip status in src/lib/surfaces.ts
+  // when the domains attach and this expectation inverts.
   const surfaces = publicSurfacesForHost("panpaul.com");
-  expect(surfaces.find((s) => s.label === "Practical Life")?.href).toBe(
-    "https://life.panpaul.com",
+  expect(surfaces.find((s) => s.label === "Practical Life")).toBeUndefined();
+  const registered = allSurfacesForHost("panpaul.com").find(
+    (s) => s.label === "Practical Life",
   );
-  const surfacesNet = publicSurfacesForHost("paulpan.net");
-  expect(surfacesNet.find((s) => s.label === "Practical Life")?.href).toBe(
-    "https://life.paulpan.net",
+  expect(registered?.status).toBe("not-live");
+  expect(registered?.href).toBe("https://life.panpaul.com");
+  const registeredNet = allSurfacesForHost("paulpan.net").find(
+    (s) => s.label === "Practical Life",
   );
+  expect(registeredNet?.href).toBe("https://life.paulpan.net");
 });
 
 test("life content counts are derived, plans reconcile, gates pass", () => {

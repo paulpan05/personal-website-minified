@@ -152,7 +152,7 @@ export function UnitInteractive({
     <>
       <SyncNotice error={error} />
       <ProgressControls unit={unit} ctx={ctx} />
-      <EarthAstronomyLecturePlayer unitId={unit.id} ctx={ctx} outline={lectureOutline} />
+      <EarthAstronomyLecturePlayer unitId={unit.id} title={unit.title} ctx={ctx} outline={lectureOutline} />
       {children}
       <Practice unit={unit} ctx={ctx} />
       <Flashcards unit={unit} ctx={ctx} />

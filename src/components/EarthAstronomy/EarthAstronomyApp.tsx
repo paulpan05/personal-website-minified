@@ -316,6 +316,7 @@ export async function EarthAstronomyUnitPage({
           id: unit.id,
           slug: unit.slug,
           sectionId: unitSectionId(unit),
+          title: unit.title,
           practice: unit.practice,
           cards: unit.cards,
           quiz: unit.quiz,

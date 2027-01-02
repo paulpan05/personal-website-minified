@@ -1,0 +1,268 @@
+@use 'tokens' as *;
+
+// Shared Study-form pill system (UI parity, Jan 2, 2027): the same
+// control set Study renders via `.study-page button` / `.study-tabs`
+// / `.study-flashcard` / `.study-quiz` in _study.scss, lifted to
+// surface-neutral `sf-` classes so domain surfaces (FaithTech,
+// History, Life, Literature, …) render identical controls instead
+// of browser-default buttons/inputs. Tokens only, no palette or
+// typeface values. Components: src/components/StudyForm/StudyForm.tsx.
+
+// Secondary control: bordered pill (button or link).
+.sf-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  cursor: pointer;
+  background-color: $surface;
+  color: $text;
+  border: 1px solid $border;
+  border-radius: $pill;
+  padding: 0.4375rem 1rem;
+  min-height: 36px;
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease,
+    border-color 0.15s ease;
+
+  &:hover:not(:disabled) {
+    background-color: $surface2;
+  }
+
+  &:disabled {
+    cursor: default;
+    opacity: 0.75;
+  }
+
+  &:visited {
+    color: $text;
+  }
+}
+
+// Primary / active control: solid accent pill.
+.sf-pill-primary,
+.sf-pill-active {
+  background-color: $accent;
+  border-color: $accent;
+  color: $on-accent;
+
+  &:hover:not(:disabled) {
+    background-color: $accent;
+    color: $on-accent;
+  }
+
+  &:visited {
+    color: $on-accent;
+  }
+}
+
+// Semantic grade ends, as Study's Again/Easy pills.
+.sf-pill-again {
+  background-color: $red-bg;
+  border-color: transparent;
+  color: $red;
+}
+
+.sf-pill-easy {
+  background-color: $teal-bg;
+  border-color: transparent;
+  color: $teal;
+}
+
+// Module tabs: pill row, solid accent when active (Study form).
+.sf-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: $section-gap 0;
+
+  .sf-pill {
+    padding: 0.5rem 1.125rem;
+    min-height: 40px;
+  }
+}
+
+.sf-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.sf-meta {
+  font-family: $font-meta;
+  font-size: 0.8125rem;
+  color: $dim;
+}
+
+// Flashcards: large flat surface, as Study's .study-flashcard.
+.sf-flashcard {
+  background-color: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: 1.75rem $card-pad;
+  margin-top: 1rem;
+
+  .sf-card-front {
+    font-size: 1.25rem;
+    line-height: 1.5;
+    max-width: 60ch;
+  }
+
+  .sf-card-back {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid $border;
+    line-height: 1.7;
+    max-width: 65ch;
+  }
+
+  .sf-pill-primary {
+    margin-top: 1.25rem;
+  }
+}
+
+// Quiz: option rows with correct/wrong semantic states.
+.sf-quiz {
+  margin-top: 1rem;
+}
+
+.sf-quiz-question {
+  font-size: 1.125rem;
+  max-width: 65ch;
+}
+
+.sf-quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  max-width: 40rem;
+
+  .sf-quiz-option {
+    width: 100%;
+    justify-content: flex-start;
+    text-align: left;
+    border-radius: $radius;
+    padding: 0.75rem 1.125rem;
+    min-height: 44px;
+  }
+
+  .sf-option-correct {
+    background-color: $teal-bg;
+    border-color: $teal;
+    color: $teal;
+    opacity: 1;
+  }
+
+  .sf-option-wrong {
+    background-color: $red-bg;
+    border-color: $red;
+    color: $red;
+    opacity: 1;
+  }
+}
+
+.sf-feedback {
+  border-radius: $radius;
+  padding: 0.875rem $card-pad;
+  margin-top: 1rem;
+  max-width: 65ch;
+  line-height: 1.7;
+}
+
+.sf-feedback-correct {
+  background-color: $teal-bg;
+  color: $teal;
+}
+
+.sf-feedback-wrong {
+  background-color: $amber-bg;
+  color: $amber;
+}
+
+// Practice: attempt field, rubric rows, model panel.
+.sf-field {
+  display: block;
+  margin-top: 1rem;
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $dim;
+}
+
+.sf-textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  font-family: $font-ui;
+  font-size: 0.9375rem;
+  letter-spacing: normal;
+  text-transform: none;
+  background-color: $surface;
+  color: $text;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: 0.75rem 1rem;
+  margin-top: 0.5rem;
+}
+
+.sf-option-row {
+  display: block;
+  margin: 0.4rem 0;
+
+  input[type='checkbox'],
+  input[type='radio'] {
+    accent-color: $accent;
+    width: 1.125em;
+    height: 1.125em;
+    vertical-align: middle;
+  }
+}
+
+.sf-model {
+  border: 1px solid $border;
+  border-radius: $radius;
+  background-color: $surface;
+  padding: $card-pad;
+  margin-top: 1rem;
+}
+
+// Pill form inputs (search / select / number), as Study's plan bar.
+.sf-input,
+.sf-select {
+  font: inherit;
+  background-color: $surface;
+  color: $text;
+  border: 1px solid $border;
+  border-radius: $pill;
+  padding: 0.375rem 0.875rem;
+  min-height: 36px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.sf-input[type='number'] {
+  width: 5.5rem;
+}
+
+.sf-label {
+  font-family: $font-meta;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $dim;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}

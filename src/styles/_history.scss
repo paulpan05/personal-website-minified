@@ -30,6 +30,11 @@
     cursor: default;
     opacity: 0.5;
   }
+
+  h1 {
+    margin: 0.25rem 0 0.5rem;
+    font-size: var(--h1-study);
+  }
 }
 
 .history-eyebrow,

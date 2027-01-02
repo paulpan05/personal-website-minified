@@ -441,10 +441,9 @@ test("lecture route and token are apologetics-host only", async ({
 test("lecture player: video, captions, transcript, no audio-only", async ({
 	page,
 }) => {
-	const src = readFileSync(
-		"src/components/Apologetics/LecturePlayer.tsx",
-		"utf8",
-	);
+	const src =
+		readFileSync("src/components/Apologetics/LecturePlayer.tsx", "utf8") +
+		readFileSync("src/components/shared/LecturePlayer.tsx", "utf8");
 	expect(src).toContain("lecture.mp4");
 	expect(src).toContain("lecture.vtt");
 	expect(src).toContain("lecture-transcript.md");
@@ -454,7 +453,7 @@ test("lecture player: video, captions, transcript, no audio-only", async ({
 
 	await page.setViewportSize({ width: 390, height: 844 });
 	await page.goto(`/apologetics/${PILOT.unitId}`);
-	const video = page.locator("video.apologetics-video");
+	const video = page.locator("video.lecture-player-video");
 	await expect(video).toHaveCount(1);
 	await expect(page.locator("audio")).toHaveCount(0);
 	await expect(page.getByRole("button", { name: "Audio only" })).toHaveCount(
@@ -463,7 +462,7 @@ test("lecture player: video, captions, transcript, no audio-only", async ({
 	await expect(page.getByRole("link", { name: "Transcript" })).toBeVisible();
 	// Clipping: no document overflow, video inside the viewport.
 	const overflow = await page.evaluate(() => {
-		const el = document.querySelector("video.apologetics-video");
+		const el = document.querySelector("video.lecture-player-video");
 		const rect = el?.getBoundingClientRect();
 		return {
 			doc: document.documentElement.scrollWidth - window.innerWidth,
@@ -483,10 +482,9 @@ test("lecture player timing: duration, speed, chapter seek, resume, progress", a
 	// Dec 31, 2026): exact duration, speed control, chapter
 	// seek writing ?chapter=, resume offer from saved progress,
 	// and progress/watched state.
-	const src = readFileSync(
-		"src/components/Apologetics/LecturePlayer.tsx",
-		"utf8",
-	);
+	const src =
+		readFileSync("src/components/Apologetics/LecturePlayer.tsx", "utf8") +
+		readFileSync("src/components/shared/LecturePlayer.tsx", "utf8");
 	expect(src).toContain("lecture-progress");
 	expect(src).toContain("Resume at");
 	expect(src).toContain("playbackRate");
@@ -523,7 +521,8 @@ test("lecture player timing: duration, speed, chapter seek, resume, progress", a
 	await expect(page.getByText(/Progress 2:00 \//)).toBeVisible();
 	await expect(page.getByText(/AI-drafted|AI-generated/i)).toHaveCount(0);
 	// Chapter seek writes ?chapter= for share/refresh restore.
-	await page.getByText("Jump to a part").click();
+	// Chapters are the visible Study grid, never collapsed.
+	await expect(page.getByText("Jump to a part")).toHaveCount(0);
 	const chapter = PILOT.chapters[2];
 	await page
 		.getByRole("button", { name: new RegExp(chapter.title.slice(0, 24)) })

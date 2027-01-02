@@ -23,6 +23,7 @@ import type {
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import type { ApologeticsLectureEntry } from '@/lib/apologetics/lecture'
 import { ApologeticsLecturePlayer } from '@/components/Apologetics/LecturePlayer'
+import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 import type {
   ApologeticsCard,
   ApologeticsHomeData,
@@ -583,7 +584,11 @@ export function ApologeticsUnitPage({
 
       <UnitEntryLayer unit={unit} glossaryTerms={glossaryTerms} />
 
-      {lecture && <ApologeticsLecturePlayer lecture={lecture} />}
+      {lecture ? (
+        <ApologeticsLecturePlayer lecture={lecture} title={unit.title} />
+      ) : (
+        <SharedLecturePlaceholder sectionClassName="apologetics-card" />
+      )}
 
       <section aria-label="Go deeper" className="apologetics-deeper">
         <h2 className="apologetics-section-title">Go deeper</h2>

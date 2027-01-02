@@ -99,7 +99,9 @@
   padding: 1.75rem $card-pad;
 
   h1 {
-    font-size: clamp(2rem, 5vw, 2.75rem);
+    // Study-form H1 standard (28px phone / 44px desktop), shared
+    // by every surface header; editorial Etch/Writing/apex keep 56/36.
+    font-size: var(--h1-study);
   }
 
   p {
@@ -242,7 +244,7 @@
 
   .study-section {
     > h2 {
-      font-size: 1.625rem;
+      font-size: var(--h1-study);
       margin-bottom: 0.75rem;
     }
 
@@ -2018,7 +2020,7 @@ button.study-auth-inline {
     padding: 1rem;
 
     h1 {
-      font-size: 1.625rem;
+      font-size: var(--h1-study);
     }
 
     p {

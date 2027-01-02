@@ -1,0 +1,134 @@
+@use 'tokens' as *;
+
+// Shared lecture player (src/components/shared/LecturePlayer.tsx),
+// the Study player form on every surface. Deliberately NOT scoped
+// under a surface page class: the pre-parity study-lecture rules
+// lived inside .study-page, so surfaces reusing the Study player
+// outside it (Math) rendered an unstyled 300px video with
+// browser-default tier buttons.
+.lecture-player-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.lecture-player-tiers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.lecture-player-tier {
+  font-family: $font-meta;
+  font-size: 0.85rem;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border: 1px solid $border;
+  border-radius: $pill;
+  background-color: $surface;
+  color: $text;
+  cursor: pointer;
+
+  &.is-active {
+    background-color: $accent;
+    border-color: $accent;
+    color: $on-accent;
+  }
+}
+
+.lecture-player-duration {
+  font-family: $font-meta;
+  font-size: 0.85rem;
+  color: $dim;
+}
+
+.lecture-player-speed {
+  font-family: $font-meta;
+  font-size: 0.85rem;
+  color: $dim;
+
+  select {
+    min-height: 44px;
+    font-family: $font-meta;
+  }
+}
+
+.lecture-player-resume {
+  margin: 0 0 0.75rem;
+
+  button {
+    font-family: $font-meta;
+    font-size: 0.85rem;
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    border: 1px solid $teal;
+    border-radius: $pill;
+    background-color: $teal-bg;
+    color: $text;
+    cursor: pointer;
+  }
+}
+
+.lecture-player-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background-color: $surface2;
+}
+
+.lecture-player-meta {
+  font-family: $font-meta;
+  font-size: 0.85rem;
+  color: $dim;
+  margin: 0.5rem 0 0;
+}
+
+.lecture-player-empty {
+  color: $dim;
+}
+
+// Visible chapter grid (Study form) — never collapsed.
+.lecture-player-chapters {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0.25rem 1rem;
+
+  button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    min-height: 44px;
+    padding: 0.375rem 0.5rem;
+    border: 0;
+    border-radius: $radius-sm;
+    background: transparent;
+    color: $text;
+    font-family: $font-ui;
+    font-size: 0.9rem;
+    cursor: pointer;
+
+    &:hover {
+      background-color: $surface2;
+    }
+  }
+}
+
+.lecture-player-chapter-time {
+  font-family: $font-meta;
+  font-size: 0.8rem;
+  color: $dim;
+}
+
+.lecture-player-outline {
+  margin: 0.25rem 0 0.75rem;
+  padding-left: 1.25rem;
+  color: $dim;
+}

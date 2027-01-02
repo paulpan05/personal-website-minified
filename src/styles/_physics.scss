@@ -47,6 +47,11 @@
   border-radius: $radius;
   padding: $card-pad;
   margin-block: $section-gap;
+
+  h1 {
+    margin: 0.25rem 0 0.5rem;
+    font-size: var(--h1-study);
+  }
 }
 
 .physics-eyebrow {
