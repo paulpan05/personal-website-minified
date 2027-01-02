@@ -5,7 +5,7 @@
 // sections 1-13, short+deep tiers rendered and uploaded to
 // private R2 under art/<section-slug>/<unit-id>/ (1288 objects
 // size-verified before this landed, manifest last). Short
-// durations mean 6.03, 108/184 in 6-8; deep mean 15.86, 154/184 in 15-18.
+// durations mean 6.04, 108/184 in 6-8; deep mean 15.86, 154/184 in 15-18.
 // sourceHash is the repo artLectureSourceFingerprint recomputed
 // over current content + image records at integration;
 // tests/art.spec.ts recomputes it and fails on drift.
@@ -16,13 +16,13 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "slow-looking",
   "sectionSlug": "seeing-visual-language",
-  "sourceHash": "d4b318a3ab73d25f8c22536dd3f9db84",
+  "sourceHash": "264fc82cb5a4ad2755b525517a734ebf",
   "tiers": {
    "short": {
-    "durationSec": 391,
-    "bytes": 9264758,
+    "durationSec": 396,
+    "bytes": 9424740,
     "slides": 9,
-    "words": 813,
+    "words": 818,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -58,15 +58,15 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Credits and practice",
-      "startSec": 378
+      "startSec": 382
      }
     ]
    },
    "deep": {
-    "durationSec": 950,
-    "bytes": 21359440,
+    "durationSec": 952,
+    "bytes": 21415779,
     "slides": 24,
-    "words": 2218,
+    "words": 2223,
     "chapters": [
      {
       "title": "Title and outcome",
@@ -126,43 +126,43 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      },
      {
       "title": "Starting at the Borders",
-      "startSec": 534
+      "startSec": 536
      },
      {
       "title": "Sentences on the Borderline",
-      "startSec": 561
+      "startSec": 563
      },
      {
       "title": "Writing a Verdict With a Yardstick",
-      "startSec": 605
+      "startSec": 607
      },
      {
       "title": "What Each Reading Can Settle",
-      "startSec": 653
+      "startSec": 655
      },
      {
       "title": "Mapping Where Your Eye Went",
-      "startSec": 699
+      "startSec": 702
      },
      {
       "title": "What Happens to the Boats?",
-      "startSec": 744
+      "startSec": 746
      },
      {
       "title": "When the Small Figure Returns",
-      "startSec": 797
+      "startSec": 800
      },
      {
       "title": "First Glance or Longest Pause?",
-      "startSec": 853
+      "startSec": 855
      },
      {
       "title": "Practice Brief and Rubric for Slow Looking",
-      "startSec": 911
+      "startSec": 914
      },
      {
       "title": "Credits and practice",
-      "startSec": 938
+      "startSec": 940
      }
     ]
    }
