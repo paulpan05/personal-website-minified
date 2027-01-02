@@ -548,7 +548,7 @@
        "sourceRefs": [
         {
          "sourceId": "parkinson",
-         "locator": "introduction, on Middle Kingdom scribal culture and the surviving corpus"
+         "locator": "“Context and intertext”: “The social context” and “Literature and culture”"
         }
        ]
       },
@@ -557,11 +557,11 @@
        "sourceRefs": [
         {
          "sourceId": "parkinson",
-         "locator": "introduction, on Middle Kingdom scribal culture and the surviving corpus"
+         "locator": "“Approaches”: “The study of Middle Kingdom ‘literature’”"
         },
         {
          "sourceId": "oxford-egypt",
-         "locator": "chapters on Middle Kingdom Egypt"
+         "locator": "ch. 7, “The Middle Kingdom Renaissance (c. 2055–1650 BC)” (Gae Callender)"
         }
        ]
       },
@@ -590,16 +590,20 @@
        ]
       },
       {
-       "text": "The Eloquent Peasant turns delay into form: each petition is more ornate, and officials prolong the case to hear him speak. Eloquence is both the peasant's weapon and the court's entertainment.",
+       "text": "The Eloquent Peasant turns delay into form: the nine petitions return cyclically to maat with shifting images and arguments, their rhetorical force sharpening as praise gives way to denunciation, while the king has the case prolonged so the speeches can be heard and recorded. Eloquence is both the peasant's weapon and the court's entertainment.",
        "sourceRefs": [
         {
          "sourceId": "primary-egyptian",
          "locator": "'The Eloquent Peasant', petitions to Rensi (Lichtheim, Vol. I)"
+        },
+        {
+         "sourceId": "parkinson",
+         "locator": "“Readings”: “Tales” (The Tale of Sinuhe; The Tale of the Eloquent Peasant)"
         }
        ]
       },
       {
-       "text": "Hymns use catalogues of names, places, and acts to make a god's power comprehensive. Repetition is not padding; it performs the order the hymn praises.",
+       "text": "Hymns use catalogues of names, places, and acts to make a god's power comprehensive. This module reads that repetition as more than padding: the catalogue's accumulation enacts, in the hymn's own form, the comprehensive order it praises.",
        "sourceRefs": [
         {
          "sourceId": "primary-egyptian",
@@ -618,7 +622,7 @@
        "sourceRefs": [
         {
          "sourceId": "lichtheim",
-         "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
+         "locator": "Vol. I, General Introduction"
         }
        ]
       },
@@ -651,7 +655,7 @@
        "sourceRefs": [
         {
          "sourceId": "parkinson",
-         "locator": "introduction, on Middle Kingdom scribal culture and the surviving corpus"
+         "locator": "“Context and intertext”: “The social context” and “Literature and culture”; “Readings”: “Tales” (The Tale of Sinuhe; The Tale of the Eloquent Peasant)"
         }
        ]
       },
@@ -660,20 +664,24 @@
        "sourceRefs": [
         {
          "sourceId": "lichtheim",
-         "locator": "Vol. I, Introduction and table of contents"
+         "locator": "Vol. I, General Introduction and table of contents"
         },
         {
          "sourceId": "parkinson",
-         "locator": "introduction, on Middle Kingdom scribal culture and the surviving corpus"
+         "locator": "“Approaches”: “General considerations: definitions, genre, interpretation”"
         }
        ]
       },
       {
-       "text": "Parkinson's Sinuhe discussion keeps exile-and-return and political readings, tied to succession anxiety, in play together; the text's silence about motive settles neither.",
+       "text": "Parkinson's tale-by-tale reading treats Sinuhe as a reflective scribal tale rather than transparent royal propaganda. Within that frame, exile-and-return and succession-politics emphases remain rival readings: the flight follows Amenemhat I's death and Senusret's succession, yet the text never states Sinuhe's motive, so its silence settles neither emphasis.",
        "sourceRefs": [
         {
          "sourceId": "parkinson",
-         "locator": "introduction, on Middle Kingdom scribal culture and the surviving corpus"
+         "locator": "“Readings”: “Tales” (The Tale of Sinuhe; The Tale of the Eloquent Peasant)"
+        },
+        {
+         "sourceId": "primary-egyptian",
+         "locator": "'The Tale of Sinuhe', opening: death of Amenemhat I and Sinuhe's flight (Lichtheim, Vol. I)"
         }
        ]
       }
@@ -688,7 +696,7 @@
        "sourceRefs": [
         {
          "sourceId": "lichtheim",
-         "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
+         "locator": "Vol. I, General Introduction"
         }
        ]
       },
@@ -697,7 +705,7 @@
        "sourceRefs": [
         {
          "sourceId": "lichtheim",
-         "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
+         "locator": "Vol. I, General Introduction"
         }
        ]
       }
@@ -783,11 +791,15 @@
     {
      "id": "AW2-C3",
      "front": "How does the Eloquent Peasant win?",
-     "back": "Through repeated, increasingly elaborate petitions that force a just hearing.",
+     "back": "Through nine repeated petitions that return to maat with shifting images and sharpening rhetorical force, sustaining pressure until a just hearing is forced.",
      "sourceRefs": [
       {
        "sourceId": "primary-egyptian",
        "locator": "'The Eloquent Peasant', petitions to Rensi (Lichtheim, Vol. I)"
+      },
+      {
+       "sourceId": "parkinson",
+       "locator": "“Readings”: “Tales” (The Tale of Sinuhe; The Tale of the Eloquent Peasant)"
       }
      ]
     },
@@ -798,7 +810,7 @@
      "sourceRefs": [
       {
        "sourceId": "lichtheim",
-       "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
+       "locator": "Vol. I, General Introduction"
       }
      ]
     },
@@ -809,7 +821,7 @@
      "sourceRefs": [
       {
        "sourceId": "lichtheim",
-       "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
+       "locator": "Vol. I, General Introduction"
       }
      ]
     },
@@ -820,7 +832,7 @@
      "sourceRefs": [
       {
        "sourceId": "lichtheim",
-       "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
+       "locator": "Vol. I, General Introduction"
       }
      ]
     }
@@ -894,21 +906,21 @@
      "sourceRefs": [
       {
        "sourceId": "parkinson",
-       "locator": "introduction, on Middle Kingdom scribal culture and the surviving corpus"
+       "locator": "“Context and intertext”: “The social context” and “Literature and culture”"
       }
      ]
     },
     {
      "id": "AW2-Q5",
-     "question": "A hymn's catalogue of divine acts:",
+     "question": "In this module's reading of the “Hymn to the Aten” (Lichtheim, Vol. II), the hymn's catalogue of the god's acts is best understood as…",
      "options": [
-      "Names the scribes who copied it",
-      "Records a battle in strict sequence",
-      "Performs the order it praises",
-      "Lists taxes owed to the temple"
+      "A scribal inventory with no relation to the hymn's praise",
+      "A chronicle that narrates one battle in strict sequence",
+      "An accumulation that enacts the comprehensive order it praises",
+      "A list that separates cosmic order from the god's rule"
      ],
      "correct": 2,
-     "explanation": "Accumulation enacts comprehensiveness and order.",
+     "explanation": "On this module's reading, accumulation enacts comprehensiveness and order rather than merely describing them.",
      "sourceRefs": [
       {
        "sourceId": "primary-egyptian",
@@ -930,7 +942,7 @@
      "sourceRefs": [
       {
        "sourceId": "lichtheim",
-       "locator": "Vol. I, introduction, on genre, verse lineation, and translation"
+       "locator": "Vol. I, General Introduction"
       }
      ]
     }
@@ -978,13 +990,17 @@
     ],
     "modelAnswer": {
      "claim": "Both tales make speech effective, but the Peasant's eloquence exposes injustice while court speech can also delay and display power.",
-     "evidence": "The Peasant's petitions grow more ornate as officials prolong his case; Sinuhe's letters and speeches negotiate return and royal favour.",
+     "evidence": "The Peasant's nine petitions return cyclically to maat, their images shifting and their rhetorical force sharpening while officials prolong his case; Sinuhe's letters and speeches negotiate return and royal favour.",
      "counter": "Parkinson's scribal-culture caution applies: eloquence can flatter hierarchy as well as challenge it, so effectiveness alone does not prove justice."
     },
     "sourceRefs": [
      {
       "sourceId": "primary-egyptian",
       "locator": "'The Tale of Sinuhe' (Lichtheim, Vol. I) and 'The Eloquent Peasant', petitions to Rensi (Lichtheim, Vol. I)"
+     },
+     {
+      "sourceId": "parkinson",
+      "locator": "“Readings”: “Tales” (The Tale of Sinuhe; The Tale of the Eloquent Peasant)"
      }
     ]
    }

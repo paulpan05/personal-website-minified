@@ -12,10 +12,10 @@
    "accelerated": true,
    "entry": {
     "invitation": "A hero crosses the sea, kills monsters, becomes king, and dies fighting a dragon. Around that story sits a harder question: what is glory worth if every hall, kin-group, and kingdom eventually falls?",
-    "whyItMatters": "Beowulf is the longest surviving Old English poem and a foundation for later English epic. It also teaches a transferable skill: hearing how verse form itself carries values, not just plot.",
-    "shortAnswer": "Beowulf praises a heroic code: loyalty to a lord, courage in battle, generosity with treasure, and fame that outlives the body. The verse enacts that code. Each line is split into two half-lines linked by alliteration, repeated opening sounds, so words are bound together the way warriors are bound to a hall and lord. Yet the poem keeps showing the code failing. Kings die, feuds restart, treasure is buried useless, and Beowulf's own victory over the dragon costs his life and leaves his people exposed. A Christian narrator looks back on pagan heroes with admiration and distance at once. The result is not simple celebration or simple condemnation. The poem honours heroic loyalty while showing that fame, kinship, and courage cannot finally defeat time, violence, and death. That double vision is why the ending feels mournful rather than triumphant.",
+    "whyItMatters": "Beowulf is the longest surviving Old English poem. It survived in a single manuscript and had almost no readership before its first printed edition in 1815, so it did not shape Spenser or Milton; its importance for later readers came after that recovery. It also teaches a transferable skill: hearing how verse form itself carries values, not just plot.",
+    "shortAnswer": "Beowulf praises a heroic code: loyalty to a lord, courage in battle, generosity with treasure, and fame that outlives the body. Each line is split into two half-lines linked by alliteration, repeated opening sounds across a pause. Tolkien read the poem's larger balance of youth and age as answering that balance of half-lines; that is a critical reading of the form, not something the metre proves by itself. The assigned elegies 'The Wanderer' and 'The Seafarer' voice related losses from exile and the sea. Yet the poem keeps showing the code failing. Kings die, feuds restart, treasure is buried useless, and Beowulf's own victory over the dragon costs his life and leaves his people exposed. A Christian narrator looks back on pagan heroes with admiration and distance at once. The result is not simple celebration or simple condemnation. The poem honours heroic loyalty while showing that fame, kinship, and courage cannot finally defeat time, violence, and death. That double vision is why the ending feels mournful rather than triumphant.",
     "canSay": [
-     "Alliterative half-lines bind words as the hall binds warriors.",
+     "Tolkien reads the poem's two-part balance of youth and age as answering the balance of its half-lines.",
      "The poem admires heroic loyalty and shows its limits.",
      "Treasure and fame cannot secure a people permanently."
     ],
@@ -23,7 +23,7 @@
      "Do not claim the poem is a straightforward pagan epic with Christian bits added later.",
      "Do not claim Beowulf's death proves heroism is worthless to the poem."
     ],
-    "sixtySeconds": "Beowulf praises loyalty, courage, generosity, and lasting fame. Its alliterative half-lines bind words together as warriors are bound to their lord. But kings die, feuds return, and the hero's last victory leaves his people unprotected, so admiration and mourning sound together."
+    "sixtySeconds": "Beowulf praises loyalty, courage, generosity, and lasting fame. Its alliterative half-lines link stressed sounds across a pause, and Tolkien read the poem as balanced between youth and age. But kings die, feuds return, and the hero's last victory leaves his people unprotected, so admiration and mourning sound together."
    },
    "primary": {
     "work": "Beowulf; 'The Wanderer' and 'The Seafarer'",
@@ -34,7 +34,7 @@
      "text": "Lo, praise of the prowess of people-kings / Of spear-armed Danes, in days long sped, / We have heard, and what honor the athelings won!",
      "attribution": "Beowulf, opening lines, translated by Francis Barton Gummere (1910; public domain)"
     },
-    "readingNote": "Read the whole poem in Gummere's public-domain translation (Project Gutenberg / Standard Ebooks), then the two elegies. Compare a short passage with Seamus Heaney's 2000 translation in a library copy; Heaney's wording is in copyright, so quote it only briefly and with his name."
+    "readingNote": "Read the whole poem in Gummere's public-domain translation (Project Gutenberg / Standard Ebooks), then the two elegies. Compare a short passage with Seamus Heaney's translation (first published 1999) in a library copy; Heaney's wording is in copyright, so quote it only briefly and with his name."
    },
    "sections": [
     {
@@ -42,11 +42,15 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "The poem survives in one manuscript, Cotton MS Vitellius A XV, copied around the year 1000, though the story is set in an earlier Scandinavian world.",
+       "text": "The poem survives in one manuscript, Cotton MS Vitellius A XV, copied around the year 1000, though the story is set in an earlier Scandinavian world. With almost no readership before Grímur Jónsson Thorkelin's first printed edition of 1815, it was not a foundation that shaped Spenser or Milton; its literary influence is largely a post-recovery, modern one.",
        "sourceRefs": [
         {
          "sourceId": "bl-cotton-vitellius",
          "locator": "Cotton MS Vitellius A XV, Beowulf manuscript (fols. 132–201)"
+        },
+        {
+         "sourceId": "orchard-beowulf",
+         "locator": "ch. 2, 'Manuscript and text'"
         }
        ]
       },
@@ -55,16 +59,20 @@
        "sourceRefs": [
         {
          "sourceId": "orchard-beowulf",
-         "locator": "Introduction, on Beowulf, monsters, and interlace"
+         "locator": "ch. 6, 'Heroes and villains'; ch. 7, 'Words and deeds'"
         }
        ]
       },
       {
-       "text": "A Christian narrator tells of pagan heroes, so biblical references, such as Cain's kin, sit beside older heroic values.",
+       "text": "A Christian narrator tells of pagan heroes, so biblical references, such as Cain's kin, sit beside older heroic values. The assigned elegies press a related tension in the first person: 'The Wanderer' remembers hall joys from exile and ends by seeking mercy, while 'The Seafarer' recounts sea hardship before turning toward a heavenly home.",
        "sourceRefs": [
         {
          "sourceId": "gummere-beowulf",
-         "locator": "opening and Cain passages"
+         "locator": "Beowulf ll. 104–114 (Cain's kin); 'The Wanderer' and 'The Seafarer', complete, trans. Benjamin Thorpe"
+        },
+        {
+         "sourceId": "orchard-beowulf",
+         "locator": "ch. 5, 'Religion and learning'"
         }
        ]
       }
@@ -79,7 +87,7 @@
        "sourceRefs": [
         {
          "sourceId": "gummere-beowulf",
-         "locator": "Heorot and Grendel passages"
+         "locator": "ll. 1–114 (Danish kings, Heorot, Grendel)"
         }
        ]
       },
@@ -88,7 +96,7 @@
        "sourceRefs": [
         {
          "sourceId": "gummere-beowulf",
-         "locator": "Beowulf’s boast before Grendel"
+         "locator": "ll. 405–455 (Beowulf's speech and boast before Hrothgar)"
         }
        ]
       },
@@ -97,7 +105,7 @@
        "sourceRefs": [
         {
          "sourceId": "gummere-beowulf",
-         "locator": "ll. 2200–2668, dragon fight and Wiglaf"
+         "locator": "ll. 2599–2687 (dragon fight; Wiglaf joins Beowulf)"
         }
        ]
       }
@@ -108,11 +116,15 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Each long line divides into two half-lines joined by alliteration, with a pause between them; the binding sound pattern mirrors social bonds.",
+       "text": "Each long line divides into two half-lines joined by alliteration, with a pause between them. Tolkien argued that this balance of half-lines answers the poem's larger balance of youth and age; the social analogy sometimes drawn from it — bound sounds for bound warriors — is an interpretation to argue for, not a fact established by the headnote on metre.",
        "sourceRefs": [
         {
          "sourceId": "norton-anthology-a",
          "locator": "“Beowulf” headnote, on alliterative verse"
+        },
+        {
+         "sourceId": "tolkien-monsters-critics",
+         "locator": "“Beowulf: The Monsters and the Critics” (1936), on the poem's two-part balance of youth and age"
         }
        ]
       },
@@ -126,11 +138,15 @@
        ]
       },
       {
-       "text": "The structure is broadly tripartite, Grendel, Grendel's mother, and the dragon, with the last fight reversing the first: the young helper becomes the old king who needs help.",
+       "text": "Counting fights gives three episodes — Grendel and his mother in Beowulf's youth in Denmark, on successive nights, and the dragon in his old age — but Tolkien argued the underlying structure is two-part, youth (ll. 1–2199) against age (ll. 2200–3182), with the last fight reversing the first: the young helper becomes the old king who needs help.",
        "sourceRefs": [
         {
+         "sourceId": "tolkien-monsters-critics",
+         "locator": "“Beowulf: The Monsters and the Critics” (1936), on the two opposed portions, ll. 1–2199 and 2200–3182"
+        },
+        {
          "sourceId": "orchard-beowulf",
-         "locator": "Introduction, on Beowulf, monsters, and interlace"
+         "locator": "ch. 3, 'Style and structure'"
         }
        ]
       }
@@ -141,11 +157,11 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "J. R. R. Tolkien argued in 1936 that the poem should be read as a poem, not mined only for history, and stressed its balance of youth and age, rise and fall.",
+       "text": "J. R. R. Tolkien argued in 1936 that the poem should be read as a poem, not mined only for history, and stressed its two-part balance of youth and age, rise and fall: Grendel and his mother belong to the youthful first part, the dragon to the aged second.",
        "sourceRefs": [
         {
          "sourceId": "tolkien-monsters-critics",
-         "locator": "“Beowulf: The Monsters and the Critics” (1936 lecture)"
+         "locator": "“Beowulf: The Monsters and the Critics” (1936 lecture), on youth and age, ll. 1–2199 and 2200–3182"
         }
        ]
       },
@@ -154,16 +170,16 @@
        "sourceRefs": [
         {
          "sourceId": "orchard-beowulf",
-         "locator": "Introduction, on Beowulf, monsters, and interlace"
+         "locator": "ch. 3, 'Style and structure'; ch. 6, 'Heroes and villains'"
         }
        ]
       },
       {
-       "text": "Andy Orchard, presenting John Leyerle’s account of interlace, reads the poem’s digressions as woven structure rather than decoration, a formal rival to purely thematic readings of the Christian narrator’s distance.",
+       "text": "Andy Orchard, presenting John Leyerle's account of interlace, reads the poem's digressions as woven structure rather than decoration. That formal reading complements, rather than refutes, thematic readings of the Christian narrator's distance: structure and stance can be argued together.",
        "sourceRefs": [
         {
          "sourceId": "orchard-beowulf",
-         "locator": "Introduction, on Beowulf, monsters, and interlace"
+         "locator": "ch. 3, 'Style and structure' (on interlace)"
         }
        ]
       }
@@ -179,6 +195,10 @@
         {
          "sourceId": "norton-anthology-a",
          "locator": "“Beowulf” headnote"
+        },
+        {
+         "sourceId": "orchard-beowulf",
+         "locator": "ch. 2, 'Manuscript and text'"
         }
        ]
       },
@@ -187,16 +207,20 @@
        "sourceRefs": [
         {
          "sourceId": "orchard-beowulf",
-         "locator": "Introduction, on Beowulf, monsters, and interlace"
+         "locator": "ch. 3, 'Style and structure'"
         }
        ]
       },
       {
-       "text": "Translation choices matter: Gummere keeps an archaic, alliterative flavour that modern versions trade for clarity.",
+       "text": "Translation choices matter, and modern versions do not simply trade form for clarity: Gummere keeps an archaic diction and strong alliteration, while Seamus Heaney's modern version also uses a four-stress, alliterating line, though more loosely. Compare the same passage in both before generalising about either.",
        "sourceRefs": [
         {
          "sourceId": "gummere-beowulf",
-         "locator": "Gummere’s introduction"
+         "locator": "Gummere's introduction"
+        },
+        {
+         "sourceId": "heaney-beowulf",
+         "locator": "Introduction and translator's note"
         }
        ]
       }
@@ -205,8 +229,8 @@
    ],
    "diagram": {
     "kind": "flow",
-    "title": "Three fights, one arc",
-    "caption": "The hero's career rises and falls across three monster fights.",
+    "title": "Three fights, two-part arc",
+    "caption": "Tolkien's two-part reading: youth in Denmark (Grendel and his mother on successive nights), then age and the dragon.",
     "items": [
      {
       "label": "Grendel",
@@ -214,7 +238,7 @@
      },
      {
       "label": "Grendel's mother",
-      "detail": "He descends alone; heroic code is tested in isolation"
+      "detail": "The following night, still in his youth, he descends alone; heroic code is tested in isolation"
      },
      {
       "label": "The dragon",
@@ -261,6 +285,13 @@
      "author": "J. R. R. Tolkien",
      "publisher": "British Academy",
      "kind": "paper"
+    },
+    {
+     "id": "heaney-beowulf",
+     "title": "Beowulf: A New Verse Translation",
+     "author": "Anonymous; trans. Seamus Heaney",
+     "publisher": "Faber and Faber / Farrar, Straus and Giroux (1999)",
+     "kind": "primary-text"
     }
    ],
    "cards": [
@@ -293,7 +324,7 @@
      "sourceRefs": [
       {
        "sourceId": "orchard-beowulf",
-       "locator": "Introduction, on Beowulf, monsters, and interlace"
+       "locator": "ch. 6, 'Heroes and villains'; ch. 7, 'Words and deeds'"
       }
      ]
     },
@@ -304,14 +335,14 @@
      "sourceRefs": [
       {
        "sourceId": "gummere-beowulf",
-       "locator": "ll. 2200–2668, dragon fight and Wiglaf"
+       "locator": "ll. 2599–2687 (dragon fight; Wiglaf joins Beowulf)"
       }
      ]
     },
     {
      "id": "MR1-C5",
      "front": "How did Tolkien change Beowulf criticism?",
-     "back": "He argued the poem be read as poetry, structured around rise and fall, not only as historical evidence.",
+     "back": "He argued the poem be read as poetry, in two balanced parts — youth (Grendel and his mother) against age (the dragon) — not only as historical evidence.",
      "sourceRefs": [
       {
        "sourceId": "tolkien-monsters-critics",
@@ -326,7 +357,7 @@
      "sourceRefs": [
       {
        "sourceId": "gummere-beowulf",
-       "locator": "funeral and buried hoard"
+       "locator": "ll. 3137–3182 (funeral and buried hoard)"
       }
      ]
     }
@@ -364,7 +395,7 @@
      "sourceRefs": [
       {
        "sourceId": "gummere-beowulf",
-       "locator": "ll. 2200–2668, dragon fight and Wiglaf"
+       "locator": "ll. 2599–2687 (dragon fight; Wiglaf joins Beowulf)"
       }
      ]
     },
@@ -382,7 +413,7 @@
      "sourceRefs": [
       {
        "sourceId": "orchard-beowulf",
-       "locator": "Introduction, on Beowulf, monsters, and interlace"
+       "locator": "ch. 5, 'Religion and learning'"
       }
      ]
     },
@@ -400,7 +431,7 @@
      "sourceRefs": [
       {
        "sourceId": "gummere-beowulf",
-       "locator": "funeral and buried hoard"
+       "locator": "ll. 3137–3182 (funeral and buried hoard)"
       }
      ]
     },
@@ -414,7 +445,7 @@
       "Read it as pure history of sixth-century Scandinavian kings and their wars"
      ],
      "correct": 2,
-     "explanation": "Tolkien argued for literary reading over purely historical mining.",
+     "explanation": "Tolkien argued for literary reading over purely historical mining, and for a two-part balance of youth and age.",
      "sourceRefs": [
       {
        "sourceId": "tolkien-monsters-critics",
@@ -432,11 +463,11 @@
       "The rise and fall of a hero from young helper to old king"
      ],
      "correct": 3,
-     "explanation": "Grendel, his mother, and the dragon chart youth, maturity, and aged kingship.",
+     "explanation": "Grendel and his mother are fought in the same youthful visit to Denmark, on successive nights; the dragon comes in old age. That youth-to-age arc is Tolkien's two-part rise and fall.",
      "sourceRefs": [
       {
-       "sourceId": "orchard-beowulf",
-       "locator": "Introduction, on Beowulf, monsters, and interlace"
+       "sourceId": "tolkien-monsters-critics",
+       "locator": "“Beowulf: The Monsters and the Critics” (1936), on youth (ll. 1–2199) and age (ll. 2200–3182)"
       }
      ]
     }
@@ -484,17 +515,17 @@
     ],
     "modelAnswer": {
      "claim": "The poem honours loyalty as the highest social bond while showing it cannot prevent death or political collapse.",
-     "evidence": "The opening binds kings, Danes, and honour in alliterating half-lines, enacting communal memory; in the dragon fight Wiglaf's loyalty is real but solitary, and the buried hoard cannot protect the Geats.",
+     "evidence": "The opening praise of Danish kings (ll. 1–11) makes fame a communal memory carried in alliterating half-lines; Tolkien's two-part reading frames what follows, so that in the dragon fight Wiglaf's loyalty is real but solitary, and the buried hoard (ll. 3137–3182) cannot protect the Geats.",
      "counter": "A rival reading says the ending simply celebrates a good king's death. That explains the funeral praise, but not the fear of invasion and useless treasure that close the poem."
     },
     "sourceRefs": [
      {
       "sourceId": "tolkien-monsters-critics",
-      "locator": "the 1936 lecture: rise and fall"
+      "locator": "the 1936 lecture, on the two-part balance of youth (ll. 1–2199) and age (ll. 2200–3182)"
      },
      {
       "sourceId": "gummere-beowulf",
-      "locator": "opening lines; ll. 2200–2668, dragon fight and Wiglaf"
+      "locator": "ll. 1–11 (opening praise); ll. 2599–2687 (dragon fight and Wiglaf); ll. 3137–3182 (funeral and buried hoard)"
      }
     ]
    }

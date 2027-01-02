@@ -14,9 +14,9 @@
    "hours": 6,
    "accelerated": true,
    "entry": {
-    "invitation": "Three short programmatic texts disagree about what new writing should do, and that disagreement is the lesson.",
+    "invitation": "Three European programme texts disagree about what new writing should do, and a 1918 Chinese story tests whether their label travels — that disagreement is the lesson.",
     "whyItMatters": "Every later module uses the word modernism. If the label is used carelessly, writers outside Europe and North America get treated as copies of a Western original. This module gives you tests for using the word responsibly.",
-    "shortAnswer": "Modernism is best treated not as one movement with one style, but as a family of responses to modernity: cities, empire, new media, mass war, and rapid social change. A manifesto is a public declaration of artistic intent, often deliberately exaggerated. Marinetti's Futurism celebrates speed and machinery and attacks museums. Pound's Imagist programme demands direct treatment, economy, and musical phrasing. Woolf argues that fiction should follow consciousness rather than external plot machinery. These programmes conflict, so no single checklist defines them all. Susan Stanford Friedman therefore proposes a planetary frame that can include writing from many regions and periods, while other scholars keep a narrower period definition. The practical rule is to name the place, date, language, and institutions involved before applying the label.",
+    "shortAnswer": "Modernism is best treated not as one movement with one style, but as a family of responses to modernity: cities, empire, new media, mass war, and rapid social change. A manifesto is a public declaration of artistic intent, often deliberately exaggerated. Marinetti's Futurism celebrates speed and machinery and attacks museums. Pound's Imagist programme, stated in 1913 and restated in A Retrospect (1918), demands direct treatment, economy, and musical phrasing. Woolf's essay Modern Fiction — a critical essay, not a manifesto — argues that fiction should follow consciousness rather than external plot machinery. These programmes conflict, so no single checklist defines them all. Nor were they the whole story: Lu Xun's Diary of a Madman (1918), written for the New Culture journal New Youth, frames a vernacular diary inside a classical-Chinese preface and reads China's tradition as cannibalism — a modern break made under different institutions and in a different language politics. Susan Stanford Friedman therefore proposes a planetary frame that can include writing from many regions and periods, while David James and Urmila Seshagiri defend a temporally bounded, historically specific modernism of the late nineteenth to mid-twentieth century. The practical rule is to name the place, date, language, and institutions involved before applying the label.",
     "canSay": [
      "Modernist programmes conflict with one another, so modernism is not one style.",
      "Manifestos are arguments and advertisements, not neutral descriptions of practice.",
@@ -26,18 +26,18 @@
      "Do not claim every experimental text from 1900 to 1945 belongs to one movement.",
      "Do not treat non-Western modernisms as belated copies of Paris or London."
     ],
-    "sixtySeconds": "Modernism names many responses to modern life, not one style. Futurists praised speed, Imagists praised economy, and Woolf followed consciousness. Use the label only with a place, a date, and evidence."
+    "sixtySeconds": "Modernism names many responses to modern life, not one style. Futurists praised speed, Imagists praised economy, Woolf followed consciousness, and Lu Xun broke classical literary Chinese from inside a classical frame. Use the label only with a place, a date, a language, and evidence."
    },
    "primary": {
-    "work": "Marinetti, Founding Manifesto of Futurism (1909); Ezra Pound, A Retrospect (1918, restating the 1913 Imagist principles); Virginia Woolf, Modern Fiction (1919 as 'Modern Novels'; revised 1925)",
-    "edition": "Marinetti in R. W. Flint's translation, in Futurist Manifestos, ed. Umbro Apollonio (Viking Press); Pound, A Retrospect (1918); Woolf, The Common Reader (1925) text",
-    "translator": "R. W. Flint (Marinetti); Pound and Woolf write in English",
+    "work": "Marinetti, Founding Manifesto of Futurism (1909); Ezra Pound, 'A Few Don'ts' (1913) and A Retrospect (1918); Virginia Woolf, Modern Fiction (1919 as 'Modern Novels'; revised 1925); Lu Xun, Diary of a Madman (1918) as the non-European test case",
+    "edition": "Marinetti in R. W. Flint's translation, in Futurist Manifestos, ed. Umbro Apollonio (Viking Press); Pound, A Retrospect in Pavannes and Divisions (Knopf, 1918); Woolf, The Common Reader (1925) text; Lu Xun in Diary of a Madman and Other Stories, trans. William A. Lyell (University of Hawai'i Press, 1990)",
+    "translator": "R. W. Flint (Marinetti); William A. Lyell (Lu Xun); Pound and Woolf write in English",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "Life is not a series of gig lamps symmetrically arranged; life is a luminous halo, a semi-transparent envelope surrounding us from the beginning of consciousness to the end.",
      "attribution": "Virginia Woolf, Modern Fiction (1925), public domain in the United States and under life-plus-70 terms (Woolf died in 1941). The module as a whole is brief-quote only because Flint's Marinetti translation is in copyright."
     },
-    "readingNote": "Read the three programmatic texts complete — Marinetti's manifesto, Pound's A Retrospect, and Woolf's Modern Fiction — and list what each attacks and praises. Pound and Woolf are openly readable in public-domain collections in the United States; Marinetti is read in R. W. Flint's translation, which is in copyright and quoted only briefly; the 1909 Italian and French originals are public domain. Check local status before quoting at length outside those terms."
+    "readingNote": "Read the three European programme texts complete — Marinetti's manifesto, Pound's A Retrospect, and Woolf's Modern Fiction — and list what each attacks and praises; then read Lu Xun's Diary of a Madman in Lyell's translation, noting the classical-Chinese preface that frames the vernacular diary. Pound and Woolf are openly readable in public-domain collections in the United States; Marinetti is read in R. W. Flint's translation and Lu Xun in Lyell's, both in copyright and quoted only briefly; the 1909 Italian and French originals are public domain. Check local status before quoting at length outside those terms."
    },
    "sections": [
     {
@@ -49,7 +49,7 @@
        "sourceRefs": [
         {
          "sourceId": "friedman-planetary",
-         "locator": "introduction, on planetary modernisms and multiple modernities"
+         "locator": "Introduction; ch. 1, 'Definitional Excursions'"
         }
        ]
       },
@@ -58,7 +58,7 @@
        "sourceRefs": [
         {
          "sourceId": "wollaeger-eatough-global",
-         "locator": "editors' introduction, on global modernisms by region, medium, and institution"
+         "locator": "Mark Wollaeger, Introduction (p. 3)"
         }
        ]
       },
@@ -67,7 +67,7 @@
        "sourceRefs": [
         {
          "sourceId": "mao-walkowitz-bad",
-         "locator": "editors' introduction, on abrasive and reactionary modernisms"
+         "locator": "Introduction, 'Modernisms Bad and New' (pp. 1–18)"
         }
        ]
       }
@@ -87,11 +87,11 @@
        ]
       },
       {
-       "text": "Pound's programme in A Retrospect insists on direct treatment of the thing, no word that does not contribute, and rhythm composed like music.",
+       "text": "Pound's programme, first stated with the Imagist principles in 1913 and restated in A Retrospect (1918), insists on direct treatment of the thing, no word that does not contribute, and rhythm composed like music.",
        "sourceRefs": [
         {
          "sourceId": "pound-prim",
-         "locator": "A Retrospect, Imagist principles"
+         "locator": "A Retrospect (1918), opening restatement of the three principles agreed in 1912 and printed in Poetry, March 1913"
         }
        ]
       },
@@ -103,6 +103,19 @@
          "locator": "Founding Manifesto of Futurism"
         }
        ]
+      },
+      {
+       "text": "Lu Xun's Diary of a Madman (1918) opens with a decorous preface in classical Chinese that pronounces the diarist cured, then switches to vernacular diary entries that read China's moral tradition as cannibalism. The break with the old literary language is thus staged inside its frame — a negotiation with tradition and New Culture language reform, not an imitation of a European programme.",
+       "sourceRefs": [
+        {
+         "sourceId": "lu-xun-diary",
+         "locator": "‘Diary of a Madman’, classical-Chinese preface and vernacular diary entries"
+        },
+        {
+         "sourceId": "wollaeger-eatough-global",
+         "locator": "ch. 6, Eric Hayot, 'Chinese Modernism, Mimetic Desire, and European Time'; ch. 7, Xudong Zhang, on Lu Xun's Ah Q"
+        }
+       ]
       }
      ]
     },
@@ -111,7 +124,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "The manifesto form performs its argument: numbered claims, commands, and insults enact the break with the past that the text announces.",
+       "text": "The forms differ and the difference matters: Marinetti's manifesto performs its argument in numbered claims and commands, Pound's A Retrospect looks back and codifies principles, and Woolf's Modern Fiction is a critical essay, not a manifesto at all.",
        "sourceRefs": [
         {
          "sourceId": "marinetti-prim",
@@ -137,7 +150,7 @@
        "sourceRefs": [
         {
          "sourceId": "wollaeger-eatough-global",
-         "locator": "editors' introduction, on global modernisms by region, medium, and institution"
+         "locator": "Mark Wollaeger, Introduction (p. 3)"
         }
        ]
       }
@@ -152,16 +165,16 @@
        "sourceRefs": [
         {
          "sourceId": "friedman-planetary",
-         "locator": "introduction, on planetary modernisms and multiple modernities"
+         "locator": "ch. 2, 'Planetarity'; ch. 5, 'Modernity's Modernisms: Aesthetic Scale and Pre-1500 Modernisms'"
         }
        ]
       },
       {
-       "text": "Mark Wollaeger and Matt Eatough's Oxford Handbook treats global modernisms in the plural, organised by region, medium, and institution.",
+       "text": "Mark Wollaeger and Matt Eatough's Oxford Handbook treats global modernisms in the plural, organised by region, medium, and institution — including Eric Hayot on Chinese modernism and European time and Xudong Zhang rereading Lu Xun's Ah Q — so non-European cases are evidence, not decoration.",
        "sourceRefs": [
         {
          "sourceId": "wollaeger-eatough-global",
-         "locator": "editors' introduction, on global modernisms by region, medium, and institution"
+         "locator": "Mark Wollaeger, Introduction (p. 3); ch. 6, Eric Hayot, 'Chinese Modernism, Mimetic Desire, and European Time'; ch. 7, Xudong Zhang, 'The Will to Allegory and the Origin of Chinese Modernism'"
         }
        ]
       },
@@ -170,7 +183,7 @@
        "sourceRefs": [
         {
          "sourceId": "mao-walkowitz-bad",
-         "locator": "editors' introduction, on abrasive and reactionary modernisms"
+         "locator": "Introduction, 'Modernisms Bad and New' (pp. 1–18)"
         }
        ]
       }
@@ -181,11 +194,11 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "A very wide definition risks making modernism mean any writing that responds to change, which explains little.",
+       "text": "A very wide definition risks making modernism mean any writing that responds to change, which explains little; James and Seshagiri argue the term has become connotative rather than denotative and press for a temporally bounded, formally precise understanding.",
        "sourceRefs": [
         {
-         "sourceId": "friedman-planetary",
-         "locator": "introduction, on planetary modernisms and multiple modernities"
+         "sourceId": "james-seshagiri",
+         "locator": "'Metamodernism: Narratives of Continuity and Revolution', PMLA 129.1 (2014), pp. 87–88"
         }
        ]
       },
@@ -193,17 +206,21 @@
        "text": "A very narrow definition protects precision but can re-centre Europe and treat other regions as derivative.",
        "sourceRefs": [
         {
-         "sourceId": "wollaeger-eatough-global",
-         "locator": "editors' introduction, on global modernisms by region, medium, and institution"
+         "sourceId": "friedman-planetary",
+         "locator": "ch. 2, 'Planetarity'"
         }
        ]
       },
       {
-       "text": "Friedman's planetary frame and a narrower 1900–1945 period definition remain rival answers, not a settled boundary; each module must state which it is using.",
+       "text": "Friedman's planetary frame and James and Seshagiri's bounded definition — modernism as historically conditioned clusters of achievement between the late nineteenth and mid-twentieth centuries — remain rival answers, not a settled boundary; each use must state which it is following and why.",
        "sourceRefs": [
         {
          "sourceId": "friedman-planetary",
-         "locator": "introduction, on planetary modernisms and multiple modernities"
+         "locator": "Introduction; ch. 1, 'Definitional Excursions'"
+        },
+        {
+         "sourceId": "james-seshagiri",
+         "locator": "'Metamodernism: Narratives of Continuity and Revolution', PMLA 129.1 (2014), pp. 87–100"
         }
        ]
       }
@@ -212,16 +229,20 @@
    ],
    "diagram": {
     "kind": "timeline",
-    "title": "Modernist programmes, 1909-1925, and two models",
-    "caption": "Manifestos conflict; models differ in how widely they draw the boundary.",
+    "title": "Modernist programmes, 1909–1925, a Chinese test case, and two models",
+    "caption": "Programmes conflict and travel unevenly; models differ in how widely they draw the boundary.",
     "items": [
      {
       "label": "1909 Futurism",
       "detail": "Marinetti: speed, machinery, rupture"
      },
      {
-      "label": "1918 Imagism",
-      "detail": "Pound: economy, direct treatment"
+      "label": "1913/1918 Imagism",
+      "detail": "Pound: principles stated 1913, restated in A Retrospect (1918); economy, direct treatment"
+     },
+     {
+      "label": "1918 Lu Xun",
+      "detail": "Diary of a Madman: classical-Chinese preface, vernacular diary; New Culture China"
      },
      {
       "label": "1919/1925 Woolf",
@@ -270,7 +291,7 @@
      "id": "pound-prim",
      "title": "A Retrospect",
      "author": "Ezra Pound",
-     "publisher": "Poetry magazine / Pavannes and Divagations (1918)",
+     "publisher": "Pavannes and Divisions (Knopf, 1918); 'A Few Don'ts' in Poetry, March 1913",
      "kind": "primary-text"
     },
     {
@@ -279,6 +300,20 @@
      "author": "F. T. Marinetti, trans. R. W. Flint",
      "publisher": "in Futurist Manifestos, ed. Umbro Apollonio (Viking Press)",
      "kind": "primary-text"
+    },
+    {
+     "id": "lu-xun-diary",
+     "title": "Diary of a Madman and Other Stories",
+     "author": "Lu Xun, trans. William A. Lyell",
+     "publisher": "University of Hawai'i Press (1990)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "james-seshagiri",
+     "title": "Metamodernism: Narratives of Continuity and Revolution",
+     "author": "David James and Urmila Seshagiri",
+     "publisher": "PMLA 129.1 (2014), pp. 87–100",
+     "kind": "paper"
     }
    ],
    "cards": [
@@ -293,7 +328,7 @@
       },
       {
        "sourceId": "pound-prim",
-       "locator": "A Retrospect (1918), Imagist principles"
+       "locator": "A Retrospect (1918), opening restatement of the 1913 principles"
       }
      ]
     },
@@ -315,7 +350,7 @@
      "sourceRefs": [
       {
        "sourceId": "pound-prim",
-       "locator": "A Retrospect, Imagist principles"
+       "locator": "A Retrospect (1918), opening restatement of the 1913 principles"
       }
      ]
     },
@@ -326,7 +361,7 @@
      "sourceRefs": [
       {
        "sourceId": "friedman-planetary",
-       "locator": "introduction, on planetary modernisms and multiple modernities"
+       "locator": "ch. 2, 'Planetarity'"
       }
      ]
     },
@@ -337,7 +372,7 @@
      "sourceRefs": [
       {
        "sourceId": "friedman-planetary",
-       "locator": "introduction, on planetary modernisms and multiple modernities"
+       "locator": "Introduction; ch. 2, 'Planetarity'"
       }
      ]
     },
@@ -348,7 +383,7 @@
      "sourceRefs": [
       {
        "sourceId": "mao-walkowitz-bad",
-       "locator": "editors' introduction, on abrasive and reactionary modernisms"
+       "locator": "Introduction, 'Modernisms Bad and New' (pp. 1–18)"
       }
      ]
     }
@@ -374,7 +409,7 @@
     },
     {
      "id": "GM1-Q2",
-     "question": "Which claim best fits the three manifestos read together?",
+     "question": "Which claim best fits the three European programme texts — Marinetti's manifesto, Pound's A Retrospect, and Woolf's essay — read together?",
      "options": [
       "They share one style and one politics across Europe",
       "They reject experiment with literary form",
@@ -412,7 +447,7 @@
      "sourceRefs": [
       {
        "sourceId": "friedman-planetary",
-       "locator": "introduction, on planetary modernisms and multiple modernities"
+       "locator": "ch. 2, 'Planetarity'"
       }
      ]
     },
@@ -452,7 +487,7 @@
      "sourceRefs": [
       {
        "sourceId": "pound-prim",
-       "locator": "A Retrospect, Imagist principles"
+       "locator": "A Retrospect (1918), opening restatement of the 1913 principles"
       }
      ]
     },
@@ -470,7 +505,7 @@
      "sourceRefs": [
       {
        "sourceId": "friedman-planetary",
-       "locator": "introduction, on planetary modernisms and multiple modernities"
+       "locator": "Introduction; ch. 2, 'Planetarity'"
       }
      ]
     }
@@ -478,7 +513,7 @@
    "practice": {
     "id": "GM1-P1",
     "title": "Test the label",
-    "prompt": "Take one manifesto claim and test it against the practice of a writer from a different region named in this section. State whether modernism helps or distorts, and why.",
+    "prompt": "Take one European programme claim from this module and test it against Lu Xun's Diary of a Madman (1918), named and read in this module. State whether calling both modernism helps or distorts, and why.",
     "answerSections": [
      {
       "id": "claim",
@@ -517,9 +552,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Tested on one claim, modernism distorts more than it helps: Woolf's claim that life is ‘a luminous halo’ rather than ‘a series of gig lamps symmetrically arranged’ does not describe Lu Xun's 1918 Diary of a Madman, whose vernacular satire answers New Culture language reform and a tradition read as cannibalism, not Edwardian plot machinery.",
-     "evidence": "Woolf's gig-lamps claim is aimed at English materialist novelists and their arranged incidents. Lu Xun, named in this section's Asia module, breaks with classical literary Chinese for baihua diary satire under different institutions — New Culture journals and language reform — so the shared label survives only as ‘response to modernity’, specified by place, date, language, and institution.",
-     "counter": "Friedman's planetary frame risks stretching the term until any response to change counts, as a narrower 1900–1945 period definition warns. The label therefore earns its keep only case by case, with the local negotiation named."
+     "claim": "Tested on one claim, modernism distorts more than it helps unless it is specified locally: Woolf's claim that life is ‘a luminous halo’ rather than ‘a series of gig lamps symmetrically arranged’ does not describe Lu Xun's Diary of a Madman (1918), whose satire answers New Culture language reform and a tradition read as cannibalism, not Edwardian plot machinery.",
+     "evidence": "Woolf's gig-lamps claim is aimed at English materialist novelists and their arranged incidents. Lu Xun's story, in Lyell's translation, opens with a classical-Chinese preface that frames and pathologises the diarist, then switches to vernacular entries; the formal break is inseparable from the language politics of New Youth and the New Culture movement. The shared label therefore survives only as ‘response to modernity’, specified by place, date, language, and institution — as Hayot's and Zhang's handbook chapters on Chinese modernism and Lu Xun also insist.",
+     "counter": "Friedman's planetary frame risks stretching the term until any response to change counts; James and Seshagiri press that objection into a bounded, late-nineteenth-to-mid-twentieth-century definition. The label earns its keep only case by case, with the local negotiation named and the definition in use stated."
     },
     "sourceRefs": [
      {
@@ -527,8 +562,20 @@
       "locator": "Modern Fiction, gig-lamps passage"
      },
      {
+      "sourceId": "lu-xun-diary",
+      "locator": "‘Diary of a Madman’, classical-Chinese preface and vernacular diary entries"
+     },
+     {
+      "sourceId": "wollaeger-eatough-global",
+      "locator": "ch. 6, Eric Hayot, 'Chinese Modernism, Mimetic Desire, and European Time'; ch. 7, Xudong Zhang, on Lu Xun"
+     },
+     {
       "sourceId": "friedman-planetary",
-      "locator": "introduction, on planetary modernisms and multiple modernities"
+      "locator": "ch. 2, 'Planetarity'"
+     },
+     {
+      "sourceId": "james-seshagiri",
+      "locator": "'Metamodernism: Narratives of Continuity and Revolution', PMLA 129.1 (2014), pp. 87–100"
      }
     ]
    }

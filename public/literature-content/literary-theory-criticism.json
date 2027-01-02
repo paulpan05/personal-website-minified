@@ -553,21 +553,21 @@
    "entry": {
     "invitation": "Formalists and New Critics asked readers to look at the made object itself: its devices, tensions, and patterns of words.",
     "whyItMatters": "This discipline produced close reading as a teachable skill and still underlies how poems are analysed. Its exclusions, author, history, and reader, are exactly what later schools reacted against.",
-    "shortAnswer": "Russian Formalists such as Viktor Shklovsky argued that art makes perception strange again. Defamiliarization, or estrangement, slows habitual seeing so we notice the thing and the device that presents it. Anglo-American New Critics such as Cleanth Brooks similarly treated the poem as a verbal object whose meaning lies in paradox, irony, and tension among its parts, not in a paraphrase. Both schools bracket — set aside — biography and intention: what the author meant to say, or what readers happen to feel, cannot settle what the text does. The gain is precision about language. The cost is blindness to history, power, and audience. Later theory often keeps the close-reading skill while rejecting the bracketing. Students should therefore use it as a first discipline, then ask what history, biography, and reception add to the reading.",
+    "shortAnswer": "Russian Formalists such as Viktor Shklovsky argued that art makes perception strange again. Defamiliarization, or estrangement, slows habitual seeing so we notice the thing and the device that presents it. Anglo-American New Critics such as Cleanth Brooks similarly treated the poem as a verbal object whose meaning lies in paradox, irony, and tension among its parts, not in a paraphrase, and bracketed — set aside — biography and intention as evidence. The two schools should not be merged into one ahistorical method: later Formalists such as Yury Tynyanov theorised literary evolution, asking how a device's function changes as the literary system changes. The gain is precision about language. The cost, where bracketing hardens into a rule, is blindness to history, power, and audience. Later theory often keeps the close-reading skill while rejecting that bracketing. Students should therefore use it as a first discipline, then ask what history, biography, and reception add to the reading.",
     "canSay": [
      "Defamiliarization names art's slowing and estranging of habitual perception.",
      "Brooks argues a poem's meaning cannot be replaced by its paraphrase.",
-     "Formalism brackets intention and biography to study devices and structures."
+     "New Criticism brackets intention and biography to study verbal structure; Tynyanov's later Formalism instead theorises how devices change function in literary history."
     ],
     "shouldNotClaim": [
-     "Do not claim formalists thought texts have no relation to the world; they prioritised device and form.",
+     "Do not claim Formalists thought texts have no relation to the world or to history; Bennett's reassessment stresses their historical approach, and Tynyanov made literary evolution central.",
      "Do not use 'the text itself' as if editions and translations were not mediating it."
     ],
-    "sixtySeconds": "Shklovsky says art estranges the familiar so we perceive it afresh. Brooks says a poem means through paradox and tension, not through a summary. Both teach close attention to words, at the price of setting author and history aside."
+    "sixtySeconds": "Shklovsky says art estranges the familiar so we perceive it afresh. Brooks says a poem means through paradox and tension, not through a summary. Both teach close attention to words; the New Critical version sets author and history aside, while later Formalism — Tynyanov on literary evolution — puts devices back into a changing literary system."
    },
    "primary": {
     "work": "Viktor Shklovsky, “Art as Technique” (1917, trans. Lee T. Lemon and Marion J. Reis, in copyright, assigned not reproduced); Cleanth Brooks, “The Heresy of Paraphrase” (1947, in copyright, assigned not reproduced); John Keats, “Ode on a Grecian Urn” (1820, public domain) as test poem",
-    "edition": "Shklovsky in Russian Formalist Criticism: Four Essays (University of Nebraska Press), assigned; Brooks in The Well Wrought Urn (1947), assigned; Keats in any public-domain edition",
+    "edition": "Shklovsky in Russian Formalist Criticism: Four Essays, trans. Lee T. Lemon and Marion J. Reis (University of Nebraska Press), assigned; Brooks in The Well Wrought Urn (1947), assigned; Keats in any public-domain edition",
     "translator": "Lee T. Lemon and Marion J. Reis (Shklovsky)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
@@ -582,10 +582,14 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Russian Formalism emerged in the 1910s around Shklovsky, Roman Jakobson, and Boris Eichenbaum, seeking a science of literariness: what makes a verbal work literature rather than ordinary speech.",
+       "text": "Russian Formalism emerged in the 1910s around Shklovsky, Roman Jakobson, and Boris Eichenbaum. Jakobson's 1921 term literariness named its object: what makes a verbal work literature rather than ordinary speech, a question Tony Bennett takes up in reassessing the Formalists.",
        "sourceRefs": [
         {
-         "sourceId": "norton-theory-criticism",
+         "sourceId": "bennett-formalism-marxism",
+         "locator": "ch. 3, “Russian Formalism: Clearing the Ground”, section “The question of literariness: criticism and its object”"
+        },
+        {
+         "sourceId": "russian-formalist-criticism",
          "locator": "Viktor Shklovsky, “Art as Technique”"
         }
        ]
@@ -599,16 +603,16 @@
         },
         {
          "sourceId": "ransom-new-criticism",
-         "locator": "The New Criticism (1941), opening chapters"
+         "locator": "“Wanted: An Ontological Critic”"
         }
        ]
       },
       {
-       "text": "Both movements reacted against impressionistic and biographical criticism, and both were later attacked, by Marxists, historicists, and reader-response critics, for sealing the text off from its world.",
+       "text": "Both movements reacted against impressionistic and biographical criticism. Later Marxist, historicist, and reader-response critics attacked New Critical bracketing for sealing the text off from its world; Bennett, by contrast, argues that the Russian Formalists' own concerns — form and function, literary evolution, literature as a historical category — supply the basis for a radically historical approach.",
        "sourceRefs": [
         {
          "sourceId": "bennett-formalism-marxism",
-         "locator": "Introduction (formalism, Marxism, and their critics)"
+         "locator": "ch. 2, “Formalism and Marxism”, section “Reassessing Formalism”; ch. 4, “Formalism and Beyond”"
         }
        ]
       }
@@ -626,8 +630,8 @@
          "locator": "stanza 5 (closing stanza)"
         },
         {
-         "sourceId": "norton-theory-criticism",
-         "locator": "Cleanth Brooks, “The Heresy of Paraphrase”"
+         "sourceId": "brooks-well-wrought-urn",
+         "locator": "“The Heresy of Paraphrase”"
         }
        ]
       },
@@ -639,7 +643,7 @@
          "locator": "stanzas 2–3"
         },
         {
-         "sourceId": "norton-theory-criticism",
+         "sourceId": "russian-formalist-criticism",
          "locator": "Viktor Shklovsky, “Art as Technique”"
         }
        ]
@@ -652,7 +656,7 @@
          "locator": "stanzas 2–3"
         },
         {
-         "sourceId": "norton-theory-criticism",
+         "sourceId": "russian-formalist-criticism",
          "locator": "Viktor Shklovsky, “Art as Technique”"
         }
        ]
@@ -667,17 +671,17 @@
        "text": "Form here is not container but content: metre, image patterns, irony, and paradox do the meaning. Brooks calls the poem a structure of tensions held in balance, its parts qualifying one another.",
        "sourceRefs": [
         {
-         "sourceId": "norton-theory-criticism",
-         "locator": "Cleanth Brooks, “The Heresy of Paraphrase”"
+         "sourceId": "brooks-well-wrought-urn",
+         "locator": "“The Heresy of Paraphrase”"
         }
        ]
       },
       {
-       "text": "Shklovsky’s device-centred account, developed by later Formalists into a distinction between story material (fabula) and plot arrangement (syuzhet), holds that devices retard, repeat, and reorder material so perception is prolonged — a distinction later narratology develops.",
+       "text": "Boris Tomashevsky's “Thematics” (1925) set out the distinction between fabula, the events in their chronological and causal order, and syuzhet, their arrangement in the work; devices retard, repeat, and reorder that material so perception is prolonged — a distinction later narratology develops. It is Tomashevsky's formulation, not a claim of Shklovsky's “Art as Technique”.",
        "sourceRefs": [
         {
-         "sourceId": "norton-theory-criticism",
-         "locator": "Viktor Shklovsky, “Art as Technique”"
+         "sourceId": "russian-formalist-criticism",
+         "locator": "Boris Tomashevsky, “Thematics”"
         }
        ]
       },
@@ -701,20 +705,20 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Tony Bennett's Formalism and Marxism argues formalism correctly identified devices but wrongly treated them as timeless, detaching technique from history.",
+       "text": "Tony Bennett's Formalism and Marxism (1979) reassesses the Russian Formalists sympathetically: their work on literariness, form and function, and literary evolution provides, he argues, the basis for a radically historical approach to literature, even as he criticises any 'metaphysic of the text' that treats literature as a timeless category.",
        "sourceRefs": [
         {
          "sourceId": "bennett-formalism-marxism",
-         "locator": "Introduction (formalism, Marxism, and their critics)"
+         "locator": "ch. 2, “Formalism and Marxism”, section “Reassessing Formalism”; ch. 3, section “Against the ‘metaphysic of the text’”; ch. 4, section “‘Literature’ as a historical category”"
         }
        ]
       },
       {
-       "text": "Defenders such as Brooks reply that bracketing is a discipline, not a denial: first establish what the words do, then bring in context.",
+       "text": "Brooks, writing in 1947 — decades before Bennett, so not in reply to him — presents bracketing as a discipline rather than a denial: first establish what the words do, since a paraphrase cannot replace the poem's structure of tensions, and only then bring in context.",
        "sourceRefs": [
         {
-         "sourceId": "norton-theory-criticism",
-         "locator": "Cleanth Brooks, “The Heresy of Paraphrase”"
+         "sourceId": "brooks-well-wrought-urn",
+         "locator": "“The Heresy of Paraphrase” (1947)"
         }
        ]
       },
@@ -734,11 +738,15 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "The method notices verbal texture superbly; it is blind, by design, to patronage, censorship, race, gender, and the institutions that circulate texts — the module's limit statement, following Bennett's critique of formalism's ahistorical device.",
+       "text": "New Critical bracketing notices verbal texture superbly; it is blind, by design, to patronage, censorship, race, gender, and the institutions that circulate texts. Bennett's warning is against treating 'literature' and its devices as timeless — his remedy is to recover the Formalists' historical approach, not to discard attention to form.",
        "sourceRefs": [
         {
          "sourceId": "bennett-formalism-marxism",
-         "locator": "Introduction (formalism, Marxism, and their critics)"
+         "locator": "ch. 3, section “Against the ‘metaphysic of the text’”; ch. 4, section “‘Literature’ as a historical category”"
+        },
+        {
+         "sourceId": "guillory-cultural-capital",
+         "locator": "ch. 3, “Ideology and Canonical Form: The New Critical Canon”"
         }
        ]
       },
@@ -748,6 +756,15 @@
         {
          "sourceId": "keats-ode-urn",
          "locator": "stanzas 2–3"
+        }
+       ]
+      },
+      {
+       "text": "Formalism itself did not stay ahistorical: Tynyanov's “On Literary Evolution” (1927) treats literature as a changing system in which an element's function shifts between systems, so a device cannot be assigned one timeless effect.",
+       "sourceRefs": [
+        {
+         "sourceId": "tynyanov-literary-evolution",
+         "locator": "“On Literary Evolution” (1927)"
         }
        ]
       }
@@ -812,6 +829,27 @@
      "author": "John Guillory",
      "publisher": "University of Chicago Press",
      "kind": "academic-book"
+    },
+    {
+     "id": "russian-formalist-criticism",
+     "title": "Russian Formalist Criticism: Four Essays, trans. Lee T. Lemon and Marion J. Reis",
+     "author": "Viktor Shklovsky, Boris Tomashevsky, Boris Eichenbaum",
+     "publisher": "University of Nebraska Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "brooks-well-wrought-urn",
+     "title": "The Well Wrought Urn: Studies in the Structure of Poetry (1947)",
+     "author": "Cleanth Brooks",
+     "publisher": "Reynal & Hitchcock",
+     "kind": "academic-book"
+    },
+    {
+     "id": "tynyanov-literary-evolution",
+     "title": "“On Literary Evolution” (1927), in Readings in Russian Poetics: Formalist and Structuralist Views, eds. Ladislav Matejka and Krystyna Pomorska",
+     "author": "Yury Tynyanov",
+     "publisher": "Michigan Slavic Publications",
+     "kind": "academic-book"
     }
    ],
    "cards": [
@@ -821,7 +859,7 @@
      "back": "Art's estranging of the familiar so perception is slowed and renewed, Shklovsky's central device.",
      "sourceRefs": [
       {
-       "sourceId": "norton-theory-criticism",
+       "sourceId": "russian-formalist-criticism",
        "locator": "Viktor Shklovsky, “Art as Technique”"
       }
      ]
@@ -832,8 +870,8 @@
      "back": "Brooks's claim that a poem's meaning cannot be replaced by a prose summary without loss.",
      "sourceRefs": [
       {
-       "sourceId": "norton-theory-criticism",
-       "locator": "Cleanth Brooks, “The Heresy of Paraphrase”"
+       "sourceId": "brooks-well-wrought-urn",
+       "locator": "“The Heresy of Paraphrase”"
       }
      ]
     },
@@ -850,34 +888,42 @@
     },
     {
      "id": "LT2-C4",
-     "front": "What does formalism bracket?",
-     "back": "Biography, intention, history, and reader response, to study devices and verbal structure.",
+     "front": "What does New Criticism bracket, and how does later Formalism differ?",
+     "back": "New Criticism brackets biography, intention, history, and reader response to study verbal structure. Later Formalism, in Tynyanov's account of literary evolution, instead asks how a device's function changes within a changing literary system.",
      "sourceRefs": [
       {
-       "sourceId": "norton-theory-criticism",
-       "locator": "Viktor Shklovsky, “Art as Technique”"
+       "sourceId": "brooks-well-wrought-urn",
+       "locator": "“The Heresy of Paraphrase”"
+      },
+      {
+       "sourceId": "tynyanov-literary-evolution",
+       "locator": "“On Literary Evolution” (1927)"
       }
      ]
     },
     {
      "id": "LT2-C5",
-     "front": "What is literariness?",
-     "back": "The Formalists' object: properties that make a verbal work literature rather than ordinary speech.",
+     "front": "What is literariness, and whose term is it?",
+     "back": "Roman Jakobson's 1921 term for the Formalists' object: what makes a verbal work literature rather than ordinary speech.",
      "sourceRefs": [
       {
-       "sourceId": "norton-theory-criticism",
-       "locator": "Viktor Shklovsky, “Art as Technique”"
+       "sourceId": "bennett-formalism-marxism",
+       "locator": "ch. 3, “Russian Formalism: Clearing the Ground”, section “The question of literariness: criticism and its object”"
       }
      ]
     },
     {
      "id": "LT2-C6",
-     "front": "Name a formalist blind spot.",
-     "back": "Conditions of production and reception: power, patronage, censorship, and audience.",
+     "front": "Name a blind spot of New Critical bracketing.",
+     "back": "Conditions of production and reception: power, patronage, censorship, and audience — the history Bennett argues a historical approach must restore.",
      "sourceRefs": [
       {
        "sourceId": "bennett-formalism-marxism",
-       "locator": "Introduction (formalism, Marxism, and their critics)"
+       "locator": "ch. 4, “Formalism and Beyond”, section “‘Literature’ as a historical category”"
+      },
+      {
+       "sourceId": "guillory-cultural-capital",
+       "locator": "ch. 3, “Ideology and Canonical Form: The New Critical Canon”"
       }
      ]
     }
@@ -896,7 +942,7 @@
      "explanation": "Estrangement prolongs perception so the familiar is seen afresh.",
      "sourceRefs": [
       {
-       "sourceId": "norton-theory-criticism",
+       "sourceId": "russian-formalist-criticism",
        "locator": "Viktor Shklovsky, “Art as Technique”"
       }
      ]
@@ -914,8 +960,8 @@
      "explanation": "For Brooks, paraphrase loses the poem's structure of tensions.",
      "sourceRefs": [
       {
-       "sourceId": "norton-theory-criticism",
-       "locator": "Cleanth Brooks, “The Heresy of Paraphrase”"
+       "sourceId": "brooks-well-wrought-urn",
+       "locator": "“The Heresy of Paraphrase”"
       }
      ]
     },
@@ -947,11 +993,11 @@
       "Literariness in verbal works"
      ],
      "correct": 3,
-     "explanation": "Literariness, what makes a work literature, was their defining object.",
+     "explanation": "Literariness — Jakobson's 1921 term for what makes a work literature — was their defining object.",
      "sourceRefs": [
       {
-       "sourceId": "norton-theory-criticism",
-       "locator": "Viktor Shklovsky, “Art as Technique”"
+       "sourceId": "bennett-formalism-marxism",
+       "locator": "ch. 3, “Russian Formalism: Clearing the Ground”, section “The question of literariness: criticism and its object”"
       }
      ]
     },
@@ -968,26 +1014,26 @@
      "explanation": "Paradox, irony, and tension among verbal elements are its evidence.",
      "sourceRefs": [
       {
-       "sourceId": "norton-theory-criticism",
-       "locator": "Cleanth Brooks, “The Heresy of Paraphrase”"
+       "sourceId": "brooks-well-wrought-urn",
+       "locator": "“The Heresy of Paraphrase”"
       }
      ]
     },
     {
      "id": "LT2-Q6",
-     "question": "Tony Bennett's critique of formalism is that it does what?",
+     "question": "Tony Bennett's reassessment of Russian Formalism argues that it…",
      "options": [
-      "Rejects close reading wholly",
-      "Detaches literary technique from its history",
+      "Rejects close attention to literary form altogether",
+      "Supplies the basis for a radically historical approach to literature",
       "Studies prose fiction rather than poetry",
       "Ignores devices in favour of paraphrase"
      ],
      "correct": 1,
-     "explanation": "Bennett argues devices are treated as timeless, cut from history.",
+     "explanation": "Bennett recovers the Formalists' historical approach — form and function, literary evolution, literature as a historical category — while criticising any treatment of literature or its devices as timeless.",
      "sourceRefs": [
       {
        "sourceId": "bennett-formalism-marxism",
-       "locator": "Introduction (formalism, Marxism, and their critics)"
+       "locator": "ch. 2, “Formalism and Marxism”, section “Reassessing Formalism”; ch. 4, “Formalism and Beyond”"
       }
      ]
     }
@@ -1041,11 +1087,15 @@
     "sourceRefs": [
      {
       "sourceId": "keats-ode-urn",
-      "locator": "stanzas 2–3"
+      "locator": "stanzas 2–5"
      },
      {
-      "sourceId": "norton-theory-criticism",
-      "locator": "Cleanth Brooks, “The Heresy of Paraphrase”"
+      "sourceId": "brooks-well-wrought-urn",
+      "locator": "“The Heresy of Paraphrase”"
+     },
+     {
+      "sourceId": "russian-formalist-criticism",
+      "locator": "Viktor Shklovsky, “Art as Technique”"
      }
     ]
    }
