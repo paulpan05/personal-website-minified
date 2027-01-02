@@ -49,6 +49,12 @@ so existing sessions restore.
   inside Learn after the entry (legacy `?tab=lecture` maps to
   Learn/`read`); SM2 grade pills, quiz option pills, primary
   reveal/retake/next pills.
+- **Art** — unit Learn/Cards/Quiz/Practice tabs (lecture, study,
+  visuals, references inside Learn), SM-2 cards on `SrsDeck`
+  (Again/Hard/Good/Easy; gradeCard payload and card ids unchanged),
+  shared quiz/practice panels (recordQuiz / saveRubricAttempt
+  payloads unchanged; materials/safety/steps/self-checks in the
+  practice extras slot, citations in footer slots).
 - **History** — home search/Path/Plan/hours inputs into pill
   inputs/selects (was raw unstyled), unit Cards/Quiz/Practice
   route links + status buttons as pills, SRS grade pills
@@ -60,9 +66,9 @@ so existing sessions restore.
 - **Biology Practice panel** — bespoke (code starter/checker,
   save separate from reveal); controls are pill classes, panel is
   not `PracticePanel`.
-- **Art, Math, Geography, Earth & Astronomy** — bespoke inline
-  cards/quiz/practice with surface semantics (Art SM2 quality +
-  visuals and radio-fieldset quiz, Math KaTeX + graded-set cards,
+- **Math, Geography, Earth & Astronomy** — bespoke inline
+  cards/quiz/practice with surface semantics (Math KaTeX +
+  graded-set cards,
   Geography setting-persisted quiz answers, Earth numeric-check
   practice placed before cards). Their primary buttons are already
   pill-styled per-surface (`*-button`); panel migration needs

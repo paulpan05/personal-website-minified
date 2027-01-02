@@ -26,7 +26,7 @@ UI-convergence adds:
 - **no-bespoke-panels** (residuals-fail) — per-surface
   Cards/Quiz/Practice components outside Study/StudyForm must
   render the shared StudyForm panels (`FlashcardDeck` /
-  `QuizPanel` / `PracticePanel` / `RubricPromptList`). Etch,
+  `SrsDeck` / `QuizPanel` / `PracticePanel` / `RubricPromptList`). Etch,
   Cooking, Writing, Travel are not Study-form surfaces.
 - **no-dead-player-css** (residuals-fail) — per-surface
   `.-video` / `.-chapters` / `.-speed` / `.-tiers` / `.-player`

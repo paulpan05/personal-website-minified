@@ -454,7 +454,7 @@ function checkNoHasHostMatcher(tree) {
 }
 
 const SHARED_PANEL_RENDERERS =
-  /<(FlashcardDeck|QuizPanel|PracticePanel|RubricPromptList)[\s>]/
+  /<(FlashcardDeck|SrsDeck|QuizPanel|PracticePanel|RubricPromptList)[\s>]/
 const NON_STUDY_FORM_DIRS = [
   'src/components/Study/', 'src/components/StudyForm/',
   'src/components/shared/', 'src/components/Etch/',
@@ -471,7 +471,7 @@ function checkNoBespokePanels(tree) {
       '\\w*(?:Flashcards|Cards|Quiz|Practice|SrsSession)(?:Tab|Panel|Item|Detail)?')
     for (const b of panels) {
       if (SHARED_PANEL_RENDERERS.test(b.body)) continue
-      v.push(`${p}: ${b.name} is a bespoke Cards/Quiz/Practice panel (does not render shared FlashcardDeck/QuizPanel/PracticePanel/RubricPromptList) — migrate it to src/components/StudyForm/StudyForm.tsx`)
+      v.push(`${p}: ${b.name} is a bespoke Cards/Quiz/Practice panel (does not render shared FlashcardDeck/SrsDeck/QuizPanel/PracticePanel/RubricPromptList) — migrate it to src/components/StudyForm/StudyForm.tsx`)
     }
   }
   return v

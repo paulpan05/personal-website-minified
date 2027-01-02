@@ -627,9 +627,44 @@ test("hub, section, and pilot unit render clean at 390px", async ({ page }) => {
 	await expect(page.getByText("Describe this image").first()).toBeVisible();
 	expect(await clippingFailures(page)).toEqual([]);
 
-	// Quiz feedback and card reveal work signed out (local progress).
+	// Study-form unit tabs: Learn (entry/lecture/study/visuals/
+	// references) is the default; cards/quiz/practice are their own
+	// tabs and work signed out (local progress).
+	await expect(page.getByRole("tab", { name: "Learn" })).toHaveAttribute(
+		"aria-selected",
+		"true",
+	);
+	await expect(page.getByRole("heading", { name: "Start here" })).toBeVisible();
+	await expect(page.getByRole("button", { name: "Reveal answer" })).toHaveCount(0);
+
+	await page.getByRole("tab", { name: /^Cards \(\d+\)$/ }).click();
 	await page.getByRole("button", { name: "Reveal answer" }).click();
-	await expect(page.getByRole("button", { name: "Got it" })).toBeVisible();
-	await page.getByRole("button", { name: "Check answers" }).click();
+	for (const grade of ["Again", "Hard", "Good", "Easy"]) {
+		await expect(page.getByRole("button", { name: grade, exact: true })).toBeVisible();
+	}
+	await page.getByRole("button", { name: "Good", exact: true }).click();
+	await expect(page.getByText(/Card 2 of \d+/)).toBeVisible();
+
+	await page.getByRole("tab", { name: /^Quiz \(\d+\)$/ }).click();
+	for (let i = 0; i < 30; i++) {
+		await page.locator(".sf-quiz-option").first().click();
+		await expect(page.locator(".sf-feedback")).toBeVisible();
+		const finish = page.getByRole("button", { name: "Finish quiz" });
+		if (await finish.isVisible()) {
+			await finish.click();
+			break;
+		}
+		await page.getByRole("button", { name: "Next question" }).click();
+	}
 	await expect(page.getByText(/Score: \d+ of \d+/)).toBeVisible();
+	await expect(page.getByRole("button", { name: "Retake quiz" })).toBeVisible();
+
+	await page.getByRole("tab", { name: "Practice" }).click();
+	await page.getByLabel(/Your attempt/).fill("A slow-looking attempt.");
+	await page.locator(".sf-option-row input[type='checkbox']").first().check();
+	await page.getByRole("button", { name: /^Save attempt \(1\/\d+\)$/ }).click();
+	await expect(page.getByText("Attempt saved.")).toBeVisible();
+	await page.getByRole("button", { name: "Reveal model answer" }).click();
+	await expect(page.getByRole("heading", { name: "Model answer" })).toBeVisible();
+	expect(await clippingFailures(page)).toEqual([]);
 });

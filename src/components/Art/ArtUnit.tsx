@@ -1,27 +1,39 @@
 'use client'
 
 import Link from 'next/link'
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import type { ArtUnit, ArtUnitMeta, ArtVisual } from '@/lib/art/types'
 import type { ArtImageRecord } from '@/lib/art/images'
 import { artImageUrl } from '@/lib/art/images'
 import type { ArtLectureEntry } from '@/lib/art/lecture'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
-import { gradeCardSm2 } from '@/lib/study/polish-logic'
 import type { SectionState } from '@/components/Study/StudySection'
 import { ArtLecturePlayer } from './ArtLecturePlayer'
 import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 import { readerText } from './readerText'
 import { diagramAlt, diagramStructure } from '@/lib/art/diagram-spec'
+import {
+  ModulePanel,
+  ModuleTabs,
+  PracticePanel,
+  QuizPanel,
+  SrsDeck,
+} from '@/components/StudyForm/StudyForm'
 
 /**
- * Art unit page: plain-English entry, cited study layer, visuals
- * (original code-drawn diagram SVG; rights-cleared image figure
- * with caption/credit/alt/long description/zoom; describe-and-link
- * panel where no cleared image exists), flashcards, quiz with
- * feedback, rubric practice, and the lecture slot.
+ * Art unit page, Study form: Learn / Cards / Quiz / Practice tabs
+ * (shared StudyForm ModuleTabs + SrsDeck / QuizPanel /
+ * PracticePanel). Learn holds the plain-English entry, the lecture
+ * slot, the cited study layer, visuals (original code-drawn diagram
+ * SVG; rights-cleared image figure with caption/credit/alt/long
+ * description/zoom; describe-and-link panel where no cleared image
+ * exists), and references.
  *
- * Progress uses the shared section-keyed machinery under key
+ * Progress payloads are unchanged by the panel migration
+ * (gradeCard / recordQuiz / saveRubricAttempt / setTopic, same
+ * fields and card ids); SM-2 grading now uses Study's
+ * Again/Hard/Good/Easy set. Progress uses the shared
+ * section-keyed machinery under key
  * `art`: signed-out grades/attempts land in the local-state
  * mirror and merge into the account at sign-in (AuthForms);
  * signed-in they sync via /api/state. Content is public either
@@ -297,14 +309,14 @@ function ArtImageFigure({ record }: { record: ArtImageRecord }) {
           <p className="art-actions">
             <button
               type="button"
-              className="art-button art-button-ghost"
+              className="sf-pill"
               aria-pressed={zoom}
               onClick={() => setZoom((z) => !z)}
             >
               {zoom ? 'Show display size' : 'Zoom'}
             </button>
             <a
-              className="art-button art-button-ghost"
+              className="sf-pill"
               href={work.objectUrl}
               target="_blank"
               rel="noreferrer"
@@ -356,6 +368,12 @@ function ArtVisualPanel({
   )
 }
 
+// Cards/quiz/practice: shared Study-form panels (one pill control
+// set each). Progress payloads stay Art-owned and unchanged:
+// gradeCard (card id `${unit.id}:${index}`, SM-2 fields), recordQuiz
+// (scope/score/total), saveRubricAttempt (checked criteria ids,
+// response, score/totalPoints). Citations ride the panels' footer
+// slots; practice materials/safety/steps/self-checks ride extras.
 function Flashcards({
   unit,
   ctx,
@@ -365,92 +383,35 @@ function Flashcards({
   ctx: ArtState | null
   sourceLabels: Record<string, string>
 }) {
-  const [index, setIndex] = useState(0)
-  const [revealed, setRevealed] = useState(false)
-  const card = unit.cards[index]
-  if (!card) return null
-  const grade = (quality: number) => {
-    if (ctx) {
-      const cardId = `${unit.id}:${index}`
-      const row = ctx.state.cards.find((c) => c.card_id === cardId)
-      const next = gradeCardSm2(
-        row ? { ...row, card_id: cardId } : null,
-        quality,
-        Date.now(),
-      )
-      void ctx.post(
-        {
-          type: 'gradeCard',
-          cardId,
-          ease: next.ease,
-          intervalDays: next.intervalDays,
-          repetitions: next.repetitions,
-          dueAt: next.dueAt,
-        },
-        { reload: false },
-      )
-    }
-    setRevealed(false)
-    setIndex((i) => Math.min(i + 1, unit.cards.length - 1))
-  }
   return (
-    <section aria-labelledby="art-cards" className="art-card">
-      <h2 id="art-cards">Flashcards</h2>
-      <p className="art-meta">
-        Card {index + 1} of {unit.cards.length}
-      </p>
-      <p className="art-card-front">{card.front}</p>
-      {revealed ? (
-        <>
-          <p>{card.back}</p>
-          <CitationLine
-            refs={card.sourceRefs}
-            sourceLabels={sourceLabels}
-          />
-          <p className="art-actions">
-            <button type="button" className="art-button" onClick={() => grade(1)}>
-              Again
-            </button>
-            <button type="button" className="art-button" onClick={() => grade(4)}>
-              Got it
-            </button>
-          </p>
-        </>
-      ) : (
-        <p className="art-actions">
-          <button
-            type="button"
-            className="art-button"
-            onClick={() => setRevealed(true)}
-          >
-            Reveal answer
-          </button>
-        </p>
-      )}
-      <p className="art-actions">
-        <button
-          type="button"
-          className="art-button art-button-ghost"
-          disabled={index === 0}
-          onClick={() => {
-            setIndex((i) => Math.max(0, i - 1))
-            setRevealed(false)
-          }}
-        >
-          Previous card
-        </button>
-        <button
-          type="button"
-          className="art-button art-button-ghost"
-          disabled={index >= unit.cards.length - 1}
-          onClick={() => {
-            setIndex((i) => Math.min(unit.cards.length - 1, i + 1))
-            setRevealed(false)
-          }}
-        >
-          Next card
-        </button>
-      </p>
+    <section className="art-card" aria-label="Flashcards">
+      <SrsDeck
+        cards={unit.cards.map((card, index) => ({
+          id: `${unit.id}:${index}`,
+          front: card.front,
+          back: card.back,
+          footer: (
+            <CitationLine refs={card.sourceRefs} sourceLabels={sourceLabels} />
+          ),
+        }))}
+        getRow={(card) =>
+          ctx?.state.cards.find((c) => c.card_id === card.id)
+        }
+        onGrade={({ card, next }) => {
+          if (!ctx) return
+          void ctx.post(
+            {
+              type: 'gradeCard',
+              cardId: card.id,
+              ease: next.ease,
+              intervalDays: next.intervalDays,
+              repetitions: next.repetitions,
+              dueAt: next.dueAt,
+            },
+            { reload: false },
+          )
+        }}
+      />
     </section>
   )
 }
@@ -464,93 +425,28 @@ function Quiz({
   ctx: ArtState | null
   sourceLabels: Record<string, string>
 }) {
-  const [answers, setAnswers] = useState<Record<number, number>>({})
-  const [checked, setChecked] = useState(false)
-  const recorded = useRef(false)
-  const score = unit.quiz.filter(
-    (q, i) => answers[i] === q.answerIndex,
-  ).length
-  const check = () => {
-    setChecked(true)
-    if (ctx && !recorded.current) {
-      recorded.current = true
-      void ctx.post(
-        { type: 'recordQuiz', scope: unit.id, score, total: unit.quiz.length },
-        { reload: false },
-      )
-    }
-  }
   return (
-    <section aria-labelledby="art-quiz" className="art-card">
-      <h2 id="art-quiz">Quiz</h2>
-      {unit.quiz.map((q, qi) => (
-        <fieldset key={qi} className="art-quiz-item">
-          <legend>
-            {qi + 1}. {q.question}
-            {q.safetyGate ? ' (safety)' : ''}
-          </legend>
-          {q.options.map((option, oi) => {
-            const isAnswer = oi === q.answerIndex
-            const isPicked = answers[qi] === oi
-            return (
-              <label
-                key={oi}
-                className={
-                  checked && isAnswer
-                    ? 'art-quiz-option art-quiz-correct'
-                    : checked && isPicked
-                      ? 'art-quiz-option art-quiz-wrong'
-                      : 'art-quiz-option'
-                }
-              >
-                <input
-                  type="radio"
-                  name={`art-quiz-${unit.id}-${qi}`}
-                  checked={isPicked}
-                  disabled={checked}
-                  onChange={() =>
-                    setAnswers((a) => ({ ...a, [qi]: oi }))
-                  }
-                />{' '}
-                {option}
-                {checked && isAnswer ? ' — correct' : ''}
-                {checked && isPicked && !isAnswer ? ' — your answer' : ''}
-              </label>
-            )
-          })}
-          {checked && (
-            <>
-              <p>{q.explanation}</p>
-              <CitationLine
-                refs={q.sourceRefs}
-                sourceLabels={sourceLabels}
-              />
-            </>
-          )}
-        </fieldset>
-      ))}
-      {checked ? (
-        <p role="status">
-          Score: {score} of {unit.quiz.length}.{' '}
-          <button
-            type="button"
-            className="art-button art-button-ghost"
-            onClick={() => {
-              setAnswers({})
-              setChecked(false)
-              recorded.current = false
-            }}
-          >
-            Retake quiz
-          </button>
-        </p>
-      ) : (
-        <p className="art-actions">
-          <button type="button" className="art-button" onClick={check}>
-            Check answers
-          </button>
-        </p>
-      )}
+    <section className="art-card" aria-label="Quiz">
+      <QuizPanel
+        storageKey={`art:quiz:${unit.id}`}
+        questions={unit.quiz.map((q, i) => ({
+          id: `${unit.id}-${i}`,
+          question: q.safetyGate ? `${q.question} (safety)` : q.question,
+          options: q.options,
+          answer: q.answerIndex,
+          why: q.explanation,
+          footer: (
+            <CitationLine refs={q.sourceRefs} sourceLabels={sourceLabels} />
+          ),
+        }))}
+        onComplete={(score, total) => {
+          if (!ctx) return
+          void ctx.post(
+            { type: 'recordQuiz', scope: unit.id, score, total },
+            { reload: false },
+          )
+        }}
+      />
     </section>
   )
 }
@@ -562,116 +458,77 @@ function Practice({
   unit: ArtUnit
   ctx: ArtState | null
 }) {
-  const [response, setResponse] = useState('')
-  const [checked, setChecked] = useState<Record<number, boolean>>({})
-  const [showModel, setShowModel] = useState(false)
-  const [saved, setSaved] = useState(false)
   const practice = unit.practice
-  const score = practice.rubric.filter((_, i) => checked[i]).length
-  const save = async () => {
-    if (!ctx) return
-    const ok = await ctx.post({
-      type: 'saveRubricAttempt',
-      promptId: unit.id,
-      checkedCriteria: practice.rubric
-        .map((_, i) => (checked[i] ? `${unit.id}-c${i + 1}` : null))
-        .filter(Boolean),
-      answers: { response },
-      score,
-      totalPoints: practice.rubric.length,
-      durationSec: 0,
-    })
-    if (ok) setSaved(true)
-  }
+  const [checkedCount, setCheckedCount] = useState(0)
   return (
-    <section aria-labelledby="art-practice" className="art-card">
-      <h2 id="art-practice">Practice</h2>
-      <p>{practice.prompt}</p>
-      {practice.materials &&
-        (typeof practice.materials === 'string' ? (
-          <div>
-            <h3>Materials</h3>
-            <p>{practice.materials}</p>
-          </div>
-        ) : (
-          <p>
-            <b>Materials — Minimal:</b> {practice.materials.minimal}.{' '}
-            <b>Standard:</b> {practice.materials.standard}.
-          </p>
-        ))}
-      {practice.safety && (
-        <p className="art-alert" role="note">
-          Safety: {practice.safety}
-        </p>
-      )}
-      {practice.stepSequence && practice.stepSequence.length > 0 && (
-        <ol>
-          {practice.stepSequence.map((step) => (
-            <li key={step.stage}>{step.action}</li>
-          ))}
-        </ol>
-      )}
-      {practice.selfChecks && practice.selfChecks.length > 0 && (
-        <>
-          <h3>Self-checks</h3>
-          <ul>
-            {practice.selfChecks.map((check) => (
-              <li key={check}>{check}</li>
-            ))}
-          </ul>
-        </>
-      )}
-      <label className="art-response-label" htmlFor="art-practice-response">
-        Your response
-      </label>
-      <textarea
-        id="art-practice-response"
-        className="art-response"
-        rows={8}
-        value={response}
-        onChange={(e) => setResponse(e.target.value)}
+    <section className="art-card" aria-label="Practice">
+      <PracticePanel
+        prompt={<p>{practice.prompt}</p>}
+        extras={
+          <>
+            {practice.materials &&
+              (typeof practice.materials === 'string' ? (
+                <div>
+                  <h3>Materials</h3>
+                  <p>{practice.materials}</p>
+                </div>
+              ) : (
+                <p>
+                  <b>Materials — Minimal:</b> {practice.materials.minimal}.{' '}
+                  <b>Standard:</b> {practice.materials.standard}.
+                </p>
+              ))}
+            {practice.safety && (
+              <p className="art-alert" role="note">
+                Safety: {practice.safety}
+              </p>
+            )}
+            {practice.stepSequence && practice.stepSequence.length > 0 && (
+              <ol>
+                {practice.stepSequence.map((step) => (
+                  <li key={step.stage}>{step.action}</li>
+                ))}
+              </ol>
+            )}
+            {practice.selfChecks && practice.selfChecks.length > 0 && (
+              <>
+                <h3>Self-checks</h3>
+                <ul>
+                  {practice.selfChecks.map((check) => (
+                    <li key={check}>{check}</li>
+                  ))}
+                </ul>
+              </>
+            )}
+            <p className="art-meta">
+              Check each rubric criterion only if your response does it
+              observably.
+            </p>
+          </>
+        }
+        rubric={practice.rubric}
+        model={<p>{practice.modelAnswer}</p>}
+        storageKey={`art:practice:${unit.id}`}
+        saveLabel={`Save attempt (${checkedCount}/${practice.rubric.length})`}
+        saveDisabled={!ctx}
+        onCheckedChange={(checked) =>
+          setCheckedCount(checked.filter(Boolean).length)
+        }
+        onSave={async (state) => {
+          if (!ctx) return false
+          return ctx.post({
+            type: 'saveRubricAttempt',
+            promptId: unit.id,
+            checkedCriteria: practice.rubric
+              .map((_, i) => (state.checked[i] ? `${unit.id}-c${i + 1}` : null))
+              .filter(Boolean),
+            answers: { response: state.attempt },
+            score: state.checkedCount,
+            totalPoints: practice.rubric.length,
+            durationSec: 0,
+          })
+        }}
       />
-      <h3>Self-rubric</h3>
-      <p className="art-meta">
-        Check each criterion only if your response does it observably.
-      </p>
-      {practice.rubric.map((criterion, i) => (
-        <label key={i} className="art-quiz-option">
-          <input
-            type="checkbox"
-            checked={Boolean(checked[i])}
-            onChange={(e) =>
-              setChecked((c) => ({ ...c, [i]: e.target.checked }))
-            }
-          />{' '}
-          {criterion}
-        </label>
-      ))}
-      <p className="art-actions">
-        <button
-          type="button"
-          className="art-button"
-          onClick={() => setShowModel((s) => !s)}
-          aria-expanded={showModel}
-        >
-          {showModel ? 'Hide model answer' : 'Show model answer'}
-        </button>
-        <button
-          type="button"
-          className="art-button"
-          onClick={() => void save()}
-          disabled={!ctx}
-        >
-          Save attempt ({score}/{practice.rubric.length})
-        </button>
-      </p>
-      {saved && <p role="status">Attempt saved.</p>}
-      {showModel && (
-        <div>
-          <h3>Model answer</h3>
-          <p>{practice.modelAnswer}</p>
-        </div>
-      )}
     </section>
   )
 }
@@ -679,6 +536,9 @@ function Practice({
 export function ArtUnitPage(props: ArtUnitPageProps) {
   const { unit, sourceLabels, images, lecture } = props
   const { ctx, error } = useArtState()
+  const [tab, setTab] = useState<'learn' | 'cards' | 'quiz' | 'practice'>(
+    'learn',
+  )
   const status = useMemo(() => {
     const topic = ctx?.state.topics.find((t) => t.topic_id === unit.id)
     return topic?.status === 'done'
@@ -757,7 +617,7 @@ export function ArtUnitPage(props: ArtUnitPageProps) {
             </span>
             <button
               type="button"
-              className="art-button art-button-ghost"
+              className="sf-pill"
               onClick={() =>
                 void ctx.post({
                   type: 'setTopic',
@@ -774,6 +634,19 @@ export function ArtUnitPage(props: ArtUnitPageProps) {
         )}
       </header>
 
+      <ModuleTabs
+        ariaLabel="Unit"
+        tabs={[
+          { id: 'learn', label: 'Learn' },
+          { id: 'cards', label: `Cards (${unit.cards.length})` },
+          { id: 'quiz', label: `Quiz (${unit.quiz.length})` },
+          { id: 'practice', label: 'Practice' },
+        ]}
+        value={tab}
+        onChange={setTab}
+      />
+      {tab === 'learn' ? (
+        <ModulePanel tab="learn">
       <section aria-labelledby="art-entry" className="art-card">
         <h2 id="art-entry">Start here</h2>
         {unit.entry.split(/\n\n+/).map((para, i) => (
@@ -789,7 +662,7 @@ export function ArtUnitPage(props: ArtUnitPageProps) {
       ) : (
         <SharedLecturePlaceholder
           sectionClassName="art-card"
-          message="Short and deep slide lectures are planned for this unit; the reading, visuals, cards, quiz, and practice below are the complete unit meanwhile. The lecture outline:"
+          message="Short and deep slide lectures are planned for this unit; the reading and visuals here and the cards, quiz, and practice tabs are the complete unit meanwhile. The lecture outline:"
           outline={[
             {
               heading: 'Short lecture outline',
@@ -837,10 +710,6 @@ export function ArtUnitPage(props: ArtUnitPageProps) {
         ))}
       </section>
 
-      <Flashcards unit={unit} ctx={ctx} sourceLabels={sourceLabels} />
-      <Quiz unit={unit} ctx={ctx} sourceLabels={sourceLabels} />
-      <Practice unit={unit} ctx={ctx} />
-
       <section aria-labelledby="art-references" className="art-card">
         <h2 id="art-references">References</h2>
         <ul>
@@ -857,6 +726,23 @@ export function ArtUnitPage(props: ArtUnitPageProps) {
           ))}
         </ul>
       </section>
+        </ModulePanel>
+      ) : null}
+      {tab === 'cards' ? (
+        <ModulePanel tab="cards">
+          <Flashcards unit={unit} ctx={ctx} sourceLabels={sourceLabels} />
+        </ModulePanel>
+      ) : null}
+      {tab === 'quiz' ? (
+        <ModulePanel tab="quiz">
+          <Quiz unit={unit} ctx={ctx} sourceLabels={sourceLabels} />
+        </ModulePanel>
+      ) : null}
+      {tab === 'practice' ? (
+        <ModulePanel tab="practice">
+          <Practice unit={unit} ctx={ctx} />
+        </ModulePanel>
+      ) : null}
 
       <nav className="art-prev-next" aria-label="Unit navigation">
         {props.prev && props.prevHref ? (
