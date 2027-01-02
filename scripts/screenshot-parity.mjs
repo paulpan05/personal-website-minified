@@ -5,6 +5,15 @@
  *   node scripts/screenshot-parity.mjs --self-test  fixture checks
  *   node scripts/screenshot-parity.mjs --out DIR    capture + checklist
  *   node scripts/screenshot-parity.mjs --only math --unit math=/algebra
+ *   node scripts/screenshot-parity.mjs --local 3100 --out DIR
+ *     capture the same hosts from a local production server
+ *     (`npm run build && npm run start -- -p 3100`): each document
+ *     request is intercepted and re-fetched from 127.0.0.1 with
+ *     the surface Host header, so host-based routing renders
+ *     exactly as production while the build under test never
+ *     leaves the machine (Chromium host-resolver mapping is
+ *     intercepted by the VM egress proxy and cannot be used).
+ *     Use this before deploy; the default captures production.
  *
  * Why: the Jan 1 2027 UI-parity audit found drift a source gate
  * cannot see (Economics 309px 6-row nav, collapsed chapters, H1
@@ -27,6 +36,7 @@
  * the output, never silently skipped.
  */
 import { mkdirSync, writeFileSync } from 'node:fs'
+import { get as httpGet } from 'node:http'
 import { join } from 'node:path'
 import { planHosts } from './deploy-smoke.mjs'
 
@@ -53,7 +63,7 @@ export const CHECKS = [
  * on the first domain only (twins share the build), plus any
  * --unit paths. Returns [{label, host, path, url, viewport, file}].
  */
-export function shotList(plan, { units = {}, only = '' } = {}) {
+export function shotList(plan, { units = {}, only = '', localPort = 0 } = {}) {
   const live = plan.filter((e) => e.status === 'live')
   const firstDomain = live.length
     ? (live[0].host.endsWith('paulpan.net') ? 'paulpan.net' : 'panpaul.com')
@@ -71,7 +81,9 @@ export function shotList(plan, { units = {}, only = '' } = {}) {
       for (const viewport of VIEWPORTS) {
         shots.push({
           id, label: entry.label, host: entry.host, kind, path,
-          url: `https://${entry.host}${path}`,
+          url: localPort
+            ? `http://127.0.0.1:${localPort}${path}`
+            : `https://${entry.host}${path}`,
           viewport: viewport.name,
           width: viewport.width, height: viewport.height,
           file: `${id}-${kind}-${viewport.name}.png`,
@@ -116,7 +128,22 @@ export function checklistMarkdown(shots, results = {}) {
   return lines.join('\n')
 }
 
-async function capture(shots, outDir) {
+/** Fetch a document from the local server as the surface host. */
+export function localDocument(host, port, path) {
+  return new Promise((resolve, reject) => {
+    httpGet(
+      { host: '127.0.0.1', port, path, headers: { host } },
+      (res) => {
+        const chunks = []
+        res.on('data', (c) => chunks.push(c))
+        res.on('end', () =>
+          resolve({ status: res.statusCode, body: Buffer.concat(chunks) }))
+      },
+    ).on('error', reject)
+  })
+}
+
+async function capture(shots, outDir, { localPort = 0 } = {}) {
   let chromium
   try {
     ;({ chromium } = await import('playwright'))
@@ -132,7 +159,8 @@ async function capture(shots, outDir) {
   mkdirSync(outDir, { recursive: true })
   // The VM reaches the internet through an egress proxy (curl
   // picks it up from the environment; Chromium does not).
-  const proxy = process.env.https_proxy || process.env.HTTPS_PROXY ||
+  const proxy = localPort ? '' :
+    process.env.https_proxy || process.env.HTTPS_PROXY ||
     process.env.http_proxy || process.env.HTTP_PROXY
   let proxyOption = {}
   if (proxy) {
@@ -144,13 +172,35 @@ async function capture(shots, outDir) {
       ...(u.password ? { password: decodeURIComponent(u.password) } : {}),
     } }
   }
-  const browser = await chromium.launch(proxyOption)
+  const browser = await chromium.launch({
+    ...proxyOption,
+    ...(localPort ? { args: ['--no-proxy-server'] } : {}),
+  })
   const results = {}
   try {
     for (const shot of shots) {
       const page = await browser.newPage({
         viewport: { width: shot.width, height: shot.height },
       })
+      if (localPort) {
+        // Host-true local rendering: intercept the document and
+        // re-fetch it with the surface Host header; subresources
+        // load from the local server directly.
+        await page.route(
+          (url) => url.href === shot.url,
+          async (route) => {
+            if (route.request().resourceType() !== 'document') {
+              return route.continue()
+            }
+            const doc = await localDocument(shot.host, localPort, shot.path)
+            await route.fulfill({
+              status: doc.status,
+              contentType: 'text/html; charset=utf-8',
+              body: doc.body,
+            })
+          },
+        )
+      }
       // 'load', not 'networkidle': some surfaces poll and never go
       // idle, which would lose the status and stall the run.
       const response = await page.goto(shot.url, {
@@ -186,7 +236,9 @@ async function capture(shots, outDir) {
       await page.screenshot({ path: join(outDir, shot.file), fullPage: true })
       results[shot.file] = {
         url: shot.url, viewport: shot.viewport,
-        status: response.status(), overflow, error,
+        status: response.status(), overflow,
+        error: error || (response.err
+          ? String(response.err).split('\n')[0] : ''),
       }
       console.log(`${overflow ? 'OVERFLOW' : 'ok      '} ${shot.file} ` +
         `status=${response.status()}${error ? ` error=${error}` : ''}`)
@@ -232,6 +284,11 @@ function selfTest() {
   assert(md.includes('--unit study=/<path>'),
     'missing unit page is an explicit unchecked row, not skipped')
   assert(CHECKS.every((c) => md.includes(c)), 'all parity checks listed')
+  const local = shotList(plan, { localPort: 3100 })
+  assert(local.every((s) => s.url.startsWith('http://127.0.0.1:3100/')),
+    'local shots target the local server')
+  assert(local.some((s) => s.host === 'math.paulpan.net'),
+    'local shots keep the surface host for the Host header')
   console.log(failures ? `SELF-TEST: ${failures} failure(s)` : 'SELF-TEST: PASS')
   return failures ? 1 : 0
 }
@@ -248,7 +305,13 @@ if (isMain) {
     const eq = u.indexOf('=')
     return [u.slice(0, eq), u.slice(eq + 1)]
   }))
-  const shots = shotList(planHosts(), { units, only: argValue('--only', '') })
+  const localArg = args.find((a) => a === '--local' || a.startsWith('--local='))
+  const localPort = !localArg ? 0
+    : localArg.includes('=') ? Number(localArg.split('=')[1])
+    : Number(argValue('--local', '3100')) || 3100
+  const shots = shotList(planHosts(), {
+    units, only: argValue('--only', ''), localPort,
+  })
   if (args.includes('--list')) {
     console.log(checklistMarkdown(shots))
     console.log(`${shots.length} shots`)
@@ -256,5 +319,5 @@ if (isMain) {
   }
   const out = argValue('--out',
     `/tmp/ui-parity-screenshots/${new Date().toISOString().replace(/[:.]/g, '-')}`)
-  process.exit(await capture(shots, out))
+  process.exit(await capture(shots, out, { localPort }))
 }

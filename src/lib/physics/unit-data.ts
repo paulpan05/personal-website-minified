@@ -35,18 +35,17 @@ async function fetchSectionFile(
       const res = await assets.fetch(
         `https://physics-content.local/physics-content/${file}`,
       )
-      if (!res.ok) {
-        throw new Error(
-          `physics: assets fetch ${file} failed with ${res.status}`,
-        )
-      }
-      return (await res.json()) as PhysicsSectionFile
+      if (res.ok) return (await res.json()) as PhysicsSectionFile
+      // Assets miss: under plain `next start`/tests the dev
+      // ASSETS mock points at the (absent) .open-next/assets
+      // directory and 404s every file, so fall through to the
+      // filesystem (same contract as src/lib/content-store.ts).
+      // In a real Worker deploy the filesystem read below fails
+      // too and the error still surfaces.
     }
-  } catch (err) {
-    // A failed assets fetch is a real deploy defect; only fall
-    // through to the filesystem when there is no Worker context
-    // at all (plain `next start`, tests, gates).
-    if (err instanceof Error && err.message.startsWith('physics:')) throw err
+  } catch {
+    // No Worker context at all (plain `next start`, tests,
+    // gates): fall through to the filesystem.
   }
   const { readFile } = await import('node:fs/promises')
   const { join } = await import('node:path')
