@@ -15,28 +15,28 @@
    "entry": {
     "invitation": "A lyric is a short poem that seems to speak in a single voice, here and now.",
     "whyItMatters": "Almost every poem you meet will be called lyric, so the word needs testing rather than trusting. Sappho, Du Fu, and Dickinson each break a different part of the usual definition, which is exactly why they are useful.",
-    "shortAnswer": "A lyric is usually described as a short poem in one voice, expressing feeling in the present moment rather than telling a long story. The name comes from the Greek lyre, the instrument that once accompanied sung verse, so song is built into the idea. Sappho, writing on Lesbos around 600 BCE, fits the song origin but survives only in fragments, so her voice reaches us broken by loss. Du Fu, an eighth-century Chinese poet, writes short regulated poems that mix private grief with public disaster, testing the idea that lyric is purely personal. Emily Dickinson writes brief, hymn-like stanzas that address Death, God, or nobody visible, testing the idea that a lyric speaker is simply the poet speaking. A workable definition is therefore about a staged voice and a concentrated moment, not about sincerity or length alone.",
+    "shortAnswer": "A lyric is usually described as a short poem in one voice, expressing feeling in the present moment rather than telling a long story. The name comes from the Greek lyre, the instrument that once accompanied sung verse, so song is built into the idea. Sappho, writing on Lesbos around 600 BCE, fits the song origin, but most of her work survives in fragments — the 'Ode to Aphrodite' is a substantially complete exception — so her voice mostly reaches us broken by loss. Du Fu, an eighth-century Chinese poet, writes short regulated poems that mix private grief with public disaster, testing the idea that lyric is purely personal. Emily Dickinson writes brief, hymn-like stanzas whose staged speaker may narrate an encounter with Death in the third person (personification, not direct address to Death) or turn toward God or nobody visible, testing the idea that a lyric speaker is simply the poet speaking; a staged speaker does not by itself prove insincerity. A workable definition is therefore about a staged voice and a concentrated moment, not about sincerity or length alone.",
     "canSay": [
      "Lyric names a staged voice and concentrated moment, not raw sincerity.",
-     "Sappho's fragments show how loss itself shapes the lyric voice we hear.",
+     "Sappho's mostly fragmentary survival — with the substantially complete 'Ode to Aphrodite' as the exception — shows how loss itself shapes the lyric voice we hear.",
      "Du Fu and Dickinson both stretch lyric beyond private feeling."
     ],
     "shouldNotClaim": [
      "Do not claim the lyric speaker is always the poet in person.",
      "Do not claim every short poem in every culture is lyric in the Greek sense."
     ],
-    "sixtySeconds": "Lyric began as song to the lyre, and it still feels like one voice speaking now. Sappho, Du Fu, and Dickinson each bend that idea — through fragments, public grief, and strange address. So define lyric by staged voice and concentration, not by sincerity."
+    "sixtySeconds": "Lyric began as song to the lyre, and it still feels like one voice speaking now. Sappho, Du Fu, and Dickinson each bend that idea — through mostly fragmentary survival, public grief, and a staged speaker who narrates Death rather than addressing him. So define lyric by staged voice and concentration, not by sincerity alone."
    },
    "primary": {
-    "work": "Sappho fragments; Emily Dickinson poems; Du Fu poems in translation",
+    "work": "Sappho poems and fragments; Emily Dickinson poems; Du Fu poems in translation",
     "edition": "Sappho trans. Henry Thornton Wharton (1885), via Internet Archive; Dickinson 1890s public-domain texts via Project Gutenberg (later Johnson/Franklin texts, with their dashes and capitals, are not the public-domain wording); Du Fu in Witter Bynner and Kiang Kang-hu, The Jade Mountain (1929)",
     "translator": "Henry Thornton Wharton (Sappho); Witter Bynner with Kiang Kang-hu (Du Fu)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
-     "text": "Because I could not stop for Death,\nHe kindly stopped for me;\nThe carriage held but just ourselves\nAnd immortality.",
+     "text": "Because I could not stop for Death,\nHe kindly stopped for me;\nThe carriage held but just ourselves\nAnd Immortality.",
      "attribution": "Emily Dickinson, poem beginning \"Because I could not stop for Death\", 1890 public-domain text (Project Gutenberg); wording and punctuation differ from later scholarly editions"
     },
-    "readingNote": "Read the Dickinson excerpt first, aloud, then a handful of Dickinson poems in the 1890s public-domain texts, several Sappho fragments in Wharton’s translation, and two or three Du Fu poems in Bynner and Kiang Kang-hu’s The Jade Mountain (1929, public domain in the US; check local term elsewhere). Anne Carson’s modern Sappho (If Not, Winter, 2002) is in copyright: library copy, brief quotation only. Note where the 1890 Dickinson text differs from modern editions before quoting dashes or capitals."
+    "readingNote": "Read the Dickinson excerpt first, aloud, then a handful of Dickinson poems in the 1890s public-domain texts, several Sappho poems and fragments in Wharton’s translation, including the substantially complete 'Ode to Aphrodite', and two or three Du Fu poems in Bynner and Kiang Kang-hu’s The Jade Mountain (1929, public domain in the US; check local term elsewhere). Anne Carson’s modern Sappho (If Not, Winter, 2002) is in copyright: library copy, brief quotation only. Note where the 1890 Dickinson text differs from modern editions before quoting dashes or capitals: in the excerpt as printed in the 1890 Project Gutenberg text, 'Immortality' is capitalised, so do not build a reading on a lower-case abstraction there."
    },
    "sections": [
     {
@@ -77,7 +77,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "In the excerpt, Death is a courteous carriage driver: 'kindly stopped' makes dying sound like good manners, which is more unsettling than horror would be.",
+       "text": "In the excerpt, Death is a courteous carriage driver: 'kindly stopped' makes dying sound like good manners, which is more unsettling than horror would be. The speaker narrates Death's actions in the third person rather than addressing him, so this is personification, not apostrophe to Death.",
        "sourceRefs": [
         {
          "sourceId": "dickinson-pd",
@@ -86,7 +86,7 @@
        ]
       },
       {
-       "text": "The carriage holds 'just ourselves / And immortality': in the 1890 text the abstraction is lower-case and the line is end-stopped, so claims built on dashes and capitals belong to later editions, not to the text quoted here.",
+       "text": "The carriage holds 'just ourselves / And Immortality': in the 1890 text 'Immortality' is capitalised and the line is end-stopped, so an edition-sensitive reading must start from that capital; claims built on other dashes or capitals belong to the editions that actually print them, not to a lower-case abstraction invented for this text.",
        "sourceRefs": [
         {
          "sourceId": "dickinson-pd",
@@ -95,7 +95,7 @@
        ]
       },
       {
-       "text": "Sappho's surviving lines often break mid-image; reading them means deciding how much of the voice is Sappho and how much is the gap.",
+       "text": "Most of Sappho's surviving lines break mid-image — the substantially complete 'Ode to Aphrodite' is the exception — so reading her usually means deciding how much of the voice is Sappho and how much is the gap.",
        "sourceRefs": [
         {
          "sourceId": "wharton-sappho",
@@ -128,7 +128,7 @@
        ]
       },
       {
-       "text": "Address is a formal device: apostrophe to Death, a beloved, or a god stages an overheard speech, in John Stuart Mill's phrase, rather than a diary entry.",
+       "text": "Address is a formal device: apostrophe to a beloved or a god (in some poems, to Death) stages an overheard speech, in John Stuart Mill's phrase, rather than a diary entry. Merely narrating a personified figure, as Dickinson's speaker does with Death in the excerpt, is not apostrophe.",
        "sourceRefs": [
         {
          "sourceId": "culler-lyric",
@@ -161,11 +161,19 @@
        ]
       },
       {
-       "text": "Bynner and Kiang Kang-hu present Du Fu's regulated poems as both personal lament and public, historically engaged witness; Culler and Jackson, by contrast, warn against reading that witness as a transparent lyric 'I', and the poems sustain the tension.",
+       "text": "Bynner and Kiang Kang-hu present Du Fu's regulated poems as both personal lament and public, historically engaged witness. Applying Culler's and Jackson's frameworks to Du Fu is this module's move, not a claim that either critic wrote on Du Fu: on that application, the witness is read as a staged voice rather than a transparent lyric 'I', and the poems sustain the tension.",
        "sourceRefs": [
         {
          "sourceId": "dufu-bynner",
          "locator": "Du Fu, 'A Spring View', in Bynner and Kiang Kang-hu's translation"
+        },
+        {
+         "sourceId": "culler-lyric",
+         "locator": "ch. 5, 'Lyric Address', section 'Apostrophe' (framework applied here to Du Fu; not a Culler claim about Du Fu)"
+        },
+        {
+         "sourceId": "jackson-dickinson",
+         "locator": "ch. 1, 'Dickinson Undone', sections 'Lyric Context' and 'The Archive' (framework applied here; not a Jackson claim about Du Fu)"
         }
        ]
       }
@@ -185,7 +193,7 @@
        ]
       },
       {
-       "text": "Fragmentary survival (Sappho) and posthumous editing (Dickinson) mean the 'voice' is partly reconstructed; claims about intention need that caveat.",
+       "text": "Mostly fragmentary survival (Sappho, with the 'Ode to Aphrodite' as a substantially complete exception) and posthumous editing (Dickinson) mean the 'voice' is partly reconstructed; claims about intention need that caveat.",
        "sourceRefs": [
         {
          "sourceId": "jackson-dickinson",
@@ -207,7 +215,7 @@
      },
      {
       "label": "Addressee",
-      "detail": "Beloved, god, Death, or an absent other"
+      "detail": "Beloved, god, or absent other, when directly addressed; a narrated figure such as Death in the Dickinson excerpt is not thereby an addressee"
      },
      {
       "label": "Overhearer",
@@ -271,7 +279,7 @@
     {
      "id": "PO1-C2",
      "front": "What is apostrophe in lyric?",
-     "back": "Direct address to an absent, dead, or abstract being, as if it could hear.",
+     "back": "Direct address to an absent, dead, or abstract being, as if it could hear. Narrating a personified Death, as in the Dickinson excerpt, is not apostrophe.",
      "sourceRefs": [
       {
        "sourceId": "culler-lyric",
@@ -281,8 +289,8 @@
     },
     {
      "id": "PO1-C3",
-     "front": "Why is Sappho read in fragments?",
-     "back": "Most of her work is lost; lines survive in quotations and damaged papyri.",
+     "front": "Why is most of Sappho read in fragments?",
+     "back": "Most of her work is lost; lines survive in quotations and damaged papyri, with the 'Ode to Aphrodite' substantially complete as the exception.",
      "sourceRefs": [
       {
        "sourceId": "wharton-sappho",
@@ -353,7 +361,7 @@
       "a violent figure who seizes the speaker"
      ],
      "correct": 2,
-     "explanation": "'He kindly stopped for me' makes Death a polite carriage driver, which creates the poem's calm unease.",
+     "explanation": "'He kindly stopped for me' makes Death a polite carriage driver, which creates the poem's calm unease; the speaker narrates Death in the third person and does not address him.",
      "sourceRefs": [
       {
        "sourceId": "dickinson-pd",
@@ -425,7 +433,7 @@
       "translations made in her own lifetime"
      ],
      "correct": 2,
-     "explanation": "Only fragments survive, in later quotations and damaged papyri.",
+     "explanation": "Most of Sappho's poems survive as fragments, in later quotations and damaged papyri — hence 'mainly', not 'only': the 'Ode to Aphrodite' survives substantially complete.",
      "sourceRefs": [
       {
        "sourceId": "wharton-sappho",
@@ -437,7 +445,7 @@
    "practice": {
     "id": "PO1-P1",
     "title": "Test the definition",
-    "prompt": "Take one Sappho fragment, one Du Fu poem, and the Dickinson excerpt. Argue which feature of lyric — voice, brevity, song, present moment — each poem keeps and which it breaks.",
+    "prompt": "Take one Sappho poem or fragment (noting whether it is the substantially complete 'Ode to Aphrodite' or a fragment), one Du Fu poem, and the Dickinson excerpt. Argue which feature of lyric — voice, brevity, song, present moment — each poem keeps and which it breaks.",
     "answerSections": [
      {
       "id": "claim",
@@ -476,8 +484,8 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Lyric is best defined by a staged voice in a concentrated present, because all three poets keep that while breaking sincerity, privacy, or completeness.",
-     "evidence": "Sappho's 'Ode to Aphrodite' (Wharton [1]) keeps present-tense address to the goddess and survives essentially complete through quotation by Dionysius of Halicarnassus, unlike most Sappho fragments, which break mid-line; Du Fu's 'A Spring View' (Bynner and Kiang Kang-hu) keeps the staged witness in regulated couplets while breaking privacy, joining a sundered country to white hair; Dickinson's carriage poem keeps hymn-metre address to Death while breaking sincerity, since the 'I' is a staged speaker in an 1890 edited text.",
+     "claim": "Lyric is best defined by a staged voice in a concentrated present, because all three poets keep that while testing assumptions about sincerity, privacy, or completeness; a staged voice need not be insincere.",
+     "evidence": "Sappho's 'Ode to Aphrodite' (Wharton [1]) keeps present-tense address to the goddess and survives essentially complete through quotation by Dionysius of Halicarnassus, unlike most Sappho fragments, which break mid-line; Du Fu's 'A Spring View' (Bynner and Kiang Kang-hu) keeps the staged witness in regulated couplets while breaking privacy, joining a sundered country to white hair; Dickinson's carriage poem keeps hymn metre while its staged 'I' narrates Death in the third person — personification without direct address — in an 1890 edited text whose capitalised 'Immortality' must be quoted as printed; staging tests equating speaker with poet, without proving insincerity.",
      "counter": "A rival says lyric simply means short and emotional; but that cannot explain why a short narrative ballad feels different, nor why Du Fu's public matter still reads as lyric."
     },
     "sourceRefs": [
