@@ -45,35 +45,15 @@ export function middleware(request: NextRequest): NextResponse {
       headers: { 'content-type': 'text/html; charset=utf-8' },
     })
   }
-  return NextResponse.json({ error: 'not found' }, { status: 404 })
+  const path = request.nextUrl.pathname
+  if (/-content(\/|$)/.test(path)) {
+    return NextResponse.json({ error: 'not found' }, { status: 404 })
+  }
+  return NextResponse.next()
 }
 
 export const config = {
-  matcher: [
-    '/physics-content/:path*',
-    '/biology-content/:path*',
-    '/geography-content/:path*',
-    '/history-content/:path*',
-    '/art-content/:path*',
-    '/literature-content/:path*',
-    '/earth-astronomy-content/:path*',
-    '/faithtech-content/:path*',
-    '/math-content/:path*',
-    '/economics-content/:path*',
-    '/etch-content/:path*',
-    '/writing-content/:path*',
-    '/apologetics-content/:path*',
-    '/study-content/:path*',
-    // Not-live surface hosts, kept in sync with
-    // NOT_LIVE_SURFACE_HOSTS in src/lib/study/hosts.ts. Written
-    // out literally: Next requires a statically analyzable matcher.
-    { source: '/:path*', has: [{ type: 'host', value: 'chemistry.paulpan.net' }] },
-    { source: '/:path*', has: [{ type: 'host', value: 'chemistry.panpaul.com' }] },
-    { source: '/:path*', has: [{ type: 'host', value: 'philosophy.paulpan.net' }] },
-    { source: '/:path*', has: [{ type: 'host', value: 'philosophy.panpaul.com' }] },
-    { source: '/:path*', has: [{ type: 'host', value: 'language.paulpan.net' }] },
-    { source: '/:path*', has: [{ type: 'host', value: 'language.panpaul.com' }] },
-    { source: '/:path*', has: [{ type: 'host', value: 'practical-life.paulpan.net' }] },
-    { source: '/:path*', has: [{ type: 'host', value: 'practical-life.panpaul.com' }] },
-  ],
+  // OpenNext ignores `has: host` matchers (they matched every host and
+  // 404ed all surfaces, 2027-01-02); host checks happen in middleware.
+  matcher: ['/((?!_next/static|_next/image|favicon.ico).*)'],
 }
