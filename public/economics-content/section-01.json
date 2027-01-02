@@ -13112,7 +13112,7 @@
    "unitId": "models-optimisation-equilibrium",
    "question": "In a strategic game, a Nash equilibrium is an outcome where:",
    "options": [
-    "Every player earns the same payoff as the others",
+    "Every player earns the same payoff as every other player",
     "Prices clear every market in the economy at once",
     "The outcome is efficient and fair for all players",
     "No player gains by deviating alone, given others' choices"
@@ -13150,7 +13150,7 @@
    "unitId": "models-optimisation-equilibrium",
    "question": "Comparative statics after a tax is introduced establishes:",
    "options": [
-    "That welfare must have fallen",
+    "That welfare must have fallen after the tax",
     "That quantity cannot change",
     "The new equilibrium vs the old",
     "How fast prices adjust daily"
@@ -13169,7 +13169,7 @@
    "unitId": "models-optimisation-equilibrium",
    "question": "CORE and Varian differ mainly in this unit's material by:",
    "options": [
-    "Varian rejecting optimisation ideas",
+    "Varian rejecting optimisation ideas in favour of institutions",
     "Sequencing and framing of the same template",
     "CORE using no models at all",
     "CORE rejecting equilibrium ideas"
@@ -13189,7 +13189,7 @@
    "question": "At an interior optimum with a smooth objective, a small reallocation must have:",
    "options": [
     "Marginal gain equal to marginal cost",
-    "Marginal gain above marginal cost",
+    "Marginal gain above marginal cost at the optimum",
     "Marginal gain below marginal cost",
     "Zero total gain from the choice"
    ],
@@ -13208,7 +13208,7 @@
    "question": "Demand is Q=100-10P. At P=8, own-price elasticity equals:",
    "options": [
     "Minus a quarter there",
-    "Minus one at that point",
+    "Minus one at that point on the demand curve",
     "Minus ten at that point",
     "Minus four at that point"
    ],
@@ -13447,7 +13447,7 @@
    "options": [
     "Marginal abatement cost at the cap",
     "Total cost of the whole cap",
-    "Average damage from all emissions",
+    "Average damage from all emissions under the cap",
     "Price of carbon in any market"
    ],
    "correct": 0,
@@ -13537,7 +13537,7 @@
    "unitId": "preferences-utility",
    "question": "Diminishing MRS is equivalent, for smooth convex preferences, to:",
    "options": [
-    "Diminishing marginal utility always",
+    "Diminishing marginal utility in every representation",
     "Utility being a cardinal measure",
     "Indifference curves bowing to the origin",
     "Income effects being exactly zero"

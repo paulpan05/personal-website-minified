@@ -163,7 +163,7 @@ export const ECONOMICS_COUNTS: Record<number, EconomicsSectionCounts> = {
 
 export const ECONOMICS_CONTENT_PIN: ContentPin = {
  "surface": "economics",
- "version": "ab055029ca64d1df",
+ "version": "d9727e3afc425e8d",
  "counts": {
   "sections": 32,
   "units": 207,
@@ -172,8 +172,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "section-01": {
-   "sha256": "ae8293594cba2e6f79854227f97888e8b27b9193ea2549e0737f77a65480934f",
-   "bytes": 549768,
+   "sha256": "fa171eea1ac04c7ae374f3013f0e586494c4d5f5f3e73264f4665322238da463",
+   "bytes": 549882,
    "units": 18
   },
   "section-01-rubrics": {
@@ -212,8 +212,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-05": {
-   "sha256": "f7c136a6f82ec9fe04b188d2458117cac22936e470dfe8fff1b3899806a9fe4c",
-   "bytes": 391215,
+   "sha256": "ab66d9f0467d65781c4e77ed8b4e2c8bf8e519facfd281bd92c8a65981a5bd31",
+   "bytes": 391241,
    "units": 10
   },
   "section-05-rubrics": {

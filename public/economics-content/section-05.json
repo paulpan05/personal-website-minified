@@ -7731,7 +7731,7 @@
    "unitId": "what-behavioral-economics-is-and-is-not",
    "question": "A laboratory effect found with small stakes in students should be reported as:",
    "options": [
-    "A welfare conclusion about optimal policy design",
+    "A welfare conclusion about optimal policy design in general",
     "Evidence from that design, sample, and stake level",
     "A population magnitude for all adults everywhere",
     "Proof that markets cannot correct the behaviour"
@@ -8382,7 +8382,7 @@
    "question": "Outcome-based and intention-based fairness models differ when:",
    "options": [
     "Same outcome arises from different choice sets",
-    "Both players receive exactly equal payoffs",
+    "Both players receive exactly equal payoffs in the outcome",
     "The game is played only once anonymously",
     "Payoffs are identical in every respect"
    ],
