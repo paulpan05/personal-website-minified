@@ -22,6 +22,7 @@ import {
   MathPractice,
   MathProgressSummary,
   MathQuiz,
+  MathUnitShell,
   MathUnitStatus,
 } from './MathInteractive'
 import { MathLecture } from './MathLecture'
@@ -382,113 +383,116 @@ export function MathUnitPage({
         <MathUnitStatus unitId={unit.id} />
       </header>
 
-      {unit.prereqs.length ? (
-        <section aria-labelledby="math-prereqs">
-          <h2 id="math-prereqs">Before this unit</h2>
-          <ul>
-            {unit.prereqs.map((id) => {
-              const loc = findMathUnitAnywhere(id)
-              return (
-                <li key={id}>
-                  {loc ? (
-                    <Link href={`${basePath}/${loc.section.id}/${loc.unit.id}`}>
-                      <MathInline text={loc.unit.title} />
-                    </Link>
-                  ) : (
-                    id
-                  )}
-                </li>
-              )
-            })}
-          </ul>
-        </section>
-      ) : null}
+      <MathUnitShell
+        cardCount={unit.cards.length}
+        quizCount={unit.quiz.length}
+        practiceCount={unit.practice.length}
+        learn={
+          <>
+            {unit.prereqs.length ? (
+              <section aria-labelledby="math-prereqs">
+                <h2 id="math-prereqs">Before this unit</h2>
+                <ul>
+                  {unit.prereqs.map((id) => {
+                    const loc = findMathUnitAnywhere(id)
+                    return (
+                      <li key={id}>
+                        {loc ? (
+                          <Link href={`${basePath}/${loc.section.id}/${loc.unit.id}`}>
+                            <MathInline text={loc.unit.title} />
+                          </Link>
+                        ) : (
+                          id
+                        )}
+                      </li>
+                    )
+                  })}
+                </ul>
+              </section>
+            ) : null}
 
-      <section aria-labelledby="math-objectives">
-        <h2 id="math-objectives">Objectives</h2>
-        <ul>
-          {unit.objectives.map((objective, i) => (
-            <MathText key={i} text={objective} as="li" />
-          ))}
-        </ul>
-      </section>
+            <section aria-labelledby="math-objectives">
+              <h2 id="math-objectives">Objectives</h2>
+              <ul>
+                {unit.objectives.map((objective, i) => (
+                  <MathText key={i} text={objective} as="li" />
+                ))}
+              </ul>
+            </section>
 
-      <MathLecture
-        sectionId={section.id}
-        unitId={unit.id}
-        title={plainMathText(unit.title)}
+            <MathLecture
+              sectionId={section.id}
+              unitId={unit.id}
+              title={plainMathText(unit.title)}
+            />
+
+            <section aria-labelledby="math-study">
+              <h2 id="math-study">Study</h2>
+              {unit.blocks.map((block, i) => (
+                <BlockView key={i} section={section} block={block} />
+              ))}
+              {(() => {
+                const note = codeNoteDisplay(unit.codeNote)
+                return (
+                  <p className="math-meta">
+                    {note.label}: <MathInline text={note.text} />
+                  </p>
+                )
+              })()}
+            </section>
+
+            <section aria-labelledby="math-sources">
+              <h2 id="math-sources">Sources</h2>
+              <ul className="math-sources">
+                {section.sources.map((source) => (
+                  <li key={source.id}>
+                    <cite>
+                      <MathInline text={source.title} />
+                    </cite>{' '}
+                    — <MathInline text={source.author} /> (
+                    <MathInline text={source.publisher} />)
+                  </li>
+                ))}
+              </ul>
+            </section>
+          </>
+        }
+        cards={
+          <MathCards
+            unitId={unit.id}
+            cards={unit.cards.map((card) => ({
+              frontHtml: renderMathText(card.front),
+              backHtml: renderMathText(card.back),
+              sourceHtml: renderMathText(mathSourceLabel(section, card.sourceRefs)),
+            }))}
+          />
+        }
+        quiz={
+          <MathQuiz
+            sectionId={section.id}
+            unitId={unit.id}
+            items={unit.quiz.map((item) => ({
+              qHtml: renderMathText(item.q),
+              optionsHtml: item.options.map((o) => renderMathText(o)),
+              answer: item.answer,
+              explanationHtml: renderMathText(item.explanation),
+              sourceHtml: renderMathText(mathSourceLabel(section, item.sourceRefs)),
+            }))}
+          />
+        }
+        practice={
+          <MathPractice
+            unitId={unit.id}
+            items={unit.practice.map((item) => ({
+              kind: item.kind,
+              promptHtml: renderMathText(item.prompt),
+              rubricHtml: item.rubric.map((r) => renderMathText(r)),
+              solutionHtml: renderRichText(item.solution),
+              sourceHtml: renderMathText(mathSourceLabel(section, item.sourceRefs)),
+            }))}
+          />
+        }
       />
-
-      <section aria-labelledby="math-study" className="math-study">
-        <h2 id="math-study">Study</h2>
-        {unit.blocks.map((block, i) => (
-          <BlockView key={i} section={section} block={block} />
-        ))}
-        {(() => {
-          const note = codeNoteDisplay(unit.codeNote)
-          return (
-            <p className="math-meta">
-              {note.label}: <MathInline text={note.text} />
-            </p>
-          )
-        })()}
-      </section>
-
-      <section aria-labelledby="math-cards">
-        <h2 id="math-cards">Flashcards</h2>
-        <MathCards
-          unitId={unit.id}
-          cards={unit.cards.map((card) => ({
-            frontHtml: renderMathText(card.front),
-            backHtml: renderMathText(card.back),
-            sourceHtml: renderMathText(mathSourceLabel(section, card.sourceRefs)),
-          }))}
-        />
-      </section>
-
-      <section aria-labelledby="math-quiz">
-        <h2 id="math-quiz">Quiz</h2>
-        <MathQuiz
-          sectionId={section.id}
-          unitId={unit.id}
-          items={unit.quiz.map((item) => ({
-            qHtml: renderMathText(item.q),
-            optionsHtml: item.options.map((o) => renderMathText(o)),
-            answer: item.answer,
-            explanationHtml: renderMathText(item.explanation),
-            sourceHtml: renderMathText(mathSourceLabel(section, item.sourceRefs)),
-          }))}
-        />
-      </section>
-
-      <section aria-labelledby="math-practice">
-        <h2 id="math-practice">Practice</h2>
-        <MathPractice
-          unitId={unit.id}
-          items={unit.practice.map((item) => ({
-            kind: item.kind,
-            promptHtml: renderMathText(item.prompt),
-            rubricHtml: item.rubric.map((r) => renderMathText(r)),
-            solutionHtml: renderRichText(item.solution),
-            sourceHtml: renderMathText(mathSourceLabel(section, item.sourceRefs)),
-          }))}
-        />
-      </section>
-
-      <section aria-labelledby="math-sources">
-        <h2 id="math-sources">Sources</h2>
-        <ul className="math-sources">
-          {section.sources.map((source) => (
-            <li key={source.id}>
-              <cite>
-                <MathInline text={source.title} />
-              </cite>{' '}
-              — <MathInline text={source.author} /> (
-              <MathInline text={source.publisher} />)
-            </li>
-          ))}
-        </ul>
-      </section>
 
       {next ? (
         <p className="math-next">

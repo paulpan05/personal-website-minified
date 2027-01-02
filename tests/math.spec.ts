@@ -4,6 +4,10 @@ import { join } from "node:path";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { MathDiagram } from "../src/components/Math/MathDiagram";
+import {
+	mathQuizLoadValue,
+	mathQuizSaveValue,
+} from "../src/components/Math/MathInteractive";
 import { formatTick, validateDiagramData } from "../src/lib/math/diagram";
 import {
 	MATH_ABSENCE_PATTERN,
@@ -325,6 +329,48 @@ test("host guards: math pages serve only on math/dev hosts", async ({
 	}
 });
 
+test("quiz storage bridge: legacy submitted shape round-trips", () => {
+	// Legacy in-progress draft resumes at the first open question.
+	expect(
+		JSON.parse(
+			mathQuizLoadValue(
+				JSON.stringify({ answers: [1, null], submitted: false, recorded: false }),
+				2,
+			)!,
+		),
+	).toEqual({ answers: [1, null], position: 1, recorded: false });
+	// All answered but never submitted: resume on the last question,
+	// do not auto-finish/record on open.
+	expect(
+		JSON.parse(
+			mathQuizLoadValue(
+				JSON.stringify({ answers: [1, 0], submitted: false, recorded: false }),
+				2,
+			)!,
+		),
+	).toEqual({ answers: [1, 0], position: 1, recorded: false });
+	// Legacy submitted draft restores as the finished position.
+	expect(
+		JSON.parse(
+			mathQuizLoadValue(
+				JSON.stringify({ answers: [1, 0], submitted: true, recorded: true }),
+				2,
+			)!,
+		),
+	).toEqual({ answers: [1, 0], position: 2, recorded: true });
+	// New writes keep the legacy submitted flag alongside position.
+	expect(
+		JSON.parse(
+			mathQuizSaveValue(
+				JSON.stringify({ answers: [1, 0], position: 2, recorded: true }),
+				2,
+			),
+		),
+	).toEqual({ answers: [1, 0], submitted: true, recorded: true, position: 2 });
+	expect(mathQuizLoadValue(null, 2)).toBeNull();
+	expect(mathQuizLoadValue("not json", 2)).toBe("not json");
+});
+
 test("rendered unit: math typeset, no raw TeX, noindex, quiz persists", async ({
 	page,
 }) => {
@@ -342,14 +388,43 @@ test("rendered unit: math typeset, no raw TeX, noindex, quiz persists", async ({
 	expect(text).not.toContain("$\\");
 	// No lecture metadata uploaded yet: no broken empty player.
 	expect(await page.locator("video").count()).toBe(0);
-	// Quiz answer survives refresh.
-	const firstOption = page.locator(".math-quiz-option input").first();
-	await firstOption.check();
+	// Unit shell: Learn / Cards / Quiz / Practice shared tabs,
+	// lecture inside Learn (no separate Lecture tab).
+	await expect(page.getByRole("tab", { name: /^Learn$/ })).toHaveAttribute(
+		"aria-selected",
+		"true",
+	);
+	await expect(page.getByRole("tab", { name: /^Cards \(\d+\)$/ })).toBeVisible();
+	await expect(page.getByRole("tab", { name: /^Quiz \(\d+\)$/ })).toBeVisible();
+	await expect(
+		page.getByRole("tab", { name: /^Practice \(\d+\)$/ }),
+	).toBeVisible();
+	await expect(page.getByRole("tab", { name: /Lecture/ })).toHaveCount(0);
+	// Quiz answer survives refresh under the legacy storage key/shape.
+	await page.getByRole("tab", { name: /^Quiz / }).click();
+	await page.locator(".sf-quiz-option").first().click();
+	await expect(page.locator(".sf-quiz-option").first()).toHaveAttribute(
+		"aria-pressed",
+		"true",
+	);
+	const draft = await page.evaluate(
+		(key) => JSON.parse(window.localStorage.getItem(key) ?? "null"),
+		`math:quiz:${section.id}:${unit.id}`,
+	);
+	expect(draft.submitted).toBe(false);
+	expect(draft.position).toBe(0);
+	expect(typeof draft.answers[0]).toBe("number");
 	await page.reload();
-	await expect(page.locator(".math-quiz-option input").first()).toBeChecked();
-	// Card flip reveals the back.
-	await page.locator(".math-flashcard").click();
-	await expect(page.locator(".math-flashcard")).toContainText("Back — tap to flip");
+	await page.getByRole("tab", { name: /^Quiz / }).click();
+	await expect(page.locator(".sf-quiz-option").first()).toHaveAttribute(
+		"aria-pressed",
+		"true",
+	);
+	// Shared flashcard deck reveals the back + grade pills.
+	await page.getByRole("tab", { name: /^Cards / }).click();
+	await page.getByRole("button", { name: "Reveal answer" }).click();
+	await expect(page.getByRole("button", { name: "Again" })).toBeVisible();
+	await expect(page.getByRole("button", { name: "Known" })).toBeVisible();
 });
 
 test("390px: hub and unit have no page-level horizontal overflow", async ({
@@ -603,8 +678,16 @@ test("rendered solution: code block with indentation, no fences", async ({
 	}
 	expect(target).not.toBeNull();
 	await page.goto(`${ORIGIN}/math/${target!.section}/${target!.unit}`);
-	await page.getByRole("button", { name: "Show rubric" }).nth(target!.index).click();
-	await page.getByRole("button", { name: "Show model solution" }).click();
+	// Multi-item PracticePanel: attempt first, then reveal the model.
+	await page.getByRole("tab", { name: /^Practice / }).click();
+	await page
+		.locator(".sf-textarea")
+		.nth(target!.index)
+		.fill("My attempt at this problem.");
+	await page
+		.getByRole("button", { name: "Show model solution" })
+		.nth(target!.index)
+		.click();
 	const code = page.locator(".math-solution-code pre code").first();
 	await expect(code).toBeVisible();
 	const codeText = await code.innerText();

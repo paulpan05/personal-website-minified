@@ -14,6 +14,12 @@ the 17-section plan; later waves add content files only.
   plans (Normal/Accelerated), and global paths (Spine,
   Engineer/ML, Pure, Applied) derive from the registry — never
   hardcode counts.
+- Unit shell: shared Study-form Learn / Cards / Quiz / Practice
+  tabs (lecture inside Learn; FlashcardDeck, QuizPanel,
+  one PracticePanel per problem). Quiz drafts keep the legacy
+  `math:quiz:<section>:<unit>` key and `{answers, submitted,
+  recorded}` shape via a storage adapter; gradeCard /
+  recordQuiz / savePractice payloads are unchanged.
 - Unit anatomy: plain-English entry, objectives, blocks
   (heading/para/definition/theorem+proof/example/counterexample/
   warning/list/diagram/code), flashcards, quiz, self-judged
