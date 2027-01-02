@@ -3958,7 +3958,7 @@
      "title": "The net reaction and the barrier",
      "bullets": [
       {
-       "text": "Four protons, mass 4.031 atomic units counting electrons appropriately, become one helium-4 nucleus plus energy: 26.7 megaelectronvolts per helium formed. A solar luminosity of 3.828×10²⁶ watts therefore consumes about 6×10¹¹ kilograms of hydrogen per second, converting roughly 4×10⁹ kilograms per second into radiant energy.",
+       "text": "Four protons become one helium-4 nucleus plus energy: 26.7 megaelectronvolts per helium formed. Counted with atomic masses — four hydrogen atoms, 4.031 atomic mass units, to one helium-4 atom — that 26.7 MeV already includes the annihilation of the two positrons with electrons; counted with bare nuclear masses the annihilation energy must be added explicitly. A solar luminosity of 3.828×10²⁶ watts therefore consumes about 6×10¹¹ kilograms of hydrogen per second, converting roughly 4×10⁹ kilograms per second into radiant energy.",
        "claimIds": [
         "C01"
        ],
@@ -4025,7 +4025,7 @@
        ]
       },
       {
-       "text": "Deuterium then captures a proton to make helium-3, releasing a gamma ray. In the Sun the dominant branch, pp-I, finishes with two helium-3 nuclei combining to helium-4 plus two returned protons, supplying about 86 percent of solar energy; rarer branches through beryllium-7 and boron-8 supply the rest and the diagnostic neutrinos.",
+       "text": "Deuterium then captures a proton to make helium-3, releasing a gamma ray. In the Sun the dominant branch, pp-I, finishes with two helium-3 nuclei combining to helium-4 plus two returned protons and accounts for most pp-chain terminations; rarer branches through beryllium-7 (pp-II) and boron-8 (pp-III) terminate the rest of the pp chain, and the CNO cycle adds about one percent of solar luminosity. Every branch emits neutrinos: the pp neutrinos from the opening step, common to all branches, dominate the solar neutrino flux, while the rarer beryllium-7, boron-8, and CNO neutrinos are the sharper diagnostics of core temperature and composition.",
        "claimIds": [
         "C03"
        ],
@@ -4037,7 +4037,7 @@
        ]
       },
       {
-       "text": "Neutrino losses differ by branch: about two percent of energy in pp-I, more in branches emitting higher-energy neutrinos. The luminosity we see is therefore slightly less than total nuclear generation, and neutrino detectors measure the difference directly, confirming the core power source independent of surface light.",
+       "text": "Neutrino losses differ by branch: about two percent of energy in pp-I, more in branches emitting higher-energy neutrinos. The luminosity we see is therefore slightly less than total nuclear generation. Neutrino detectors do not measure that difference directly; they measure neutrino fluxes and spectra, from which the energy carried away is inferred branch by branch, confirming the core power source independent of surface light.",
        "claimIds": [
         "C08"
        ],
@@ -4133,7 +4133,7 @@
        ]
       },
       {
-       "text": "Solar neutrino measurements, from chlorine and gallium radiochemical detectors to water and scintillator observatories, now match standard-model fluxes branch by branch after neutrino oscillation is included. The pp flux confirms total fusion power; boron-8 flux pins central temperature to about one percent.",
+       "text": "Solar neutrino measurements, from chlorine and gallium radiochemical detectors to water and scintillator observatories, now match standard-model fluxes for the measured components — pp, beryllium-7, boron-8, and CNO neutrinos — after neutrino oscillation is included, with rarer branches such as hep constrained by combined limits rather than individually measured. The pp flux confirms total fusion power; boron-8 flux pins central temperature to about one percent.",
        "claimIds": [
         "C08"
        ],
@@ -4318,7 +4318,7 @@
     {
      "id": "k8",
      "front": "Which solar neutrinos probe central temperature?",
-     "back": "Boron-8 neutrinos, with flux scaling near T²⁰; pp neutrinos measure total fusion power.",
+     "back": "Boron-8 neutrinos, with flux scaling near T²⁰; pp neutrinos, emitted in every branch's opening step, measure total fusion power.",
      "claimIds": [
       "C08"
      ],

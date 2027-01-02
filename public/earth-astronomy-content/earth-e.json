@@ -6202,7 +6202,7 @@
    "sectionTitle": "Surface processes and geomorphology",
    "prereqs": [
     "E42",
-    "E67"
+    "E46"
    ],
    "accelerated": true,
    "hours": 3,

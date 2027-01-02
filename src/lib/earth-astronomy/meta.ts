@@ -8,7 +8,7 @@ import type { EarthAstronomyUnitMeta } from './types'
 
 export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  "surface": "earth-astronomy",
- "version": "ed83220ff0b73183",
+ "version": "f7e76b2def4e22f7",
  "counts": {
   "sections": 19,
   "units": 185,
@@ -17,8 +17,8 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "astronomy-a": {
-   "sha256": "cd9252dfec216803da68980aba17f5ce8f1f6d5300503fa627a1fa9f41d8978a",
-   "bytes": 342901,
+   "sha256": "3d2e268f464e5c6afa8371286e8857134d8f715a99d4992e3ad309606c0fe6cf",
+   "bytes": 344435,
    "units": 12
   },
   "astronomy-b": {
@@ -32,8 +32,8 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 8
   },
   "astronomy-d": {
-   "sha256": "3ccd13ba872c0a3af02e920c9cd6d85ae42714d5744dd7ccf96a09e5175607be",
-   "bytes": 473936,
+   "sha256": "8c3c101bb373b9afe1fad0aef308b8f56ff11b6587b23c4f97456863ccb4aa0c",
+   "bytes": 474778,
    "units": 16
   },
   "astronomy-e": {
@@ -52,18 +52,18 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 10
   },
   "astronomy-h": {
-   "sha256": "616f22318fa509957c6b9feae9929c441c04307ab098ff0a881d8fbf0c444560",
-   "bytes": 288407,
+   "sha256": "cda04f642d337fd6ad1f5221a4a789e9ef3e7a0087c62c74aeef24ead65b29fa",
+   "bytes": 290950,
    "units": 10
   },
   "astronomy-i": {
-   "sha256": "a3b7c28a544b7e7a76cca3c5b941777f1cd4cfd2b8123890b74315944bde8883",
-   "bytes": 178264,
+   "sha256": "4139f0f36b9f545edb9a6a71df9e19526cf07aa3e5288d5595a328c1e5abb66f",
+   "bytes": 178956,
    "units": 6
   },
   "earth-a": {
-   "sha256": "00f28025412b39cf6022ba884dd9950745970b642261cea25c22ee2753dcdd37",
-   "bytes": 229893,
+   "sha256": "a6d6c361fa786209101bf2adc63300615127b6cc79756765ac89e90e909eea17",
+   "bytes": 233379,
    "units": 8
   },
   "earth-b": {
@@ -72,7 +72,7 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 10
   },
   "earth-c": {
-   "sha256": "7276743c24c03b41a3feaa747dde4561e2db1b8d689fc7c730f248b4125bcf4f",
+   "sha256": "d6b959be9e214a1fd358f4d5fe191fb8f9405100138b9f378e9f8c378183da3c",
    "bytes": 394670,
    "units": 14
   },
@@ -82,7 +82,7 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 6
   },
   "earth-e": {
-   "sha256": "5cb937a34a5640e98f8a31da09daa0723ab70ea2aaf972521fe9229753e6a260",
+   "sha256": "752ff3acd6790cb7012b62d1077ed448fbb1f2d41a73b68fa19e9fa2d5f15459",
    "bytes": 269569,
    "units": 10
   },
@@ -92,8 +92,8 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 10
   },
   "earth-g": {
-   "sha256": "29e1dc312a085f1fb403f44d523371facbc2467ddce33b626b15592c4b8281d2",
-   "bytes": 288899,
+   "sha256": "36c55abbda5a7c0c83ba6450795888cc00c9a5b717b6fe2c23e805babc25d8c9",
+   "bytes": 289627,
    "units": 10
   },
   "earth-h": {
@@ -102,8 +102,8 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 10
   },
   "earth-i": {
-   "sha256": "1338614f06fd9a89afee1e6a6020d52f289aabf67402256f2272401ec41dc40c",
-   "bytes": 239332,
+   "sha256": "d34518d161594102b0a40173a08918eb9fb8f0122bc562f8742071fcb4d895be",
+   "bytes": 240732,
    "units": 8
   },
   "earth-j": {
@@ -112,9 +112,9 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 5
   },
   "sources": {
-   "sha256": "2a459da0ff126d30f7a4a0dd7d5fe631c92d3b54435d40e0c1ff8a915673ea5e",
-   "bytes": 14896,
-   "units": 90
+   "sha256": "0c9bec886a322ca48381f4a3730ecfeb844e4b7f3895aae3f68c1a30f3bc63f1",
+   "bytes": 15729,
+   "units": 94
   }
  }
 }
@@ -491,7 +491,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
   "prereqs": [
    "E01",
-   "E28"
+   "E07"
   ],
   "accelerated": true,
   "hours": 3.5,
@@ -933,7 +933,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "sectionTitle": "Surface processes and geomorphology",
   "prereqs": [
    "E42",
-   "E67"
+   "E46"
   ],
   "accelerated": true,
   "hours": 3,
@@ -1196,8 +1196,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "sectionId": "earth-g",
   "sectionTitle": "Oceanography",
   "prereqs": [
-   "E60",
-   "E76"
+   "E60"
   ],
   "accelerated": true,
   "hours": 3.5,
@@ -3233,7 +3232,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "accelerated": false,
   "hours": 3.5,
   "question": "Why do early-universe and local measurements of the expansion rate disagree, and what would resolve the disagreement?",
-  "summary": "The microwave background, interpreted inside LambdaCDM, infers H0 near 67 km/s/Mpc, while the local distance ladder measures near 73. Both chains are laid out with their error budgets, and neither is declared the winner.",
+  "summary": "The microwave background, interpreted inside LambdaCDM, infers H0 near 67 km/s/Mpc, while the local distance ladder measures near 73. Both chains are laid out with their leading error terms, and neither is declared the winner.",
   "cardCount": 10,
   "quizCount": 8
  },
@@ -3288,7 +3287,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "accelerated": true,
   "hours": 4,
   "question": "How does a merging binary's gravitational-wave chirp encode its masses and distance, and how do interferometers detect strains near 10⁻²¹?",
-  "summary": "Inspiralling binaries radiate gravitational waves whose frequency and amplitude rise together. The chirp rate measures a mass combination, the amplitude measures distance, and kilometre-scale interferometers read the strain against a carefully budgeted noise floor.",
+  "summary": "Inspiralling binaries radiate gravitational waves whose frequency and amplitude rise together through inspiral to merger, then ring down with decaying amplitude. The chirp rate measures a mass combination, the amplitude measures distance, and kilometre-scale interferometers read the strain against a carefully budgeted noise floor.",
   "cardCount": 10,
   "quizCount": 8
  },

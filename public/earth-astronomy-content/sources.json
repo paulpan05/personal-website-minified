@@ -449,6 +449,26 @@
    "id": "abbott-gwtc3-2023",
    "half": "astronomy",
    "cite": "Abbott et al. (LIGO/Virgo/KAGRA), GWTC-3: Compact binary coalescences observed by LIGO and Virgo during the second part of the third observing run, Phys. Rev. X 13, 041039 (2023)"
+  },
+  {
+   "id": "renne-2013-kpg",
+   "half": "earth",
+   "cite": "Renne et al., Time Scales of Critical Events Around the Cretaceous-Paleogene Boundary, Science 339, 684-687 (2013)"
+  },
+  {
+   "id": "connelly-2012-cai",
+   "half": "earth",
+   "cite": "Connelly et al., The Absolute Chronology and Thermal Processing of Solids in the Solar Protoplanetary Disk, Science 338, 651-655 (2012)"
+  },
+  {
+   "id": "riess-2022-shoes",
+   "half": "astronomy",
+   "cite": "Riess et al. (SH0ES), A Comprehensive Measurement of the Local Value of the Hubble Constant, ApJ 934, L7 (2022)"
+  },
+  {
+   "id": "riess-2024-jwst-cepheids",
+   "half": "astronomy",
+   "cite": "Riess et al., JWST Observations Reject Unrecognized Crowding of Cepheid Photometry as an Explanation for the Hubble Tension at 8σ Confidence, ApJ Letters 962, L17 (2024)"
   }
  ]
 }

@@ -2471,7 +2471,7 @@
    "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
    "prereqs": [
     "E01",
-    "E28"
+    "E07"
    ],
    "accelerated": true,
    "hours": 3.5,

@@ -24,6 +24,9 @@
  *   section letters per half (derived, not hard-coded counts)
  * - accelerated plan is prerequisite-closed: no accelerated unit lists
  *   a prerequisite outside the accelerated plan
+ * - prerequisites precede the unit in registry order (Earth units then
+ *   Astronomy units, each numeric): the hub advertises every unit in
+ *   order, so a later prerequisite is unreachable on either plan
  * - every diagram has a finished student-facing caption and meaningful
  *   alt text; the internal spec stays compose data and must not be
  *   rendered (component scan: no "Spec:" label, no spec in figcaption)
@@ -254,11 +257,21 @@ export function earthAstronomyGateErrors(units, sources, lectureMetadataByUnit =
     })
   }
 
-  // Accelerated plan prerequisite closure.
+  // Accelerated plan prerequisite closure, and prerequisite order:
+  // registry order is Earth units then Astronomy units, each numeric
+  // (derived from the ids, as in generate-earth-astronomy-content).
+  // The hub advertises every unit in order, so a prerequisite at or
+  // after the unit itself can never have been taken on either plan.
   const byId = new Map(units.map((u) => [u.id, u]))
+  const registryRank = (id) =>
+    (id.startsWith('AS') ? 10000 : 0) + Number(id.replace(/\D/g, ''))
   for (const u of units) {
     for (const pre of u.prereqs ?? []) {
       if (!byId.has(pre)) err(`${u.id}: prerequisite ${pre} does not resolve`)
+      else if (registryRank(pre) >= registryRank(u.id))
+        err(
+          `${u.id}: prerequisite ${pre} does not precede it in registry order`,
+        )
       else if (u.accelerated && !byId.get(pre).accelerated)
         err(`${u.id}: accelerated plan skips prerequisite ${pre}`)
     }
@@ -674,6 +687,9 @@ function selfTest() {
     ['residue wording fires', [Object.assign(clone(), { codeNaReason: 'Registry marks this diagram-only (D).' })], {}, 1],
     ['missing caption fires', [(() => { const u = clone(); delete u.diagrams[0].caption; return u })()], {}, 1],
     ['accelerated prereq skip fires', [clone(), Object.assign(clone(), { id: 'E02', slug: 'b', title: 'B', accelerated: false, prereqs: [] }), Object.assign(clone(), { id: 'E03', slug: 'c', title: 'C', prereqs: ['E02'] })], {}, 1],
+    ['later prerequisite fires', [Object.assign(clone(), { prereqs: ['E02'] }), Object.assign(clone(), { id: 'E02', slug: 'b', title: 'B' })], {}, 1],
+    ['self prerequisite fires', [Object.assign(clone(), { prereqs: ['E01'] })], {}, 1],
+    ['earlier prerequisite passes', [clone(), Object.assign(clone(), { id: 'E02', slug: 'b', title: 'B', prereqs: ['E01'] })], {}, 0],
     ['bad lecture chapters fire', [clone()], { E01: { tiers: { short: { chapters: [{ title: 'Intro', startSec: 5 }] } } } }, 1],
     ['unknown citation fires', [Object.assign(clone(), { sources: [{ sourceId: 'nope', note: 'x' }] })], {}, 1],
   ]
