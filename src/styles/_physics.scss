@@ -294,6 +294,14 @@
 .physics-diagram-note {
   fill: $text;
   font-family: $font-meta;
+  font-size: 12px;
+}
+
+.physics-diagram-axis-label {
+  fill: $text;
+  font-family: $font-meta;
+  font-size: 12px;
+  stroke: none;
 }
 
 .physics-diagram-spec {

@@ -21,7 +21,11 @@ export function wrapComplete(text: string, perLine: number): string[] {
   const lines: string[] = []
   let line = ''
   for (const word of text.split(/\s+/).filter(Boolean)) {
-    if (line && (line + ' ' + word).length > perLine) {
+    if (word.length > perLine) {
+      if (line) lines.push(line)
+      for (let i = 0; i < word.length; i += perLine) lines.push(word.slice(i, i + perLine))
+      line = ''
+    } else if (line && (line + ' ' + word).length > perLine) {
       lines.push(line)
       line = word
     } else {
@@ -59,7 +63,7 @@ export function DiagramFigure({
   if (labels.x && labels.y) {
     const pts = Array.from({ length: 8 }, (_, i) => {
       const y = 460 - (((h >> i) % 6) + 2) * 44 - i * 10
-      return { x: 190 + i * 100, y: Math.max(y, bodyTop + 90) }
+      return { x: 190 + i * 100, y: Math.max(y, bodyTop + 90 + (labels.series ? wrapComplete(labels.series, 52).length * 30 : 0)) }
     })
     const xLines = wrapComplete(labels.x, 58)
     const yLines = wrapComplete(labels.y, 40)
@@ -124,7 +128,7 @@ export function DiagramFigure({
     const n = Math.max(parts.length, 1)
     const gap = 16
     const boxW = (1072 - 80 - (n - 1) * gap) / n
-    const perLine = Math.max(10, Math.floor(boxW / 12.5))
+    const perLine = Math.max(6, Math.floor((boxW - 16) / 13.2))
     const boxY = bodyTop + 70
     const boxH = 596 - boxY - 70
     body = (
