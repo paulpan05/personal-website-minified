@@ -14,11 +14,11 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
    "title": "The electromagnetic spectrum and how sensors see: optical, thermal, radar, lidar",
-   "entry": "A satellite image is not a photograph taken for its own sake. It is a set of measurements of energy arriving at a sensor, sorted into wavelength bands that human eyes mostly cannot see. Healthy leaves, muddy floodwater, hot rooftops, and rough ocean surfaces each reflect or emit energy differently, so choosing bands is choosing which differences become visible. This unit explains the parts of the electromagnetic spectrum geographers use most: visible and infrared light, thermal radiation, microwave radar, and laser pulses. You will learn why clouds block some sensors and not others, why night matters for some measurements and not others, and how to match a sensor to a question about crops in Punjab, floods in Mozambique, or ice in Greenland before downloading a single scene.",
+   "entry": "A satellite image is not a photograph taken for its own sake. It is a set of measurements of energy arriving at a sensor, sorted into wavelength bands that human eyes mostly cannot see. Healthy leaves, muddy floodwater, hot rooftops, and rough ocean surfaces each reflect or emit energy differently, so choosing bands is choosing which differences become visible. This unit explains the parts of the electromagnetic spectrum geographers use most: visible and infrared light, thermal radiation, microwave radar, and laser pulses. You will learn when clouds or darkness interfere with an observation. Before downloading imagery, consider the question. Which sensor would help you study crops in Punjab, floods in Mozambique or ice in Greenland? Start by identifying the signal each sensor can detect.",
    "study": [
     {
      "heading": "Energy, wavelength, and what a sensor records",
-     "body": "All remote sensing starts with energy moving between the Sun, the Earth, and a sensor. Wavelength, measured in micrometres for light and centimetres for microwaves, determines how that energy interacts with surfaces. Short visible wavelengths scatter strongly in the atmosphere, which is why the sky is blue and why hazy scenes lose contrast. Longer infrared wavelengths interact with water inside leaves and soil, while thermal infrared is emitted by the surface itself rather than reflected sunlight. A sensor records radiance in selected bands, then calibration converts those counts into comparable physical units. Two images of the same wheat field near Ludhiana can therefore differ because the crop changed, because the Sun angle changed, or because the atmosphere changed, and good analysis separates those causes instead of reading brightness as ground truth.",
+     "body": "All remote sensing starts with energy moving between the Sun, the Earth, and a sensor. Wavelength, measured in micrometres for light and centimetres for microwaves, determines how that energy interacts with surfaces. Short visible wavelengths scatter strongly in the atmosphere, which is why the sky is blue and why hazy scenes lose contrast. Longer infrared wavelengths interact with water inside leaves and soil, while thermal infrared is emitted by the surface itself rather than reflected sunlight. An optical detector responds to radiance in selected bands. The instrument encodes its response as digital numbers. Calibration converts those numbers into estimates of radiance. Calibration then converts those numbers back into physical units. Two images of the same wheat field near Ludhiana can therefore differ because the crop changed, because the Sun angle changed, or because the atmosphere changed, and good analysis separates those causes instead of reading brightness as ground truth.",
      "sourceRefs": [
       "jensen2016"
      ]
@@ -33,7 +33,7 @@
     },
     {
      "heading": "Thermal infrared: emitted heat",
-     "body": "Thermal sensors measure radiation emitted by surfaces, so they work day and night, although clouds still block the view. Land surface temperature derived from thermal bands reveals patterns invisible in reflected light: irrigated fields in Egypt's Nile Delta stay cooler than surrounding desert, dense districts of Karachi retain heat after sunset, and volcanic surfaces in Iceland or Indonesia stand out against cool surroundings. Temperature is not a direct reading, however. Emissivity, the efficiency with which a surface emits radiation, varies between water, rock, vegetation, and metal roofs, and the atmosphere absorbs and re-emits part of the signal. Treating a thermal band as a thermometer without emissivity and atmospheric correction produces confident maps with systematic errors, especially across mixed urban surfaces.",
+     "body": "Thermal sensors measure radiation emitted by surfaces, so they work day and night, although clouds still block the view. Land surface temperature derived from thermal bands reveals patterns invisible in reflected light: irrigated fields in Egypt's Nile Delta can be cooler by day than surrounding desert, dense city districts can retain heat after sunset, and active volcanic surfaces can stand out against cool surroundings. Temperature is not a direct reading, however. Emissivity, the efficiency with which a surface emits radiation, varies between water, rock, vegetation, and metal roofs, and the atmosphere absorbs and re-emits part of the signal. Treating a thermal band as a thermometer without emissivity and atmospheric correction produces confident maps with systematic errors, especially across mixed urban surfaces.",
      "sourceRefs": [
       "jensen2016"
      ]
@@ -55,7 +55,7 @@
     },
     {
      "heading": "Worked synthesis: one coastline, four sensors",
-     "body": "Consider a single week on the Mozambique coast after a cyclone. Sentinel-2 optical bands, once cloud clears, show sediment plumes, damaged vegetation, and standing water in fields, because reflected sunlight separates turbid water, green canopy, and bare soil. During the storm itself those bands see only cloud tops, while Sentinel-1 radar maps inundation through the cloud because smooth floodwater returns little microwave energy. Thermal bands on a clear night reveal which surfaces remain warm and which flooded areas have cooled, information no daytime photograph contains. Airborne lidar flown later measures levee breaches and dune erosion as elevation change. No sensor is the best one; each answers a different physical question, and a competent study states which question each dataset was chosen to answer, at what time, and with what blind spots. The same logic applies inland: crop condition in Punjab is an optical red and near-infrared problem, groundwater-driven subsidence is a radar phase problem, and canopy carbon structure in Gabon is a lidar height problem. Matching measurement physics to geographic process, before any software opens, is the core skill of this section and the habit that prevents most downstream errors. When a proposal cannot state the energy source, wavelength, geometry, and timing of its imagery, it is not yet a remote-sensing design, whatever the map looks like.",
+     "body": "Imagine a week of observations on the Mozambique coast after a cyclone. Sentinel-2 optical bands, once cloud clears, show sediment plumes, damaged vegetation, and standing water in fields, because reflected sunlight separates turbid water, green canopy, and bare soil. Under thick cloud those bands cannot show the ground. Sentinel-1 radar can help locate open water because smooth water often reflects the signal away from the sensor. Thermal bands on a clear night reveal which surfaces remain warm and which flooded areas have cooled, information no daytime photograph contains. Airborne lidar flown later measures levee breaches and dune erosion as elevation change, provided an earlier survey supplies the baseline. No sensor is the best one; each answers a different physical question, and a competent study states which question each dataset was chosen to answer, at what time, and with what blind spots. The same logic applies inland: crop condition in Punjab is an optical red and near-infrared problem, groundwater-driven subsidence is a radar phase problem, and canopy carbon structure in Gabon is a lidar height problem. Matching measurement physics to geographic process, before any software opens, is the core skill of this section and the habit that prevents most downstream errors. When a proposal cannot state the energy source, wavelength, geometry, and timing of its imagery, it is not yet a remote-sensing design, whatever the map looks like.",
      "sourceRefs": [
       "jensen2016",
       "torres2012"
@@ -100,7 +100,7 @@
     },
     {
      "term": "Radiance",
-     "definition": "Radiant power per unit projected area, solid angle, and wavelength interval (for example W m⁻² sr⁻¹ µm⁻¹); a sensor records digital numbers that calibration converts toward this quantity.",
+     "definition": "Radiant power per unit projected area, solid angle, and wavelength interval (for example W m⁻² sr⁻¹ µm⁻¹); calibration converts a detector’s digital numbers into estimates of spectral radiance.",
      "sourceRefs": [
       "jensen2016"
      ]
@@ -244,9 +244,9 @@
      "question": "A team must map flood extent in Bangladesh during monsoon cloud cover. Which sensor type fits best?",
      "options": [
       "A microwave radar imaging sensor",
-      "A thermal sensor at midday only",
+      "A thermal sensor at midday",
       "A lidar sampling narrow tracks",
-      "A visible-band optical camera only"
+      "A visible-band optical camera"
      ],
      "answerIndex": 0,
      "explanation": "Radar transmits microwaves that pass through cloud and smooth floodwater returns little energy, so floods stand out.",
@@ -301,12 +301,12 @@
      ]
     },
     {
-     "question": "Two optical scenes of one field differ in brightness. Before claiming crop change, check what?",
+     "question": "Which checks help rule out changes in illumination and sensor response before comparing crop reflectance?",
      "options": [
-      "Sun angle, atmosphere, and calibration",
-      "Map projection, legend, and file format",
-      "Scene file size, download date, and archive",
-      "Legend colours, title wording, and north arrow"
+      "Sun angle, atmosphere and calibration",
+      "Soil type, slope and crop species",
+      "Pixel size, swath width and map extent",
+      "Field size, planting date and irrigation"
      ],
      "answerIndex": 0,
      "explanation": "Illumination, atmosphere, and calibration all shift recorded brightness without any surface change.",
@@ -346,12 +346,12 @@
      ]
     },
     {
-     "question": "Which statement about lidar is correct?",
+     "question": "What can prevent airborne lidar from obtaining ground returns through thick cloud?",
      "options": [
-      "It images continuously like a camera",
-      "Clouds scatter its laser pulses away",
-      "It measures colour in many narrow bands",
-      "It needs sunlight to time its pulses"
+      "The absence of ambient daylight",
+      "Scattering of laser pulses by droplets",
+      "The short duration of the flight",
+      "Low optical contrast between fields"
      ],
      "answerIndex": 1,
      "explanation": "Lidar is active and works at night, but cloud and heavy rain scatter the pulses.",
@@ -425,14 +425,14 @@
        "heading": "Energy, wavelength, and what a sensor records",
        "bullets": [
         "All remote sensing starts with energy moving between the Sun, the Earth, and a sensor."
-       ]
+       ],
+       "mapRef": "spectrum-sensor-bands"
       },
       {
        "heading": "Passive optical sensing: reflected sunlight",
        "bullets": [
         "Optical sensors such as those on Landsat and Sentinel-2 are passive: they measure sunlight reflected from the surface."
-       ],
-       "mapRef": "spectrum-sensor-bands"
+       ]
       },
       {
        "heading": "Thermal infrared: emitted heat",
@@ -455,7 +455,7 @@
       {
        "heading": "Worked synthesis: one coastline, four sensors",
        "bullets": [
-        "Consider a single week on the Mozambique coast after a cyclone."
+        "Imagine a week of observations on the Mozambique coast after a cyclone."
        ]
       },
       {
@@ -489,7 +489,8 @@
         "All remote sensing starts with energy moving between the Sun, the Earth, and a sensor.",
         "Wavelength, measured in micrometres for light and centimetres for microwaves, determines how that energy interacts with surfaces.",
         "Two images of the same wheat field near Ludhiana can therefore differ because the crop changed, because the Sun angle changed, or because the atmosphere changed, and good analysis separates those causes instead of reading brightness as ground truth."
-       ]
+       ],
+       "mapRef": "spectrum-sensor-bands"
       },
       {
        "heading": "Passive optical sensing: reflected sunlight",
@@ -497,14 +498,13 @@
         "Optical sensors such as those on Landsat and Sentinel-2 are passive: they measure sunlight reflected from the surface.",
         "Chlorophyll absorbs red light for photosynthesis and leaf cell structure strongly reflects near-infrared, so vigorous vegetation is dark in red and bright in near-infrared.",
         "In the humid tropics around Manaus, a nominally frequent satellite may still yield few cloud-free views in the wet season, so revisit interval on paper is not the same as usable observations."
-       ],
-       "mapRef": "spectrum-sensor-bands"
+       ]
       },
       {
        "heading": "Thermal infrared: emitted heat",
        "bullets": [
         "Thermal sensors measure radiation emitted by surfaces, so they work day and night, although clouds still block the view.",
-        "Land surface temperature derived from thermal bands reveals patterns invisible in reflected light: irrigated fields in Egypt's Nile Delta stay cooler than surrounding desert, dense districts of Karachi retain heat after sunset, and volcanic surfaces in Iceland or Indonesia stand out against cool surroundings.",
+        "Land surface temperature derived from thermal bands reveals patterns invisible in reflected light: irrigated fields in Egypt's Nile Delta can be cooler by day than surrounding desert, dense city districts can retain heat after sunset, and active volcanic surfaces can stand out against cool surroundings.",
         "Treating a thermal band as a thermometer without emissivity and atmospheric correction produces confident maps with systematic errors, especially across mixed urban surfaces."
        ]
       },
@@ -527,7 +527,7 @@
       {
        "heading": "Worked synthesis: one coastline, four sensors",
        "bullets": [
-        "Consider a single week on the Mozambique coast after a cyclone.",
+        "Imagine a week of observations on the Mozambique coast after a cyclone.",
         "Sentinel-2 optical bands, once cloud clears, show sediment plumes, damaged vegetation, and standing water in fields, because reflected sunlight separates turbid water, green canopy, and bare soil."
        ]
       },
@@ -550,7 +550,8 @@
     }
    },
    "entrySourceRefs": [
-    "jensen2016"
+    "jensen2016",
+    "torres2012"
    ],
    "exampleRegions": [
     "India",
@@ -569,11 +570,11 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 2.9,
    "title": "Landsat and Sentinel: free archives, bands, resolution trade-offs",
-   "entry": "Two public satellite programmes supply imagery widely used in geographic work, and both are free. Landsat, run by the United States, has imaged land since 1972; its thirty-metre multispectral record begins with Landsat 4's Thematic Mapper in 1982, and harmonised products support comparisons across the decades since. Sentinel, run by the European Copernicus programme, adds finer ten-metre optical imagery and radar that sees through cloud. Neither is simply better. The right choice depends on whether your question needs a long history, fine detail, frequent revisits, or all-weather coverage, and on how much data you can process. This unit compares the archives honestly, using cases from Amazon deforestation to Sahel cropland, so you can defend a data choice instead of defaulting to whatever downloads first. By the end you will be able to state, for any proposed study, which archive fits, which does not, and why, in terms a reviewer can check against published sensor specifications rather than preference or habit.",
+   "entry": "Landsat and Copernicus provide free access to satellite imagery for geographic research. Landsat, run by the United States, has imaged land since 1972; its thirty-metre multispectral record begins with Landsat 4's Thematic Mapper in 1982, and harmonised products support comparisons across the decades since. Sentinel, run by the European Copernicus programme, adds finer ten-metre optical imagery and radar that sees through cloud. Neither is simply better. The right choice depends on whether your question needs a long history, fine detail, frequent revisits, or all-weather coverage, and on how much data you can process. This unit compares the archives honestly, using cases from Amazon deforestation to Sahel cropland, so you can defend a data choice instead of defaulting to whatever downloads first. You will practise choosing an archive for a study and explaining the trade-offs. A reader should be able to check your reasons against published sensor specifications.",
    "study": [
     {
      "heading": "Landsat: the long archive",
-     "body": "Landsat's value is time. The archive begins in 1972, but thirty-metre multispectral data begin with Landsat 4's Thematic Mapper in 1982; Landsats 1–3 carried the Multispectral Scanner at about eighty metres. With that break stated, and with harmonised surface-reflectance products, researchers can measure Amazon forest loss, Aral Sea shrinkage, and urban growth in Lagos across the decades since 1982 at thirty metres, and extend some questions back to the 1970s only at the coarser MSS resolution and with different bands. Landsat 8 and 9 each revisit a place every sixteen days, offset so together they offer an eight-day cycle, with a fifteen-metre panchromatic band and thermal bands near one hundred metres. The archive is public domain through the United States Geological Survey, with credit requested and dataset citation expected. Its limits are spatial detail and cloud: thirty metres mixes smallholder fields in Kenya into single pixels, and wet-season scenes may be unusable. For change over decades, however, no finer sensor can substitute for observations that were never taken.",
+     "body": "Landsat's value is time. The archive begins in 1972, but thirty-metre multispectral data begin with Landsat 4's Thematic Mapper in 1982; Landsats 1–3 carried the Multispectral Scanner at about eighty metres. With that break stated, and with harmonised surface-reflectance products, researchers can measure Amazon forest loss, Aral Sea shrinkage, and urban growth in Lagos across the decades since 1982 at thirty metres, and extend some questions back to the 1970s only at the coarser MSS resolution and with different bands. Landsat 8 and 9 each revisit a place every sixteen days, offset so together they offer an eight-day cycle, with a fifteen-metre panchromatic band and thermal bands near one hundred metres. The archive is public domain through the United States Geological Survey, with credit requested and dataset citation expected. Its limits are spatial detail and cloud: thirty metres can mix small fields into single pixels, and wet-season scenes may be unusable. For change over decades, however, no finer sensor can substitute for observations that were never taken.",
      "sourceRefs": [
       "usgs-landsat",
       "roy2014"
@@ -581,10 +582,11 @@
     },
     {
      "heading": "Sentinel-2: finer and more frequent optical data",
-     "body": "Sentinel-2 carries a multispectral instrument with thirteen bands at ten, twenty, and sixty metre resolutions, and the two satellites in the nominal operational pair as of January 2025 together revisit the equator about every five days, and mid-latitudes about every two to three days as swaths overlap. The pair dates from Sentinel-2B's launch in 2017 (Sentinel-2A flew alone from 2015); Sentinel-2C took over Sentinel-2A's operational slot in January 2025, making Sentinel-2B and Sentinel-2C the nominal pair at that date; later operational changes should be checked against the current ESA mission status before operational use and should be checked before relying on the pairing. Ten-metre visible and near-infrared bands resolve field boundaries, narrow rivers, and settlement edges that Landsat blends, which matters for mapping irrigation in Morocco or informal settlement growth outside Nairobi. Extra red-edge bands help separate vegetation types and crop stress. The record begins in 2015, so it cannot answer questions about the 1990s, and data volumes are larger per scene. Copernicus data are free, full, and open, with a required notice crediting Copernicus Sentinel data and the year.",
+     "body": "Sentinel-2 measures thirteen bands with pixel sizes of ten, twenty or sixty metres. A two-satellite constellation has a nominal five-day equatorial revisit. Overlap can shorten the interval to two or three days at mid-latitudes. Sentinel-2A launched in 2015 and Sentinel-2B in 2017. Check acquisition dates and cloud cover for the site before planning a time series. Ten-metre visible and near-infrared bands can distinguish field boundaries, narrow rivers and settlement edges that blend in a thirty-metre pixel, which matters for mapping irrigation in Morocco or informal settlement growth outside Nairobi. Extra red-edge bands help separate vegetation types and crop stress. The record begins in 2015, so it cannot answer questions about the 1990s, and a finer grid needs more cells for the same footprint. When distributing Sentinel observations, use the relevant source notice: 'Copernicus Sentinel data [Year]' for unmodified data, or 'Contains modified Copernicus Sentinel data [Year]' for adapted products.",
      "sourceRefs": [
       "esa-sentinel2",
-      "drusch2012"
+      "drusch2012",
+      "copernicus-legal-notice"
      ]
     },
     {
@@ -604,10 +606,11 @@
     },
     {
      "heading": "Choosing and citing an archive in practice",
-     "body": "Start from the phenomenon's size and speed. Deforestation fronts in the Congo Basin move at scales Landsat tracks well over decades; a single season of crop stress in Punjab suits Sentinel-2's red-edge bands and revisit. Check actual scene availability and cloud cover over your area and dates rather than trusting nominal revisit, especially in the humid tropics. Record scene identifiers, processing level, and access date so another researcher can retrieve identical inputs. Cite USGS and the Landsat Collection 2 dataset, or carry the Copernicus Sentinel notice with year, in every map caption and manifest. Free data still has provenance obligations, and reproducibility depends on meeting them.",
+     "body": "Start from the phenomenon's size and speed. For a study of large clearings in the Congo Basin over decades, consider Landsat; a single season of crop stress in Punjab suits Sentinel-2's red-edge bands and revisit. Check actual scene availability and cloud cover over your area and dates rather than trusting nominal revisit, especially in the humid tropics. Record scene identifiers, processing level, and access date so another researcher can retrieve identical inputs. Cite USGS and the Landsat Collection 2 dataset, or carry the Copernicus Sentinel notice with year, in every map caption and manifest. Free data still has provenance obligations, and reproducibility depends on meeting them.",
      "sourceRefs": [
       "usgs-landsat",
-      "esa-sentinel2"
+      "esa-sentinel2",
+      "copernicus-legal-notice"
      ]
     },
     {
@@ -631,7 +634,7 @@
    "concepts": [
     {
      "term": "Spatial resolution",
-     "definition": "Ground size represented by one pixel; smaller pixels resolve finer detail at the cost of coverage or data volume.",
+     "definition": "Ability to separate nearby ground features, often summarised by pixel size; sensor response and processing also affect it.",
      "sourceRefs": [
       "jensen2016"
      ]
@@ -645,7 +648,7 @@
     },
     {
      "term": "Spectral resolution",
-     "definition": "Number and width of wavelength bands a sensor measures, determining which surface differences can be separated.",
+     "definition": "Number, width, and placement of the wavelength bands a sensor measures, which affect the surface differences it can separate.",
      "sourceRefs": [
       "jensen2016"
      ]
@@ -750,14 +753,14 @@
    "cards": [
     {
      "front": "What is Landsat's decisive advantage over Sentinel-2?",
-     "back": "Archive length: consistent land imaging since 1972, enabling multi-decadal change measurement.",
+     "back": "Archive length: land imaging since 1972, with thirty-metre multispectral data since 1982.",
      "sourceRefs": [
       "usgs-landsat"
      ]
     },
     {
      "front": "Sentinel-2 pixel sizes and pair revisit?",
-     "back": "Ten, twenty, and sixty metres by band; about five days at mid-latitudes with both satellites.",
+     "back": "Ten, twenty, and sixty metres by band. With both satellites, about five days at the equator and two to three days at mid-latitudes.",
      "sourceRefs": [
       "drusch2012"
      ]
@@ -785,7 +788,7 @@
     },
     {
      "front": "What attribution do Sentinel-derived maps require?",
-     "back": "A notice crediting Copernicus Sentinel data with the year, or modified Copernicus Sentinel data when adapted.",
+     "back": "'Copernicus Sentinel data [Year]' for unmodified data, or 'Contains modified Copernicus Sentinel data [Year]' for adapted products.",
      "sourceRefs": [
       "esa-sentinel2"
      ]
@@ -807,10 +810,10 @@
    ],
    "quiz": [
     {
-     "question": "A comparison needs 30-metre-class imagery from 1990 and from today. Which archive property decides whether that comparison is feasible at all?",
+     "question": "A study needs imagery at 30 metres in 1990 and today. Which property establishes that an archive spans both dates?",
      "options": [
       "The finest available pixel size",
-      "The longest consistent time record",
+      "The start and end dates of coverage",
       "The largest number of spectral bands",
       "The fastest nominal revisit cycle"
      ],
@@ -828,7 +831,7 @@
       "Its radar imaging through winter cloud",
       "Its archive reaching back to the 1970s",
       "Its thermal bands near one hundred metres",
-      "Its ten-metre visible and infrared bands"
+      "Its ten-metre red and near-infrared bands"
      ],
      "answerIndex": 3,
      "explanation": "Ten-metre bands resolve boundaries that thirty-metre Landsat pixels blend together.",
@@ -856,7 +859,7 @@
     {
      "question": "Combining Sentinel-1 and Sentinel-2 for a Mozambique cyclone flood is powerful because radar adds what?",
      "options": [
-      "Cloud-independent inundation detection",
+      "Surface observations through cloud",
       "Direct measurement of water temperature",
       "A longer archive than optical records",
       "Finer colour detail than optical bands"
@@ -869,12 +872,12 @@
      ]
     },
     {
-     "question": "Which pairing correctly states a resolution trade-off?",
+     "question": "For a fixed footprint, band count and bit depth, how does changing pixel width affect uncompressed data volume?",
      "options": [
-      "Longer archives usually mean finer pixel sizes",
-      "Finer pixels usually mean larger data volumes",
-      "More bands usually mean faster revisit cycles",
-      "Wider swaths usually mean finer pixel sizes"
+      "Larger pixels require more storage",
+      "Finer pixels require more storage",
+      "Volume depends on the revisit time",
+      "Volume stays fixed for a given footprint"
      ],
      "answerIndex": 1,
      "explanation": "Finer pixels increase data volume and often narrow coverage; the four resolutions trade against each other.",
@@ -884,33 +887,33 @@
      ]
     },
     {
-     "question": "Before mixing Landsat and Sentinel-2 in one time series, an analyst must do what?",
+     "question": "Which step addresses differences in wavelength bands and pixel locations before combining Landsat and Sentinel-2?",
      "options": [
-      "Resample both archives to the coarser pixel size",
-      "Restrict the series to cloud-free scenes only",
-      "Harmonise bands, geometry, and scale",
-      "Use only scenes from the same season each year"
+      "Resample both archives to a common pixel size",
+      "Select scenes from the same growing season",
+      "Match band responses and align the grids",
+      "Use the same cloud threshold in both archives"
      ],
      "answerIndex": 2,
-     "explanation": "Different bands, geometry, and pixel sizes must be made comparable or sensor differences masquerade as change; resampling, cloud screening and season matching help but do not harmonise the sensors.",
+     "explanation": "Resampling sets a grid, but corresponding bands can measure different wavelength ranges. Check both spectral compatibility and spatial registration.",
      "claimRef": "landsat-and-sentinel:common-errors",
      "sourceRefs": [
       "roy2014"
      ]
     },
     {
-     "question": "Free Copernicus data still requires which practice on published maps?",
+     "question": "A map contains adapted Sentinel observations. Which detail belongs in the required Copernicus source notice?",
      "options": [
-      "Use of a street-map projection",
-      "A Copernicus Sentinel data notice",
-      "Removal of all place name labels from maps",
-      "Payment of a per-map licence fee"
+      "The name of the processing software",
+      "The modification status and year",
+      "The name of the mapping agency",
+      "The archive download address"
      ],
      "answerIndex": 1,
-     "explanation": "Copernicus terms require the Sentinel data notice with year, including for adapted products.",
+     "explanation": "For adapted observations the notice reads ‘Contains modified Copernicus Sentinel data [Year]’. Supply the relevant year.",
      "claimRef": "landsat-and-sentinel:choosing-and-citing-an-archive-in-practice",
      "sourceRefs": [
-      "esa-sentinel2"
+      "copernicus-legal-notice"
      ]
     },
     {
@@ -960,18 +963,18 @@
     {
      "id": "usgs-landsat",
      "citation": "U.S. Geological Survey. Landsat Collection 2 documentation and data citation guidance. USGS EROS.",
-     "locator": "Landsat archive and sensor history (MSS about 80 m on Landsats 1-3; 30 m Thematic Mapper from Landsat 4, 1982), Collection 2 products, public-domain terms and citation practice",
+     "locator": "Landsat archive and sensor history (MSS about 80 m on Landsats 1-3; 30 m Thematic Mapper from Landsat 4, 1982), Collection 2 products, public-domain terms and citation practice. See https://www.usgs.gov/landsat-missions/about and https://www.usgs.gov/centers/eros/science/usgs-eros-archive-landsat-archives-landsat-4-5-thematic-mapper-collection-2",
      "vintage": "Landsat Collection 2 documentation as accessed 1 January 2027"
     },
     {
      "id": "esa-sentinel2",
-     "citation": "European Space Agency / Copernicus. Sentinel-2 mission and Data Space Ecosystem documentation.",
-     "locator": "Sentinel-2 bands, resolutions and revisit (five days at the equator for the two-satellite constellation, two to three days at mid-latitudes; Sentinel-2A 2015, Sentinel-2B 2017, Sentinel-2C took over the 2A operational slot in January 2025) and Copernicus data notice",
+     "citation": "European Space Agency / Copernicus. Sentinel-2 mission and Data Space Ecosystem documentation. https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel2.html",
+     "locator": "Mission overview, launch dates of Sentinel-2A and Sentinel-2B, spectral bands, ground sampling distances and nominal revisit for the two-satellite constellation.",
      "vintage": "Sentinel-2 documentation as accessed 1 January 2027"
     },
     {
      "id": "esa-sentinel1",
-     "citation": "European Space Agency / Copernicus. Sentinel-1 mission documentation.",
+     "citation": "European Space Agency / Copernicus. Sentinel-1 mission documentation. https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel1.html",
      "locator": "Sentinel-1 C-band radar characteristics and applications",
      "vintage": "Sentinel-1 documentation as accessed 1 January 2027"
     },
@@ -994,6 +997,12 @@
      "id": "jensen2016",
      "citation": "Jensen, J.R. (2016). Introductory Digital Image Processing: A Remote Sensing Perspective, 4th ed. Pearson.",
      "locator": "Ch. 1 Remote Sensing and Digital Image Processing; Ch. 2 Remote Sensing Data Collection (resolution concepts and sensor systems)"
+    },
+    {
+     "id": "copernicus-legal-notice",
+     "citation": "European Commission, Copernicus programme. Legal notice on the use of Copernicus Sentinel Data and Service Information. https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+     "locator": "Terms of use and the required source notices for unmodified and adapted Sentinel data",
+     "vintage": "As accessed 1 January 2027"
     }
    ],
    "prerequisites": [
@@ -1010,7 +1019,7 @@
       {
        "heading": "Landsat and Sentinel: free archives, bands, resolution trade-offs",
        "bullets": [
-        "Two public satellite programmes supply imagery widely used in geographic work, and both are free.",
+        "Landsat and Copernicus provide free access to satellite imagery for geographic research.",
         "Worked cases, error modes, and a checked exercise."
        ]
       },
@@ -1023,7 +1032,7 @@
       {
        "heading": "Sentinel-2: finer and more frequent optical data",
        "bullets": [
-        "Sentinel-2 carries a multispectral instrument with thirteen bands at ten, twenty, and sixty metre resolutions, and its two operational satellites together revisit the equator about every five days, and mid-latitudes about every two to three days as swaths overlap. The pair dates from Sentinel-2B's launch in 2017 (Sentinel-2A flew alone from 2015); Sentinel-2C took over Sentinel-2A's operational slot in January 2025, making Sentinel-2B and Sentinel-2C the nominal pair at that date; operational status after that date is not established by the sources cited here."
+        "A Sentinel-2 pair has a nominal five-day equatorial revisit. Swath overlap shortens that interval at mid-latitudes. Check how many scenes are usable after cloud masking."
        ],
        "mapRef": "landsat-sentinel-tradeoffs"
       },
@@ -1072,7 +1081,7 @@
       {
        "heading": "Landsat and Sentinel: free archives, bands, resolution trade-offs",
        "bullets": [
-        "Two public satellite programmes supply imagery widely used in geographic work, and both are free.",
+        "Landsat and Copernicus provide free access to satellite imagery for geographic research.",
         "Worked cases, error modes, and a checked exercise."
        ]
       },
@@ -1087,9 +1096,9 @@
       {
        "heading": "Sentinel-2: finer and more frequent optical data",
        "bullets": [
-        "Sentinel-2 carries a multispectral instrument with thirteen bands at ten, twenty, and sixty metre resolutions, and its two operational satellites together revisit the equator about every five days, and mid-latitudes about every two to three days as swaths overlap. The pair dates from Sentinel-2B's launch in 2017 (Sentinel-2A flew alone from 2015); Sentinel-2C took over Sentinel-2A's operational slot in January 2025, making Sentinel-2B and Sentinel-2C the nominal pair at that date; operational status after that date is not established by the sources cited here.",
-        "Ten-metre visible and near-infrared bands resolve field boundaries, narrow rivers, and settlement edges that Landsat blends, which matters for mapping irrigation in Morocco or informal settlement growth outside Nairobi.",
-        "Copernicus data are free, full, and open, with a required notice crediting Copernicus Sentinel data and the year."
+        "A Sentinel-2 pair has a nominal five-day equatorial revisit. Swath overlap shortens that interval at mid-latitudes. Check how many scenes are usable after cloud masking.",
+        "Ten-metre visible and near-infrared bands can distinguish field boundaries, narrow rivers and settlement edges that blend in a thirty-metre pixel, which matters for mapping irrigation in Morocco or informal settlement growth outside Nairobi.",
+        "When distributing Sentinel observations, use the relevant source notice: 'Copernicus Sentinel data [Year]' for unmodified data, or 'Contains modified Copernicus Sentinel data [Year]' for adapted products."
        ],
        "mapRef": "landsat-sentinel-tradeoffs"
       },
@@ -1113,7 +1122,7 @@
        "heading": "Choosing and citing an archive in practice",
        "bullets": [
         "Start from the phenomenon's size and speed.",
-        "Deforestation fronts in the Congo Basin move at scales Landsat tracks well over decades; a single season of crop stress in Punjab suits Sentinel-2's red-edge bands and revisit.",
+        "For a study of large clearings in the Congo Basin over decades, consider Landsat; a single season of crop stress in Punjab suits Sentinel-2's red-edge bands and revisit.",
         "Free data still has provenance obligations, and reproducibility depends on meeting them."
        ]
       },
@@ -1143,7 +1152,10 @@
     }
    },
    "entrySourceRefs": [
-    "usgs-landsat"
+    "usgs-landsat",
+    "esa-sentinel1",
+    "esa-sentinel2",
+    "roy2014"
    ],
    "exampleRegions": [
     "Brazil",
@@ -1162,7 +1174,7 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 2.9,
    "title": "Image correction and indices: reflectance, NDVI/NDWI, band math",
-   "entry": "Raw satellite numbers are not yet geography. Before comparing a Sahel pasture in June with the same pasture in October, the measurements must be corrected for the sensor, the Sun angle, and the atmosphere, then combined into indices. Those indices highlight vegetation or water. Band math sounds trivial, a subtraction here and a division there, but each index encodes assumptions about how surfaces reflect light, and each fails in known ways. Dense forests saturate, soil background shifts sparse-canopy readings, and turbid water confuses water indices. This unit teaches correction levels and the two workhorse indices, NDVI for vegetation and NDWI for water, with worked numbers you can check by hand and cases from Punjab to the Mekong Delta. You will also learn why sparse canopy over bright and dark soils and closed dense forest are NDVI failure cases, while turbid water is an NDWI failure case — different indices, different checks. You will see what checks expose those differences before they become published claims.",
+   "entry": "Raw satellite numbers are not yet geography. Before comparing a Sahel pasture in June with the same pasture in October, the measurements must be corrected for the sensor, the Sun angle, and the atmosphere, then combined into indices. Those indices highlight vegetation or water. Band math sounds trivial, a subtraction here and a division there, but each index encodes assumptions about how surfaces reflect light, and each fails in known ways. Dense forests saturate, soil background shifts sparse-canopy readings, and turbid water confuses water indices. You will learn about correction levels and two indices, NDVI for vegetation and NDWI for water. You can check the worked calculations by hand. Soil brightness beneath sparse plants and saturation in dense forest complicate NDVI. Turbid water can confuse NDWI. You will learn which checks apply to each index. You will see what checks expose those differences before they become published claims.",
    "study": [
     {
      "heading": "From counts to reflectance: correction levels",
@@ -1181,7 +1193,7 @@
     },
     {
      "heading": "NDVI: vegetation from red and near-infrared",
-     "body": "The normalized difference vegetation index, NDVI, equals near-infrared minus red divided by near-infrared plus red. Healthy leaves reflect much near-infrared and absorb red, giving values commonly between 0.3 and 0.9; bare soil sits near 0.1, and water is often negative. Normalising by the sum reduces illumination differences between slopes and dates. In Punjab, NDVI tracks wheat green-up and senescence through the rabi season; in the Sahel, it follows pasture response to erratic rain. Its known failures matter as much: NDVI saturates in dense Amazon canopy where extra leaf layers barely change reflectance, and soil background shifts NDVI under partial cover: for a given sparse canopy, darker soil backgrounds generally give higher NDVI than bright ones, because bright soil raises the red-plus-near-infrared denominator more than the difference. Huete’s soil-adjusted vegetation index, SAVI = (1 + L)(near-infrared − red) / (near-infrared + red + L) with L = 0.5 as a common intermediate-cover value, reduces that soil-brightness influence in places such as Namibian shrubland. An index is a model with assumptions, not a direct measurement of biomass. Worked by hand: healthy wheat at near-infrared 0.45 and red 0.05 gives NDVI = (0.45 − 0.05) / (0.45 + 0.05) = 0.40 / 0.50 = 0.80; bare soil at near-infrared 0.30 and red 0.25 gives (0.30 − 0.25) / (0.30 + 0.25) = 0.05 / 0.55, about 0.09.",
+     "body": "The normalized difference vegetation index, NDVI, equals (near-infrared − red) / (near-infrared + red). Healthy leaves reflect much near-infrared and absorb red, which can give a large positive index. Bare soil can have a smaller positive value and water a negative one. Normalising by the sum reduces illumination differences between slopes and dates. For NDVI and NDWI, non-negative reflectances with a positive sum give a result between −1 and 1. A zero sum makes the ratio undefined. Negative inputs can put it outside that range. Mask invalid inputs and sums too close to zero for the precision of the product, and record the rule. In Punjab one could test whether NDVI tracks wheat growth over a season. In the Sahel one could compare it with pasture response to rain. Its known failures matter as much: NDVI saturates in dense Amazon canopy where extra leaf layers barely change reflectance, and soil background shifts NDVI under partial cover: if a brighter soil adds the same positive amount to both bands, the denominator rises while the difference stays fixed. Positive NDVI then falls. Real soil spectra can change both terms. Huete’s soil-adjusted vegetation index, SAVI = (1 + L)(near-infrared − red) / (near-infrared + red + L) with L = 0.5 as a common intermediate-cover value, reduces that soil-brightness influence in places such as Namibian shrubland. An index is a model with assumptions, not a direct measurement of biomass. Worked by hand: healthy wheat at near-infrared 0.45 and red 0.05 gives NDVI = (0.45 − 0.05) / (0.45 + 0.05) = 0.40 / 0.50 = 0.80; bare soil at near-infrared 0.30 and red 0.25 gives (0.30 − 0.25) / (0.30 + 0.25) = 0.05 / 0.55, about 0.09.",
      "sourceRefs": [
       "rouse1974",
       "jensen2016",
@@ -1190,7 +1202,7 @@
     },
     {
      "heading": "NDWI and water indices",
-     "body": "The normalized difference water index in McFeeters' form uses green minus near-infrared over green plus near-infrared, exploiting water's strong near-infrared absorption to highlight open water against land. It maps flood extent in the Mekong Delta and reservoir growth behind dams in Ethiopia, but turbid sediment-rich water reflects more near-infrared and can fall below thresholds, while dark shadows and wet soil can pass them. A related shortwave-infrared form, the normalised difference moisture index (NDMI) of Gao (1996), contrasts near-infrared with shortwave-infrared reflectance — (NIR − SWIR)/(NIR + SWIR) — and tracks canopy water content rather than open water. Always state which NDWI definition a study uses — McFeeters’ green–near-infrared water index here, not Gao’s near-infrared–shortwave-infrared index, published as NDWI and now usually called NDMI — because the same acronym has named two different band pairs, and validate thresholds against known shorelines rather than copying a universal cut-off.",
+     "body": "The normalized difference water index in McFeeters' form uses green minus near-infrared over green plus near-infrared, exploiting water's strong near-infrared absorption to highlight open water against land. Consider mapping floods in the Mekong Delta or reservoir changes in Ethiopia. Sediment can increase near-infrared reflectance and lower the index below a water threshold. Shadows and wet soil can exceed it. A related shortwave-infrared form, the normalised difference moisture index (NDMI) of Gao (1996), contrasts near-infrared with shortwave-infrared reflectance — (NIR − SWIR)/(NIR + SWIR) — and tracks canopy water content rather than open water. Always state which NDWI definition a study uses — McFeeters’ green–near-infrared water index here, not Gao’s near-infrared–shortwave-infrared index, published as NDWI and now usually called NDMI — because the same acronym has named two different band pairs, and validate thresholds against known shorelines rather than copying a universal cut-off.",
      "sourceRefs": [
       "mcfeeters1996",
       "jensen2016",
@@ -1207,7 +1219,7 @@
     },
     {
      "heading": "Worked synthesis: a flood index with honest uncertainty",
-     "body": "A team mapping monsoon inundation in Bangladesh starts from Sentinel-2 surface reflectance, not raw counts, so June and August scenes share a physical scale. Clouds and their shadows are masked, and the masked fraction of the study area is reported rather than hidden. NDWI is computed pixel by pixel from green and near-infrared reflectance, and its histogram is inspected: open water forms a high-value mode, dry land a low one, and turbid floodwater and wet soil occupy the transitional middle.\n\nInstead of copying a threshold from another delta, the team samples known shorelines and dry fields, chooses a cut-off, and reports flooded area at that threshold and at values 0.05 either side, giving decision-makers a range instead of false precision. Permanent rivers are masked from a dry-season baseline so the map shows new inundation. Where sediment makes NDWI ambiguous, Sentinel-1 radar extent is compared as an independent measurement, and disagreement zones are mapped rather than averaged away.\n\nThe published product therefore contains the index, the mask, the threshold, its sensitivity, and the validation agreement. That bundle, not the blue polygons alone, is the scientific result, and it is what allows another team in the Mekong or the Niger Delta to reuse the method without inheriting hidden assumptions. Keep a processing log beside the imagery: product level, scene identifiers, mask version, threshold, and sensitivity results. Indices are simple arithmetic, so reproducibility depends entirely on recording inputs and choices. A reader who can recompute your NDVI or NDWI surface from the log, and see how the mapped area moves when the threshold moves, can trust the result in proportion to that transparency. A reader handed only a coloured map cannot, however polished the cartography.",
+     "body": "Suppose a team mapping monsoon inundation in Bangladesh starts from Sentinel-2 surface reflectance, not raw counts, so June and August scenes share a physical scale. Clouds and their shadows are masked, and the masked fraction of the study area is reported rather than hidden. NDWI is computed pixel by pixel from green and near-infrared reflectance, and its histogram is inspected: open water forms a high-value mode, dry land a low one, and turbid floodwater and wet soil occupy the transitional middle.\n\nInstead of copying a threshold from another delta, the team samples known shorelines and dry fields, chooses a cut-off, checks it against separate reference points, and reports flooded area at that threshold and at values 0.05 either side, giving decision-makers a range instead of false precision. Permanent rivers are masked from a dry-season baseline so the map shows new inundation. Where sediment makes NDWI ambiguous, Sentinel-1 radar extent is compared as an independent measurement, and disagreement zones are mapped rather than averaged away.\n\nThe published product therefore contains the index, the mask, the threshold, its sensitivity, and the validation agreement. That bundle, not the blue polygons alone, is the scientific result, and it is what allows another team in the Mekong or the Niger Delta to reuse the method without inheriting hidden assumptions. Keep a processing log beside the imagery: product level, scene identifiers, mask version, threshold, and sensitivity results. Indices are simple arithmetic, so reproducibility depends entirely on recording inputs and choices. A reader who can recompute your NDVI or NDWI surface from the log, and see how the mapped area moves when the threshold moves, can trust the result in proportion to that transparency. A reader handed only a coloured map cannot, however polished the cartography.",
      "sourceRefs": [
       "mcfeeters1996",
       "olofsson2014",
@@ -1296,7 +1308,7 @@
      "license": "Original teaching values/diagram — no third-party data reproduced; method after Rouse et al. (1974); no open licence is granted for the original diagram itself, so reuse beyond this course requires the publisher's permission.",
      "attribution": "Original worked example computed from the stated teaching values; no satellite imagery is reproduced.",
      "projection": "Not applicable: schematic diagram (no locator geometry plotted)",
-     "normalization": "Indices are normalised differences, dimensionless between -1 and 1",
+     "normalization": "Indices are normalised differences, dimensionless; they lie between −1 and 1 when reflectances are non-negative and their sum is not zero",
      "classBreaks": "None; computed index values at stated reflectances",
      "claim": "The same band-math form separates vegetation and water because surfaces differ in red, green, and near-infrared reflectance.",
      "highlightRegions": [],
@@ -1391,8 +1403,8 @@
      ]
     },
     {
-     "front": "For the same sparse canopy, which soil background generally gives higher NDVI, bright or dark?",
-     "back": "Dark soil. Bright soil raises the denominator more than the difference, lowering NDVI; SAVI reduces this soil-brightness effect.",
+     "front": "If a brighter background adds equally to red and near-infrared reflectance, what happens to positive NDVI?",
+     "back": "It falls. The difference stays fixed while the sum rises. SAVI aims to reduce soil influence.",
      "sourceRefs": [
       "huete1988"
      ]
@@ -1431,12 +1443,12 @@
      ]
     },
     {
-     "question": "Turbid Mekong floodwater may fall below an NDWI water threshold because sediment does what?",
+     "question": "If green reflectance stays fixed and positive, how could sediment lower the green–near-infrared NDWI of floodwater?",
      "options": [
-      "Lowers the water surface temperature",
-      "Shifts the image by one pixel",
-      "Raises near-infrared reflectance",
-      "Absorbs all green light from the surface"
+      "By reducing thermal emission",
+      "By lowering near-infrared reflectance",
+      "By raising near-infrared reflectance",
+      "By raising red-band reflectance"
      ],
      "answerIndex": 2,
      "explanation": "Sediment reflects more near-infrared, shrinking the green-minus-near-infrared difference the index relies on.",
@@ -1461,7 +1473,7 @@
      ]
     },
     {
-     "question": "NDVI over closed Amazon canopy stays near 0.85 while degradation proceeds. This illustrates what?",
+     "question": "After checking alignment and atmospheric correction, an analyst finds that adding leaf layers to a dense canopy barely changes NDVI. What does this illustrate?",
      "options": [
       "Atmospheric haze over the forest",
       "Cloud masking of valid pixels",
@@ -1476,30 +1488,30 @@
      ]
     },
     {
-     "question": "Holding the cloud mask, shoreline reference, and other inputs fixed, a sensitivity test for an NDWI flood-area estimate varies which parameter?",
+     "question": "An analyst reports flooded area at NDWI cut-offs of 0.15, 0.20, and 0.25, using the same scene and mask. What does this test show?",
      "options": [
-      "The chosen NDWI cut-off value",
-      "The cloud-mask threshold applied",
-      "The reference sample used to validate",
-      "The shoreline definition adopted"
+      "How sensitive the area is to the cut-off",
+      "How accurate the cloud mask is at its edges",
+      "How well the map agrees with reference points",
+      "How much the flood grew between two dates"
      ],
      "answerIndex": 0,
-     "explanation": "With mask, shoreline, and other inputs held fixed, threshold sensitivity varies the NDWI cut-off and reports how flooded area moves.",
+     "explanation": "Changing only the cut-off shows how far the area depends on it. Agreement with the ground needs independent reference points.",
      "claimRef": "correction-and-indices:band-math-discipline-masks-thresholds-and-uncertainty",
      "sourceRefs": [
       "olofsson2014"
      ]
     },
     {
-     "question": "The same sparse shrub canopy is measured over bright desert soil and over dark soil. NDVI will generally be:",
+     "question": "A sparse canopy has positive NDVI. A brighter soil adds 0.03 to both red and near-infrared reflectance. What happens to NDVI?",
      "options": [
-      "Higher over the bright soil background",
-      "Identical over both soil backgrounds",
-      "Negative over both soil backgrounds",
-      "Lower over the bright soil background"
+      "It rises above its old value",
+      "It keeps its original value",
+      "It falls below zero",
+      "It falls but stays positive"
      ],
      "answerIndex": 3,
-     "explanation": "For a given partial canopy, darker backgrounds generally give higher NDVI than bright ones; SAVI was designed to reduce this soil-brightness effect.",
+     "explanation": "The band difference stays positive and unchanged. The sum increases, so the ratio falls.",
      "claimRef": "correction-and-indices:ndvi-vegetation-from-red-and-near-infrared",
      "sourceRefs": [
       "huete1988",
@@ -1507,11 +1519,11 @@
      ]
     },
     {
-     "question": "Before computing any index, an analyst should first apply which step?",
+     "question": "Which step excludes invalid observations before calculating NDVI from a cloudy optical image?",
      "options": [
       "A cloud and shadow mask layer",
-      "A contrast stretch applied for display purposes",
-      "A renaming of the output file",
+      "A contrast stretch for display",
+      "A rounding of values to integers",
       "A change of map projection"
      ],
      "answerIndex": 0,
@@ -1572,7 +1584,7 @@
     {
      "id": "usgs-landsat",
      "citation": "U.S. Geological Survey. Landsat Collection 2 surface reflectance product documentation. USGS EROS.",
-     "locator": "USGS Landsat Collection 2 surface-reflectance product documentation",
+     "locator": "Collection 2 Surface Reflectance, processing algorithms and product characteristics. https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-reflectance",
      "vintage": "Landsat Collection 2 documentation as accessed 1 January 2027"
     },
     {
@@ -1614,14 +1626,14 @@
        "heading": "Geometric correction and co-registration",
        "bullets": [
         "Images must also align with maps and each other."
-       ],
-       "mapRef": "ndvi-ndwi-worked-values"
+       ]
       },
       {
        "heading": "NDVI: vegetation from red and near-infrared",
        "bullets": [
-        "The normalized difference vegetation index, NDVI, equals near-infrared minus red divided by near-infrared plus red."
-       ]
+        "The normalized difference vegetation index, NDVI, equals (near-infrared − red) / (near-infrared + red)."
+       ],
+       "mapRef": "ndvi-ndwi-worked-values"
       },
       {
        "heading": "NDWI and water indices",
@@ -1638,7 +1650,7 @@
       {
        "heading": "Worked synthesis: a flood index with honest uncertainty",
        "bullets": [
-        "A team mapping monsoon inundation in Bangladesh starts from Sentinel-2 surface reflectance, not raw counts, so June and August scenes share a physical scale."
+        "Suppose a team mapping monsoon inundation in Bangladesh starts from Sentinel-2 surface reflectance, not raw counts, so June and August scenes share a physical scale."
        ]
       },
       {
@@ -1680,22 +1692,22 @@
         "Images must also align with maps and each other.",
         "Orthorectification uses elevation data to remove terrain displacement, essential in the Andes or Himalayan foothills where slopes shift pixels by hundreds of metres.",
         "Geometric quality is invisible in a single pretty scene and decisive in any two-date comparison."
-       ],
-       "mapRef": "ndvi-ndwi-worked-values"
+       ]
       },
       {
        "heading": "NDVI: vegetation from red and near-infrared",
        "bullets": [
-        "The normalized difference vegetation index, NDVI, equals near-infrared minus red divided by near-infrared plus red.",
-        "Healthy leaves reflect much near-infrared and absorb red, giving values commonly between 0.3 and 0.9; bare soil sits near 0.1, and water is often negative.",
+        "The normalized difference vegetation index, NDVI, equals (near-infrared − red) / (near-infrared + red).",
+        "Healthy leaves reflect much near-infrared and absorb red, which can give a large positive index. Bare soil can have a smaller positive value and water a negative one.",
         "An index is a model with assumptions, not a direct measurement of biomass."
-       ]
+       ],
+       "mapRef": "ndvi-ndwi-worked-values"
       },
       {
        "heading": "NDWI and water indices",
        "bullets": [
         "The normalized difference water index in McFeeters' form uses green minus near-infrared over green plus near-infrared, exploiting water's strong near-infrared absorption to highlight open water against land.",
-        "It maps flood extent in the Mekong Delta and reservoir growth behind dams in Ethiopia, but turbid sediment-rich water reflects more near-infrared and can fall below thresholds, while dark shadows and wet soil can pass them.",
+        "Consider mapping floods in the Mekong Delta or reservoir changes in Ethiopia. Sediment can increase near-infrared reflectance and lower the index below a water threshold. Shadows and wet soil can exceed it.",
         "Always state which NDWI definition a study uses, because the same acronym names two different band pairs, and validate thresholds against known shorelines rather than copying a universal cut-off."
        ]
       },
@@ -1703,14 +1715,14 @@
        "heading": "Band math discipline: masks, thresholds, and uncertainty",
        "bullets": [
         "Indices inherit every flaw in their inputs, so mask clouds, cloud shadows, and saturated pixels before computing them, and keep the mask as part of the product.",
-        "Thresholds that separate water from land or forest from clearing should be chosen from the scene's histogram or reference samples and reported with sensitivity: how much area changes if the threshold moves by 0.05? In a Bangladesh flood map, that sensitivity is the honest uncertainty statement.",
+        "Thresholds that separate water from land or forest from clearing should be chosen from the scene's histogram or reference samples and reported with sensitivity: how much area changes if the threshold moves by 0.05? In a Bangladesh flood map, that sensitivity is one part of the uncertainty statement.",
         "Preserve floating-point reflectance through calculations instead of rounding to integers early, and never compute indices from display-stretched images, whose contrast enhancement destroys the physical ratios the index depends on."
        ]
       },
       {
        "heading": "Worked synthesis: a flood index with honest uncertainty",
        "bullets": [
-        "A team mapping monsoon inundation in Bangladesh starts from Sentinel-2 surface reflectance, not raw counts, so June and August scenes share a physical scale.",
+        "Suppose a team mapping monsoon inundation in Bangladesh starts from Sentinel-2 surface reflectance, not raw counts, so June and August scenes share a physical scale.",
         "Clouds and their shadows are masked, and the masked fraction of the study area is reported rather than hidden."
        ]
       },
@@ -1733,7 +1745,10 @@
     }
    },
    "entrySourceRefs": [
-    "jensen2016"
+    "jensen2016",
+    "rouse1974",
+    "mcfeeters1996",
+    "huete1988"
    ],
    "exampleRegions": [
     "India",
@@ -1752,7 +1767,7 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
    "title": "Classification: supervised/unsupervised, training data, accuracy assessment",
-   "entry": "A classified map turns pixels into categories: forest, cropland, water, settlement. The colours look decisive, but every class boundary is a decision made from training examples, and every map contains errors that only independent checking can reveal. This unit teaches supervised and unsupervised classification, how to collect training data that represents a whole region rather than its easiest corners, and how to assess accuracy with a confusion matrix instead of trusting the software's own report. Worked examples from Ethiopian farmland, Indonesian peatlands, and Kenyan settlements show why a map that is ninety percent accurate overall can still fail completely at the one class your question cares about. You will finish able to read any land-cover map critically: asking how it was trained, how it was tested, which classes fail, and whether its area figures were adjusted for the errors its own validation revealed.",
+   "entry": "A classified map turns pixels into categories: forest, cropland, water, settlement. The colours look decisive, but every class boundary is a decision made from training examples, and every map contains errors that only independent checking can reveal. You will compare supervised and unsupervised classification. You will also plan training data across a region and use a confusion matrix to assess accuracy against independent observations. Worked examples from Ethiopian farmland, Indonesian peatlands, and Kenyan settlements show why a map that is ninety percent accurate overall can still fail completely at the one class your question cares about. When reading a land-cover map, ask how it was trained and tested. Which classes are confused? How do those errors affect the reported areas?",
    "study": [
     {
      "heading": "Supervised classification: learning from labelled examples",
@@ -1778,15 +1793,15 @@
     },
     {
      "heading": "The confusion matrix and what to report",
-     "body": "Accuracy assessment cross-tabulates map classes (rows) against reference classes (columns). Worked teaching matrix, sample counts: map Forest — 95 forest, 0 cropland, 5 wetland (row total 100); map Cropland — 5 forest, 155 cropland, 15 wetland (175); map Wetland — 0 forest, 5 cropland, 20 wetland (25). The sample diagonal is 270 of 300, but the sample was stratified by map class, so that raw share is not the population overall accuracy. Weight each row by its mapped area share W: forest 0.30, cropland 0.50, wetland 0.20. Estimated area proportions p = W × (count / row total) give reference-class areas of about 29.9 percent forest, 48.3 percent cropland, and 21.8 percent wetland, with approximate 95 percent intervals of ±1.8, ±4.0, and ±4.0 percentage points. Area-weighted overall accuracy is the weighted diagonal, about 88.8 percent (±4.2 points), not the raw 90.0 percent. User’s accuracy stays row-conditional: forest 95.0, cropland 88.6, wetland 80.0 percent. Producer’s accuracy must use the weighted columns: forest about 95.2, cropland about 91.7, and wetland about 73.4 percent — not the raw sample ratios, which for wetland (20 of 40 reference samples) would misleadingly read 50 percent because wetland was deliberately oversampled. Report the full matrix, mapped area shares, weighted estimates, and intervals; counting map pixels alone bakes classification bias into every hectare figure.",
+     "body": "Accuracy assessment cross-tabulates map classes (rows) against reference classes (columns). For this fictional map at one date, assume independent simple random samples of equal-area pixels within each mapped class, negligible sampling fractions and correct reference labels. Use normal intervals with 1.96 standard errors, summing the within-class variance estimates weighted by squared mapped shares. The sample counts are map Forest — 95 forest, 0 cropland, 5 wetland (row total 100); map Cropland — 5 forest, 155 cropland, 15 wetland (175); map Wetland — 0 forest, 5 cropland, 20 wetland (25). The sample diagonal is 270 of 300, but the sample was stratified by map class, so that raw share is not the population overall accuracy. Weight each row by its mapped area share W: forest 0.30, cropland 0.50, wetland 0.20. Estimated area proportions p = W × (count / row total) give reference-class areas of about 29.9 percent forest, 48.3 percent cropland, and 21.8 percent wetland, with approximate 95 percent intervals of ±1.8, ±4.0, and ±4.0 percentage points. Area-weighted overall accuracy is the weighted diagonal, about 88.8 percent (±4.2 points), not the raw 90.0 percent. User’s accuracy stays row-conditional: forest 95.0, cropland 88.6, wetland 80.0 percent. Producer’s accuracy must use the weighted columns: forest about 95.2, cropland about 91.7, and wetland about 73.4 percent — not the raw sample ratios, which for wetland (20 of 40 reference samples) would misleadingly read 50 percent, because wetland received only 25 of the 300 samples although it covers 20 percent of the mapped area. Report the full matrix, mapped area shares, weighted estimates, and intervals; uncorrected pixel counts can bias area estimates.",
      "sourceRefs": [
       "olofsson2014",
       "congalton2019"
      ]
     },
     {
-     "heading": "Worked case: peatland and settlement mapping",
-     "body": "Classifying Indonesian peat swamp forest against drained plantation is hard because both are green, wet, and spectrally similar in optical bands; adding Sentinel-1 radar moisture signals and dry-season timing improves separation, and reference samples must include the transitional boundary zones, not only obvious interiors. Mapping informal settlements around Nairobi faces a different limit: thirty-metre pixels mix roofs, paths, and vegetation, so the class definition itself, settlement as a mixed pixel category, must be stated honestly. In both cases the accuracy report, not the map's visual smoothness, determines whether the product can support claims about carbon, services, or growth.",
+     "heading": "Teaching scenarios for peatland and settlement mapping",
+     "body": "Suppose Indonesian peat swamp forest and drained plantation look equally green in an optical image. Sentinel-1 radar and dry-season observations could help if the two classes differ in moisture or structure, and reference samples must include the transitional boundary zones, not only obvious interiors. In a Nairobi settlement exercise, suppose thirty-metre pixels mix roofs, paths and vegetation, so the class definition itself, settlement as a mixed pixel category, must be stated honestly. In both cases the accuracy report, not the map's visual smoothness, determines whether the product can support claims about carbon, services, or growth.",
      "sourceRefs": [
       "jensen2016",
       "olofsson2014"
@@ -1794,7 +1809,7 @@
     },
     {
      "heading": "Worked synthesis: from colours to evidence",
-     "body": "A provincial land-cover map for part of Ethiopia begins with class definitions the sensor can separate in the chosen season, not with the legend the client wishes for. Training samples are drawn across highlands and lowlands, near roads and far from them, so the classifier learns regional variation rather than roadside convenience. Reference samples are designed separately, stratified by mapped class so that rare wetlands and remnant forest receive enough points, and labelled from field visits and dated fine imagery matched to the scene date.\n\nThe confusion matrix then tells the real story: overall accuracy may be high because cropland dominates, while wetland producer's accuracy reveals half the true wetland missed, a failure that matters for water planning. Areas are estimated by adjusting pixel counts with reference proportions and reported with confidence intervals. The map is published with its matrix, sample counts, class definitions, and known inseparabilities, such as dry grassland versus harvested fields in a single dry-season scene.\n\nDecision-makers can then judge fitness for their purpose instead of trusting saturated colours. This discipline transfers directly to peatlands in Indonesia, settlements in Kenya, and mangroves in Myanmar: sampling design and full reporting, decided before classification, are what convert a classified image into geographic evidence. That critical reading matters beyond your own projects. Land-cover statistics feed carbon accounting, conservation planning, and infrastructure decisions, often quoted from maps whose accuracy reports nobody opened. Knowing that overall accuracy hides rare-class failure, that training samples cannot validate themselves, and that pixel counts are biased area estimates lets you interrogate those numbers before they harden into policy. Classification skill is therefore half algorithm and half audit, and this unit weights the audit as heavily as the mapping.",
+     "body": "A provincial land-cover map for part of Ethiopia begins with class definitions the sensor can separate in the chosen season, not with the legend the client wishes for. Training samples are drawn across highlands and lowlands, near roads and far from them, so the classifier learns regional variation rather than roadside convenience. Reference samples are designed separately, stratified by mapped class so that rare wetlands and remnant forest receive enough points, and labelled from field visits and dated fine imagery matched to the scene date.\n\nThe confusion matrix then tells the real story: overall accuracy may be high because cropland dominates, while wetland producer's accuracy may reveal that much true wetland was missed, a failure that matters for water planning. Areas are estimated by adjusting pixel counts with reference proportions and reported with confidence intervals. The map is published with its matrix, sample counts, class definitions, and known inseparabilities, such as dry grassland versus harvested fields in a single dry-season scene.\n\nDecision-makers can then judge fitness for their purpose instead of trusting saturated colours. This discipline transfers directly to peatlands in Indonesia, settlements in Kenya, and mangroves in Myanmar: sampling design and full reporting, decided before classification, are what convert a classified image into geographic evidence. That critical reading matters beyond your own projects. Land-cover statistics feed carbon accounting, conservation planning, and infrastructure decisions, often quoted from maps whose accuracy reports nobody opened. Knowing that overall accuracy hides rare-class failure, that training samples cannot validate themselves, and that pixel counts are biased area estimates lets you interrogate those numbers before they harden into policy. Classification skill is therefore half algorithm and half audit, and this unit weights the audit as heavily as the mapping.",
      "sourceRefs": [
       "olofsson2014",
       "congalton2019",
@@ -1879,7 +1894,7 @@
      "projection": "Not applicable: schematic diagram (no locator geometry plotted)",
      "normalization": "Accuracies are percentages; weighted values use mapped area shares forest 0.30, cropland 0.50, wetland 0.20",
      "classBreaks": "None; computed accuracies at the stated counts and area shares",
-     "claim": "A sample stratified by map class must be area-weighted: raw sample ratios misstate overall and producer’s accuracy, especially for the oversampled wetland class.",
+     "claim": "In this stratified example, mapped area shares differ from sample shares. Weighting rows by mapped area changes the overall estimate and the wetland producer’s accuracy.",
      "highlightRegions": [],
      "chartData": [
       {
@@ -1910,7 +1925,7 @@
       "olofsson2014",
       "congalton2019"
      ],
-     "altText": "Worked confusion matrix: sample counts versus area-weighted accuracy. A sample stratified by map class must be area-weighted: raw sample ratios misstate overall and producer’s accuracy, especially for the oversampled wetland class. Chart values: Overall accuracy, raw sample (270 of 300): 90 percent; Overall accuracy, area-weighted: 89 percent; Wetland producer’s accuracy, raw sample (20 of 40): 50 percent; Wetland producer’s accuracy, area-weighted: 73 percent.",
+     "altText": "Worked confusion matrix: sample counts versus area-weighted accuracy. In this stratified example, mapped area shares differ from sample shares. Weighting rows by mapped area changes the overall estimate and the wetland producer’s accuracy. Overall accuracy is 90% in the raw sample and about 89% after weighting. Wetland producer’s accuracy is 50% in the raw sample and about 73% after weighting.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -1974,27 +1989,27 @@
    ],
    "quiz": [
     {
-     "question": "A classifier is validated on its own training pixels and scores 99 percent. The score is what?",
+     "question": "What does 99% agreement on the pixels used to train a classifier measure?",
      "options": [
-      "An estimate of area, not accuracy",
-      "An inflated estimate of map accuracy",
-      "A reliable estimate of map accuracy",
-      "A conservative estimate of accuracy"
+      "Accuracy in unsampled regions",
+      "Agreement with the training labels",
+      "Accuracy on independent pixels",
+      "The forest share of the region"
      ],
      "answerIndex": 1,
-     "explanation": "The classifier has already seen those pixels, so agreement overstates performance on new places.",
+     "explanation": "Reuse of training observations can give an optimistic score. Use independent reference observations to estimate map accuracy.",
      "claimRef": "classification-and-accuracy:training-data-design-and-reference-data",
      "sourceRefs": [
       "olofsson2014"
      ]
     },
     {
-     "question": "In the sample counts, 40 reference points are truly wetland and the map found 20 of them. The raw sample ratio is what?",
+     "question": "Of 40 reference wetland pixels in a sample, 20 were mapped as wetland. What fraction did the map identify before weighting?",
      "options": [
-      "About 25 percent",
-      "About 75 percent",
-      "About 90 percent",
-      "About 50 percent"
+      "25 percent",
+      "75 percent",
+      "90 percent",
+      "50 percent"
      ],
      "answerIndex": 3,
      "explanation": "20 of 40 is 50 percent in the sample; because the sample was stratified by map class, the population producer’s accuracy needs area weighting (about 73 percent in the worked example).",
@@ -2004,15 +2019,15 @@
      ]
     },
     {
-     "question": "Stratified random sampling is preferred for reference data mainly because it does what?",
+     "question": "Why set a separate sample size for each mapped class when planning a reference survey?",
      "options": [
       "Removes the need for field visits",
-      "Raises the classifier's headline accuracy score",
+      "Raises the classifier's headline accuracy",
       "Aligns images to the map grid",
-      "Guarantees samples in rare classes"
+      "To include enough rare-class pixels"
      ],
      "answerIndex": 3,
-     "explanation": "Stratifying by class ensures rare classes get enough samples for reliable per-class estimates.",
+     "explanation": "An explicit allocation lets the team sample rare mapped classes. Precision still depends on sample size and the observed errors.",
      "claimRef": "classification-and-accuracy:training-data-design-and-reference-data",
      "sourceRefs": [
       "olofsson2014"
@@ -2023,7 +2038,7 @@
      "options": [
       "Administrative boundary geometries",
       "Human land-use category definitions",
-      "Spectral similarity, not human classes",
+      "Similarity in the measured bands",
       "The analyst's training sample labels"
      ],
      "answerIndex": 2,
@@ -2049,41 +2064,41 @@
      ]
     },
     {
-     "question": "Counting classified pixels for forest area without matrix adjustment mainly risks what?",
+     "question": "What risk arises when estimating forest area by counting mapped pixels without using independent reference labels?",
      "options": [
-      "Overstating the map's spatial resolution",
-      "Baking classification bias into area",
-      "Understating the revisit interval",
-      "Mixing radar with optical bands"
+      "Counting pixels in the wrong units",
+      "Mistaking mapped area for true area",
+      "Mistaking grid spacing for precision",
+      "Confusing pixel width with area"
      ],
      "answerIndex": 1,
-     "explanation": "Pixel counting inherits systematic over- or under-mapping of each class; the matrix corrects it.",
+     "explanation": "Uncorrected classification errors can bias the area. A representative reference sample supports an adjusted estimate with uncertainty.",
      "claimRef": "classification-and-accuracy:the-confusion-matrix-and-what-to-report",
      "sourceRefs": [
       "olofsson2014"
      ]
     },
     {
-     "question": "Peat swamp forest and drained plantation in Indonesia separate better when analysts add what?",
+     "question": "Two Indonesian land covers look similar in a single optical scene. Which additional observations could help distinguish them?",
      "options": [
       "A coarser map projection grid",
-      "A display contrast stretch only",
+      "A stronger display contrast stretch",
       "Fewer reference boundary samples",
       "Radar moisture signals and timing"
      ],
      "answerIndex": 3,
      "explanation": "Radar moisture sensitivity and seasonal timing add information optical greenness alone lacks.",
-     "claimRef": "classification-and-accuracy:worked-case-peatland-and-settlement-mapping",
+     "claimRef": "classification-and-accuracy:teaching-scenarios-for-peatland-and-settlement-mapping",
      "sourceRefs": [
       "jensen2016"
      ]
     },
     {
-     "question": "Dry-season grassland and harvested cropland in Zambia are inseparable in one scene. The remedy is what?",
+     "question": "Which change adds evidence about seasonal differences between grassland and harvested cropland that look identical in one dry-season scene?",
      "options": [
       "Using imagery from another season",
-      "Deleting both classes from the map",
-      "Blaming the classification algorithm",
+      "Merging the training samples of both classes",
+      "Switching to a different classification algorithm",
       "Validating with training samples"
      ],
      "answerIndex": 0,
@@ -2164,8 +2179,7 @@
        "heading": "Unsupervised classification and clustering",
        "bullets": [
         "Unsupervised methods cluster pixels by spectral similarity without labels, leaving the analyst to name clusters afterwards."
-       ],
-       "mapRef": "confusion-matrix-worked"
+       ]
       },
       {
        "heading": "Training data design and reference data",
@@ -2176,13 +2190,16 @@
       {
        "heading": "The confusion matrix and what to report",
        "bullets": [
-        "Accuracy assessment cross-tabulates map classes against reference classes."
-       ]
+        "Compare mapped classes with independent reference labels.",
+        "In this stratified example, mapped area shares differ from sample shares. Weighting rows by mapped area changes the overall estimate and the wetland producer’s accuracy.",
+        "Wetland producer’s accuracy changes from 50% in the raw sample to about 73% after weighting."
+       ],
+       "mapRef": "confusion-matrix-worked"
       },
       {
-       "heading": "Worked case: peatland and settlement mapping",
+       "heading": "Teaching scenarios for peatland and settlement mapping",
        "bullets": [
-        "Classifying Indonesian peat swamp forest against drained plantation is hard because both are green, wet, and spectrally similar in optical bands; adding Sentinel-1 radar moisture signals and dry-season timing improves separation, and reference samples must include the transitional boundary zones, not only obvious interiors."
+        "Suppose Indonesian peat swamp forest and drained plantation look equally green in an optical image. Sentinel-1 radar and dry-season observations could help if the two classes differ in moisture or structure, and reference samples must include the transitional boundary zones, not only obvious interiors."
        ]
       },
       {
@@ -2230,8 +2247,7 @@
         "Unsupervised methods cluster pixels by spectral similarity without labels, leaving the analyst to name clusters afterwards.",
         "This suits exploratory work or regions without reference data, such as a first land-cover sketch of a remote Congolese province.",
         "Unsupervised output is a hypothesis about landscape structure, and it needs the same independent accuracy assessment as any supervised map before areas are quoted."
-       ],
-       "mapRef": "confusion-matrix-worked"
+       ]
       },
       {
        "heading": "Training data design and reference data",
@@ -2244,16 +2260,17 @@
       {
        "heading": "The confusion matrix and what to report",
        "bullets": [
-        "Accuracy assessment cross-tabulates map classes against reference classes.",
-        "With a sample stratified by map class, weight rows by mapped area share before quoting overall or producer’s accuracy.",
-        "Area estimates should be adjusted using the matrix, because counting map pixels alone bakes classification bias into every hectare figure."
-       ]
+        "Compare mapped classes with independent reference labels.",
+        "In this stratified example, mapped area shares differ from sample shares. Weighting rows by mapped area changes the overall estimate and the wetland producer’s accuracy.",
+        "Wetland producer’s accuracy changes from 50% in the raw sample to about 73% after weighting."
+       ],
+       "mapRef": "confusion-matrix-worked"
       },
       {
-       "heading": "Worked case: peatland and settlement mapping",
+       "heading": "Teaching scenarios for peatland and settlement mapping",
        "bullets": [
-        "Classifying Indonesian peat swamp forest against drained plantation is hard because both are green, wet, and spectrally similar in optical bands; adding Sentinel-1 radar moisture signals and dry-season timing improves separation, and reference samples must include the transitional boundary zones, not only obvious interiors.",
-        "Mapping informal settlements around Nairobi faces a different limit: thirty-metre pixels mix roofs, paths, and vegetation, so the class definition itself, settlement as a mixed pixel category, must be stated honestly.",
+        "Suppose Indonesian peat swamp forest and drained plantation look equally green in an optical image. Sentinel-1 radar and dry-season observations could help if the two classes differ in moisture or structure, and reference samples must include the transitional boundary zones, not only obvious interiors.",
+        "In a Nairobi settlement exercise, suppose thirty-metre pixels mix roofs, paths and vegetation, so the class definition itself, settlement as a mixed pixel category, must be stated honestly.",
         "In both cases the accuracy report, not the map's visual smoothness, determines whether the product can support claims about carbon, services, or growth."
        ]
       },
@@ -2283,7 +2300,9 @@
     }
    },
    "entrySourceRefs": [
-    "jensen2016"
+    "jensen2016",
+    "olofsson2014",
+    "congalton2019"
    ],
    "exampleRegions": [
     "Ethiopia",
@@ -2302,11 +2321,11 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 2.9,
    "title": "Change detection: deforestation, urban growth, flood extent (global cases)",
-   "entry": "Comparing two satellite images sounds like the easiest task in remote sensing and is where the most confident errors are made. Clouds, seasons, sensor changes, and one-pixel misalignments all imitate real change, while slow degradation hides inside unchanged-looking pixels. Done carefully, change detection measures Amazon deforestation, Lagos urban growth, and Bangladesh flood extent in ways no field survey could match for coverage. This unit teaches the main approaches, post-classification comparison and index differencing, the controls that separate signal from artefact, and how to report change areas with uncertainty instead of false precision. The standard throughout: a change map is a claim, and claims need evidence. By the end you will be able to design a change study whose controls are stated in advance and to dismantle a change claim that rests on mismatched seasons, unvalidated maps, or a single conveniently timed image.",
+   "entry": "Comparing two satellite images sounds like the easiest task in remote sensing and is where the most confident errors are made. Clouds, seasons, sensor changes, and one-pixel misalignments all imitate real change, while slow degradation hides inside unchanged-looking pixels. Done carefully, change detection can measure deforestation, urban growth, and flood extent across areas that field surveys could not cover. This unit teaches the main approaches, post-classification comparison and index differencing, the controls that separate signal from artefact, and how to report change areas with uncertainty instead of false precision. The standard throughout: a change map is a claim, and claims need evidence. You will design a change study and specify its controls in advance. You will also test claims based on mismatched seasons, unvalidated maps or a single image.",
    "study": [
     {
      "heading": "Post-classification comparison: two maps, compounded errors",
-     "body": "Classifying each date independently and comparing labels gives from-to transitions, forest to pasture, cropland to settlement, which planners want. But errors compound: if each map is ninety percent accurate and errors were independent, both maps would be correct at about 81 percent of pixels (0.90 × 0.90). That 81 percent is a joint both-correct illustration under independence. It is a lower bound, not an estimate, for overall binary change accuracy on the same pixels with consistent class definitions: every pixel correct at both dates also gets the correct change/no-change label, so overall change accuracy cannot fall below the both-correct share (at least 80 percent for two 90-percent maps on the same population, whatever the error correlation). The serious problem lies elsewhere: precision and recall for the rare changed class can be very poor even when overall accuracy is high, because accumulated misclassification can swamp the small area of real change. Report overall accuracy, changed-class precision, changed-class recall, and transition accuracy separately; a single overall figure hides exactly the failure that matters. A stable landscape classified twice with independent errors shows spurious change everywhere the errors differ. Mitigations include consistent class definitions, season-matched imagery, and direct change training samples. Hansen and colleagues' global forest-change product succeeded partly by analysing the full Landsat time series per pixel rather than two dates alone, so a clearing must persist to count. Its tree-cover loss class records stand-replacement disturbance — including harvest, fire, and disease as well as clearing for other land uses — so tree-cover loss is not by itself permanent deforestation and must not be relabelled as such without land-use evidence.",
+     "body": "Classifying each date independently and comparing labels gives from-to transitions, forest to pasture, cropland to settlement, which planners want. But errors compound: if each map is ninety percent accurate and errors were independent, both maps would be correct at about 81 percent of pixels (0.90 × 0.90). That 81 percent is a joint both-correct illustration under independence. It is a lower bound, not an estimate, for overall binary change accuracy on the same pixels with consistent class definitions: every pixel correct at both dates also gets the correct change/no-change label, so overall change accuracy cannot fall below the both-correct share (at least 80 percent for two 90-percent maps on the same population, whatever the error correlation). The serious problem lies elsewhere: precision and recall for the rare changed class can be very poor even when overall accuracy is high, because accumulated misclassification can swamp the small area of real change. Report overall accuracy, changed-class precision, changed-class recall, and transition accuracy separately; a single overall figure hides exactly the failure that matters. A stable landscape classified twice with independent errors shows spurious change everywhere the errors differ. Mitigations include consistent class definitions, season-matched imagery, and direct change training samples. Hansen and colleagues' global forest-change product succeeded partly by analysing the full Landsat time series per pixel rather than two dates alone. Its tree-cover loss class records stand-replacement disturbance — including harvest, fire, and disease as well as clearing for other land uses — so tree-cover loss is not by itself permanent deforestation and must not be relabelled as such without land-use evidence.",
      "sourceRefs": [
       "hansen2013",
       "olofsson2014"
@@ -2314,7 +2333,7 @@
     },
     {
      "heading": "Index differencing and thresholding",
-     "body": "Differencing NDVI or NDWI between dates highlights vegetation loss or new water without full classification. A sharp an NDVI drop can indicate clearing in the Congo Basin; an NDWI rise can indicate inundation in the Mekong Delta. The method is fast and transparent, but thresholds decide everything: seasonal leaf fall in Zambian miombo, harvest in Punjab, or a drier year in the Sahel all lower NDVI without land-cover change. Match seasons, use several years to establish normal variability, and set thresholds from reference change samples with sensitivity reported. Differencing answers where something changed spectrally; naming the transition needs classification or field evidence.",
+     "body": "Differencing NDVI or NDWI between dates highlights vegetation loss or new water without full classification. A sharp NDVI drop can indicate clearing in the Congo Basin; an NDWI rise can indicate inundation in the Mekong Delta. The method is fast and transparent, but thresholds decide everything: seasonal leaf fall in Zambian miombo, harvest in Punjab, or a drier year in the Sahel all lower NDVI without land-cover change. Match seasons, use several years to establish normal variability, and set thresholds from reference change samples with sensitivity reported. Differencing answers where something changed spectrally; naming the transition needs classification or field evidence.",
      "sourceRefs": [
       "jensen2016",
       "olofsson2014"
@@ -2322,7 +2341,7 @@
     },
     {
      "heading": "Time series: trajectories beat pairs",
-     "body": "Dense archives now allow per-pixel trajectories: annual NDVI curves that reveal clearing year, regrowth, double-cropping in Vietnam, or gradual browning under drought in Australia. Break-detection methods flag abrupt shifts against seasonal cycles, separating a one-off cloudy observation from persistent conversion. Time series also expose slow change two-date studies miss, such as selective logging degradation in Borneo that lowers canopy density without clearing. The costs are data volume and processing discipline: consistent surface reflectance, cloud masking, and sensor harmonisation across Landsat and Sentinel-2 become prerequisites, not refinements.",
+     "body": "Dense archives now allow per-pixel trajectories: annual NDVI curves that can suggest clearing, regrowth, double-cropping or a decline during drought. Break detection flags shifts against a seasonal cycle. Later clear scenes help distinguish an isolated cloudy observation from lasting conversion. A real disturbance can be followed by regrowth, so a persistence rule must match the change being studied. Time series also expose slow change two-date studies miss, such as selective logging that lowers canopy density without clearing. The costs are data volume and processing discipline: consistent surface reflectance, cloud masking, and sensor harmonisation across Landsat and Sentinel-2 become prerequisites, not refinements.",
      "sourceRefs": [
       "hansen2013",
       "roy2014"
@@ -2338,7 +2357,7 @@
     },
     {
      "heading": "Urban growth and the definition problem",
-     "body": "Measuring city growth from imagery requires deciding what counts as urban: built-up pixels, impervious surface, or settlement extent including peri-urban plots. Lagos, Dhaka, and Lima each grow through informal settlement whose spectral signature mixes roofs, soil, and vegetation at thirty metres, so threshold choices move growth rates substantially. Compare like with like across dates, state the definition, and validate growth areas with reference samples of change and no-change. A growth figure without its definition and accuracy is not comparable between cities or decades, however precise the hectare count appears.",
+     "body": "Measuring city growth from imagery requires deciding what counts as urban: built-up pixels, impervious surface, or settlement extent including peri-urban plots. Where a city grows through informal settlement, roofs, soil, and vegetation mix at thirty metres, so threshold choices can move growth rates substantially. Compare like with like across dates, state the definition, and validate growth areas with reference samples of change and no-change. A growth figure without its definition and accuracy is not comparable between cities or decades, however precise the hectare count appears.",
      "sourceRefs": [
       "olofsson2014",
       "jensen2016"
@@ -2346,7 +2365,7 @@
     },
     {
      "heading": "Worked synthesis: a change claim that survives scrutiny",
-     "body": "A report claims rapid deforestation in a Congo Basin province and rapid settlement growth outside Lagos. Scrutiny begins with basics: are the scenes season-matched, co-registered to well under a pixel, corrected to surface reflectance, and classified with identical definitions? If not, phenology, edge stripes, and definition drift can manufacture both headlines. Next, is change validated by reference samples of change and no-change, rather than by the maps' individual accuracies, and are areas adjusted with confidence intervals? A time-series check asks whether forest loss persists in later observations or was a cloudy, shadowed, or harvested scene, and whether settlement growth is built-up land under a stated definition or peri-urban plots newly included. Flood claims face the parallel test of timing against peak and permanent-water masking. Dramatic change figures can shrink under these controls, and the surviving signal is the geography worth acting on.\n\nThe methods in this unit are therefore not bureaucratic caution; they are the difference between measuring the Earth's surface and measuring the artefacts of one's own processing chain. State the controls, report the uncertainty, and let the change map earn its claim. Notice the pattern across the cases: deforestation, urban growth, and flood extent fail in different technical ways but for the same underlying reason, namely that the processing chain changed while the landscape was blamed. Season, geometry, definition, threshold, and timing are all parts of the measurement instrument. Hold the instrument constant, validate the change itself, and report uncertainty, and satellite archives become the strongest change evidence geography has. Neglect those controls, and the same archives manufacture change on demand.  Transferring a workflow between deforestation, urban-growth and flood settings means rechecking season, geometry, definition, threshold and timing for each; noticing what must change is part of the method.",
+     "body": "Suppose a report claims rapid deforestation in a Congo Basin province and rapid settlement growth outside Lagos. Scrutiny begins with basics: are the scenes season-matched, co-registered to well under a pixel, corrected to surface reflectance, and classified with identical definitions? If not, phenology, edge stripes, and definition drift can manufacture both headlines. Next, is change validated by reference samples of change and no-change, rather than by the maps' individual accuracies, and are areas adjusted with confidence intervals? A time-series check asks whether forest loss persists in later observations or was a cloudy, shadowed, or harvested scene, and whether settlement growth is built-up land under a stated definition or peri-urban plots newly included. Flood claims face the parallel test of timing against peak and permanent-water masking. Dramatic change figures can shrink under these controls, and the surviving signal is the geography worth acting on.\n\nThe methods in this unit are therefore not bureaucratic caution; they are the difference between measuring the Earth's surface and measuring the artefacts of one's own processing chain. State the controls, report the uncertainty, and let the change map earn its claim. Notice the pattern across the cases: deforestation, urban growth, and flood extent fail in different technical ways but for the same underlying reason, namely that the processing chain changed while the landscape was blamed. Season, geometry, definition, threshold, and timing are all parts of the measurement instrument. Hold the instrument constant, validate the change itself, and report uncertainty, and satellite archives become the strongest change evidence geography has. Neglect those controls, and the same archives manufacture change on demand. Transferring a workflow between deforestation, urban-growth and flood settings means rechecking season, geometry, definition, threshold and timing for each; noticing what must change is part of the method.",
      "sourceRefs": [
       "olofsson2014",
       "hansen2013",
@@ -2475,7 +2494,7 @@
     },
     {
      "front": "What did Hansen et al. use instead of two-date comparison for global forest change?",
-     "back": "The full Landsat time series per pixel, so clearing must persist across observations to count.",
+     "back": "The Landsat time series for each pixel, rather than a comparison of two dates alone.",
      "sourceRefs": [
       "hansen2013"
      ]
@@ -2525,12 +2544,12 @@
    ],
    "quiz": [
     {
-     "question": "One map is 85 percent accurate and another is 80 percent accurate. Under independence, both correct at a pixel is about what?",
+     "question": "For a pixel drawn from the same study area, two date maps have probabilities of correct classification of 0.85 and 0.80. If correctness is independent across dates, what is the chance both are correct?",
      "options": [
-      "About 85 percent of all pixels",
-      "About 68 percent of all pixels",
-      "About 80 percent of all pixels",
-      "About 41 percent of all pixels"
+      "85 percent",
+      "68 percent",
+      "80 percent",
+      "41 percent"
      ],
      "answerIndex": 1,
      "explanation": "0.85 × 0.80 = 0.68: the joint both-correct share under independence. Overall binary change accuracy is at least this both-correct share; changed-class precision and recall are separate quantities that depend on change prevalence, error correlation, and validation design.",
@@ -2570,15 +2589,15 @@
      ]
     },
     {
-     "question": "Per-pixel time series improve deforestation detection mainly because clearing must do what?",
+     "question": "In a pixel's NDVI time series, which pattern most strongly suggests clearing rather than a single cloudy observation?",
      "options": [
-      "Persist across later observations",
-      "Appear in a single cloudy scene",
-      "Match the training sample colour",
-      "Occur only in the dry season"
+      "A low value that persists in later observations",
+      "A low value in one scene that then recovers",
+      "A regular seasonal rise and fall each year",
+      "A gap where no observation was recorded"
      ],
      "answerIndex": 0,
-     "explanation": "Persistence across the trajectory separates real clearing from one-off artefacts.",
+     "explanation": "Later clear scenes help distinguish an isolated cloud artefact from a sustained drop. Regrowth can follow a real disturbance, so persistence is evidence for lasting conversion, not a requirement for detecting every disturbance.",
      "claimRef": "change-detection:time-series-trajectories-beat-pairs",
      "sourceRefs": [
       "hansen2013"
@@ -2589,7 +2608,7 @@
      "options": [
       "The sensor pair used at each date",
       "The colour ramp of the growth map",
-      "The definition of what counts as urban",
+      "The criteria for counting land as urban",
       "The season of imagery at each date"
      ],
      "answerIndex": 2,
@@ -2630,11 +2649,11 @@
      ]
     },
     {
-     "question": "A change-area figure is publishable when accompanied by what?",
+     "question": "Which addition addresses both classification bias and sampling uncertainty in a change-area estimate?",
      "options": [
-      "Adjustment and confidence intervals",
-      "A precise hectare count reported on its own",
-      "A precise hectare count alone",
+      "Area adjustment and a confidence interval",
+      "A hectare count given to two decimal places",
+      "A colour map of the changed pixels",
       "A second unvalidated change map"
      ],
      "answerIndex": 0,
@@ -2731,7 +2750,7 @@
       {
        "heading": "Time series: trajectories beat pairs",
        "bullets": [
-        "Dense archives now allow per-pixel trajectories: annual NDVI curves that reveal clearing year, regrowth, double-cropping in Vietnam, or gradual browning under drought in Australia."
+        "Dense archives now allow per-pixel trajectories: annual NDVI curves that can suggest clearing, regrowth, double-cropping or a decline during drought."
        ]
       },
       {
@@ -2749,7 +2768,7 @@
       {
        "heading": "Worked synthesis: a change claim that survives scrutiny",
        "bullets": [
-        "A report claims rapid deforestation in a Congo Basin province and rapid settlement growth outside Lagos."
+        "Suppose a report claims rapid deforestation in a Congo Basin province and rapid settlement growth outside Lagos."
        ]
       },
       {
@@ -2781,15 +2800,15 @@
        "heading": "Post-classification comparison: two maps, compounded errors",
        "bullets": [
         "Classifying each date independently and comparing labels gives from-to transitions, forest to pasture, cropland to settlement, which planners want.",
-        "But errors compound: if each map is ninety percent accurate and errors were independent, both maps would be correct at about 81 percent of pixels (0.90 × 0.90). That 81 percent is a joint both-correct illustration, not the accuracy of a binary change map, which also depends on how rare real change is, whether errors are correlated, class definitions, and the validation design; the change map can be far worse, and rare real change drowns in accumulated misclassification.",
-        "Hansen and colleagues' global forest-change product succeeded partly by analysing the full Landsat time series per pixel rather than two dates alone, so a clearing must persist to count. Its tree-cover loss class records stand-replacement disturbance — including harvest, fire, and disease as well as clearing for other land uses — so tree-cover loss is not by itself permanent deforestation and must not be relabelled as such without land-use evidence."
+        "But errors compound: if each map is ninety percent accurate and errors were independent, both maps would be correct at about 81 percent of pixels (0.90 × 0.90). That is the chance that both dates are correct, which is a lower bound for overall binary change accuracy, not an estimate of it. Precision and recall for a rare changed class can still be very poor.",
+        "Hansen and colleagues' global forest-change product succeeded partly by analysing the full Landsat time series per pixel rather than two dates alone. Its tree-cover loss class records stand-replacement disturbance — including harvest, fire, and disease as well as clearing for other land uses — so tree-cover loss is not by itself permanent deforestation and must not be relabelled as such without land-use evidence."
        ]
       },
       {
        "heading": "Index differencing and thresholding",
        "bullets": [
         "Differencing NDVI or NDWI between dates highlights vegetation loss or new water without full classification.",
-        "A sharp an NDVI drop can indicate clearing in the Congo Basin; an NDWI rise can indicate inundation in the Mekong Delta.",
+        "A sharp NDVI drop can indicate clearing in the Congo Basin; an NDWI rise can indicate inundation in the Mekong Delta.",
         "Differencing answers where something changed spectrally; naming the transition needs classification or field evidence."
        ],
        "mapRef": "change-error-compounding"
@@ -2797,8 +2816,8 @@
       {
        "heading": "Time series: trajectories beat pairs",
        "bullets": [
-        "Dense archives now allow per-pixel trajectories: annual NDVI curves that reveal clearing year, regrowth, double-cropping in Vietnam, or gradual browning under drought in Australia.",
-        "Break-detection methods flag abrupt shifts against seasonal cycles, separating a one-off cloudy observation from persistent conversion.",
+        "Dense archives now allow per-pixel trajectories: annual NDVI curves that can suggest clearing, regrowth, double-cropping or a decline during drought.",
+        "Break detection flags shifts against a seasonal cycle. Later clear scenes help distinguish an isolated cloudy observation from lasting conversion. A real disturbance can be followed by regrowth, so a persistence rule must match the change being studied.",
         "The costs are data volume and processing discipline: consistent surface reflectance, cloud masking, and sensor harmonisation across Landsat and Sentinel-2 become prerequisites, not refinements."
        ]
       },
@@ -2814,14 +2833,14 @@
        "heading": "Urban growth and the definition problem",
        "bullets": [
         "Measuring city growth from imagery requires deciding what counts as urban: built-up pixels, impervious surface, or settlement extent including peri-urban plots.",
-        "Lagos, Dhaka, and Lima each grow through informal settlement whose spectral signature mixes roofs, soil, and vegetation at thirty metres, so threshold choices move growth rates substantially.",
+        "Where a city grows through informal settlement, roofs, soil, and vegetation mix at thirty metres, so threshold choices can move growth rates substantially.",
         "A growth figure without its definition and accuracy is not comparable between cities or decades, however precise the hectare count appears."
        ]
       },
       {
        "heading": "Worked synthesis: a change claim that survives scrutiny",
        "bullets": [
-        "A report claims rapid deforestation in a Congo Basin province and rapid settlement growth outside Lagos.",
+        "Suppose a report claims rapid deforestation in a Congo Basin province and rapid settlement growth outside Lagos.",
         "Scrutiny begins with basics: are the scenes season-matched, co-registered to well under a pixel, corrected to surface reflectance, and classified with identical definitions? If not, phenology, edge stripes, and definition drift can manufacture both headlines.",
         "Transferring a workflow between those settings, and noticing what must change, is itself part of the competence being built."
        ]
@@ -2845,7 +2864,9 @@
     }
    },
    "entrySourceRefs": [
-    "hansen2013"
+    "hansen2013",
+    "jensen2016",
+    "olofsson2014"
    ],
    "exampleRegions": [
     "Brazil",
@@ -2864,11 +2885,11 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
    "title": "Beyond optical: SAR, lidar DEMs, and data cubes (first-year-grad preview)",
-   "entry": "Optical imagery is only the visible tip of Earth observation. Radar interferometry estimates line-of-sight ground displacement, such as subsidence beneath Jakarta or swelling on an Icelandic volcano, at centimetre precision under stated assumptions about coherence, reference point, and viewing geometry. Lidar ground-classified returns through canopy gaps can estimate terrain beneath forest, while radar elevation models are surface models whose canopy influence depends on wavelength and processing; both help on floodplains too flat for contour maps. Data cubes reorganise petabyte archives so a researcher can ask for every clear observation of a pixel through time without downloading whole scenes. This preview unit introduces these three frontiers at concept level: what each measures, what can go wrong, and when a geographer should reach beyond optical data. No derivations are required, but the vocabulary here is the entry ticket to graduate remote sensing. Treat the unit as a map of the territory ahead: enough understanding to read advanced studies, choose collaborators and tools wisely, and recognise when a problem genuinely requires these methods rather than optical data alone.",
+   "entry": "Optical imagery is only the visible tip of Earth observation. Radar interferometry estimates line-of-sight ground displacement, such as subsiding city ground or a swelling volcano, relative to a reference point. Interpretation depends on signal coherence and viewing geometry. Lidar returns through canopy gaps can help estimate terrain beneath forest. Radar elevations can include some canopy height, depending on wavelength and processing. Those differences matter when mapping a flat floodplain. Data cubes reorganise petabyte archives so a researcher can ask for every clear observation of a pixel through time without downloading whole scenes. This preview unit introduces these three frontiers at concept level: what each measures, what can go wrong, and when a geographer should reach beyond optical data. A useful first question is whether the sensor measures height, displacement or reflected energy. This introduction will help you read advanced studies and choose tools and collaborators. Ask what each method adds beyond the information already available in optical images.",
    "study": [
     {
      "heading": "SAR interferometry: phase as a ruler",
-     "body": "Synthetic aperture radar records not only echo strength but phase, the position within the wave cycle. Comparing phase between two acquisitions of the same area, interferometry, detects ground movement along the satellite's line of sight at centimetre scale. It maps subsidence from groundwater pumping beneath Jakarta and Mexico City, deformation before eruptions in Indonesia, and slow landslides in the Himalayas. The method needs stable scatterers and careful removal of topographic and atmospheric phase; vegetation change between passes destroys coherence, which is why arid and urban areas work best. A deformation map without coherence and reference-point information cannot support engineering claims.",
+     "body": "Synthetic aperture radar records not only echo strength but phase, the position within the wave cycle. Comparing phase between two acquisitions of the same area, interferometry, detects ground movement along the satellite's line of sight relative to a stable reference. Typical uses are land subsidence over pumped aquifers, deformation around volcanoes, and slow landslides. The method needs stable scatterers and careful removal of topographic and atmospheric phase; vegetation change between passes can reduce coherence. Stable reflectors on buildings or exposed rock may preserve it. A deformation map without coherence and reference-point information cannot support engineering claims. Consider two buildings on the same radar track. If both sink together, using one as the reference can hide their common motion. Compare the apparent movement with a stable point outside the suspected subsidence zone. Then ask whether motion towards the sensor could involve horizontal movement. A single viewing direction gives one component of the displacement. A height change needs more information.",
      "sourceRefs": [
       "torres2012",
       "jensen2016"
@@ -2884,7 +2905,7 @@
     },
     {
      "heading": "Elevation models from lidar and radar",
-     "body": "Digital elevation models underpin flood, erosion, and visibility analysis, but their source decides their meaning. Lidar pulses return from canopy and roofs as well as ground. Ground-classified returns through canopy gaps estimate bare-earth terrain beneath forest in Gabon, sparsely where canopy is dense; beneath buildings the terrain is not measured through roofs — building points are removed and the ground is interpolated from surrounding ground returns. Radar missions such as SRTM measured the surface including canopy and rooftops, so elevations in dense forest or urban cores sit above ground. In flat deltas of Bangladesh or the Netherlands, vertical errors of a metre redraw flood extents, so DEM choice and stated vertical accuracy matter more than horizontal pixel size. Always ask whether a DEM represents ground, canopy, or a mixture before modelling water flow.",
+     "body": "Digital elevation models underpin flood, erosion, and visibility analysis, but their source decides their meaning. Lidar pulses return from canopy and roofs as well as ground. Ground-classified returns through canopy gaps estimate bare-earth terrain beneath forest in Gabon, sparsely where canopy is dense; beneath buildings the terrain is not measured through roofs — building points are removed and the ground is interpolated from surrounding ground returns. SRTM elevations can reflect scattering from vegetation and rooftops. Check local ground measurements before treating radar heights as bare earth. In flat deltas of Bangladesh or the Netherlands, vertical errors of a metre redraw flood extents, so DEM choice and stated vertical accuracy matter more than horizontal pixel size. Always ask whether a DEM represents ground, canopy, or a mixture before modelling water flow.",
      "sourceRefs": [
       "farr2007",
       "jensen2016"
@@ -2900,7 +2921,7 @@
     },
     {
      "heading": "Choosing beyond-optical tools honestly",
-     "body": "Reach for SAR when cloud, night, moisture, structure, or deformation is the question; lidar when vertical structure or bare-earth terrain decides the answer; cubes when the archive volume, not the method, blocks the analysis. Each adds cost in expertise, processing, and validation even when data are free. A flood study in Mozambique may need radar extent plus a lidar-quality DEM; adding polarimetry without reference data adds decoration, not evidence. State what the extra measurement buys, what its error modes are, and how it was validated, exactly as optical workflows require.",
+     "body": "Reach for SAR when cloud, night, moisture, structure, or deformation is the question; lidar when vertical structure or bare-earth terrain decides the answer; cubes when the archive volume, not the method, blocks the analysis. Each adds cost in expertise, processing, and validation even when data are free. A flood study in Mozambique may need radar extent plus a lidar-quality DEM; adding polarimetry without reference data leaves its inundation classes unvalidated. State what the extra measurement buys, what its error modes are, and how it was validated, exactly as optical workflows require.",
      "sourceRefs": [
       "jensen2016",
       "olofsson2014"
@@ -2908,7 +2929,7 @@
     },
     {
      "heading": "Worked synthesis: assembling a beyond-optical study",
-     "body": "A coastal city in Indonesia faces flooding, subsidence, and mangrove loss at once, and optical imagery alone cannot separate the causes. InSAR time series measure line-of-sight displacement district by district; reading that as vertical subsidence requires an assumption about horizontal motion or additional viewing geometries, provided coherence is adequate and the reference area is stable and stated. Sentinel-1 polarimetry and backscatter track inundation and mangrove structure through monsoon cloud, validated against field water-level and vegetation plots. A lidar-derived bare-earth DEM, with stated vertical accuracy, drives flood modelling that a canopy-surface model would distort, while Sentinel-2 optical scenes map land-cover context in clear periods. All of it is organised as analysis-ready time series in a data cube, with compositing and masking rules documented rather than assumed. Each component answers a named question, carries its error modes, and is validated independently before integration. That is the graduate-level pattern this preview points toward: not more sensors for their own sake, but a measurement system in which phase, polarisation, height, and spectral reflectance each contribute evidence the others cannot, and in which uncertainty is tracked through every layer.\n\nThe vocabulary of this unit is enough to read such studies critically and to know which specialist methods to learn next. The thread connecting all three frontiers is measurement honesty. InSAR measures phase and must report coherence; lidar measures returns and must state which surface they represent; cubes organise observations and must disclose compositing rules. In each case the advanced method earns its complexity only when its specific measurement answers the geographic question and its error modes are carried into the conclusion. That standard, learned on optical data in earlier units, does not relax as methods advance. It tightens.",
+     "body": "Suppose a coastal city in Indonesia faces flooding, subsidence, and mangrove loss at once, and optical imagery alone cannot separate the causes. InSAR time series measure line-of-sight displacement district by district; reading that as vertical subsidence requires an assumption about horizontal motion or additional viewing geometries, provided coherence is adequate and the reference area is stable and stated. Sentinel-1 polarimetry and backscatter track inundation and mangrove structure through monsoon cloud, validated against field water-level and vegetation plots. A lidar-derived bare-earth DEM, with stated vertical accuracy, drives flood modelling that a canopy-surface model would distort, while Sentinel-2 optical scenes map land-cover context in clear periods. All of it is organised as analysis-ready time series in a data cube, with compositing and masking rules documented rather than assumed. Each component answers a named question, carries its error modes, and is validated independently before integration. That is the graduate-level pattern this preview points toward: not more sensors for their own sake, but a measurement system in which phase, polarisation, height, and spectral reflectance each contribute evidence the others cannot, and in which uncertainty is tracked through every layer.\n\nThe vocabulary of this unit is enough to read such studies critically and to know which specialist methods to learn next. The thread connecting all three frontiers is measurement honesty. InSAR measures phase and must report coherence; lidar measures returns and must state which surface they represent; cubes organise observations and must disclose compositing rules. In each case the advanced method earns its complexity only when its specific measurement answers the geographic question and its error modes are carried into the conclusion. That standard, learned on optical data in earlier units, does not relax as methods advance. It tightens.",
      "sourceRefs": [
       "torres2012",
       "lewis2017",
@@ -2926,7 +2947,7 @@
    "concepts": [
     {
      "term": "Interferometry (InSAR)",
-     "definition": "Comparing radar phase between acquisitions to measure ground movement along the line of sight at centimetre scale.",
+     "definition": "Comparing radar phase between acquisitions to measure ground movement along the line of sight relative to a stable reference.",
      "sourceRefs": [
       "torres2012"
      ]
@@ -2986,13 +3007,13 @@
      "id": "beyond-optical-measures",
      "title": "Radar and elevation-model measures beyond optical imagery",
      "kind": "diagram",
-     "dataSource": "Sentinel-1 wavelength after Torres et al. (2012); SRTM nominal posting after Farr et al. (2007); InSAR sensitivity as an order-of-magnitude teaching figure; delta vertical error is an illustrative example",
+     "dataSource": "Sentinel-1 wavelength after Torres et al. (2012) and SRTM spacing after Farr et al. (2007). Displacement and elevation error are hypothetical inputs.",
      "license": "Original diagram from cited published specifications and stated teaching values; no imagery reproduced; no open licence is granted for the original diagram itself, so reuse beyond this course requires the publisher's permission.",
-     "attribution": "Published specifications after Torres et al. (2012) and Farr et al. (2007); illustrative error example is original. No satellite imagery is reproduced.",
+     "attribution": "Specifications after Torres et al. (2012) and Farr et al. (2007). The two teaching examples are original. No satellite imagery is reproduced.",
      "projection": "Not applicable: schematic diagram (no locator geometry plotted)",
-     "normalization": "Not applicable: measurement capabilities, no rates mapped",
-     "classBreaks": "None; stated nominal precisions and scales",
-     "claim": "The chart lists a Sentinel-1 wavelength, an order-of-magnitude InSAR deformation sensitivity, an SRTM posting and an illustrative delta vertical error; it does not plot polarisation comparisons or lidar height measurements, which the text describes.",
+     "normalization": "Wavelength, displacement, grid spacing and vertical error are distinct quantities with separate units.",
+     "classBreaks": "No classes. Each label gives a separate quantity.",
+     "claim": "The list distinguishes radar wavelength, hypothetical movement between two passes, grid spacing and hypothetical height error.",
      "highlightRegions": [],
      "chartData": [
       {
@@ -3001,12 +3022,12 @@
        "unit": "centimetres"
       },
       {
-       "label": "InSAR deformation sensitivity (order)",
+       "label": "Hypothetical displacement along the line of sight",
        "value": 1,
-       "unit": "centimetre (order)"
+       "unit": "centimetre (example)"
       },
       {
-       "label": "SRTM nominal posting",
+       "label": "SRTM one-arc-second posting at the equator (approximate)",
        "value": 30,
        "unit": "metres"
       },
@@ -3017,27 +3038,27 @@
       }
      ],
      "sourceRef": "torres2012",
-     "chartNote": "Nominal published values rounded for teaching; InSAR sensitivity is an order-of-magnitude figure under good coherence. The 1-metre delta vertical error is an illustrative example of an error large enough to redraw flood extents, not a published measurement. Values use different units and are shown in separate labelled panels; bar lengths are not comparable across units.",
+     "chartNote": "For a teaching example assume 1 cm of motion along the radar line of sight relative to a stable point between two acquisitions. Separately, suppose a delta elevation differs from surveyed ground by 1 m. Neither input measures instrument precision. Grid spacing describes the distance between samples. It does not give the elevation error.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "torres2012",
       "farr2007"
      ],
-     "altText": "Radar and elevation-model measures beyond optical imagery. The chart lists a Sentinel-1 wavelength, an order-of-magnitude InSAR deformation sensitivity, an SRTM posting and an illustrative delta vertical error; it does not plot polarisation comparisons or lidar height measurements, which the text describes. Chart values: Sentinel-1 wavelength: 5.6 centimetres; InSAR deformation sensitivity (order): 1 centimetre; SRTM nominal posting: 30 metres; Delta vertical error example (illustrative): 1 metre.",
+     "altText": "Radar and elevation-model measures beyond optical imagery. Sentinel-1 wavelength about 5.6 cm. Illustrative line-of-sight displacement 1 cm. SRTM one-arc-second spacing about 30 m at the equator. Illustrative elevation error 1 m.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
    "cards": [
     {
      "front": "What does InSAR compare to measure ground movement?",
-     "back": "Radar phase between two acquisitions, detecting line-of-sight displacement at centimetre scale.",
+     "back": "Radar phase between two acquisitions, detecting line-of-sight displacement relative to a stable reference.",
      "sourceRefs": [
       "torres2012"
      ]
     },
     {
-     "front": "Why does InSAR work best over arid and urban areas?",
-     "back": "Stable scatterers preserve phase coherence; vegetation change between passes destroys it.",
+     "front": "Why can exposed rock and buildings help InSAR measurements?",
+     "back": "Stable scatterers preserve phase coherence; changing vegetation can reduce it.",
      "sourceRefs": [
       "jensen2016"
      ]
@@ -3087,9 +3108,9 @@
    ],
    "quiz": [
     {
-     "question": "Subsidence beneath Jakarta is best measured from space by which technique?",
+     "question": "Which satellite technique uses phase differences to estimate line-of-sight displacement in a subsidence study?",
      "options": [
-      "NDVI differencing between wet and dry seasons",
+      "Differencing of wet and dry season NDVI",
       "Thermal imaging at midday hours",
       "Panchromatic sharpening of scenes",
       "Radar interferometry phase comparison"
@@ -3102,15 +3123,15 @@
      ]
     },
     {
-     "question": "InSAR fails over rapidly changing vegetation mainly because what is lost?",
+     "question": "What is hardest to maintain for InSAR when vegetation changes between radar acquisitions?",
      "options": [
-      "Phase coherence between acquisitions",
-      "Sunlight for optical band imaging of canopy",
-      "Thermal emission from the canopy",
-      "Panchromatic spatial resolution"
+      "Coherence of the radar returns",
+      "A fixed transmitted wavelength",
+      "A known orbit for the satellite",
+      "A common ground sampling grid"
      ],
      "answerIndex": 0,
-     "explanation": "Surface change between passes destroys normalised complex correlation between passes, so deformation cannot be recovered.",
+     "explanation": "Changes in scatterers can reduce coherence and obscure the phase signal of ground displacement.",
      "claimRef": "sar-lidar-data-cubes:sar-interferometry-phase-as-a-ruler",
      "sourceRefs": [
       "torres2012"
@@ -3137,7 +3158,7 @@
       "Guaranteeing cloud-free observations",
       "Replacing radar with optical bands",
       "Organising pixel histories for analysis",
-      "Removing the need for field validation data"
+      "Removing the need for field validation"
      ],
      "answerIndex": 2,
      "explanation": "Cubes make analysis-ready time series accessible; validation and masking decisions remain.",
@@ -3162,10 +3183,10 @@
      ]
     },
     {
-     "question": "Before modelling flow from any DEM, which question decides what its elevations actually represent?",
+     "question": "A flood model requires bare-earth elevations beneath forest. Which distinction determines whether trees are included in a DEM?",
      "options": [
-      "Whether it was produced from radar or lidar",
-      "Whether it represents ground or canopy",
+      "Whether cells are stored as integers or floats",
+      "Whether heights refer to ground or canopy",
       "Whether its posting matches the study scale",
       "Whether its vertical datum is stated clearly"
      ],
@@ -3177,15 +3198,15 @@
      ]
     },
     {
-     "question": "Adding polarimetry and a data cube to a flood study without reference data fails to support which claim?",
+     "question": "A team has radar images, acquisition metadata and a flood classification. Which claim requires comparison with independent flood observations?",
      "options": [
-      "Centimetre deformation accuracy",
-      "Bare-earth terrain elevations",
-      "A validated inundation extent claim",
-      "A description of the radar measurements"
+      "The radar recorded the area on two dates",
+      "The sensor used two polarisation combinations",
+      "Nine in ten mapped flood pixels were flooded",
+      "Backscatter fell between acquisitions"
      ],
      "answerIndex": 2,
-     "explanation": "The measurements remain measurements and can be described; what is missing is reference support for a validated inundation extent claim.",
+     "explanation": "Estimating the share of mapped flood pixels that were truly flooded requires representative independent reference data for the same place and date.",
      "claimRef": "sar-lidar-data-cubes:choosing-beyond-optical-tools-honestly",
      "sourceRefs": [
       "olofsson2014"
@@ -3194,9 +3215,9 @@
     {
      "question": "Cube composites should not be treated as raw observations because they embed what?",
      "options": [
-      "Map projection datum shifts only",
+      "Map projection datum shifts",
       "Training sample label decisions",
-      "Satellite launch and orbit schedule changes",
+      "Satellite launch and orbit changes",
       "Compositing and cloud-masking rules"
      ],
      "answerIndex": 3,
@@ -3285,15 +3306,16 @@
       {
        "heading": "SAR interferometry: phase as a ruler",
        "bullets": [
-        "Synthetic aperture radar records not only echo strength but phase, the position within the wave cycle."
-       ]
+        "Synthetic aperture radar records not only echo strength but phase, the position within the wave cycle.",
+        "The 1 cm displacement and 1 m elevation error are hypothetical inputs."
+       ],
+       "mapRef": "beyond-optical-measures"
       },
       {
        "heading": "Polarimetry and radar land-cover information",
        "bullets": [
         "Radar can transmit and receive in different polarisations, and the combinations respond differently to surface, volume, and double-bounce scattering."
-       ],
-       "mapRef": "beyond-optical-measures"
+       ]
       },
       {
        "heading": "Elevation models from lidar and radar",
@@ -3316,7 +3338,7 @@
       {
        "heading": "Worked synthesis: assembling a beyond-optical study",
        "bullets": [
-        "A coastal city in Indonesia faces flooding, subsidence, and mangrove loss at once, and optical imagery alone cannot separate the causes."
+        "Suppose a coastal city in Indonesia faces flooding, subsidence, and mangrove loss at once, and optical imagery alone cannot separate the causes."
        ]
       },
       {
@@ -3329,7 +3351,7 @@
        "heading": "Check yourself",
        "bullets": [
         "What does InSAR compare to measure ground movement?",
-        "Why does InSAR work best over arid and urban areas?"
+        "Why can exposed rock and buildings help InSAR measurements?"
        ]
       }
      ]
@@ -3348,9 +3370,11 @@
        "heading": "SAR interferometry: phase as a ruler",
        "bullets": [
         "Synthetic aperture radar records not only echo strength but phase, the position within the wave cycle.",
-        "Comparing phase between two acquisitions of the same area, interferometry, detects ground movement along the satellite's line of sight at centimetre scale.",
-        "A deformation map without coherence and reference-point information cannot support engineering claims."
-       ]
+        "Comparing phase between two acquisitions of the same area, interferometry, detects ground movement along the satellite's line of sight relative to a stable reference.",
+        "A deformation map without coherence and reference-point information cannot support engineering claims.",
+        "The 1 cm displacement and 1 m elevation error are hypothetical inputs."
+       ],
+       "mapRef": "beyond-optical-measures"
       },
       {
        "heading": "Polarimetry and radar land-cover information",
@@ -3358,8 +3382,7 @@
         "Radar can transmit and receive in different polarisations, and the combinations respond differently to surface, volume, and double-bounce scattering.",
         "Flooded forest in the Amazon, where trunks and water form corner reflectors, returns a distinctive signal that separates inundated forest from open water.",
         "Interpretation demands ground reference data just as classification does."
-       ],
-       "mapRef": "beyond-optical-measures"
+       ]
       },
       {
        "heading": "Elevation models from lidar and radar",
@@ -3388,8 +3411,8 @@
       {
        "heading": "Worked synthesis: assembling a beyond-optical study",
        "bullets": [
-        "A coastal city in Indonesia faces flooding, subsidence, and mangrove loss at once, and optical imagery alone cannot separate the causes.",
-        "InSAR time series measure which districts are sinking and how fast, provided coherence is adequate and the reference area is stable and stated.",
+        "Suppose a coastal city in Indonesia faces flooding, subsidence, and mangrove loss at once, and optical imagery alone cannot separate the causes.",
+        "InSAR estimates displacement along the line of sight relative to a reference area. Check coherence and viewing geometry before interpreting vertical motion.",
         "Transferring a workflow between those settings, and noticing what must change, is itself part of the competence being built."
        ]
       },
@@ -3405,14 +3428,17 @@
        "heading": "Check yourself",
        "bullets": [
         "What does InSAR compare to measure ground movement?",
-        "Why does InSAR work best over arid and urban areas?"
+        "Why can exposed rock and buildings help InSAR measurements?"
        ]
       }
      ]
     }
    },
    "entrySourceRefs": [
-    "torres2012"
+    "torres2012",
+    "farr2007",
+    "lewis2017",
+    "jensen2016"
    ],
    "exampleRegions": [
     "Indonesia",

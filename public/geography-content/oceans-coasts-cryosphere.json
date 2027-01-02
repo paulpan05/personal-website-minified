@@ -29,21 +29,22 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "From a beach, the ocean looks like a flat surface ending at a horizon. Under that surface is a landscape as varied as any continent: broad shallow shelves, steep slopes, flat abyssal plains, mountain chains longer than any on land, and trenches deep enough to swallow the highest peaks. That hidden geography is not decoration. It decides where fishing grounds and ports can exist, where undersea cables and pipelines can run, where tsunami waves grow as they shoal, and which coastal states can claim seabed resources. This unit locates selected basin margins by country highlights and compares the five ocean basins by area; ridges, trenches, island arcs and basin extents are described in the text, not drawn. It shows how plate movement built each feature in a predictable place. Worked cases run from the Bengal Fan and Mariana Trench to Iceland, the Red Sea, and the island arcs of Japan, Indonesia, and Tonga, so every basin type is met in a real place.",
+   "entry": "From a beach, the ocean looks like a flat surface ending at a horizon. Under that surface is a landscape as varied as any continent: broad shallow shelves, steep slopes, flat abyssal plains, mountain chains longer than any on land, and trenches deep enough to swallow the highest peaks. That hidden geography is not decoration. It decides where fishing grounds and ports can exist, where undersea cables and pipelines can run, where tsunami waves grow as they shoal, and which coastal states can claim seabed resources. This unit locates selected basin margins by country highlights and uses approximate areas for a five-basin exercise; ridges, trenches, island arcs and basin extents are described in the text, not drawn. It shows how plate movement built each feature in a predictable place. Worked cases run from the Bengal Fan and Mariana Trench to Iceland, the Red Sea, and the island arcs of Japan, Indonesia, and Tonga, so every basin type is met in a real place.",
    "entrySourceRefs": [
     "garrison-ellis-2022"
    ],
    "study": [
     {
      "heading": "One ocean, five named basins",
-     "body": "Geographers divide the connected world ocean into the Pacific, Atlantic, Indian, Southern, and Arctic basins, but the water is continuous and the divisions are conventions drawn along coasts, island chains, and lines of latitude. The Pacific is the largest and on average the deepest, ringed by subduction zones; the Atlantic is narrower and widening as new crust forms along its mid-ocean ridge; the Indian Ocean is largely a Southern Hemisphere basin bordered by Africa, Asia, and Australia; the Southern Ocean circles Antarctica without a land barrier, which is why its current can flow around the planet; and the Arctic Ocean is small, shallow in large part, and mostly enclosed by North America, Greenland, and Eurasia. Oceans cover about 71 percent of Earth's surface and average roughly 3,700 metres deep, so a map that crops them to blue background discards most of the planet's geography. Basin shape matters because it steers currents, sets the fetch over which winds build waves, and determines which coasts face open-ocean swell and which sit behind island arcs or broad shelves. Shares need a denominator: the five charted basin areas (Pacific 165, Atlantic 85, Indian 71, Southern 20, Arctic 15 million km2) sum to 356 million km2, so the Pacific share is 165/356, about 46 percent of that five-basin total — not 46 percent of Earth's surface, and not a share that survives changing which marginal seas are counted.",
+     "body": "Geographers divide the connected world ocean into the Pacific, Atlantic, Indian, Southern, and Arctic basins, but the water is continuous and the divisions are conventions drawn along coasts, island chains, and lines of latitude. Subduction zones ring much of the Pacific; the Atlantic is narrower and widening as new crust forms along its mid-ocean ridge; the Indian Ocean is largely a Southern Hemisphere basin bordered by Africa, Asia, and Australia; the Southern Ocean circles Antarctica without a land barrier, which is why its current can flow around the planet; and the Arctic Ocean is small, shallow in large part, and mostly enclosed by North America, Greenland, and Eurasia. Oceans cover about 71 percent of Earth's surface and average roughly 3,700 metres deep, so a map that crops them to blue background discards most of the planet's geography. Basin shape matters because it steers currents, sets the fetch over which winds build waves, and determines which coasts face open-ocean swell and which sit behind island arcs or broad shelves. Shares need a denominator: the five assumed areas in the exercise (Pacific 165, Atlantic 85, Indian 71, Southern 20, Arctic 15 million km2) sum to 356 million km2, so the Pacific share is 165/356, about 46 percent of that five-basin total — not 46 percent of Earth's surface, and not a share that survives changing which marginal seas are counted.",
      "sourceRefs": [
-      "garrison-ellis-2022"
+      "garrison-ellis-2022",
+      "synthesis"
      ]
     },
     {
      "heading": "Margins: shelf, slope, and rise",
-     "body": "Where a continent meets the sea, the land usually continues underwater as a continental shelf, a gently sloping platform generally shallower than about 200 metres before the steeper continental slope drops toward deep water. Shelf width varies enormously: the shelf off Siberia and the Bering Sea is among the widest on Earth, the shelf around much of the Pacific's western margin is cut by trenches close to shore, and the narrow shelves off western South America fall quickly into the Peru–Chile Trench. Shelves are where most commercial fishing, offshore energy, and shallow-water habitat concentrate, because sunlight, river nutrients, and mixing reach the seabed. Beyond the slope, sediment washed from continents can build a gentler continental rise, as off eastern North America and in the Bay of Bengal, where the Ganges–Brahmaputra system feeds the Bengal Fan, one of the largest sediment deposits on the planet. A margin with no plate boundary nearby is called passive, as on both sides of the Atlantic; a margin where plates converge is active, as around much of the Pacific, and the contrast predicts earthquakes, volcanoes, and shelf width better than latitude does.",
+     "body": "Where a continent meets the sea, the land usually continues underwater as a continental shelf, a gently sloping platform generally shallower than about 200 metres before the steeper continental slope drops toward deep water. Shelf width varies enormously: the shelf off Siberia and the Bering Sea is among the widest on Earth, the shelf around much of the Pacific's western margin is cut by trenches close to shore, and the narrow shelves off western South America fall quickly into the Peru–Chile Trench. Shelves are where most commercial fishing, offshore energy, and shallow-water habitat concentrate, because sunlight, river nutrients, and mixing reach the seabed. Beyond the slope, sediment washed from continents can build a gentler continental rise, as off eastern North America and in the Bay of Bengal, where the Ganges–Brahmaputra system feeds the Bengal Fan, a vast submarine sediment deposit. A margin with no plate boundary nearby is called passive, as along much of both sides of the Atlantic, including South Africa's west coast; a margin where plates converge is active, as around much of the Pacific, and the contrast predicts earthquakes, volcanoes, and shelf width better than latitude does.",
      "sourceRefs": [
       "garrison-ellis-2022"
      ]
@@ -57,14 +58,15 @@
     },
     {
      "heading": "Trenches, island arcs, and the deepest places",
-     "body": "Where oceanic crust subducts beneath another plate, it bends down into a trench, the deepest feature of the seafloor. The Mariana Trench east of the Mariana Islands reaches roughly 10,900 metres at Challenger Deep; the Tonga Trench, Japan Trench, Aleutian Trench, and Peru–Chile Trench trace other convergent margins. Behind many trenches, fluids released from the subducting slab trigger melting in the mantle wedge above it, and the resulting magma builds a curved chain of volcanic islands — an island arc — such as Japan, the Aleutians, the Lesser Antilles, Indonesia's Sunda and Banda arcs, and Tonga. The pairing of trench, arc, and a back-arc basin behind the arc is a repeatable geographic pattern, not a coincidence of names on a map. These margins concentrate earthquake and tsunami hazard where dense coastal populations live close to the source, as in Japan, Indonesia, Chile, and the Philippines. They also shape political geography: island-arc states such as Indonesia, the Philippines, Japan, and the Pacific island nations derive large exclusive economic zones from small land areas because maritime zones extend from island coasts.",
+     "body": "Where oceanic crust subducts beneath another plate, it bends down into a trench, the deepest feature of the seafloor. The Mariana Trench east of the Mariana Islands reaches roughly 10,900 metres at Challenger Deep; the Tonga Trench, Japan Trench, Aleutian Trench, and Peru–Chile Trench trace other convergent margins. Behind many trenches, fluids released from the subducting slab trigger melting in the mantle wedge above it, and the resulting magma builds a curved chain of volcanic islands — an island arc — such as Japan, the Aleutians, the Lesser Antilles, Indonesia's Sunda and Banda arcs, and Tonga. The pairing of trench, arc, and a back-arc basin behind the arc is a repeatable geographic pattern, not a coincidence of names on a map. These margins concentrate earthquake and tsunami hazard where dense coastal populations live close to the source, as in Japan, Indonesia, Chile, and the Philippines. They also shape political geography: island-arc states such as Indonesia, the Philippines, Japan, and the Pacific island nations hold exclusive economic zones that are large relative to their land. Under UNCLOS the exclusive economic zone lies beyond and next to the territorial sea. Its outer limit is at most 200 nautical miles from the baselines used to measure that sea. These may include archipelagic baselines where the legal conditions are met. Article 121 excludes rocks unable to sustain human habitation or economic life of their own from generating such a zone. Overlapping entitlements also require delimitation.",
      "sourceRefs": [
-      "garrison-ellis-2022"
+      "garrison-ellis-2022",
+      "unclos-1982"
      ]
     },
     {
      "heading": "Seamounts, plateaus, and what bathymetry data can and cannot show",
-     "body": "Between ridges and trenches lie abyssal plains — among the flattest surfaces on Earth where sediment has buried rough crust — plus seamounts, guyots with flattened tops, fracture zones, and large igneous plateaus such as the Ontong Java Plateau in the western Pacific and the Kerguelen Plateau in the southern Indian Ocean. Seamounts matter beyond geology: currents forced over them concentrate plankton and attract fish, and many are targets for deep-sea mining interest and for marine protection. Modern bathymetry, compiled in the GEBCO grid, combines shipborne echo-sounding along survey tracks with satellite altimetry that infers seafloor bumps from small variations in sea-surface height caused by gravity. That means large areas, especially in the Southern Ocean and remote Pacific, are mapped at far lower resolution than coasts of wealthy states, and a smooth-looking map can hide unmeasured terrain. Reading a bathymetric map therefore requires asking which parts are measured and which are interpolated — the same provenance question geographers ask of any dataset, applied to the largest landscape on the planet. A practical test of basin literacy is predicting, before looking at a chart, whether a named coast should have a wide shelf, a trench, or a ridge offshore — and then checking the prediction against bathymetry and its coverage metadata.",
+     "body": "Between ridges and trenches lie abyssal plains — among the flattest surfaces on Earth where sediment has buried rough crust — plus seamounts, guyots with flattened tops, fracture zones, and large igneous plateaus such as the Ontong Java Plateau in the western Pacific and the Kerguelen Plateau in the southern Indian Ocean. Seamounts matter beyond geology: currents forced over them concentrate plankton and attract fish, and many are targets for deep-sea mining interest and for marine protection. Modern bathymetry, compiled in the GEBCO grid, combines shipborne echo-sounding along survey tracks with satellite altimetry that infers seafloor bumps from small variations in sea-surface height caused by gravity. That means large areas, especially in the Southern Ocean and remote Pacific, are mapped at far lower resolution than coasts of wealthy states, and a smooth-looking map can hide unmeasured terrain. Reading a bathymetric map therefore requires asking which parts are measured and which are interpolated — the same provenance question geographers ask of any dataset, applied to the seafloor. A practical test of basin literacy is predicting, before looking at a chart, whether a named coast should have a wide shelf, a trench, or a ridge offshore — and then checking the prediction against bathymetry and its coverage metadata.",
      "sourceRefs": [
       "tozer-2019",
       "garrison-ellis-2022"
@@ -139,15 +141,15 @@
    "maps": [
     {
      "id": "u1-basin-locator",
-     "title": "Pacific, Atlantic and Indian basin margins: locator countries",
+     "title": "Selected ocean margins",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m basemap; basin extents as named in Garrison & Ellis (2022)",
+     "dataSource": "Natural Earth 110m Admin 0 Countries. Coast and basin examples from the unit.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
-     "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; basin extents as named in Garrison & Ellis (2022).",
+     "attribution": "Made with Natural Earth (public domain). Ocean geography after Garrison and Ellis.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; no rates normalized. Basin areas compared in chart, not by eye from this map. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no margin shading. Locator assignment: Pacific margins — Japan, Indonesia, Philippines, Chile; Atlantic margins — Iceland, South Africa; Indian Ocean margins — Indonesia, Australia, South Africa.",
-     "claim": "Highlighted countries locate Pacific, Atlantic and Indian basin margins discussed in the text; the Southern and Arctic basins are treated in the text and the basin-area chart, and no country is assigned to them here. Basin extents and margin types are not drawn.",
+     "classBreaks": "One locator highlight. Pacific margins in Japan, Indonesia, the Philippines and Chile. Atlantic examples in Iceland and South Africa. Indian Ocean examples in Indonesia, Australia and South Africa.",
+     "claim": "These are coastal reference points for the three oceans. Highlights omit basin extents and plate boundaries.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "garrison-ellis-2022",
@@ -162,57 +164,57 @@
       "Australia",
       "South Africa"
      ],
-     "altText": "Pacific, Atlantic and Indian basin margins: locator countries. Highlighted countries locate Pacific, Atlantic and Indian basin margins discussed in the text; the Southern and Arctic basins are treated in the text and the basin-area chart, and no country is assigned to them here. Basin extents and margin types are not drawn. Highlighted: Japan, Indonesia, Philippines, Chile, Iceland, Australia, South Africa.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Selected ocean margins. Pacific margins in Japan, Indonesia, the Philippines and Chile. Atlantic examples in Iceland and South Africa. Indian Ocean examples in Indonesia, Australia and South Africa. These are coastal reference points for the three oceans. Highlights omit basin extents and plate boundaries.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
      "id": "u1-basin-areas",
-     "title": "Ocean basin areas compared",
+     "title": "Five-basin area exercise",
      "kind": "diagram",
-     "dataSource": "Basin areas as tabulated in Garrison & Ellis (2022), 10th ed., as cited in the unit sources.",
-     "license": "Original chart/diagram of factual values cited to the named textbook; the textbook's text and figures are copyrighted and are not reproduced. No redistribution licence for the original artwork is granted by this record.",
-     "attribution": "Data: Garrison & Ellis (2022) basin table.",
+     "dataSource": "Rounded inputs to the first practice exercise. These are illustrative areas with a fixed basin grouping.",
+     "license": "Original course exercise. No redistribution licence for the original artwork is granted by this record.",
+     "attribution": "Original course exercise.",
      "projection": "Not applicable (chart/diagram; no map projection)",
-     "normalization": "Absolute area in million km²; derived shares of the five-basin total (356 million km²) are Pacific about 46 percent, Atlantic 24 percent, Indian 20 percent, Southern 6 percent and Arctic 4 percent, computed from the charted areas",
+     "normalization": "Million km² of surface area. Shares use the same five-basin total of 356 million km².",
      "classBreaks": "No class breaks; five labelled bars in descending order",
-     "claim": "Basin size differences are large: the Pacific, at about 165 million km², is roughly twice the Atlantic and larger than all land area combined (about 149 million km², for scale).",
+     "claim": "The denominator for a basin share in this exercise is the sum of the five supplied areas.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
-      "garrison-ellis-2022"
+      "synthesis"
      ],
      "chartData": [
       {
        "label": "Pacific",
        "value": 165,
        "unit": "million km² approx.",
-       "sourceRef": "garrison-ellis-2022"
+       "sourceRef": "synthesis"
       },
       {
        "label": "Atlantic",
        "value": 85,
        "unit": "million km² approx.",
-       "sourceRef": "garrison-ellis-2022"
+       "sourceRef": "synthesis"
       },
       {
        "label": "Indian",
        "value": 71,
        "unit": "million km² approx.",
-       "sourceRef": "garrison-ellis-2022"
+       "sourceRef": "synthesis"
       },
       {
        "label": "Southern",
        "value": 20,
        "unit": "million km² approx.",
-       "sourceRef": "garrison-ellis-2022"
+       "sourceRef": "synthesis"
       },
       {
        "label": "Arctic",
        "value": 15,
        "unit": "million km² approx.",
-       "sourceRef": "garrison-ellis-2022"
+       "sourceRef": "synthesis"
       }
      ],
-     "altText": "Ocean basin areas compared. Basin size differences are large enough that the Pacific alone exceeds all land area combined. Chart values: Pacific: 165 million km² approx.; Atlantic: 85 million km² approx.; Indian: 71 million km² approx.; Southern: 20 million km² approx.; Arctic: 15 million km² approx.",
+     "altText": "Assumed areas in million km² for the denominator exercise. Pacific 165, Atlantic 85, Indian 71, Southern 20 and Arctic 15.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -274,8 +276,8 @@
      ]
     },
     {
-     "front": "Why is oceanic crust everywhere younger than about 200 million years?",
-     "back": "Subduction continually recycles oceanic crust into the mantle at trenches.",
+     "front": "Why is most surviving ocean crust younger than about 200 million years?",
+     "back": "Subduction continually recycles old crust at trenches, though some older remnants have been proposed.",
      "sourceRefs": [
       "garrison-ellis-2022"
      ]
@@ -292,10 +294,10 @@
     {
      "question": "A coast has a narrow shelf, a deep trench close offshore, and frequent large earthquakes. It is most likely:",
      "options": [
-      "A shelf sea flooded during an interglacial",
-      "A rifted margin beside a young narrow sea",
-      "An active margin above a subducting plate",
-      "A passive margin on a widening ocean basin"
+      "A flooded shelf far from a plate boundary",
+      "A rifted margin beside a young sea",
+      "An active margin with subduction",
+      "A passive margin beside an old ocean"
      ],
      "answerIndex": 2,
      "explanation": "Trench, narrow shelf, and seismicity are the signature of convergence, as off Japan and Chile.",
@@ -307,10 +309,10 @@
     {
      "question": "Ocean depth generally increases with distance from a mid-ocean ridge because the crust:",
      "options": [
-      "Is pushed down by the weight of island arcs",
-      "Gains sediment faster than it can compact",
-      "Cools and subsides as it ages and spreads",
-      "Loses buoyancy as seawater fills its cracks"
+      "Is pressed down by island arcs",
+      "Loses its sediment to currents",
+      "Cools and becomes denser with age",
+      "Is stretched as it nears a trench"
      ],
      "answerIndex": 2,
      "explanation": "Young ridge crust is hot and elevated; cooling and contraction lower it as it ages.",
@@ -322,10 +324,10 @@
     {
      "question": "Which pairing correctly matches a trench with its island arc?",
      "options": [
-      "Mid-Atlantic Ridge — the Azores island arc",
-      "Bengal Fan — the Andaman island arc chain",
-      "Peru–Chile Trench — the Galápagos island arc",
-      "Mariana Trench — the Mariana Islands arc"
+      "Mid-Atlantic Ridge and the Azores",
+      "Bengal Fan and the Andaman Islands",
+      "Peru-Chile Trench and the Galápagos",
+      "Mariana Trench and the Mariana Islands"
      ],
      "answerIndex": 3,
      "explanation": "The Mariana arc sits behind the Mariana Trench above the subducting Pacific plate.",
@@ -335,12 +337,12 @@
      ]
     },
     {
-     "question": "The widest continental shelves are most likely found where:",
+     "question": "Where is a very wide continental shelf most likely?",
      "options": [
-      "A passive margin borders a shallow flooded platform",
-      "Rivers deliver almost no sediment to the sea",
-      "Sea level has fallen fastest in recent decades",
-      "A deep trench lies immediately offshore of the coast"
+      "On a passive margin with a shallow platform",
+      "On an active margin beside a deep trench",
+      "On a volcanic island far from a continent",
+      "On a coast where the sea floor drops steeply"
      ],
      "answerIndex": 0,
      "explanation": "Passive margins such as the Siberian Arctic shelf accumulate broad shallow platforms.",
@@ -350,12 +352,12 @@
      ]
     },
     {
-     "question": "A smooth, detailed-looking bathymetric map of the remote Southern Ocean should prompt which question?",
+     "question": "A map of the remote Southern Ocean floor looks smooth and detailed. Which question best tests how reliable it is?",
      "options": [
-      "Which areas are measured and which interpolated",
-      "Whether the colours match the land elevation scale",
-      "Whether trenches were drawn at true scale here",
-      "Which projection the shipping charts originally used"
+      "Which depths were measured and which estimated?",
+      "Which colours were used for the deepest areas?",
+      "Which trenches have names on the map?",
+      "Which ships now cross the area most often?"
      ],
      "answerIndex": 0,
      "explanation": "GEBCO-type grids blend ship tracks with satellite inference; coverage is uneven and provenance matters.",
@@ -366,27 +368,27 @@
      ]
     },
     {
-     "question": "Island-arc states often hold very large exclusive economic zones because:",
+     "question": "Why can an island state hold a large exclusive economic zone compared with its land area?",
      "options": [
-      "Volcanic islands are exempt from maritime law",
-      "Maritime zones extend outward from island coasts",
-      "Their shelves are the widest on the planet",
-      "Trenches are legally counted as national territory"
+      "Adjacent trenches determine its limits",
+      "Qualifying islands generate zones",
+      "Seabed depth sets its outer boundary",
+      "Shelf width sets its seaward limit"
      ],
      "answerIndex": 1,
-     "explanation": "Zones are measured from coasts, so scattered islands such as Indonesia's generate vast maritime areas.",
+     "explanation": "The zone extends up to 200 nautical miles from baselines. Scattered qualifying islands can therefore create a large area, subject to neighbours' claims.",
      "claimRef": "ocean-basins-seafloor-geography:trenches-island-arcs-and-the-deepest-places",
      "sourceRefs": [
-      "garrison-ellis-2022"
+      "unclos-1982"
      ]
     },
     {
-     "question": "The Red Sea is best described geographically as:",
+     "question": "Which description fits the Red Sea?",
      "options": [
-      "A flooded river valley between two continents",
-      "A trench where oceanic crust is being recycled",
-      "A young ocean opening as plates diverge",
-      "A back-arc basin behind a volcanic island arc"
+      "A river valley flooded by the sea",
+      "A trench where old crust sinks",
+      "A young ocean opening by rifting",
+      "A basin behind a volcanic arc"
      ],
      "answerIndex": 2,
      "explanation": "Africa and Arabia are separating; the Red Sea and Gulf of Aden record early ocean opening.",
@@ -396,15 +398,15 @@
      ]
     },
     {
-     "question": "Comparing Pacific and Atlantic areas on a Mercator map misleads mainly because Mercator:",
+     "question": "Why is a Mercator world map a poor basis for comparing ocean-basin areas?",
      "options": [
-      "Exaggerates high-latitude area, so tropics look relatively small",
-      "Splits the Pacific into two separate ocean basins",
-      "Reverses the relative size of the two basins",
-      "Shows trenches wider than they really are"
+      "It inflates area toward the poles",
+      "It inflates area toward the equator",
+      "It scales area by basin depth",
+      "It preserves distance from the centre"
      ],
      "answerIndex": 0,
-     "explanation": "On an equator-true-scale Mercator, scale is correct at the equator and area inflation grows with latitude; tropical areas therefore appear too small only relative to the enlarged high latitudes.",
+     "explanation": "Area inflation grows with latitude on a Mercator map, so low-latitude areas look too small beside high-latitude ones.",
      "claimRef": "ocean-basins-seafloor-geography:common-errors-blue-background-fixed-continents-and-depth-as-emptiness",
      "sourceRefs": [
       "garrison-ellis-2022"
@@ -416,8 +418,9 @@
      "prompt": "Using the basin chart, compute the Pacific's approximate share of total ocean area from the five values, and state why the same comparison should not be read off a Mercator wall map.",
      "kind": "deterministic",
      "rubric": "Full credit: total about 356 million km², Pacific about 46 percent, plus Mercator area distortion named. Partial: correct share without projection point.",
-     "modelAnswer": "Total ≈165+85+71+20+15=356 million km²; Pacific ≈165/356≈46%. Mercator inflates high latitudes and shrinks the tropical Pacific, so areas must come from data or an equal-area map.",
+     "modelAnswer": "Total ≈165+85+71+20+15=356 million km²; Pacific ≈165/356≈46%. Mercator inflates high latitudes relative to the tropics, so areas must come from data or an equal-area map.",
      "sourceRefs": [
+      "synthesis",
       "garrison-ellis-2022"
      ],
      "checkerSpec": "Python: total=sum([165,85,71,20,15]); share=165/total*100. Accept 44-48%."
@@ -444,7 +447,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "basins = {'Pacific':165,'Atlantic':85,'Indian':71,'Southern':20,'Arctic':15} # million km2 approx.\ntotal = sum(basins.values())\nfor name, area in basins.items(): print(name, round(100*area/total,1), '% of world ocean')",
+    "snippet": "basins = {'Pacific':165,'Atlantic':85,'Indian':71,'Southern':20,'Arctic':15} # million km2 approx.\ntotal = sum(basins.values())\nfor name, area in basins.items(): print(name, round(100*area/total,1), '% of exercise total')",
     "sourceRefs": [
      "garrison-ellis-2022"
     ]
@@ -467,6 +470,18 @@
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
      "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+    },
+    {
+     "id": "unclos-1982",
+     "citation": "United Nations Convention on the Law of the Sea, Montego Bay, 10 December 1982. United Nations Treaty Series vol. 1833, No. 31363.",
+     "locator": "Articles 5, 47, 55, 57, 74 and 121. https://www.un.org/Depts/los/convention_agreements/texts/unclos/part5.htm",
+     "vintage": "Adopted 1982; in force 16 November 1994"
+    },
+    {
+     "id": "synthesis",
+     "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
+     "locator": "Five rounded basin areas assumed in the denominator exercise. They illustrate the effect of boundary choices.",
+     "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
    "lecture": {
@@ -476,7 +491,7 @@
       {
        "heading": "One ocean, five basins",
        "bullets": [
-        "Pacific largest and deepest; Atlantic widening",
+        "Pacific subduction and Atlantic spreading",
         "Southern Ocean circles Antarctica unblocked",
         "71% of Earth's surface is ocean"
        ],
@@ -573,10 +588,10 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "Ocean surface currents are rivers inside the sea, some carrying more water than every land river combined. Winds drag the surface, Earth's rotation deflects the flow, and continents block and redirect it, producing five great rotating gyres plus a circumpolar current around Antarctica. Where a current flows decides whether a coast is warmed or chilled, whether fog forms, whether nutrients rise to feed fisheries, and where plastic debris and oil spills accumulate. This unit follows the Kuroshio past Japan, the Agulhas past South Africa, the Humboldt along Peru and Chile, and the other major currents, and explains upwelling — the rising of cold, nutrient-rich water that supports some of the world's most productive fishing grounds. Cases are drawn from every basin — Japan and the Philippines, Mozambique and Namibia, Peru and Brazil, northwest Africa and Australia — because the same gyre logic repeats with local consequences.",
+   "entry": "Ocean surface currents carry water, heat and nutrients between regions. Winds drag the surface, Earth's rotation deflects the flow, and continents block and redirect it, producing five great rotating gyres plus a circumpolar current around Antarctica. Where a current flows decides whether a coast is warmed or chilled, whether fog forms, whether nutrients rise to feed fisheries, and where plastic debris and oil spills accumulate. This unit follows the Kuroshio past Japan, the Agulhas past South Africa, the Humboldt along Peru and Chile, and the other major currents, and explains upwelling — the rising of cold, nutrient-rich water that supports some of the world's most productive fishing grounds. Cases are drawn from every basin — Japan and the Philippines, Mozambique and Namibia, Peru and Brazil, northwest Africa and Australia — because the same gyre logic repeats with local consequences.",
    "entrySourceRefs": [
-    "bakun-1990",
-    "garrison-ellis-2022"
+    "garrison-ellis-2022",
+    "bakun-1990"
    ],
    "study": [
     {
@@ -595,7 +610,7 @@
     },
     {
      "heading": "Eastern boundary currents and upwelling fisheries",
-     "body": "Eastern sides of gyres carry broad, slow, cold currents equatorward: the Humboldt (Peru) Current along Chile and Peru, the Benguela along Namibia and South Africa's west coast, the Canary Current past northwest Africa, the California Current, and the West Australian Current. Along these coasts, winds blowing parallel to shore drive Ekman transport offshore, pulling cold, nutrient-rich deep water up to replace it — coastal upwelling. Upwelling zones support outsized fisheries: the Humboldt system off Peru has at times produced the largest single-species fishery on Earth (anchoveta), the Benguela supports Namibia's hake and sardine fisheries, and the Canary system feeds West African sardine stocks. The same cold water chills coastal air, generates fog in the Atacama and Namib deserts, and helps keep those coasts arid because stable cold air resists rising to form rain. Upwelling is seasonal and variable; when winds relax, productivity can crash within a season, which is why fishing towns from Pisco to Walvis Bay live by wind and current forecasts.",
+     "body": "Eastern sides of gyres carry broad, slow, cold currents equatorward: the Humboldt (Peru) Current along Chile and Peru, the Benguela along Namibia and South Africa's west coast, the Canary Current past northwest Africa, the California Current, and the West Australian Current. Along these coasts, winds blowing parallel to shore drive Ekman transport offshore, pulling cold, nutrient-rich deep water up to replace it — coastal upwelling. Upwelling zones support fisheries. The Humboldt system off Peru supports anchoveta, the Benguela supports Namibia's hake and sardine fisheries, and the Canary system feeds West African sardine stocks. The same cold water chills coastal air, generates fog in the Atacama and Namib deserts, and helps keep those coasts arid because stable cold air resists rising to form rain. Upwelling is seasonal and variable; when winds relax, productivity can crash within a season, so fishing ports such as Pisco and Walvis Bay are exposed to changes in wind and current.",
      "sourceRefs": [
       "bakun-1990",
       "garrison-ellis-2022"
@@ -603,14 +618,14 @@
     },
     {
      "heading": "The Antarctic Circumpolar Current and the Southern Ocean",
-     "body": "Around Antarctica, no continent blocks the westerlies, so the Antarctic Circumpolar Current flows eastward through the Drake Passage, south of Africa, and south of Australia and New Zealand, connecting the three great basins. It is the largest current system on Earth by volume transport, on the order of a hundred million cubic metres per second or more. It isolates Antarctica thermally, helping keep the continent cold, and its fronts — sharp boundaries between cold Antarctic and warmer subantarctic water — organise ecosystems from krill to the seabirds and mammals that feed on them. Water upwelled in the Southern Ocean is a major pathway by which deep water returns to the surface and exchanges carbon dioxide with the atmosphere, giving this remote current a central role in global climate. For navigation, the same winds and currents made the Southern Ocean the feared, fast sailing route of the clipper era and still shape shipping and research logistics today.",
+     "body": "Around Antarctica, no continent blocks the westerlies, so the Antarctic Circumpolar Current flows eastward through the Drake Passage, south of Africa, and south of Australia and New Zealand, connecting the three great basins. Its uninterrupted path lets water move between ocean basins. It isolates Antarctica thermally, helping keep the continent cold, and its fronts — sharp boundaries between cold Antarctic and warmer subantarctic water — organise ecosystems from krill to the seabirds and mammals that feed on them. Water upwelled in the Southern Ocean is a major pathway by which deep water returns to the surface and exchanges carbon dioxide with the atmosphere, giving this remote current a central role in global climate. For navigation, the same winds and currents made the Southern Ocean the feared, fast sailing route of the clipper era and still shape shipping and research logistics today.",
      "sourceRefs": [
       "garrison-ellis-2022"
      ]
     },
     {
      "heading": "Currents as geographic infrastructure: debris, larvae, spills, and search",
-     "body": "Currents move more than water. Planktonic larvae ride them between reefs and estuaries, so marine protected areas succeed or fail partly by current connectivity. Floating debris converges in gyre centres — the accumulation in the North Pacific is the best documented — and beaches down-current of cities collect what rivers and ships release. Oil-spill and search-and-rescue models are current forecasts with a map attached; a drifting object off Japan, in the Mozambique Channel, or in the Tasman Sea follows the boundary current and its eddies, not a straight line. Seasonal reversals matter too: in the northern Indian Ocean, monsoon winds reverse surface currents between summer and winter, historically timing dhow trade between East Africa, Arabia, and India and still affecting Somali-coast upwelling and fisheries.\n\nReading a current map is therefore a practical geographic skill: direction, speed, season, and what the water carries. The same logic predicts where a coast should be foggy and dry, where fish should concentrate, and where debris should strand; checking those predictions against the Kuroshio, Benguela, Humboldt, and Agulhas coasts is the working skill this unit builds. Seasonal timing matters as much as direction: a current that reverses with the monsoon, or an upwelling system that relaxes for a season, produces a different coast in different months, so every current claim should carry its season.",
+     "body": "Currents move more than water. Planktonic larvae ride them between reefs and estuaries, so current connections matter when marine protected areas are planned. Floating debris converges in gyre centres — the accumulation in the North Pacific is the best documented — and beaches down-current of cities collect what rivers and ships release. Oil-spill and search-and-rescue models are current forecasts with a map attached; a drifting object off Japan, in the Mozambique Channel, or in the Tasman Sea follows the boundary current and its eddies, not a straight line. Seasonal reversals matter too: in the northern Indian Ocean, monsoon winds reverse surface currents between summer and winter, historically timing dhow trade between East Africa, Arabia, and India and still affecting Somali-coast upwelling and fisheries.\n\nReading a current map is therefore a practical geographic skill: direction, speed, season, and what the water carries. The same logic predicts where a coast should be foggy and dry, where fish should concentrate, and where debris should strand; checking those predictions against the Kuroshio, Benguela, Humboldt, and Agulhas coasts is the working skill this unit builds. Seasonal timing matters as much as direction: a current that reverses with the monsoon, or an upwelling system that relaxes for a season, produces a different coast in different months, so every current claim should carry its season.",
      "sourceRefs": [
       "garrison-ellis-2022"
      ]
@@ -684,7 +699,7 @@
    "maps": [
     {
      "id": "u2-gyres-locator",
-     "title": "Five subtropical gyres and boundary currents",
+     "title": "Seven named boundary currents",
      "kind": "flow",
      "dataSource": "Natural Earth 110m basemap; current paths as schematised in Garrison & Ellis (2022)",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
@@ -692,7 +707,7 @@
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Flow arrows schematic and equal-width, widths not to scale and carrying no magnitude; no rates normalized. Arc endpoints are country locators for the named boundary currents (warm western-boundary currents poleward, cold eastern-boundary currents equatorward), not current origins, paths or transport volumes. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Schematic equal-width arcs locate named currents: warm western-boundary currents — Kuroshio (Philippines to Japan), Gulf Stream (United States of America to Canada), Brazil Current (Brazil to Argentina), Agulhas (Mozambique to South Africa), East Australian Current (Papua New Guinea to Australia); cold eastern-boundary currents — Humboldt (Chile to Peru), Benguela (South Africa to Namibia). Arc width encodes no transport.",
-     "claim": "Schematic equal-width locator arcs mark named boundary currents: western boundary currents are narrow, warm and poleward; eastern boundary currents are broad, cold and equatorward. Arc width encodes no transport.",
+     "claim": "Equal-width arcs locate five warm western boundary currents and two cold eastern ones. They do not trace paths, gyres or transport.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "garrison-ellis-2022",
@@ -757,21 +772,21 @@
        "sourceRef": "garrison-ellis-2022"
       }
      ],
-     "chartNote": "Seven schematic equal-width arcs locate named boundary currents: warm western-boundary Kuroshio (Philippines to Japan), Gulf Stream (United States to Canada), Brazil Current (Brazil to Argentina), Agulhas (Mozambique to South Africa) and East Australian Current (Papua New Guinea to Australia) run poleward; cold eastern-boundary Humboldt (Chile to Peru) and Benguela (South Africa to Namibia) run equatorward. Endpoints are country locators; they are not where the currents start or end, arcs are not current paths, and width encodes no transport volume. Other eastern-boundary currents (for example California and Canary) are not drawn.",
-     "altText": "Five subtropical gyres and boundary currents. Schematic equal-width locator arcs mark named boundary currents: western boundary currents are narrow, warm and poleward; eastern boundary currents are broad, cold and equatorward. Arc width encodes no transport. Highlighted: Japan, South Africa, Peru, Chile, Namibia, Australia, Brazil, Philippines, United States of America, Canada, Argentina, Mozambique, Papua New Guinea. Chart values: Philippines -> Japan (Kuroshio, warm western boundary): 1 schematic equal-width arc (no magnitude encoded); United States of America -> Canada (Gulf Stream, warm western boundary): 1 schematic equal-width arc (no magnitude encoded); Brazil -> Argentina (Brazil Current, warm western boundary): 1 schematic equal-width arc (no magnitude encoded); Mozambique -> South Africa (Agulhas, warm western boundary): 1 schematic equal-width arc (no magnitude encoded); Papua New Guinea -> Australia (East Australian Current, warm western boundary): 1 schematic equal-width arc (no magnitude encoded); Chile -> Peru (Humboldt, cold eastern boundary): 1 schematic equal-width arc (no magnitude encoded); South Africa -> Namibia (Benguela, cold eastern boundary): 1 schematic equal-width arc (no magnitude encoded).",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "chartNote": "Arc endpoints are country locators, not the start or end of a current. The California, Canary and West Australian currents are discussed in the text and not drawn. Use the ordered country labels in each record as endpoints. Read the direction from the first named country toward the second.",
+     "altText": "Seven named boundary currents. Equal-width arcs locate five warm western boundary currents and two cold eastern ones. They do not trace paths, gyres or transport. Warm currents, poleward: Kuroshio, Philippines to Japan; Gulf Stream, United States of America to Canada; Brazil Current, Brazil to Argentina; Agulhas, Mozambique to South Africa; East Australian Current, Papua New Guinea to Australia. Cold currents, equatorward: Humboldt, Chile to Peru; Benguela, South Africa to Namibia.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
      "id": "u2-upwelling-locator",
-     "title": "Major coastal upwelling systems",
+     "title": "Three coastal upwelling systems",
      "kind": "locator",
      "dataSource": "Natural Earth 110m basemap; upwelling regions per Bakun (1990) and Garrison & Ellis (2022)",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; upwelling regions per Bakun (1990) and Garrison & Ellis (2022).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; productivity compared qualitatively in text, not by symbol area. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks. Locator assignment: Humboldt system — Peru, Chile; Benguela system — Namibia; Canary system — Morocco, Mauritania, Senegal. Upwelling extent is not drawn; the California and West Australian systems discussed in the text are not highlighted here.",
-     "claim": "The world's great upwelling fisheries sit on eastern boundary coasts in both hemispheres, not only in the North Atlantic. Highlights are locators only; extents are not drawn.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: Humboldt system — Peru, Chile; Benguela system — Namibia; Canary system — Morocco, Mauritania, Senegal. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
+     "claim": "Host countries locate three coastal upwelling systems on eastern ocean margins. The California system is discussed in the text and not highlighted, and upwelling areas are not drawn.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "bakun-1990",
@@ -786,8 +801,8 @@
       "Chile",
       "Senegal"
      ],
-     "altText": "Major coastal upwelling systems. The world's great upwelling fisheries sit on eastern boundary coasts in both hemispheres, not only in the North Atlantic. Highlighted: Peru, Namibia, Morocco, Mauritania, Chile, Senegal.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Three coastal upwelling systems. Host countries locate three coastal upwelling systems on eastern ocean margins. The California system is discussed in the text and not highlighted, and upwelling areas are not drawn. Locator assignment: Humboldt system — Peru, Chile; Benguela system — Namibia; Canary system — Morocco, Mauritania, Senegal.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
    ],
    "cards": [
@@ -864,12 +879,12 @@
    ],
    "quiz": [
     {
-     "question": "A warm, narrow, fast current flows poleward along a continent's east coast. It is most likely a:",
+     "question": "A warm, narrow, fast current flows poleward along a continent's east coast. What is it?",
      "options": [
-      "Deep current returning water toward the equator",
-      "Western boundary current of a subtropical gyre",
-      "Eastern boundary current over an upwelling zone",
-      "Tidal current reversing twice every single day"
+      "A deep return current",
+      "A western boundary current",
+      "An eastern boundary current",
+      "A tidal current"
      ],
      "answerIndex": 1,
      "explanation": "Western intensification concentrates warm poleward flow on western basin edges, as with the Kuroshio.",
@@ -881,10 +896,10 @@
     {
      "question": "Coastal upwelling off Peru occurs mainly because winds drive surface water:",
      "options": [
-      "Offshore by Ekman transport, replaced from depth",
-      "Toward the coast, forcing deep water upward",
-      "Downward along the slope of the continental shelf",
-      "Northward faster than the Humboldt Current flows"
+      "Away from shore, so deep water rises",
+      "Toward shore, so warm water piles up",
+      "Down the slope, so deep water sinks",
+      "Along the equator, so the coast warms"
      ],
      "answerIndex": 0,
      "explanation": "Alongshore winds move surface water offshore; cold nutrient-rich water rises to replace it.",
@@ -897,10 +912,10 @@
     {
      "question": "Which coast pairs a cold current with fog and aridity?",
      "options": [
-      "Brazil's southeast coast beside the Brazil Current",
-      "Japan's Pacific coast beside the warm Kuroshio",
-      "Mozambique coast beside the warm Agulhas flow",
-      "Namibia's coast beside the cold Benguela Current"
+      "Southeast Brazil beside the Brazil Current",
+      "Southern Japan beside the Kuroshio",
+      "Mozambique beside the Agulhas",
+      "Namibia beside the Benguela"
      ],
      "answerIndex": 3,
      "explanation": "Benguela upwelling chills air to fog while stability suppresses rain over the Namib.",
@@ -913,10 +928,10 @@
     {
      "question": "Gyre centres accumulate floating debris because surface water there:",
      "options": [
-      "Rotates fastest at the exact centre of the gyre",
-      "Converges inward under Ekman transport patterns",
-      "Sinks rapidly, dragging debris to the deep floor",
-      "Is trapped by trenches ringing every ocean basin"
+      "Spins fastest at the centre",
+      "Converges from several sides",
+      "Rises strongly from the deep",
+      "Is held between ocean trenches"
      ],
      "answerIndex": 1,
      "explanation": "Ekman transport piles water into gyre interiors, carrying floating material with it.",
@@ -928,10 +943,10 @@
     {
      "question": "The Antarctic Circumpolar Current can circle the planet because:",
      "options": [
-      "Antarctica's ice sheet pushes water eastward",
-      "The Drake Passage funnels all flow one direction",
-      "No continent interrupts the Southern Ocean belt",
-      "Trade winds blow unblocked across the far south"
+      "Seasonal sea ice pulls it east",
+      "Tropical trade winds drive it",
+      "Its ocean path is uninterrupted",
+      "Lunar tides sustain eastward flow"
      ],
      "answerIndex": 2,
      "explanation": "The Southern Ocean is the one latitude band with continuous ocean around Antarctica.",
@@ -941,12 +956,12 @@
      ]
     },
     {
-     "question": "Monsoon reversal of surface currents is a defining feature of the:",
+     "question": "Where do surface currents reverse between summer and winter because of the monsoon?",
      "options": [
-      "Southern Ocean between Africa and Antarctica",
-      "South Pacific gyre east of New Zealand waters",
-      "Northern Indian Ocean and Somali coast region",
-      "North Atlantic gyre south of the Azores islands"
+      "Southern Ocean",
+      "South Pacific",
+      "Northern Indian Ocean",
+      "North Atlantic"
      ],
      "answerIndex": 2,
      "explanation": "Seasonal monsoon winds reverse northern Indian Ocean currents and Somali upwelling.",
@@ -958,10 +973,10 @@
     {
      "question": "Attributing western Europe's mild climate to one warm current alone is an error because:",
      "options": [
-      "Winds and ocean heat storage act together too",
-      "The North Atlantic poleward flow is mainly subsurface",
-      "Currents carry little heat toward higher latitudes",
-      "Europe is warmed mainly by desert air from Africa"
+      "Winds and heat storage also matter",
+      "The current flows toward the tropics",
+      "The current carries cold polar water",
+      "Sea ice insulates western Europe"
      ],
      "answerIndex": 0,
      "explanation": "Westerlies, heat storage, and atmospheric circulation share the work with ocean currents.",
@@ -971,12 +986,12 @@
      ]
     },
     {
-     "question": "A drifting buoy released off eastern Japan will most likely:",
+     "question": "A buoy is released in the Kuroshio off eastern Japan. Which path is most likely at first?",
      "options": [
-      "Move south against the Kuroshio toward Taiwan",
-      "Stay fixed where the gyre centre converges it",
-      "Cross the Pacific along the equator westward",
-      "Ride the Kuroshio northeastward past Japan"
+      "South toward the Philippines",
+      "In place at the release point",
+      "West along the equator",
+      "North-east into the Pacific"
      ],
      "answerIndex": 3,
      "explanation": "The Kuroshio carries surface drift poleward and then eastward into the North Pacific.",
@@ -993,34 +1008,36 @@
      "rubric": "Credit: Brazil Current warm southward (west), South Atlantic Current eastward, Benguela cold northward (east) with Namibian upwelling, South Equatorial Current westward; rotation anticlockwise.",
      "modelAnswer": "Anticlockwise: South Equatorial Current westward across tropics; Brazil Current warm and southward off Brazil; eastward flow in the westerlies; Benguela Current cold and northward off Namibia/South Africa, with coastal upwelling and fisheries.",
      "sourceRefs": [
+      "garrison-ellis-2022",
       "bakun-1990"
      ]
     },
     {
-     "prompt": "A wind blows steadily southward parallel to the Peruvian coast (Southern Hemisphere). Use Ekman transport to explain the direction surface water moves and the effect on anchoveta food supply.",
+     "prompt": "A wind blows steadily northward parallel to the Peruvian coast (Southern Hemisphere). Use Ekman transport to explain the direction surface water moves and the effect on anchoveta food supply.",
      "kind": "rubric",
-     "rubric": "Credit: Ekman transport 90° left of southward wind = offshore (westward); replacement by cold nutrient-rich water; plankton bloom supports anchoveta; relaxation reverses it.",
-     "modelAnswer": "Southward wind, leftward Ekman transport moves surface water offshore to the west. Deep nutrient-rich water upwells, plankton blooms, and anchoveta food supply rises; if winds relax, upwelling and productivity fall.",
+     "rubric": "Credit: Ekman transport 90° left of northward wind = offshore (westward); replacement by cold nutrient-rich water; plankton bloom supports anchoveta; relaxation weakens it.",
+     "modelAnswer": "Facing north along the coast, the left side is west. Net Ekman transport in the Southern Hemisphere is to the left of the wind, so surface water moves offshore. Nutrient-rich replacement water supports plankton and the anchoveta food web.",
      "sourceRefs": [
       "bakun-1990"
      ]
     },
     {
-     "prompt": "Estimate the volume transport comparison: the Antarctic Circumpolar Current carries on the order of 100 million m³/s; the Amazon River averages roughly 200,000 m³/s. How many Amazons is that, and why does the comparison matter geographically?",
+     "prompt": "Assume a current transports 100 million m³/s and a river delivers 200,000 m³/s. What is their transport ratio? Can it also give the ratio of nutrient fluxes?",
      "kind": "deterministic",
-     "rubric": "Full credit: about 500 Amazons; point that ocean currents dwarf river fluxes and dominate heat/nutrient transport. Accept 400-700 given order-of-magnitude inputs.",
-     "modelAnswer": "100,000,000 / 200,000 = 500. Ocean currents move water, heat, nutrients, larvae, and debris at scales rivers cannot, so coastal geography is set more by currents than by river mouths alone.",
+     "rubric": "Give the ratio and identify the missing concentration data.",
+     "modelAnswer": "100,000,000 / 200,000 = 500. Nutrient flux also depends on concentrations in the two flows.",
      "sourceRefs": [
+      "synthesis",
       "garrison-ellis-2022"
      ],
-     "checkerSpec": "Python: 100_000_000/200_000. Accept 400-700."
+     "checkerSpec": "Python: 100_000_000/200_000. Accept 500."
     }
    ],
    "code": {
     "language": "python",
-    "snippet": "acc = 100_000_000 # m3/s, order of magnitude\namazon = 200_000 # m3/s, mean discharge approx.\nprint('ACC is about', acc // amazon, 'Amazons')",
+    "snippet": "current = 100_000_000\nriver = 200_000\nprint(current / river)",
     "sourceRefs": [
-     "garrison-ellis-2022"
+     "synthesis"
     ]
    },
    "sources": [
@@ -1041,6 +1058,12 @@
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
      "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+    },
+    {
+     "id": "synthesis",
+     "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
+     "locator": "Transport ratio exercise with two assumed flow rates in cubic metres per second.",
+     "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
    "lecture": {
@@ -1152,8 +1175,10 @@
    "hoursAccelerated": 2.6,
    "entry": "The ocean and atmosphere are coupled: each moves heat and water for the other, and their joint patterns organise rainfall and drought across continents. Deep circulation driven by temperature and saltiness — thermohaline circulation — slowly overturns the ocean over centuries. Faster patterns ride on top: El Niño and La Niña in the Pacific, the Indian Ocean Dipole, and the North Atlantic Oscillation each redraw maps of rain, fire, fish, and harvests from Indonesia to Peru to East Africa. This unit treats these as spatial patterns to be mapped and read, not as acronyms to memorise: where the warm water sits, where air rises and sinks, and which regions gain or lose rain in each phase. The cases that follow move between Indonesia and Peru, East Africa and Australia, and Iceland and the Mediterranean, showing one connected system rather than three isolated acronyms.",
    "entrySourceRefs": [
-    "hurrell-1995",
-    "saji-1999"
+    "garrison-ellis-2022",
+    "timmermann-2018",
+    "saji-1999",
+    "hurrell-1995"
    ],
    "study": [
     {
@@ -1275,8 +1300,8 @@
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; ENSO pattern as described in Timmermann et al. (2018).",
      "projection": "Pacific-centred view (central meridian 180 degrees) so the warm pool and ENSO poles are not split at the map edge; categorical highlights only, no area comparison claimed",
      "normalization": "Locator/flow schematic with equal-width arcs carrying no magnitude; anomalies described against stated baselines in text, not coloured as data. Arc endpoints are country locators for the western and eastern ends of the tropical Pacific warm pool, not a movement of water or people. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no numeric endpoints, so inclusivity does not apply; warm-pool positions for El Niño and La Niña shown as two labelled zones",
-     "claim": "Schematic locator arcs show the phase contrast described in the text: in El Niño the Pacific warm pool and rising-air rainfall zone shift east toward South America; in La Niña they contract west toward Indonesia. Arcs are not trajectories and width encodes no magnitude.",
+     "classBreaks": "No class breaks; two labelled direction arcs, one for each phase.",
+     "claim": "Two equal-width arcs show direction only: in El Niño warm water and rainfall shift east toward the central and eastern Pacific; in La Niña they contract west toward Indonesia.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "timmermann-2018",
@@ -1304,9 +1329,9 @@
        "sourceRef": "timmermann-2018"
       }
      ],
-     "chartNote": "Two schematic equal-width arcs locate the phase shift: Indonesia to Peru for the El Niño eastward shift of the warm pool and rising-air rainfall zone toward South America, and Peru to Indonesia for the La Niña westward contraction toward Indonesia. Endpoints are country locators for the two ends of the tropical Pacific; the arcs are not trajectories of water, air or people, and width encodes no anomaly magnitude.",
-     "altText": "ENSO phases: warm pool and rainfall shift. In El Niño the Pacific warm pool and rising-air rainfall zone shift east toward South America; in La Niña they contract west toward Indonesia. Two schematic equal-width locator arcs show the displacement: Indonesia to Peru for El Niño, Peru to Indonesia for La Niña; widths encode no magnitude and endpoints locate the two ends of the tropical Pacific. The rainfall shift is an east-west displacement across the basin, not a uniform warming. Highlighted: Indonesia, Papua New Guinea, Peru, Ecuador, Australia, Philippines. Chart values: Indonesia -> Peru (El Niño warm-pool and rainfall shift east): 1 schematic equal-width arc (no magnitude encoded); Peru -> Indonesia (La Niña warm-pool contraction west): 1 schematic equal-width arc (no magnitude encoded).",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "chartNote": "Arc endpoints are country locators at the two sides of the tropical Pacific. The arcs are not paths of water or air, and their width shows no magnitude. Use the ordered country labels in each record as endpoints. Read the direction from the first named country toward the second.",
+     "altText": "ENSO phases: warm pool and rainfall shift. Two equal-width arcs show direction only: in El Niño warm water and rainfall shift east toward the central and eastern Pacific; in La Niña they contract west toward Indonesia. Arcs: Indonesia to Peru for El Niño; Peru to Indonesia for La Niña. Highlighted: Indonesia, Papua New Guinea, Peru, Ecuador, Australia, Philippines.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
      "id": "u3-dipole-nao-locator",
@@ -1317,8 +1342,8 @@
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; dipole poles per Saji et al. (1999), NAO centres per Hurrell (1995).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; no rates normalized. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks. Locator assignment: western Indian Ocean pole — Kenya, Somalia; eastern Indian Ocean pole — Indonesia; Icelandic low — Iceland; Azores high — Morocco, Spain (locating the Azores region by nearby coasts). Pressure centres are not drawn.",
-     "claim": "Oscillation patterns are defined by paired poles; impacts follow from the gradient between them. Highlights are locators only; extents are not drawn.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: western Indian Ocean side — Kenya, Somalia; eastern Indian Ocean side — Indonesia; Icelandic low — Iceland; coasts east of the Azores high — Morocco, Spain. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
+     "claim": "Nearby countries locate the two sides of the Indian Ocean Dipole and the two pressure centres of the North Atlantic Oscillation. The ocean and pressure centres are not drawn.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "saji-1999",
@@ -1333,8 +1358,8 @@
       "Morocco",
       "Spain"
      ],
-     "altText": "IOD and NAO poles. Oscillation patterns are defined by paired poles; impacts follow from the gradient between them. Highlighted: Kenya, Somalia, Indonesia, Iceland, Morocco, Spain.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "IOD and NAO poles. Nearby countries locate the two sides of the Indian Ocean Dipole and the two pressure centres of the North Atlantic Oscillation. The ocean and pressure centres are not drawn. Locator assignment: western Indian Ocean side — Kenya, Somalia; eastern Indian Ocean side — Indonesia; Icelandic low — Iceland; coasts east of the Azores high — Morocco, Spain.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
    ],
    "cards": [
@@ -1413,10 +1438,10 @@
     {
      "question": "During El Niño, the tropical Pacific rainfall zone typically shifts:",
      "options": [
-      "Equatorward onto the cold Humboldt Current",
-      "Poleward into both midlatitude storm tracks",
-      "Eastward toward the central and eastern Pacific",
-      "Westward toward Indonesia and Papua New Guinea"
+      "South along the coast of Chile",
+      "Poleward into both storm belts",
+      "East toward the central Pacific",
+      "West toward Papua New Guinea"
      ],
      "answerIndex": 2,
      "explanation": "Warm water spreads east, carrying rising air and rainfall away from the western Pacific.",
@@ -1427,12 +1452,12 @@
      ]
     },
     {
-     "question": "Deep water formation around Antarctica is intensified when sea ice freezes because freezing:",
+     "question": "How does sea-ice formation help dense water form around Antarctica?",
      "options": [
-      "Rejects brine, making remaining water saltier",
-      "Freshens the water and makes it float higher",
-      "Warms the water beneath the growing ice sheet",
-      "Blocks winds that would otherwise mix the ocean"
+      "It leaves salt in the water below",
+      "It adds fresh water to the surface",
+      "It warms the water under the ice",
+      "It stops the water from mixing"
      ],
      "answerIndex": 0,
      "explanation": "Brine rejection raises salinity and density, helping surface water sink.",
@@ -1446,10 +1471,10 @@
     {
      "question": "A positive Indian Ocean Dipole is associated in many events with:",
      "options": [
-      "Drier East Africa and wetter Indonesia–Australia",
-      "Wetter East Africa and drier Indonesia–Australia",
-      "Wetter conditions on both sides of the basin",
-      "Drier conditions on both sides of the basin"
+      "Drier East Africa and wetter Indonesia",
+      "Wetter East Africa and drier Indonesia",
+      "Wetter East Africa and wetter Indonesia",
+      "Drier East Africa and drier Indonesia"
      ],
      "answerIndex": 1,
      "explanation": "The west warms and east cools, tilting rainfall toward East Africa and away from Indonesia.",
@@ -1462,10 +1487,10 @@
     {
      "question": "A strongly positive NAO winter most likely brings northern Europe:",
      "options": [
-      "Easterly winds carrying Siberian air westward",
-      "Calm, cold, and exceptionally dry conditions",
-      "Mild, wet, windy weather from the Atlantic",
-      "Tropical air masses arriving from the Sahara"
+      "Cold, dry winds from Siberia",
+      "Calm, cold and dry conditions",
+      "Mild, wet winds from the Atlantic",
+      "Hot, dry winds from the Sahara"
      ],
      "answerIndex": 2,
      "explanation": "A stronger Iceland–Azores gradient intensifies westerlies into northern Europe.",
@@ -1476,15 +1501,15 @@
      ]
     },
     {
-     "question": "Seasonal ENSO-based rainfall outlooks are best read as:",
+     "question": "A seasonal outlook gives a 60 percent chance of a wetter-than-normal season. How should it be read?",
      "options": [
-      "Tilted odds for a region and a stated season",
-      "Proof that one pattern caused last year's drought",
-      "Guarantees for each district in the forecast",
-      "Predictions of individual storms and their dates"
+      "The wet category is favoured",
+      "Each district gets the same rainfall",
+      "Rain falls on 60 percent of days",
+      "Rainfall exceeds normal by 60 percent"
      ],
      "answerIndex": 0,
-     "explanation": "Teleconnections shift probabilities; they do not script local weather.",
+     "explanation": "The outlook gives a probability for a region and season. It does not forecast each district, each day or the size of the change.",
      "claimRef": "thermohaline-ocean-atmosphere-coupling:teleconnections-how-a-pacific-pattern-reaches-a-sahelian-harvest",
      "sourceRefs": [
       "hurrell-1995",
@@ -1494,10 +1519,10 @@
     {
      "question": "The deep overturning circulation differs from surface gyres mainly in that it:",
      "options": [
-      "Is driven by wind stress at the ocean surface",
-      "Flows mainly within the upper kilometre of ocean",
-      "Completes a full circuit within a few years",
-      "Is driven by density and takes centuries"
+      "Tracks the trade winds near the surface",
+      "Recirculates above the thermocline",
+      "Reverses direction each monsoon season",
+      "Links density changes to deep flow"
      ],
      "answerIndex": 3,
      "explanation": "Density driving and centennial timescales distinguish overturning from wind-driven gyres; boundary currents, deep mixing and upwelling are components, not the distinction asked for.",
@@ -1511,10 +1536,10 @@
     {
      "question": "La Niña conditions off Peru are typically associated with:",
      "options": [
-      "Flooded coastal deserts and failed fisheries",
-      "Strengthened trades and cold upwelled water",
-      "Collapsed upwelling and warm coastal water",
-      "Warm water pooling against the South American coast"
+      "Warm water and weaker trade winds",
+      "Cold water and stronger trade winds",
+      "Warm water and stronger upwelling",
+      "Cold water and weaker trade winds"
      ],
      "answerIndex": 1,
      "explanation": "La Niña strengthens trades and the cold tongue, favouring upwelling.",
@@ -1527,10 +1552,10 @@
     {
      "question": "Attributing a single East African flood solely to the IOD is weak practice because:",
      "options": [
-      "IOD phases affect East African rainfall weakly",
-      "Rainfall there is driven mainly by local convection",
-      "Floods there occur mainly in negative IOD phases",
-      "ENSO phase and regional circulation also matter"
+      "The dipole sets the height of local levees",
+      "River channels regulate the dipole",
+      "Floods determine Indian Ocean temperatures",
+      "ENSO and catchment conditions also matter"
      ],
      "answerIndex": 3,
      "explanation": "Patterns co-occur; honest attribution names phases, region, season, and local evidence.",
@@ -1575,7 +1600,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def classify(sst_anomaly_c): # Illustrative thresholds only; operational indices use stated regions/baselines if sst_anomaly_c >= 0.5: return 'warm phase (El Niño-like)' if sst_anomaly_c <= -0.5: return 'cold phase (La Niña-like)' return 'neutral'\nprint([classify(x) for x in (1.2, -0.8, 0.1)])",
+    "snippet": "def classify(sst_anomaly_c):\n    # Illustrative thresholds, without persistence or atmospheric tests\n    if sst_anomaly_c >= 0.5:\n        return 'warm phase (El Niño-like)'\n    if sst_anomaly_c <= -0.5:\n        return 'cold phase (La Niña-like)'\n    return 'neutral'\nprint([classify(x) for x in (1.2, -0.8, 0.1)])",
     "sourceRefs": [
      "timmermann-2018"
     ]
@@ -1739,7 +1764,7 @@
    "study": [
     {
      "heading": "Why tides differ so much from coast to coast",
-     "body": "Tides are long waves driven by the Moon's and Sun's gravity, but local range depends on how basins respond: resonance, funnel shape, and shallow-water amplification can multiply the astronomical forcing, while enclosed seas can damp it. The Bay of Fundy in Canada, funnel-shaped and near resonance, records among the largest ranges on Earth, over 15 metres. India's Gulf of Khambhat and the Bristol Channel in Britain also exceed 10 metres, with consequences for ports, tidal energy, and intertidal habitat. By contrast, much of the Mediterranean and parts of the Gulf of Mexico see ranges under a metre. Whether a coast gets two similar high tides a day (semidiurnal), one (diurnal), or two unequal ones (mixed) depends on the relative size of the diurnal tidal constituents, mainly K1 and O1, against the semidiurnal constituents M2 and S2: where the diurnal pair dominates, as in parts of the Gulf of Mexico and Southeast Asian seas, the regime is diurnal or mixed.\n\nLunar declination sets how much diurnal forcing exists, and each basin's shape and resonance decide how strongly it responds at each period. Amphidromic systems are a separate pattern: for a given constituent, cotidal lines rotate around an amphidromic point of near-zero range, so range grows with distance from that point and high-tide timing sweeps around the basin — that explains where range is small or large, not whether the regime is diurnal or semidiurnal. Spring tides, when Sun and Moon align, exceed neap tides, when they pull at right angles. For geography, tidal range sets the width of intertidal flats that feed shorebirds and support mangroves and salt marshes, the timing of harbour access from Mombasa to Mumbai, and the flood level a storm surge adds to.",
+     "body": "Tides are long waves driven by the Moon's and Sun's gravity, but local range depends on how basins respond: resonance, funnel shape, and shallow-water amplification can multiply the astronomical forcing, while enclosed seas can damp it. The Bay of Fundy in Canada, funnel-shaped and near resonance, can experience tidal ranges over 15 metres. India's Gulf of Khambhat and the Bristol Channel in Britain also exceed 10 metres, with consequences for ports, tidal energy, and intertidal habitat. By contrast, much of the Mediterranean and parts of the Gulf of Mexico see ranges under a metre. Whether a coast gets two similar high tides a day (semidiurnal), one (diurnal), or two unequal ones (mixed) depends on the relative size of the diurnal tidal constituents, mainly K1 and O1, against the semidiurnal constituents M2 and S2: where the diurnal pair dominates, as in parts of the Gulf of Mexico and Southeast Asian seas, the regime is diurnal or mixed.\n\nLunar declination sets how much diurnal forcing exists, and each basin's shape and resonance decide how strongly it responds at each period. Amphidromic systems are a separate pattern: for a given constituent, cotidal lines rotate around an amphidromic point of near-zero range, so range grows with distance from that point and high-tide timing sweeps around the basin — that explains where range is small or large, not whether the regime is diurnal or semidiurnal. Spring tides, when Sun and Moon align, exceed neap tides, when they pull at right angles. For geography, tidal range sets the width of intertidal flats that feed shorebirds and support mangroves and salt marshes, the timing of harbour access from Mombasa to Mumbai, and the flood level a storm surge adds to.",
      "sourceRefs": [
       "noaa-tides-glossary",
       "garrison-ellis-2022"
@@ -1770,7 +1795,7 @@
     },
     {
      "heading": "Storm surge, setup, and the compound flood",
-     "body": "The deadliest coastal water is rarely tide or wave alone: storm surge piles water against the coast under low pressure and onshore winds, wave setup adds more at the shoreline, and rain and river flood may arrive simultaneously — a compound flood. Tropical cyclones striking the Bay of Bengal coast of Bangladesh and India, Myanmar's Irrawaddy (Ayeyarwady) Delta, where surge can drive far inland across low land — and the Gulf Coast have historically produced the largest surge disasters, amplified where shallow shelves and funnel-shaped estuaries concentrate water and where deltas sit barely above sea level. Defences change rather than remove risk: embankments protect against frequent small floods but can deepen losses when overtopped, and they block the sediment that once raised delta land.\n\nEarly warning, evacuation routes, mangrove and marsh buffers, and land-use decisions therefore belong in the same analysis as the physics of surge. The working habit is to name energy, sediment, tide, and relative sea-level trend before naming a landform or a defence. A coast described only by its shape — cliff, beach, delta — without those four controls cannot be predicted or managed, because the same shape behaves differently under a different wave climate or sediment budget. Field evidence such as dune scarps, spit growth, and harbour siltation records which control is currently winning.",
+     "body": "Dangerous coastal water is often a combination: storm surge piles water against the coast under low pressure and onshore winds, wave setup adds more at the shoreline, and rain and river flood may arrive simultaneously — a compound flood. Tropical cyclones have caused severe surge disasters on the Bay of Bengal coast of Bangladesh and India, in Myanmar's Irrawaddy (Ayeyarwady) Delta and on the Gulf Coast. Surge is amplified where shallow shelves and funnel-shaped estuaries concentrate water and where deltas sit barely above sea level. Defences change rather than remove risk: embankments protect against frequent small floods but can deepen losses when overtopped, and they block the sediment that once raised delta land.\n\nEarly warning, evacuation routes, mangrove and marsh buffers, and land-use decisions therefore belong in the same analysis as the physics of surge. The working habit is to name energy, sediment, tide, and relative sea-level trend before naming a landform or a defence. A coast described only by its shape — cliff, beach, delta — without those four controls cannot be predicted or managed, because the same shape behaves differently under a different wave climate or sediment budget. Field evidence such as dune scarps, spit growth, and harbour siltation records which control is currently winning.",
      "sourceRefs": [
       "woodroffe-2002",
       "garrison-ellis-2022"
@@ -1853,8 +1878,8 @@
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; ranges as reported in Garrison & Ellis (2022) and Woodroffe (2002).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Locator only; tidal-range values are stated in the text, not encoded by symbol size or shading. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks. Locator assignment: Bay of Fundy — Canada; Gulf of Khambhat — India; Bristol Channel — United Kingdom; Mediterranean low-range coasts — Italy, Greece; Bay of Bengal macrotidal coast — Bangladesh. Tidal-range values are stated in the text, not shaded by country.",
-     "claim": "Local basin shape, not latitude, decides whether tidal range is over 15 metres or under one. Highlights are locators only; extents are not drawn.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: Bay of Fundy, over 15 m — Canada; Gulf of Khambhat, over 10 m — India; Bristol Channel, over 10 m — United Kingdom; Mediterranean coasts, mostly under 1 m — Italy, Greece. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
+     "claim": "Host countries locate coasts with very large and very small tidal ranges. Basin shape and resonance help explain the contrast; range is stated in the assignment and not shaded.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "garrison-ellis-2022",
@@ -1866,23 +1891,22 @@
       "India",
       "United Kingdom",
       "Italy",
-      "Greece",
-      "Bangladesh"
+      "Greece"
      ],
-     "altText": "Tidal range extremes: Fundy, Khambhat, Bristol Channel, Mediterranean. Local basin shape, not latitude, decides whether tidal range is over 15 metres or under one. Highlighted: Canada, India, United Kingdom, Italy, Greece, Bangladesh. Ranges stated in the text: Bay of Fundy over 15 metres, Gulf of Khambhat and Bristol Channel over 10 metres, much of the Mediterranean under one metre; no range values are labelled on the map.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Tidal range extremes: Fundy, Khambhat, Bristol Channel, Mediterranean. Host countries locate coasts with very large and very small tidal ranges. Basin shape and resonance help explain the contrast; range is stated in the assignment and not shaded. Locator assignment: Bay of Fundy, over 15 m — Canada; Gulf of Khambhat, over 10 m — India; Bristol Channel, over 10 m — United Kingdom; Mediterranean coasts, mostly under 1 m — Italy, Greece.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
      "id": "u4-sediment-cells",
-     "title": "Sediment cells and drift interruption: schematic budget and case locator",
+     "title": "Sediment cell and drift interruption: sequence of steps",
      "kind": "diagram",
      "dataSource": "Schematic from Woodroffe (2002) littoral-cell framework; no measured shoreline data plotted",
-     "license": "Original qualitative schematic drawn for this course from the littoral-cell framework in Woodroffe (2002), credited; node values are placeholders encoding no magnitude, and no published figure is reproduced. Natural Earth basemap public domain where a locator is shown. No redistribution licence for the original schematic is granted by this record. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Original qualitative schematic drawn for this course from the littoral-cell framework in Woodroffe (2002), credited; numbers give sequence and carry no magnitude, and no published figure is reproduced. Natural Earth basemap public domain where a locator is shown. No redistribution licence for the original schematic is granted by this record. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Basemap: Natural Earth (public domain). Diagram: original schematic.",
      "projection": "Natural Earth projection for the locator panel (categorical highlights only, no area comparison claimed); chart panel has no projection",
-     "normalization": "Qualitative schematic budget; node and arrow values encode no rates or magnitudes. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks; schematic budget nodes labelled in order: inputs, longshore drift transport, interruption, updrift accretion, downdrift erosion, outputs to sink",
-     "claim": "Schematic littoral-cell budget: river and cliff inputs feed longshore drift along the cell; blocking drift accretes sediment updrift of the structure and starves the downdrift coast within the same cell, until sediment leaves at a sink such as a canyon or estuary. Highlighted countries locate cases discussed in the text; no measured shoreline data are plotted.",
+     "normalization": "Values are step numbers in a schematic sequence. They show order and encode no rate or amount. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "classBreaks": "No class breaks; six numbered steps. Locator assignment: spits that shelter lagoons — Ghana, Sri Lanka, New Zealand; Niger Delta barrier islands — Nigeria.",
+     "claim": "Six numbered steps show how river and cliff sediment enters a cell, drifts alongshore, meets a barrier, builds up on one side, is lost on the other and reaches a sink. Numbers give order, not amount.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "woodroffe-2002",
@@ -1894,42 +1918,42 @@
       "New Zealand",
       "Nigeria"
      ],
-     "altText": "Sediment cells and drift interruption: schematic budget and case locator. Schematic littoral-cell budget: river and cliff inputs feed longshore drift along the cell; blocking drift accretes sediment updrift of the structure and starves the downdrift coast within the same cell, until sediment leaves at a sink such as a canyon or estuary. Highlighted countries locate cases discussed in the text; no measured shoreline data are plotted. Highlighted: Ghana, Sri Lanka, New Zealand, Nigeria. Schematic sequence: inputs, then longshore drift, then interruption, producing updrift accretion and downdrift erosion, with outputs to a sink. Chart values: Inputs: river sediment and cliff erosion enter the cell: 1 schematic budget node (no magnitude encoded); Transport: longshore drift moves sediment alongshore: 1 schematic budget arrow (no magnitude encoded); Interruption: groyne or harbour blocks drift; a dam instead cuts river sediment input: 1 schematic budget node (no magnitude encoded); Updrift response: accretion against the structure: 1 schematic budget outcome (no magnitude encoded); Downdrift response: erosion from sediment starvation: 1 schematic budget outcome (no magnitude encoded); Outputs: sink at canyon, estuary or offshore loss: 1 schematic budget node (no magnitude encoded).",
+     "altText": "Sediment cell and drift interruption: sequence of steps. Six numbered steps show how river and cliff sediment enters a cell, drifts alongshore, meets a barrier, builds up on one side, is lost on the other and reaches a sink. Numbers give order, not amount. Steps: 1 inputs; 2 longshore drift; 3 interruption by a groyne or harbour; 4 build-up on the updrift side; 5 erosion on the downdrift side; 6 loss to a canyon, estuary or deep water. Highlighted: Ghana, Sri Lanka and New Zealand for spits; Nigeria for Niger Delta barrier islands.",
      "chartData": [
       {
        "label": "Inputs: river sediment and cliff erosion enter the cell",
        "value": 1,
-       "unit": "schematic budget node (no magnitude encoded)",
+       "unit": "step number in the schematic sequence",
        "sourceRef": "woodroffe-2002"
       },
       {
        "label": "Transport: longshore drift moves sediment alongshore",
-       "value": 1,
-       "unit": "schematic budget arrow (no magnitude encoded)",
+       "value": 2,
+       "unit": "step number in the schematic sequence",
        "sourceRef": "woodroffe-2002"
       },
       {
        "label": "Interruption: groyne or harbour blocks drift (a dam instead cuts river input)",
-       "value": 1,
-       "unit": "schematic budget node (no magnitude encoded)",
+       "value": 3,
+       "unit": "step number in the schematic sequence",
        "sourceRef": "woodroffe-2002"
       },
       {
        "label": "Updrift response: accretion against the structure",
-       "value": 1,
-       "unit": "schematic budget outcome (no magnitude encoded)",
+       "value": 4,
+       "unit": "step number in the schematic sequence",
        "sourceRef": "woodroffe-2002"
       },
       {
        "label": "Downdrift response: erosion from sediment starvation",
-       "value": 1,
-       "unit": "schematic budget outcome (no magnitude encoded)",
+       "value": 5,
+       "unit": "step number in the schematic sequence",
        "sourceRef": "woodroffe-2002"
       },
       {
        "label": "Outputs: sink at canyon, estuary or offshore loss",
-       "value": 1,
-       "unit": "schematic budget node (no magnitude encoded)",
+       "value": 6,
+       "unit": "step number in the schematic sequence",
        "sourceRef": "woodroffe-2002"
       }
      ],
@@ -2012,10 +2036,10 @@
     {
      "question": "Two coasts at similar latitude have tidal ranges of 12 m and 0.5 m. The main reason is:",
      "options": [
-      "Basin shape and resonance reshape the tidal wave",
-      "The Moon pulls harder on one coast than the other",
-      "Ocean currents cancel the tide along one coast",
-      "One coast faces east and the other faces westward"
+      "Basin shape and resonance differ",
+      "The Moon's pull is stronger on one",
+      "Ocean currents cancel one tide",
+      "The coasts face opposite directions"
      ],
      "answerIndex": 0,
      "explanation": "Funnel shape and resonance amplify tides, as in Fundy and Khambhat; enclosed seas damp them.",
@@ -2028,10 +2052,10 @@
     {
      "question": "Wave refraction tends to concentrate erosion on:",
      "options": [
-      "Open bays where wave crests spread farthest apart",
-      "Headlands, where wave energy is focused inshore",
-      "Reef flats, where waves break far from shore",
-      "Estuaries, where river flow opposes the waves"
+      "Bays, where crests spread apart",
+      "Headlands, where energy converges",
+      "Lagoons, where water is sheltered",
+      "Estuaries, where river flow is strong"
      ],
      "answerIndex": 1,
      "explanation": "Crests bend toward depth contours, converging energy on headlands.",
@@ -2041,12 +2065,12 @@
      ]
     },
     {
-     "question": "A groyne field is built and the beach grows beside it, while erosion worsens a kilometre alongshore. This shows:",
+     "question": "A groyne traps sand on its updrift side while the beach downdrift narrows. What process connects the changes?",
      "options": [
-      "Sediment was trapped updrift and starved downdrift",
-      "Tides have shifted their amphidromic point nearby",
-      "Waves have stopped refracting along that coast",
-      "The sediment budget of the whole cell improved"
+      "Trapping reduces downdrift supply",
+      "Trapping increases the tidal range",
+      "Waves stop carrying sand alongshore",
+      "The whole cell gains extra sand"
      ],
      "answerIndex": 0,
      "explanation": "Interrupting longshore drift exports erosion downdrift within the littoral cell.",
@@ -2059,10 +2083,10 @@
     {
      "question": "Spring tides occur when:",
      "options": [
-      "Storm surge coincides with the highest annual tide",
-      "Sun and Moon pull at right angles to each other",
-      "The Moon is farthest from Earth in its orbit",
-      "Sun, Moon, and Earth are roughly aligned together"
+      "A storm raises water at high tide",
+      "Sun and Moon act at right angles",
+      "The Moon is farthest from Earth",
+      "Sun, Moon and Earth are aligned"
      ],
      "answerIndex": 3,
      "explanation": "Alignment reinforces the tidal forcing, giving the largest ranges.",
@@ -2075,10 +2099,10 @@
     {
      "question": "A muddy, tide-dominated coast with wide flats is most likely where:",
      "options": [
-      "Wave energy is high and sediment supply is coarse",
-      "Cliffs supply boulders faster than waves remove them",
-      "Reefs shelter the shore from all wave approach",
-      "Fine sediment is plentiful and wave energy is low"
+      "Waves are strong and sand is coarse",
+      "Cliffs supply many large boulders",
+      "Coral reefs stand close to the shore",
+      "Mud is plentiful and waves are weak"
      ],
      "answerIndex": 3,
      "explanation": "Deltas such as the Mekong and Irrawaddy accumulate mud in low-energy tidal settings.",
@@ -2089,12 +2113,12 @@
      ]
     },
     {
-     "question": "The most dangerous Bay of Bengal cyclone flooding typically combines:",
+     "question": "With the same surge height at a river mouth, which combination adds most to coastal flood level?",
      "options": [
-      "Spring tide alone without wind or rain effects",
-      "Surge, high tide, wave setup, and river flood",
-      "Tsunami waves generated by the cyclone winds",
-      "Neap tide, offshore winds, and low river flow"
+      "Low tide and high discharge",
+      "High tide and high discharge",
+      "Low tide and low discharge",
+      "High tide and low discharge"
      ],
      "answerIndex": 1,
      "explanation": "Compound flooding stacks surge, tide, setup, rain, and river discharge.",
@@ -2107,10 +2131,10 @@
     {
      "question": "A beach stripped by a storm but with a positive sediment budget will most likely:",
      "options": [
-      "Rebuild over following seasons from stored sediment",
-      "Turn into a tidal flat as mud replaces the sand",
-      "Remain stripped until nourishment is added",
-      "Migrate inland within a single storm season"
+      "Recover over later seasons",
+      "Become a muddy tidal flat",
+      "Stay narrow until sand is imported",
+      "Turn into a rocky cliff coast"
      ],
      "answerIndex": 0,
      "explanation": "Beaches are sediment stores; swell rebuilds what storm waves removed if supply allows.",
@@ -2121,12 +2145,12 @@
      ]
     },
     {
-     "question": "Swell arriving in Western Australia from a distant Southern Ocean storm illustrates that:",
+     "question": "Swell reaches Western Australia from a Southern Ocean storm. What does this illustrate?",
      "options": [
-      "Breaking waves are generated locally by the tide",
-      "Fetch limits wave growth inside enclosed seas and bays",
-      "Wave energy can cross ocean basins as organised swell",
-      "Swell period shortens as waves travel from the storm"
+      "Local tides generate the swell",
+      "Wind follows the waves ashore",
+      "Wave energy travels across the basin",
+      "Wave crests transport the same water ashore"
      ],
      "answerIndex": 2,
      "explanation": "Swell propagates far from its storm, carrying energy across basins.",
@@ -2298,15 +2322,16 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "Some coasts are built and defended by living systems. Coral reefs in warm, clear, shallow water construct limestone frameworks that break waves, shelter lagoons, and support a quarter of marine species on a tiny fraction of ocean area. Mangrove forests in muddy tropical intertidal zones trap sediment, nurse young fish and shrimp, store carbon in waterlogged soils, and blunt storm surge before it reaches villages. Salt marshes and seagrass meadows do similar work in cooler and clearer waters. This unit maps where these ecosystems occur — the Coral Triangle, Great Barrier Reef, Caribbean, Sundarbans, and West African and Latin American mangrove coasts — and examines the combined pressures of warming, acidification, pollution, and coastal development that put them at risk. The unit keeps returning to named places — the Great Barrier Reef, Sundarbans, Niger Delta, Caribbean, and Coral Triangle — because protection succeeds or fails place by place.",
+   "entry": "Some coasts are built and defended by living systems. Coral reefs in warm, clear, shallow water construct limestone frameworks that break waves, shelter lagoons, and support a large share of marine species on a small part of the ocean floor. Mangrove forests in muddy tropical intertidal zones trap sediment, nurse young fish and shrimp, store carbon in waterlogged soils, and blunt storm surge before it reaches villages. Salt marshes and seagrass meadows do similar work in cooler and clearer waters. This unit locates selected coastal examples — the Coral Triangle, Great Barrier Reef, Caribbean, Sundarbans, and West African and Latin American mangrove coasts — and examines the combined pressures of warming, acidification, pollution, and coastal development that put them at risk. The unit keeps returning to named places — the Great Barrier Reef, Sundarbans, Niger Delta, Caribbean, and Coral Triangle — because pressures and protection differ from place to place.",
    "entrySourceRefs": [
-    "donato-2011",
-    "hughes-2017"
+    "garrison-ellis-2022",
+    "hughes-2017",
+    "donato-2011"
    ],
    "study": [
     {
      "heading": "Where reefs and mangroves can live",
-     "body": "Reef-building corals need warm water (generally above about 18°C), sunlight for their symbiotic algae, clear low-nutrient water, and hard substrate in shallow seas; hence reefs concentrate in the tropical Indo-Pacific Coral Triangle (Indonesia, Philippines, Papua New Guinea), the Great Barrier Reef off Queensland, the Red Sea, East African coast, and the Caribbean. Mangroves need the opposite shore: muddy, low-energy intertidal flats in the tropics and subtropics where periodic tidal inundation — whose frequency, duration and salinity vary with elevation and with diurnal, semidiurnal or mixed tidal regime — floods the root zone, from the Sundarbans of India and Bangladesh — the largest mangrove forest on Earth — to the Niger Delta, coastal Ecuador and Colombia, northern Australia, and Southeast Asia. Salt marshes replace mangroves on cooler temperate coasts such as the Wadden Sea and eastern North America, and seagrass meadows occupy clear shallow water from Shark Bay in Australia to the Mediterranean. The map of these ecosystems is therefore a climate-and-sediment map, and each system protects the coast behind it in a different way.",
+     "body": "Reef-building corals need warm water (generally above about 18°C), sunlight for their symbiotic algae, clear low-nutrient water, and hard substrate in shallow seas; hence reefs concentrate in the tropical Indo-Pacific Coral Triangle (Indonesia, Philippines, Papua New Guinea), the Great Barrier Reef off Queensland, the Red Sea, East African coast, and the Caribbean. Mangroves need the opposite shore: muddy, low-energy intertidal flats in the tropics and subtropics where periodic tidal inundation — whose frequency, duration and salinity vary with elevation and with diurnal, semidiurnal or mixed tidal regime — floods the root zone, from the Sundarbans of India and Bangladesh to the Niger Delta, coastal Ecuador and Colombia, northern Australia, and Southeast Asia. Salt marshes replace mangroves on cooler temperate coasts such as the Wadden Sea and eastern North America, and seagrass meadows occupy clear shallow water from Shark Bay in Australia to the Mediterranean. The map of these ecosystems is therefore a climate-and-sediment map, and each system protects the coast behind it in a different way.",
      "sourceRefs": [
       "garrison-ellis-2022",
       "hughes-2017"
@@ -2314,7 +2339,7 @@
     },
     {
      "heading": "What reefs and mangroves do for people",
-     "body": "Reefs break wave energy offshore, reducing erosion and flood levels on the coasts and islands behind them — a service Pacific atoll nations and Caribbean towns depend on daily. Reef fisheries and tourism support livelihoods across the Coral Triangle and East Africa, where fish protein is central to diets. Mangroves are nurseries: juvenile fish, crabs, and shrimp shelter among roots before moving offshore, sustaining fisheries from the Sundarbans to the Gulf of Guayaquil. Their waterlogged soils bury carbon for centuries, making mangrove and marsh loss a carbon emission as well as a habitat loss. During cyclones, mangrove belts attenuate surge and waves; mangrove width, species, and storm strength govern how much surge and wave energy is attenuated; mangroves are a buffer, not a wall, and settlement outcomes also depend on elevation, housing and warning. Valuing these services in money is possible but incomplete; the geographic point is that ecosystem condition is coastal infrastructure condition.",
+     "body": "Reefs break wave energy offshore, reducing erosion and flood levels on the coasts and islands behind them — a service Pacific atoll nations and Caribbean towns depend on daily. Reef fisheries and tourism support livelihoods across the Coral Triangle and East Africa, where fish protein is central to diets. Mangroves are nurseries: juvenile fish, crabs, and shrimp shelter among roots before moving offshore, sustaining fisheries from the Sundarbans to Ecuador's Gulf of Guayaquil. Their waterlogged soils bury carbon for centuries, making mangrove and marsh loss a carbon emission as well as a habitat loss. During cyclones, mangrove belts attenuate surge and waves; mangrove width, species, and storm strength govern how much surge and wave energy is attenuated; mangroves are a buffer, not a wall, and settlement outcomes also depend on elevation, housing and warning. Valuing these services in money is possible but incomplete; the geographic point is that ecosystem condition is coastal infrastructure condition.",
      "sourceRefs": [
       "garrison-ellis-2022",
       "ipcc-srocc-2019"
@@ -2322,15 +2347,17 @@
     },
     {
      "heading": "Bleaching, warming, and acidification",
-     "body": "Corals bleach when heat stress expels their symbiotic algae; prolonged or repeated bleaching kills coral and erodes the framework that fish and coasts depend on. Mass bleaching events have become more frequent as oceans warm, affecting the Great Barrier Reef in mass events in 2016, 2017, 2020, 2022, 2024 and 2025, the six since 2016 in the AIMS aerial-survey record cited here. The Caribbean, and reefs across the Indian and Pacific Oceans, with recovery requiring years to decades free of severe stress. Ocean acidification — seawater absorbing carbon dioxide and becoming more acidic — slows calcification, weakening reef building and shell formation. Local stressors decide how much resilience remains: nutrient and sediment runoff from farms and cities, overfishing of herbivorous fish that graze algae, and destructive fishing all reduce recovery after bleaching. Management therefore works at two scales at once: global emissions determine heat and acidification trajectories, while watershed and fisheries management determine whether a given reef in Fiji, Kenya, or Belize can recover between events.",
+     "body": "Corals bleach when heat stress expels their symbiotic algae; prolonged or repeated bleaching kills coral and erodes the framework that fish and coasts depend on. Mass bleaching events have become more frequent as oceans warm, affecting the Great Barrier Reef in 2016, 2017, 2020, 2022, 2024 and 2025 according to AIMS reports. Reefs in the Caribbean, Indian and Pacific Oceans have also bleached. Recovery needs years to decades without severe stress. Ocean acidification — seawater absorbing carbon dioxide and becoming more acidic — slows calcification, weakening reef building and shell formation. Local stressors decide how much resilience remains: nutrient and sediment runoff from farms and cities, overfishing of herbivorous fish that graze algae, and destructive fishing all reduce recovery after bleaching. Management therefore works at two scales at once: global emissions determine heat and acidification trajectories, while watershed and fisheries management determine whether a given reef in Fiji, Kenya, or Belize can recover between events.",
      "sourceRefs": [
       "hughes-2017",
-      "aims-gbr-2024"
+      "aims-gbr-2024",
+      "aims-ltmp-2025",
+      "ipcc-srocc-2019"
      ]
     },
     {
      "heading": "Mangrove loss, aquaculture, and coastal development",
-     "body": "Mangroves are cleared for shrimp ponds, rice, salt pans, ports, and urban expansion, especially in Southeast Asia and parts of Latin America and West Africa; global mangrove area was about 147,000 km² in the Global Mangrove Watch 2020 estimate and has declined over recent decades, though rates vary by country and some regions are regaining cover. Clearing removes nursery habitat, carbon stores, and surge protection in one act, and abandoned shrimp ponds often remain too altered for natural regrowth without hydrological restoration. Sea-level rise adds a squeeze: mangroves can migrate landward where space exists, but embankments, roads, and farms block migration in delta plains such as the Mekong and Ganges–Brahmaputra. Restoration succeeds where tidal hydrology is restored and local communities gain fisheries and protection benefits; planting seedlings on unsuitable mudflats without hydrology is a well-documented failure mode. The same squeeze affects salt marshes behind seawalls in Europe and North America.",
+     "body": "Mangroves are cleared for shrimp ponds, rice, salt pans, ports, and urban expansion, especially in Southeast Asia and parts of Latin America and West Africa; Global Mangrove Watch v3.0 estimated 152,604 km² worldwide in 1996 and 147,359 km² in 2020. The interval for the change runs from a loss of 13,587 km² to a gain of 1,444 km². Local gains and losses may also offset one another. Clearing removes nursery habitat, carbon stores, and surge protection in one act, and abandoned shrimp ponds often remain too altered for natural regrowth without hydrological restoration. Sea-level rise adds a squeeze: mangroves can migrate landward where space exists, but embankments, roads, and farms block migration in delta plains such as the Mekong and Ganges–Brahmaputra. Restoration succeeds where tidal hydrology is restored and local communities gain fisheries and protection benefits; planting seedlings on unsuitable mudflats without hydrology is a well-documented failure mode. The same squeeze affects salt marshes behind seawalls in Europe and North America.",
      "sourceRefs": [
       "global-mangrove-watch",
       "donato-2011",
@@ -2339,7 +2366,7 @@
     },
     {
      "heading": "Protection, livelihoods, and who decides",
-     "body": "Marine protected areas, locally managed marine areas in the Pacific, and mangrove co-management in East Africa and South Asia show that governance design matters as much as biology: rules enforced with fishing communities, alternative livelihoods, and secure tenure outperform paper parks. Tourism revenue can fund reef protection in places such as Palau and Belize but concentrates benefits and adds waste and anchor damage if unmanaged. Blue-carbon finance — paying for mangrove and marsh carbon storage — is growing, with the risk that carbon accounting overrides local food and tenure needs if projects are designed from outside. Indigenous and local knowledge of tides, seasons, and species is evidence in these systems, held by communities from Torres Strait to the Sundarbans, and management that ignores it loses both information and legitimacy.\n\nThe geographic question is always distributional: who gains protection and income, who loses access, and who decided. Condition monitoring ties these threads together: reef surveys after bleaching, mangrove extent from satellite imagery, and fishery landings beside restored and cleared coasts each test whether protection is working. Where monitoring is absent, claims about recovery or loss are assertions, and the honest map shows the data gap beside the ecosystem. That discipline — evidence, place, and distribution together — is what separates coastal ecosystem geography from scenery description.",
+     "body": "Marine protected areas, locally managed marine areas in the Pacific, and mangrove co-management in East Africa and South Asia show that governance matters beside biology. Rules set with fishing communities, alternative livelihoods and secure tenure can support compliance, but results vary and need local monitoring. Tourism revenue can fund reef protection in places such as Palau and Belize but concentrates benefits and adds waste and anchor damage if unmanaged. Blue-carbon finance — paying for mangrove and marsh carbon storage — is growing, with the risk that carbon accounting overrides local food and tenure needs if projects are designed from outside. Indigenous and local knowledge of tides, seasons, and species is evidence in these systems, held by communities from Torres Strait to the Sundarbans, and management that ignores it loses both information and legitimacy.\n\nThe geographic question is always distributional: who gains protection and income, who loses access, and who decided. Condition monitoring ties these threads together: reef surveys after bleaching, mangrove extent from satellite imagery, and fishery landings beside restored and cleared coasts each test whether protection is working. Where monitoring is absent, claims about recovery or loss are assertions, and the honest map shows the data gap beside the ecosystem. That discipline — evidence, place, and distribution together — is what separates coastal ecosystem geography from scenery description.",
      "sourceRefs": [
       "garrison-ellis-2022",
       "ipcc-srocc-2019"
@@ -2387,7 +2414,6 @@
      "term": "Ocean acidification",
      "definition": "Decline in seawater pH as oceans absorb carbon dioxide, slowing calcification by corals and shellfish.",
      "sourceRefs": [
-      "garrison-ellis-2022",
       "ipcc-srocc-2019"
      ]
     },
@@ -2416,15 +2442,15 @@
    "maps": [
     {
      "id": "u5-reef-mangrove-locator",
-     "title": "Reef and mangrove strongholds",
+     "title": "Reef and mangrove examples",
      "kind": "locator",
      "dataSource": "Natural Earth 110m basemap; strongholds as named in Garrison & Ellis (2022) and IPCC SROCC (2019)",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; strongholds as named in Garrison & Ellis (2022) and IPCC SROCC (2019).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Locator only; ecosystem area not scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks. Locator assignment: reef examples — Indonesia, Philippines, Papua New Guinea, Australia, Belize; mangrove examples — Bangladesh, India, Nigeria, Ecuador, Kenya, Indonesia. Indonesia appears in both lists; highlights locate examples and do not draw reef or mangrove extent.",
-     "claim": "Reefs occupy clear warm shallows and mangroves muddy tropical flats; both concentrate in the Indo-Pacific and tropical Americas and Africa.",
+     "normalization": "Locator only; ecosystem area not scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers show approximate locations only. Each carries its place name and encodes no boundary, extent or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: reef examples — Indonesia, Philippines, Papua New Guinea, Australia, Belize; mangrove examples — Bangladesh, India, Nigeria, Ecuador, Kenya, Indonesia. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
+     "claim": "Host countries locate reef and mangrove examples. Reef and mangrove areas are not drawn.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "garrison-ellis-2022",
@@ -2443,36 +2469,42 @@
       "Kenya",
       "Belize"
      ],
-     "altText": "Reef and mangrove strongholds. Reefs occupy clear warm shallows and mangroves muddy tropical flats; both concentrate in the Indo-Pacific and tropical Americas and Africa. Highlighted: Indonesia, Philippines, Papua New Guinea, Australia, Bangladesh, India, Nigeria, Ecuador, Kenya, Belize. A point marker locates Belize, too small to read as polygons at this scale.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
+     "altText": "Reef and mangrove examples. Host countries locate reef and mangrove examples. Reef and mangrove areas are not drawn. Locator assignment: reef examples — Indonesia, Philippines, Papua New Guinea, Australia, Belize; mangrove examples — Bangladesh, India, Nigeria, Ecuador, Kenya, Indonesia. A point marker is added for Belize.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour. Approximate point locations are supplied for Belize.",
      "pointMarkers": [
       "Belize"
      ]
     },
     {
      "id": "u5-mangrove-area-chart",
-     "title": "Global mangrove area, 2020",
+     "title": "Estimated global mangrove extent in 1996 and 2020",
      "kind": "diagram",
-     "dataSource": "Global Mangrove Watch global mangrove extent estimate for 2020 (about 147,000 km2), as published",
-     "license": "Global Mangrove Watch data with attribution under its published terms (CC BY 4.0); original chart. No basemap. No redistribution licence for the original artwork is granted by this record.",
-     "attribution": "Data: Global Mangrove Watch (2020 estimate), credited with attribution. Original chart; no basemap.",
+     "dataSource": "Bunting et al. (2022), Global Mangrove Watch v3.0, abstract.",
+     "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced. No redistribution licence for the original artwork is granted by this record.",
+     "attribution": "Source estimates from Bunting et al. (2022), Remote Sensing 14, 3657, doi:10.3390/rs14153657. Original chart.",
      "projection": "Not applicable (chart/diagram; no map projection)",
-     "normalization": "Absolute area in km²; global total only, country detail in text",
-     "classBreaks": "No class breaks; single labelled bar with its 2020 vintage",
-     "claim": "Mangroves cover a small absolute area with outsized nursery, carbon, and surge-protection roles.",
+     "normalization": "Estimated global extent in km² from the same satellite mapping series. Absolute area, without country normalisation.",
+     "classBreaks": "Two labelled estimates on a common area axis starting at zero. Intervals are stated in text.",
+     "claim": "The 2020 global point estimate is lower than the 1996 estimate. The uncertainty interval for the change includes zero.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "global-mangrove-watch"
      ],
      "chartData": [
       {
-       "label": "Global mangrove area",
-       "value": 147000,
-       "unit": "km² approx. (2020 estimate)",
+       "label": "1996",
+       "value": 152604,
+       "unit": "km² of mangrove worldwide",
+       "sourceRef": "global-mangrove-watch"
+      },
+      {
+       "label": "2020",
+       "value": 147359,
+       "unit": "km² of mangrove worldwide",
        "sourceRef": "global-mangrove-watch"
       }
      ],
-     "altText": "Global mangrove area, 2020. Mangroves cover a small absolute area with outsized nursery, carbon, and surge-protection roles. Chart values: Global mangrove area: 147000 km² approx. (2020 estimate).",
+     "altText": "Estimated mangrove area worldwide in km². In 1996 the estimate was 152,604 and in 2020 it was 147,359. The study reports a change of −5,245 km² with an interval of −13,587 to +1,444 km².",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -2485,7 +2517,7 @@
      ]
     },
     {
-     "front": "Largest mangrove forest on Earth.",
+     "front": "Which mangrove region spans the delta of India and Bangladesh?",
      "back": "The Sundarbans of India and Bangladesh, in the Ganges–Brahmaputra–Meghna delta.",
      "sourceRefs": [
       "garrison-ellis-2022"
@@ -2552,10 +2584,10 @@
     {
      "question": "Mangroves are most likely to dominate a tropical coast that is:",
      "options": [
-      "Steep, rocky, and exposed to ocean swell",
-      "Clear, sandy, and washed by strong currents",
-      "Muddy, low-energy, and flooded by tides",
-      "Cold, cliffed, and bordered by deep water"
+      "Steep, rocky and open to swell",
+      "Clear, sandy and swept by currents",
+      "Muddy, sheltered and flooded by tides",
+      "Cold, cliffed and next to deep water"
      ],
      "answerIndex": 2,
      "explanation": "Mangroves occupy sheltered intertidal mudflats, as in the Sundarbans and Niger Delta.",
@@ -2568,26 +2600,26 @@
     {
      "question": "Repeated mass bleaching on the Great Barrier Reef is driven primarily by:",
      "options": [
-      "Marine heat stress as ocean temperatures rise",
-      "Freshwater floods lowering coastal salinity levels",
-      "Shark predation removing algae-grazing fish",
-      "Cold-water upwelling along the Queensland coast"
+      "Marine heat stress",
+      "Falling salinity",
+      "Loss of sharks",
+      "Cold upwelling"
      ],
      "answerIndex": 0,
      "explanation": "Heat stress expels symbiotic algae; frequency has risen with ocean warming.",
      "claimRef": "reefs-mangroves-coastal-ecosystems:bleaching-warming-and-acidification",
      "sourceRefs": [
       "hughes-2017",
-      "aims-gbr-2024"
+      "aims-ltmp-2025"
      ]
     },
     {
-     "question": "Clearing mangroves for shrimp ponds simultaneously removes:",
+     "question": "What is usually lost when mangroves are cleared for shrimp ponds?",
      "options": [
-      "Upwelling, gyre flow, and boundary currents",
-      "Nursery habitat, carbon storage, and surge buffering",
-      "Deep-water habitat, tidal range, and wave fetch",
-      "Reef framework, seagrass beds, and salt marsh along the shore"
+      "Fetch, swell and boundary currents",
+      "Nurseries, soil carbon and wave protection",
+      "Tidal range, sea level and deep water",
+      "Reef limestone, river flow and rainfall"
      ],
      "answerIndex": 1,
      "explanation": "One act of clearing loses fisheries nursery, soil carbon, and coastal protection together.",
@@ -2599,28 +2631,28 @@
      ]
     },
     {
-     "question": "A reef in Fiji recovers better after bleaching where:",
+     "question": "Which local conditions give a bleached reef a better chance of recovery?",
      "options": [
-      "Tourism anchors damage coral across the reef flat",
-      "Runoff is high and herbivorous fish are scarce",
-      "Fishing removes large predators from the reef",
-      "Watershed runoff is low and grazers remain"
+      "Anchors often damage the reef flat",
+      "Runoff is high and grazers are scarce",
+      "Algae cover most of the dead coral",
+      "Runoff is low and grazing fish remain"
      ],
      "answerIndex": 3,
      "explanation": "Local stressors govern resilience between global heat events.",
      "claimRef": "reefs-mangroves-coastal-ecosystems:bleaching-warming-and-acidification",
      "sourceRefs": [
       "hughes-2017",
-      "aims-gbr-2024"
+      "ipcc-srocc-2019"
      ]
     },
     {
      "question": "Coastal squeeze threatens Mekong Delta mangroves because:",
      "options": [
-      "Freshwater now reaches the coast all year round",
-      "Sediment supply has grown too large for roots",
-      "Tides have stopped flooding the delta plain",
-      "Embankments block landward migration as seas rise"
+      "Freshwater inflow erodes tidal channels",
+      "River mud arrives too fast for roots",
+      "Tidal flats expand toward the sea",
+      "Embankments block movement inland"
      ],
      "answerIndex": 3,
      "explanation": "Fixed defences and farms trap mangroves between rising sea and developed land.",
@@ -2632,44 +2664,43 @@
     {
      "question": "Ocean acidification most directly threatens reefs by:",
      "options": [
-      "Blocking sunlight needed by symbiotic algae",
-      "Slowing calcification that builds reef framework",
-      "Warming surface water beyond coral tolerance",
-      "Increasing wave energy reaching the reef crest"
+      "Blocking light from the algae",
+      "Slowing the growth of skeletons",
+      "Raising the water temperature",
+      "Increasing the height of waves"
      ],
      "answerIndex": 1,
      "explanation": "Absorbed CO₂ lowers pH and carbonate availability, slowing skeleton building.",
      "claimRef": "reefs-mangroves-coastal-ecosystems:bleaching-warming-and-acidification",
      "sourceRefs": [
-      "garrison-ellis-2022",
       "ipcc-srocc-2019"
      ]
     },
     {
-     "question": "A mangrove planting project on an open mudflat with no tidal channels will most likely:",
+     "question": "Seedlings are planted on a mudflat that is too low and has unsuitable tidal flow. What is the most likely result?",
      "options": [
-      "Fail unless hydrology and elevation suit mangroves",
-      "Mangrove seedlings establish best above the tide line",
-      "Raise land faster than any natural forest could manage",
-      "Convert the flat into seagrass meadow within years"
+      "Many fail to establish",
+      "Roots quickly stabilise the flat",
+      "Growth accelerates in deep water",
+      "Salt exposure falls after planting"
      ],
      "answerIndex": 0,
-     "explanation": "Hydrology first: planting without suitable tidal flow is a documented failure mode.",
+     "explanation": "Seedlings need suitable elevation and flooding. Restoring those conditions comes before planting.",
      "claimRef": "reefs-mangroves-coastal-ecosystems:common-errors-pristine-wilderness-planting-as-restoration-and-reefs-as-scenery",
      "sourceRefs": [
       "garrison-ellis-2022"
      ]
     },
     {
-     "question": "Pacific locally managed marine areas illustrate that protection works best when:",
+     "question": "What is a defining feature of a Pacific locally managed marine area?",
      "options": [
-      "Local fishing is banned by national decree",
-      "Tourism revenue replaces most fishing livelihoods",
-      "Fishing communities help set and enforce the rules",
-      "Boundaries are drawn without local knowledge input"
+      "A national agency controls local access",
+      "A tourism company owns the fishing rights",
+      "Communities help set and enforce the rules",
+      "Scientists set the rules without local input"
      ],
      "answerIndex": 2,
-     "explanation": "Governance with communities outperforms paper parks in compliance and legitimacy.",
+     "explanation": "The term refers to shared or community-led management. It does not guarantee ecological recovery, which has to be monitored.",
      "claimRef": "reefs-mangroves-coastal-ecosystems:protection-livelihoods-and-who-decides",
      "sourceRefs": [
       "garrison-ellis-2022",
@@ -2736,9 +2767,9 @@
     },
     {
      "id": "global-mangrove-watch",
-     "citation": "Global Mangrove Watch, global mangrove extent dataset (2020 baseline as published).",
-     "locator": "Global mangrove area estimate, about 147,000 km² for 2020",
-     "vintage": "2020 baseline estimate"
+     "citation": "Bunting, P. et al. (2022). Global Mangrove Extent Change 1996–2020: Global Mangrove Watch Version 3.0. Remote Sensing 14(15), 3657. https://doi.org/10.3390/rs14153657",
+     "locator": "Abstract, global mangrove area and uncertainty estimates for 1996 and 2020. https://www.mdpi.com/2072-4292/14/15/3657",
+     "vintage": "Version 3.0 published in 2022, 1996–2020"
     },
     {
      "id": "garrison-ellis-2022",
@@ -2755,14 +2786,20 @@
     {
      "id": "aims-gbr-2024",
      "citation": "Australian Institute of Marine Science and Great Barrier Reef Marine Park Authority (2024) Aerial surveys reveal mass coral bleaching event unfolding on the Great Barrier Reef.",
-     "locator": "March 2024 mass bleaching, the fifth since 2016 (2016, 2017, 2020, 2022, 2024); AIMS coral-bleaching-events documentation also records the 2025 event, the sixth since 2016, with earlier mass events in 1998 and 2002",
-     "vintage": "2024 event reporting; 2025 event documented by AIMS"
+     "locator": "March 2024 mass bleaching, reported as the fifth since 2016 (2016, 2017, 2020, 2022 and 2024)",
+     "vintage": "March 2024"
     },
     {
      "id": "synthesis",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
      "locator": "Constructed material in this unit: the original code snippet and its illustrative input values; figures are illustrative teaching data, not measured values.",
      "vintage": "Constructed for this unit; no external dataset vintage"
+    },
+    {
+     "id": "aims-ltmp-2025",
+     "citation": "Australian Institute of Marine Science (2025) Annual Summary Report of Coral Reef Condition 2024/25. doi:10.25845/CS9T-0K11.",
+     "locator": "Summary: mass bleaching in summer 2024, the fifth since 2016, and a further mass bleaching event in summer 2025",
+     "vintage": "Published 6 August 2025"
     }
    ],
    "lecture": {
@@ -2895,7 +2932,7 @@
     },
     {
      "heading": "Deltas: land built by rivers, starved by dams",
-     "body": "Deltas exist because rivers deliver sediment faster than waves, tides, and subsidence remove or lower it. The Ganges–Brahmaputra–Meghna, Mekong, Irrawaddy, Chao Phraya, Pearl, Yangtze, Nile, Niger, Mississippi, and Paraná deltas support dense farming and cities on land often only a few metres above sea level. Their vulnerability is a budget problem: upstream dams trap sediment, embankments prevent flood sediment from raising fields, groundwater pumping compacts the ground, and relative sea level rises — so elevation capital is spent from several sides at once. Syvitski and colleagues showed many major deltas sinking relative to sea level from this combination, with flood exposure growing even before climate-driven rise is added. Responses differ by delta: sediment diversions in Louisiana, mangrove restoration and planned floodways in Vietnam's Mekong Delta, embankment and polder management in Bangladesh, and managed retreat in selected places. There is no delta policy that ignores sediment.",
+     "body": "Deltas exist because rivers deliver sediment faster than waves, tides, and subsidence remove or lower it. The Ganges–Brahmaputra–Meghna, Mekong, Irrawaddy, Chao Phraya, Pearl, Yangtze, Nile, Niger, Mississippi, and Paraná deltas support dense farming and cities on land often only a few metres above sea level. Their vulnerability is a budget problem: upstream dams trap sediment, embankments prevent flood sediment from raising fields, groundwater pumping compacts the ground, and relative sea level rises — so elevation capital is spent from several sides at once. Syvitski and colleagues showed many major deltas sinking relative to sea level from this combination, with flood exposure growing even before climate-driven rise is added. Responses differ by delta: sediment diversions in Louisiana, mangrove restoration and planned floodways in Vietnam's Mekong Delta, embankment and polder management in Bangladesh, and managed retreat in selected places. Delta policy therefore has to account for sediment.",
      "sourceRefs": [
       "syvitski-2009",
       "ipcc-srocc-2019"
@@ -2911,7 +2948,7 @@
     },
     {
      "heading": "Salinisation, flooding frequency, and thresholds",
-     "body": "The first damages of relative sea-level rise are usually threshold crossings, not permanent inundation: a tide that floods a road twice a year floods it monthly; dry-season salt water pushes further up delta distributaries into rice and drinking-water intakes, as in the Mekong and Ganges deltas; storm surge reaches further inland over lowered land. Salinity-tolerant rice, changed cropping calendars, sluice management, and freshwater storage buy time in deltas, while atolls ration lens water after overwash. Infrastructure designed for a stationary sea — drainage outfalls in Dhaka, Bangkok, Lagos, and Miami; port quays; coastal roads in Pacific islands — fails by frequency before it fails by depth. Planning therefore uses flood-frequency curves under relative sea-level scenarios with stated time horizons, and revisits them as tide-gauge records lengthen, rather than drawing one line labelled '2100 shoreline' and treating land behind it as safe. Monitoring closes the loop: tide gauges tied to satellite geodesy, salinity sensors in delta distributaries, and lens measurements on atolls each show which threshold is approaching first. Adaptation plans that specify the indicator, the trigger level, and the decision that follows are testable; plans that promise safety to a fixed date without those terms are not. The geography is in the trigger, not the slogan.",
+     "body": "The first damages of relative sea-level rise are usually threshold crossings, not permanent inundation: a tide that floods a road twice a year floods it monthly; dry-season salt water pushes further up delta distributaries into rice and drinking-water intakes, as in the Mekong and Ganges deltas; storm surge reaches further inland over lowered land. Salinity-tolerant rice, changed cropping calendars, sluice management, and freshwater storage buy time in deltas, while atolls ration lens water after overwash. Drains, quays and coastal roads designed for a fixed sea level may first fail through more frequent flooding, before any permanent loss of land. Planning therefore uses flood-frequency curves under relative sea-level scenarios with stated time horizons, and revisits them as tide-gauge records lengthen, rather than drawing one line labelled '2100 shoreline' and treating land behind it as safe. Monitoring closes the loop: tide gauges tied to satellite geodesy, salinity sensors in delta distributaries, and lens measurements on atolls each show which threshold is approaching first. Adaptation plans that specify the indicator, the trigger level, and the decision that follows are testable; plans that promise safety to a fixed date without those terms are not. The geography is in the trigger, not the slogan.",
      "sourceRefs": [
       "storlazzi-2018",
       "ipcc-srocc-2019"
@@ -2993,9 +3030,9 @@
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; deltas and atolls as named in Syvitski et al. (2009) and IPCC SROCC (2019).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Locator only; population and area not scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "normalization": "Locator only; population and area not scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Point markers show approximate locations only. Each carries its place name and encodes no boundary, extent or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Locator assignment: delta cases — Bangladesh, Vietnam, Myanmar, Thailand, Egypt, Nigeria, United States of America (Mississippi), Argentina (Paraná); atoll nations — Tuvalu, Kiribati, Maldives, Marshall Islands. Highlights locate the case; delta and atoll extents are not drawn, and small atoll states are located by point markers and named in the locator assignment above.",
-     "claim": "Selected major deltas and atoll nations in Asia, West Africa and the Pacific, with the Mississippi and Paraná as American cases; highlights locate the cases and encode no vulnerability ranking.",
+     "claim": "Host countries locate eight delta cases and four atoll nations. Highlights show no vulnerability ranking, and delta and atoll areas are not drawn.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "syvitski-2009",
@@ -3016,8 +3053,8 @@
       "United States of America",
       "Argentina"
      ],
-     "altText": "Major deltas and atoll nations. Selected major deltas and atoll nations in Asia, West Africa and the Pacific, with the Mississippi and Paraná as American cases; highlights locate the cases and encode no vulnerability ranking. Highlighted: Bangladesh, Vietnam, Myanmar, Thailand, Egypt, Nigeria, Tuvalu, Kiribati, Maldives, Marshall Islands, United States of America, Argentina. Point markers locate Tuvalu, Kiribati, Maldives, Marshall Islands, too small to read as polygons at this scale.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated.",
+     "altText": "Major deltas and atoll nations. Host countries locate eight delta cases and four atoll nations. Highlights show no vulnerability ranking, and delta and atoll areas are not drawn. Locator assignment: delta cases — Bangladesh, Vietnam, Myanmar, Thailand, Egypt, Nigeria, United States of America (Mississippi), Argentina (Paraná); atoll nations — Tuvalu, Kiribati, Maldives, Marshall Islands. Point markers are added for Tuvalu, Kiribati, Maldives and Marshall Islands.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour. Approximate point locations are supplied for Tuvalu, Kiribati, Maldives, Marshall Islands.",
      "pointMarkers": [
       "Tuvalu",
       "Kiribati",
@@ -3027,35 +3064,41 @@
     },
     {
      "id": "u6-sea-level-chart",
-     "title": "Global mean sea-level rise and rate",
+     "title": "Rate of global mean sea-level rise in three periods",
      "kind": "diagram",
      "dataSource": "IPCC AR6 WGI (2021) assessed values as published",
      "license": "Original chart using IPCC assessed factual values with full citation; no IPCC figure is reproduced or altered. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Data: IPCC AR6 WGI (2021).",
      "projection": "Not applicable (chart/diagram; no map projection)",
-     "normalization": "Assessed rate in mm per year for 2006-2018; the 1901-2018 total (about 0.20 m) is stated in the claim, not plotted on the rate axis",
-     "classBreaks": "No class breaks; two labelled panels — assessed rate (mm per year) and assessed total rise (metres) — bar lengths not comparable across panels",
-     "claim": "Global mean sea level rose about 0.20 metres between 1901 and 2018, and the assessed rate over 2006-2018 was about 3.7 mm per year (IPCC AR6); both quantities are charted in separate labelled panels.",
+     "normalization": "Average annual rise in global mean sea level over each labelled interval. Bars show central estimates.",
+     "classBreaks": "Direct labels on one quantitative scale. No class breaks.",
+     "claim": "The IPCC assessed a higher average rate of rise in successive periods. The full-period increase of about 0.20 m is stated in the text.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "ipcc-ar6-wg1-2021"
      ],
      "chartData": [
       {
-       "label": "Rate of global mean sea-level rise, 2006-2018",
-       "value": 3.7,
-       "unit": "mm per year (IPCC AR6 assessed rate)",
+       "label": "1901–1971",
+       "value": 1.3,
+       "unit": "mm per year",
        "sourceRef": "ipcc-ar6-wg1-2021"
       },
       {
-       "label": "Total global mean sea-level rise, 1901-2018",
-       "value": 0.2,
-       "unit": "metres (IPCC AR6 assessed total), separate panel",
+       "label": "1971–2006",
+       "value": 1.9,
+       "unit": "mm per year",
+       "sourceRef": "ipcc-ar6-wg1-2021"
+      },
+      {
+       "label": "2006–2018",
+       "value": 3.7,
+       "unit": "mm per year",
        "sourceRef": "ipcc-ar6-wg1-2021"
       }
      ],
-     "altText": "Global mean sea-level rise and rate. Global mean sea level rose about 0.20 metres between 1901 and 2018, and the assessed rate over 2006-2018 was about 3.7 mm per year (IPCC AR6); both quantities are charted in separate labelled panels. Chart values: Rate of global mean sea-level rise, 2006-2018: 3.7 mm per year (IPCC AR6 assessed rate). Chart values: Total global mean sea-level rise, 1901-2018: 0.20 metres, separate panel.",
-     "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
+     "altText": "Average global mean sea-level rise in millimetres per year. IPCC AR6 assessed 1.3 in 1901–1971, 1.9 in 1971–2006 and 3.7 in 2006–2018.",
+     "accessibility": "Alt text lists the values and their unit. Labels distinguish the bars independently of colour."
     }
    ],
    "cards": [
@@ -3134,15 +3177,15 @@
    ],
    "quiz": [
     {
-     "question": "A delta city subsides 50 mm/yr while global sea level rises 4 mm/yr. Its relative rise is about:",
+     "question": "A delta city sinks 50 mm annually. Global mean sea level rises 4 mm annually and the local ocean follows that mean. What relative rise does the city experience?",
      "options": [
-      "54 mm/yr, because land and ocean changes add",
-      "4 mm/yr, because only the ocean component counts",
-      "50 mm/yr, because the larger term replaces the other",
-      "46 mm/yr, because subsidence offsets ocean rise"
+      "54 mm a year",
+      "4 mm a year",
+      "50 mm a year",
+      "46 mm a year"
      ],
      "answerIndex": 0,
-     "explanation": "Relative change sums ocean rise and land sinking; subsiding deltas experience far more than the global mean.",
+     "explanation": "Sinking land adds to ocean rise: 4 + 50 = 54 mm a year.",
      "claimRef": "sea-level-delta-atoll-vulnerability:relative-sea-level-when-the-land-moves-too",
      "sourceRefs": [
       "ipcc-srocc-2019",
@@ -3150,15 +3193,15 @@
      ]
     },
     {
-     "question": "The largest long-term ceiling on global sea-level rise is set by:",
+     "question": "Which process adds water to the ocean by transferring ice stored on land?",
      "options": [
-      "Sediment compaction in the major river deltas",
-      "Thermal expansion of the surface ocean layer",
-      "Groundwater pumping in delta cities worldwide",
-      "Greenland and Antarctic ice-sheet meltwater"
+      "Delta sediment compaction",
+      "Thermal expansion of seawater",
+      "Melting of floating sea ice",
+      "Loss of grounded ice sheets"
      ],
      "answerIndex": 3,
-     "explanation": "Ice sheets hold metres of sea-level equivalent; their dynamics govern long-term rise.",
+     "explanation": "Grounded ice adds water when it enters the ocean. Thermal expansion changes volume without adding mass.",
      "claimRef": "sea-level-delta-atoll-vulnerability:global-mean-sea-level-thermal-expansion-and-land-ice",
      "sourceRefs": [
       "ipcc-ar6-wg1-2021",
@@ -3166,12 +3209,12 @@
      ]
     },
     {
-     "question": "Upstream dams increase delta flood risk mainly by:",
+     "question": "How can upstream dams increase long-term flood exposure in a delta?",
      "options": [
-      "Raising dry-season river flow into the delta",
-      "Trapping sediment that once built delta land",
-      "Blocking storm surge from reaching the coast",
-      "Increasing tidal range in delta distributaries"
+      "Increase flow in the dry season",
+      "Trap sediment that builds delta land",
+      "Reduce tides at the river mouth",
+      "Raise salt levels behind the dam"
      ],
      "answerIndex": 1,
      "explanation": "Sediment starvation spends elevation capital while subsidence and rise continue.",
@@ -3182,12 +3225,12 @@
      ]
     },
     {
-     "question": "Atoll freshwater supplies are threatened early by sea-level rise because:",
+     "question": "Why can an atoll lose usable fresh water before its land is permanently submerged?",
      "options": [
-      "Tides drain the lens into the lagoon daily",
-      "Coral reefs consume the island's groundwater",
-      "Overwash salinises the thin freshwater lens",
-      "Rainfall stops over atolls as oceans warm"
+      "Tides empty the lens each day",
+      "Corals take up the groundwater",
+      "Waves wash salt water over the land",
+      "Rain evaporates before reaching the soil"
      ],
      "answerIndex": 2,
      "explanation": "Wave-driven flooding contaminates lenses and soils before permanent submergence.",
@@ -3200,10 +3243,10 @@
     {
      "question": "Land around Hudson Bay experiences less relative sea-level rise because:",
      "options": [
-      "Ocean water is being drawn away by currents",
-      "Sediment delivery there outpaces ocean rise",
-      "The land is rebounding from past ice-sheet weight",
-      "Tidal range there is too small to register change"
+      "Currents carry ocean water away",
+      "River mud raises the sea floor",
+      "The land is rebounding upward",
+      "The tides are too small to measure"
      ],
      "answerIndex": 2,
      "explanation": "Isostatic rebound lifts formerly ice-loaded land, offsetting ocean rise locally.",
@@ -3214,12 +3257,12 @@
      ]
     },
     {
-     "question": "Dry-season salt intrusion into Mekong Delta rice fields illustrates harm arriving through:",
+     "question": "Seawater enters rice fields during the dry season while the fields remain above sea level. What problem does this illustrate?",
      "options": [
-      "Failure of upstream dams during the dry season",
-      "Collapse of the delta's mangrove fringe alone",
-      "Permanent inundation of the whole delta plain by seawater",
-      "A salinity threshold crossing before land is lost"
+      "A reversal of local subsidence",
+      "A permanent loss of river flow",
+      "Permanent submergence of farms",
+      "Salt stress before land loss"
      ],
      "answerIndex": 3,
      "explanation": "Thresholds — salinity, flood frequency — bite before permanent submergence.",
@@ -3230,12 +3273,12 @@
      ]
     },
     {
-     "question": "Some atoll islands have grown in recent decades. The correct inference is:",
+     "question": "An atoll has gained land area, but waves still overtop its shore. What hazard persists?",
      "options": [
-      "Global sea level is falling across the Pacific",
-      "Sediment dynamics vary, but flooding and lens risks remain",
-      "Island growth continues independently of reef health",
-      "Sea-level rise poses little risk to atoll nations"
+      "Loss of area to permanent inundation",
+      "Salt contamination of fresh water",
+      "Deepening of the offshore trench",
+      "Drainage of the surrounding lagoon"
      ],
      "answerIndex": 1,
      "explanation": "Growth where sediment allows coexists with rising flood frequency and salinisation risk.",
@@ -3248,10 +3291,10 @@
     {
      "question": "For planning a Bangkok drainage outfall, the essential sea-level figure is:",
      "options": [
-      "Eustatic rise since the last glacial maximum",
-      "Global mean rise under a named scenario alone",
-      "Local relative change including land subsidence",
-      "Tidal range at the nearest open-coast gauge"
+      "Global rise since the last ice age",
+      "Global mean rise in one scenario",
+      "Local relative rise with land motion",
+      "Average tidal range for the region"
      ],
      "answerIndex": 2,
      "explanation": "Design needs relative change at the site, with subsidence and horizon stated.",
@@ -3296,7 +3339,7 @@
    ],
    "code": {
     "language": "python",
-    "snippet": "def years_to_threshold(threshold_m, ocean_mm_yr, subsidence_mm_yr): relative = ocean_mm_yr + subsidence_mm_yr return threshold_m * 1000 / relative\nprint(years_to_threshold(0.32, 4, 12)) # 20.0 years at constant rates",
+    "snippet": "def years_to_threshold(threshold_m, ocean_mm_yr, subsidence_mm_yr):\n    relative = ocean_mm_yr + subsidence_mm_yr\n    return threshold_m * 1000 / relative\nprint(years_to_threshold(0.32, 4, 12)) # 20.0 years at constant rates",
     "sourceRefs": [
      "ipcc-srocc-2019"
     ]
@@ -3305,7 +3348,7 @@
     {
      "id": "ipcc-ar6-wg1-2021",
      "citation": "IPCC (2021) Climate Change 2021: The Physical Science Basis (AR6 WGI), Chapter 9: Ocean, Cryosphere and Sea Level Change.",
-     "locator": "Global mean sea-level rise 1901–2018 and rate 2006–2018",
+     "locator": "Summary for Policymakers A.1.7. Global mean sea-level rise 1901–2018 and three period rates. https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SummaryVolume.pdf",
      "vintage": "2021 assessment; observations to 2018"
     },
     {
@@ -3454,7 +3497,7 @@
     },
     {
      "heading": "Mountain glaciers and downstream water",
-     "body": "Glaciers outside the ice sheets — in the Himalaya–Karakoram, Andes, Alps, Caucasus, East African peaks, and New Zealand — hold far less ice but sit above densely populated river basins. Hugonnet and colleagues, using satellite elevation data for nearly all glaciers, found widespread thinning accelerating in the early twenty-first century, with regional exceptions such as parts of the Karakoram. Glacier retreat changes river timing: an initial phase of increased meltwater, then declining dry-season flow once ice area shrinks past peak water. In the Andes, cities and farms from Peru to Chile depend on glacier and snowmelt in dry seasons; in the Indus and Ganges basins, meltwater buffers pre-monsoon flows. Glacial lakes growing behind moraine dams add outburst-flood hazard in Nepal, Bhutan, Peru, and the Alps. Glacier geography is thus water-supply and hazard geography, measured in dry-season cubic metres, not only in ice volume.",
+     "body": "Glaciers outside the ice sheets — in the Himalaya–Karakoram, Andes, Alps, Caucasus, East African peaks, and New Zealand — hold far less ice but sit above densely populated river basins. Hugonnet and colleagues, using satellite elevation data for nearly all glaciers, found widespread thinning accelerating in the early twenty-first century, with regional exceptions such as parts of the Karakoram. Glacier retreat changes runoff: annual meltwater from the glacier may rise before declining after peak water. The timing of seasonal river flow also depends on rain and snow. Total river flow also depends on rain, snow and groundwater. In the Andes, cities and farms from Peru to Chile depend on glacier and snowmelt in dry seasons; in the Indus and Ganges basins, meltwater buffers pre-monsoon flows. Glacial lakes growing behind moraine dams add outburst-flood hazard in Nepal, Bhutan, Peru, and the Alps. Glacier geography is thus water-supply and hazard geography, measured in dry-season cubic metres, not only in ice volume.",
      "sourceRefs": [
       "hugonnet-2021",
       "garrison-ellis-2022"
@@ -3470,9 +3513,10 @@
     },
     {
      "heading": "Sea ice: Arctic decline, Antarctic variability",
-     "body": "Arctic sea ice has declined in extent, thickness, and age, with September minimum extent falling at roughly a tenth or more per decade relative to the 1981-2010 baseline in the passive-microwave satellite record from 1979 maintained by NSIDC; fitted rates depend on the record's end year, so a rate without its period is incomplete; multi-year ice that once survived summers has thinned and shrunk. Loss of reflective ice exposes dark ocean that absorbs more solar heat — the ice–albedo feedback — and opens seasonal shipping routes and resource access in the Northwest Passage and Northern Sea Route, with governance and spill-risk consequences for Arctic states and Indigenous peoples. Antarctic sea ice behaves differently: extent varies strongly year to year and showed no simple long-term trend over much of the satellite record with strong year-to-year variability in recent years as well, because winds, ocean circulation, and geography differ — a contrast that warns against treating 'polar ice' as one variable. Sea ice also structures ecosystems: algae under ice, krill in the Southern Ocean, and polar bears and seals hunting from Arctic ice all depend on its seasonal timing and thickness.",
+     "body": "NSIDC reports a linear decline in mean September Arctic sea ice extent over 1979–2026 of 11.6 percent per decade, expressed relative to the September average for 1981–2010. A monthly mean differs from the minimum on a single day. Multi-year ice has thinned and shrunk. Loss of reflective ice exposes dark ocean that absorbs more solar heat — the ice–albedo feedback — and opens seasonal shipping routes and resource access in the Northwest Passage and Northern Sea Route, with governance and spill-risk consequences for Arctic states and Indigenous peoples. Antarctic sea ice behaves differently: extent showed no simple long-term trend over much of the satellite record, then fell to record lows in 2023. That year's minimum was 1.79 million km² in February, and its winter maximum was 16.96 million km² in September (NSIDC preliminary values). Winds, ocean circulation and geography differ between the poles, so 'polar ice' is not one variable. Sea ice also structures ecosystems: algae under ice, krill in the Southern Ocean, and polar bears and seals hunting from Arctic ice all depend on its seasonal timing and thickness.",
      "sourceRefs": [
-      "nsidc-sea-ice",
+      "nsidc-september-2026",
+      "nsidc-antarctic-2023",
       "garrison-ellis-2022"
      ]
     },
@@ -3517,7 +3561,7 @@
     },
     {
      "term": "Peak water",
-     "definition": "Point after which glacier shrinkage reduces dry-season meltwater flow despite continued warming.",
+     "definition": "Time of highest yearly runoff from a shrinking glacier; afterwards its meltwater supply declines.",
      "sourceRefs": [
       "garrison-ellis-2022"
      ]
@@ -3561,8 +3605,8 @@
      "attribution": "Basemap: Natural Earth (public domain). Cases and labels: Natural Earth basemap; components as named in IPCC SROCC (2019).",
      "projection": "Natural Earth projection for the world locator; categorical highlights only, no polar inset and no area comparison claimed",
      "normalization": "Locator only; ice area and volume not scaled by symbol. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks; highlighted countries locate the named cryosphere components, and no permafrost-zone or sea-ice polygons are drawn",
-     "claim": "Highlighted regions locate cryosphere components discussed in the text: the Greenland ice sheet, Siberian and Canadian permafrost lowlands, Andean and Himalayan mountain glaciers, and tropical glaciers in Kenya and Tanzania. Antarctica and Arctic sea ice are described in the text and are not highlighted here.",
+     "classBreaks": "No class breaks and no legend classes. Locator assignment: ice sheet — Greenland; permafrost lowlands — Russia (Siberia), Canada; Andean glaciers — Peru, Chile; Himalayan glaciers and lakes — Nepal, Bhutan; tropical glaciers — Kenya, Tanzania. Highlights locate each case by host country only and do not show its extent, magnitude or rank.",
+     "claim": "Host countries locate cryosphere examples. Ice, permafrost and sea-ice areas are not drawn, and Antarctica is discussed in the text only.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "ipcc-srocc-2019",
@@ -3579,8 +3623,8 @@
       "Kenya",
       "Tanzania"
      ],
-     "altText": "Cryosphere components by region. Highlighted regions locate cryosphere components discussed in the text: the Greenland ice sheet, Siberian and Canadian permafrost lowlands, Andean and Himalayan mountain glaciers, and tropical glaciers in Kenya and Tanzania. Antarctica and Arctic sea ice are described in the text and are not highlighted here. Highlighted: Greenland, Russia, Canada, Peru, Nepal, Bhutan, Chile, Kenya, Tanzania.",
-     "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
+     "altText": "Cryosphere components by region. Host countries locate cryosphere examples. Ice, permafrost and sea-ice areas are not drawn, and Antarctica is discussed in the text only. Locator assignment: ice sheet — Greenland; permafrost lowlands — Russia (Siberia), Canada; Andean glaciers — Peru, Chile; Himalayan glaciers and lakes — Nepal, Bhutan; tropical glaciers — Kenya, Tanzania.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
      "id": "u7-sea-level-equivalent-chart",
@@ -3592,7 +3636,7 @@
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Absolute metres of global sea-level equivalent; not a projection for any date",
      "classBreaks": "No class breaks; three labelled bars on a linear scale in metres of sea-level equivalent, values labelled directly because the smallest bar is near-invisible beside Antarctica",
-     "claim": "Antarctica dominates sea-level equivalent; mountain glaciers contribute far less to sea-level equivalent (their water-supply role is treated in the text, not charted here).",
+     "claim": "If fully melted, Antarctica would add about 58 metres to global sea level, Greenland about 7 and mountain glaciers about 0.3. These are amounts of ice, not projections.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "ipcc-srocc-2019"
@@ -3617,7 +3661,7 @@
        "sourceRef": "ipcc-srocc-2019"
       }
      ],
-     "altText": "Sea-level equivalent of major ice masses. Antarctica dominates sea-level equivalent; mountain glaciers contribute far less to sea-level equivalent (their water-supply role is treated in the text, not charted here). Chart values: Antarctica: 58 metres sea-level equivalent approx.; Greenland: 7 metres sea-level equivalent approx.; Mountain glaciers: 0.3 metres sea-level equivalent approx.",
+     "altText": "Sea-level equivalent of major ice masses. If fully melted, Antarctica would add about 58 metres to global sea level, Greenland about 7 and mountain glaciers about 0.3. These are amounts of ice, not projections.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -3665,10 +3709,10 @@
      ]
     },
     {
-     "front": "Arctic September sea-ice trend, satellite era.",
-     "back": "Declining at roughly a tenth or more per decade from the late-20th-century baseline.",
+     "front": "What is the fitted trend in September mean Arctic sea ice extent over 1979–2026?",
+     "back": "A decline of 11.6 percent per decade relative to the 1981–2010 September mean (NSIDC).",
      "sourceRefs": [
-      "nsidc-sea-ice"
+      "nsidc-september-2026"
      ]
     },
     {
@@ -3695,12 +3739,12 @@
    ],
    "quiz": [
     {
-     "question": "Melting of floating Arctic sea ice raises global sea level by approximately:",
+     "question": "How much does melting floating sea ice raise global sea level?",
      "options": [
-      "More than land ice of the same volume would",
-      "The full volume of the melted ice",
-      "Half the volume, because ice is less dense",
-      "Almost nothing, as it already displaces water"
+      "More than the same mass of land ice",
+      "As much as the same mass of land ice",
+      "About half as much as land ice",
+      "Hardly at all, because it already floats"
      ],
      "answerIndex": 3,
      "explanation": "Floating ice displaces its meltwater equivalent; land-ice melt adds new ocean volume.",
@@ -3713,10 +3757,10 @@
     {
      "question": "West Antarctic glaciers such as Thwaites are watched closely because:",
      "options": [
-      "They receive the least snowfall in Antarctica",
-      "Their bedrock lies below sea level near warm water",
-      "Their ice shelves have already fully collapsed",
-      "They flow uphill toward the Antarctic interior"
+      "They receive very little snowfall",
+      "They rest on a bed below sea level",
+      "They occupy high mountain cirques",
+      "They flow inland away from the sea"
      ],
      "answerIndex": 1,
      "explanation": "Marine-based bedrock allows ocean-driven grounding-line retreat.",
@@ -3727,12 +3771,12 @@
      ]
     },
     {
-     "question": "After peak water in an Andean basin, continued glacier retreat will tend to:",
+     "question": "An Andean glacier is past peak water and keeps shrinking. What happens to its meltwater contribution?",
      "options": [
-      "Increase dry-season river flow every year",
-      "Raise sea level faster than ice sheets can",
-      "Leave river timing unchanged for downstream farms",
-      "Reduce dry-season meltwater contribution over time"
+      "It rises at a faster rate",
+      "It stays at the same level",
+      "It becomes larger than rainfall",
+      "It declines over the years"
      ],
      "answerIndex": 3,
      "explanation": "Shrinking ice area eventually cuts melt contribution despite warmer temperatures.",
@@ -3743,12 +3787,12 @@
      ]
     },
     {
-     "question": "Permafrost thaw in Siberia matters globally mainly because it:",
+     "question": "Through which process does permafrost thaw add to global warming?",
      "options": [
-      "Raises sea level as ground ice melts into rivers",
-      "Blocks the Northern Sea Route with thawed sediment",
-      "Releases stored carbon as CO₂ and methane gases",
-      "Cools the Arctic by exposing dark wet ground"
+      "Ground ice flows into the ocean",
+      "Sediment blocks Arctic shipping",
+      "Microbes release carbon gases",
+      "Dark wet ground cools the air"
      ],
      "answerIndex": 2,
      "explanation": "Microbial decomposition of thawed soil carbon feeds back on warming.",
@@ -3759,28 +3803,28 @@
      ]
     },
     {
-     "question": "Antarctic sea ice differing from Arctic sea ice in trend behaviour shows that:",
+     "question": "Which contrast helps explain different regional responses of sea ice at the two poles?",
      "options": [
-      "Polar regions respond through different mechanisms",
-      "Sea ice everywhere is actually increasing steadily",
-      "Arctic decline must therefore be a measurement error",
-      "Satellite records measure ice thickness directly everywhere"
+      "Ocean surrounded by land versus land surrounded by ocean",
+      "A shared wind belt versus a shared polar current",
+      "Sea ice made from rain versus ice made from snow",
+      "Cold water that sinks versus cold water that evaporates"
      ],
      "answerIndex": 0,
-     "explanation": "Winds, geography, and ocean circulation differ; 'polar ice' is not one variable.",
+     "explanation": "Land distribution shapes polar circulation and the movement of floating ice.",
      "claimRef": "cryosphere-ice-sheets-glaciers-permafrost-sea-ice:sea-ice-arctic-decline-antarctic-variability",
      "sourceRefs": [
-      "nsidc-sea-ice",
-      "garrison-ellis-2022"
+      "nsidc-september-2026",
+      "nsidc-antarctic-2023"
      ]
     },
     {
      "question": "Loss of an Antarctic ice shelf accelerates sea-level rise mainly by:",
      "options": [
-      "Adding the shelf's own meltwater to the ocean surface layer",
-      "Blocking snowfall from reaching the ice sheet",
-      "Darkening the ocean surface beneath the shelf",
-      "Removing buttressing so grounded ice flows faster"
+      "Adding the shelf's volume to the sea",
+      "Stopping snowfall over the ice sheet",
+      "Warming the land beneath the glacier",
+      "Letting grounded ice flow out faster"
      ],
      "answerIndex": 3,
      "explanation": "Buttressing loss speeds discharge of grounded ice, which does raise sea level.",
@@ -3791,12 +3835,12 @@
      ]
     },
     {
-     "question": "Earlier spring snowmelt with unchanged annual precipitation will tend to:",
+     "question": "Snow melts earlier, but annual precipitation does not change. What is the most likely effect on a snow-fed river?",
      "options": [
-      "Freeze lakes earlier across Siberia and Canada in autumn",
-      "Increase late-summer flow in glacier-fed rivers",
-      "Shift runoff earlier, straining historical calendars",
-      "Leave reservoir operations completely unaffected"
+      "More runoff in late summer",
+      "More runoff over the whole year",
+      "Peak runoff earlier in the year",
+      "A later start to spring runoff"
      ],
      "answerIndex": 2,
      "explanation": "Timing shifts matter for storage and irrigation built on melt calendars.",
@@ -3807,15 +3851,15 @@
      ]
     },
     {
-     "question": "A single advancing glacier in one valley, set against satellite records, is best treated as:",
+     "question": "One glacier advances during a period of widespread glacier loss. Which conclusion follows from that observation?",
      "options": [
-      "Evidence that satellite elevation data are unreliable",
-      "A reason to set multi-decadal records aside",
-      "Regional variability within a measured wider trend",
-      "Proof that global glacier thinning has stopped"
+      "The satellite record is unreliable",
+      "Worldwide glacier loss has ended",
+      "Local behaviour differs from the trend",
+      "The regional trend has reversed"
      ],
      "answerIndex": 2,
-     "explanation": "Regional exceptions exist; the evidence is record length, coverage, and method agreement.",
+     "explanation": "An individual glacier can advance while many others lose ice. One record cannot establish a regional or global reversal.",
      "claimRef": "cryosphere-ice-sheets-glaciers-permafrost-sea-ice:common-errors-one-melting-poles-story-sea-ice-and-sea-level-and-glacier-anecdotes",
      "sourceRefs": [
       "nsidc-sea-ice",
@@ -3896,6 +3940,18 @@
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
      "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+    },
+    {
+     "id": "nsidc-september-2026",
+     "citation": "National Snow and Ice Data Center (2026). “Stranger Things” in the 2026 Arctic. Sea Ice Today.",
+     "locator": "Figure 3, trend in September mean extent. https://nsidc.org/sea-ice-today/analyses/stranger-things-2026-arctic",
+     "vintage": "September 1979–2026"
+    },
+    {
+     "id": "nsidc-antarctic-2023",
+     "citation": "National Snow and Ice Data Center (2023). News releases on Antarctic sea ice minimum and maximum, 27 February and 25 September.",
+     "locator": "Preliminary record extents. https://nsidc.org/news-analyses/news-stories/antarctic-sea-ice-settles-record-low-2023 and https://nsidc.org/news-analyses/news-stories/antarctic-sea-ice-hits-record-low-maximum-extent-2023",
+     "vintage": "2023; preliminary values; satellite record from 1979"
     }
    ],
    "lecture": {
