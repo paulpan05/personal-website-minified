@@ -1576,7 +1576,7 @@
    "code": "JK4",
    "slug": "haiku-edo-prose-drama",
    "title": "Haiku, Edo Prose and Drama: Basho, Chikamatsu, Ihara Saikaku",
-   "question": "How do a 17-syllable poem, puppet theatre, and merchant tales flourish in a commercial city culture under Tokugawa peace?",
+   "question": "How do a 5-7-5 hokku (counted in Japanese sound units, not English syllables), puppet theatre, and merchant tales flourish in the townspeople culture of Tokugawa Japan — much of it in Kamigata (Osaka and Kyoto), not only in the city of Edo?",
    "prereqs": [
     "JK3",
     "LF3"
@@ -1584,9 +1584,9 @@
    "hours": 4.5,
    "accelerated": true,
    "entry": {
-    "invitation": "A frog splashes, puppets die for love, merchants chase money and pleasure: Edo culture made art for townspeople.",
+    "invitation": "A frog splashes, puppets die for love, merchants chase money and pleasure: Genroku townspeople culture — centred in Kamigata (Osaka and Kyoto) as well as Edo — made art for townspeople.",
     "whyItMatters": "Tokugawa peace, cities, print, and theatre created new audiences. Basho, Chikamatsu, and Saikaku show three answers to the same commercial world: travel poetry, puppet tragedy, and merchant fiction.",
-    "shortAnswer": "Under Tokugawa rule, Japan enjoyed long peace, growing cities, print publishing, and theatre districts. Matsuo Basho (1644 to 1694) refined the hokku, the opening verse of linked poetry, into a short poem of 5, 7, and 5 sound units with a season word, kigo, and a cutting word, kireji. Later critics called such independent poems haiku. His Narrow Road to the Interior mixes travel prose and poems, visiting famous places already layered with earlier poetry. Chikamatsu Monzaemon wrote for puppet theatre, bunraku, and kabuki; The Love Suicides at Sonezaki turns a merchant clerk and a courtesan against giri, social duty, and ninjo, human feeling. Ihara Saikaku wrote ukiyo-zoshi, tales of the floating world, about merchants, money, sex, and status, in quick, cataloguing prose for town readers.",
+    "shortAnswer": "Under Tokugawa rule — the Edo period, named for the shogun's capital but culturally led at first by Kamigata, the Osaka-Kyoto region — Japan enjoyed long peace, growing cities, print publishing, and theatre districts. Matsuo Basho (1644 to 1694) refined the hokku, the opening verse of linked poetry, into a short poem of 5, 7, and 5 sound units with a season word, kigo, and a cutting word, kireji. Later critics called such independent poems haiku. His Narrow Road to the Interior mixes travel prose and poems, visiting famous places already layered with earlier poetry. Chikamatsu Monzaemon wrote in Osaka for ningyo joruri puppet theatre (later called bunraku, after Osaka's Bunraku-za of 1805; in his day one operator worked each puppet, the three-operator system dating from about 1734) and for kabuki; The Love Suicides at Sonezaki turns a merchant clerk and a courtesan against giri, social duty, and ninjo, human feeling. Ihara Saikaku, also of Osaka, wrote ukiyo-zoshi, tales of the floating world, about merchants, money, sex, and status, in quick, cataloguing prose for town readers.",
     "canSay": [
      "Basho's hokku use season words and cutting words in 5-7-5 form.",
      "Chikamatsu stages giri against ninjo in puppet and kabuki plays.",
@@ -1594,20 +1594,20 @@
     ],
     "shouldNotClaim": [
      "Do not call every 5-7-5 poem Basho's haiku without the linked-verse history.",
-     "Do not treat Edo culture as only refined or only popular; it was both."
+     "Do not read 'Edo' as only the city: Saikaku and Chikamatsu belong chiefly to Osaka in Kamigata, and Edo-period culture was both refined and popular."
     ],
-    "sixtySeconds": "Tokugawa cities, print, and theatres created town audiences. Basho made the hokku a travelling art of season and place. Chikamatsu set duty against feeling in puppet tragedy, while Saikaku catalogued merchant money and desire in floating-world tales."
+    "sixtySeconds": "Tokugawa cities — Kamigata's Osaka and Kyoto first, Edo growing beside them — with print and theatres created town audiences. Basho made the hokku a travelling art of season and place. Chikamatsu set duty against feeling in puppet tragedy, while Saikaku catalogued merchant money and desire in floating-world tales."
    },
    "primary": {
-    "work": "Matsuo Basho, Narrow Road to the Interior and haiku selections; Chikamatsu Monzaemon, The Love Suicides at Sonezaki; Ihara Saikaku excerpts",
-    "edition": "Donald Keene, The Narrow Road to Oku (Kodansha, 1996), and Sam Hamill, Narrow Road to the Interior (Shambhala, 1998), for Basho; Donald Keene, Major Plays of Chikamatsu (Columbia University Press, 1961); Ihara Saikaku, The Life of an Amorous Woman and Other Writings, translated by Ivan Morris (New Directions, 1963); Japanese texts via Aozora Bunko",
-    "translator": "Donald Keene; Sam Hamill; Ivan Morris",
+    "work": "Matsuo Basho, Narrow Road to the Interior and the frog hokku (read in Jane Reichhold's Basho: The Complete Haiku); Chikamatsu Monzaemon, The Love Suicides at Sonezaki; Ihara Saikaku excerpts",
+    "edition": "Donald Keene, The Narrow Road to Oku (Kodansha, 1996), and Sam Hamill, Narrow Road to the Interior (Shambhala, 1998), for Basho's travel prose; Jane Reichhold, Basho: The Complete Haiku (Kodansha International, 2008), no. 153, for the frog hokku, which is not in Narrow Road; Donald Keene, Major Plays of Chikamatsu (Columbia University Press, 1961); Ihara Saikaku, The Life of an Amorous Woman and Other Writings, translated by Ivan Morris (New Directions, 1963); Japanese texts via Aozora Bunko",
+    "translator": "Donald Keene; Sam Hamill; Jane Reichhold; Ivan Morris",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "古池や蛙飛びこむ水の音",
      "attribution": "Matsuo Basho, hokku on the old pond and frog, Japanese original (public domain); no translation is quoted here."
     },
-    "readingNote": "Read Basho's travel prose with poems in place in Keene or Hamill, then Chikamatsu in Keene and Saikaku in Morris. Compare two English versions of the frog hokku against the Japanese original. Japanese texts are openly available through Aozora Bunko; the translations are in copyright, so use library copies."
+    "readingNote": "Read Basho's travel prose with poems in place in Keene or Hamill, then Chikamatsu in Keene and Saikaku in Morris. Compare Reichhold's version of the frog hokku (Complete Haiku, no. 153) against the Japanese original printed above. Japanese texts are openly available through Aozora Bunko; the translations are in copyright, so use library copies."
    },
    "sections": [
     {
@@ -1615,20 +1615,20 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Tokugawa peace, urban growth, and commercial publishing let townspeople buy books, attend theatre, and join poetry circles.",
+       "text": "Tokugawa peace, urban growth, and commercial publishing let townspeople buy books, attend theatre, and join poetry circles — in Kamigata (Osaka and Kyoto), where Saikaku and Chikamatsu worked, as well as in Edo.",
        "sourceRefs": [
         {
          "sourceId": "keene-walls",
-         "locator": "the discussion of Edo literature, Saikaku, and town culture"
+         "locator": "the discussion of Edo-period literature, Saikaku, and town culture"
         }
        ]
       },
       {
-       "text": "Status order fixed samurai above merchants, yet merchant wealth funded much Edo art and pleasure culture.",
+       "text": "Status order fixed samurai above merchants, yet merchant wealth funded much Edo-period art and pleasure culture, above all in merchant Osaka.",
        "sourceRefs": [
         {
          "sourceId": "keene-walls",
-         "locator": "the discussion of Edo literature, Saikaku, and town culture"
+         "locator": "the discussion of Edo-period literature, Saikaku, and town culture"
         }
        ]
       },
@@ -1651,8 +1651,8 @@
        "text": "The frog hokku sets stillness against a small sound; the cutting word ya breaks the scene so perception happens in the gap.",
        "sourceRefs": [
         {
-         "sourceId": "keene-basho",
-         "locator": "the frog hokku, as printed in the assigned haiku selections (not in The Narrow Road to Oku)"
+         "sourceId": "reichhold-basho",
+         "locator": "no. 153, the frog hokku (furuike ya), with Reichhold's note and literal rendering"
         }
        ]
       },
@@ -1671,6 +1671,10 @@
         {
          "sourceId": "gerstle-circles",
          "locator": "the discussion of Chikamatsu, puppet theatre, and performance"
+        },
+        {
+         "sourceId": "keene-chikamatsu",
+         "locator": "The Love Suicides at Sonezaki, in Keene's translation"
         }
        ]
       }
@@ -1690,11 +1694,11 @@
        ]
       },
       {
-       "text": "Bunraku joins puppets, chanter, and shamisen, so emotion is voiced, narrated, and embodied by several artists.",
+       "text": "Ningyo joruri — later called bunraku, after Osaka's Bunraku-za (1805) — joins puppets, chanter, and shamisen, so emotion is voiced, narrated, and embodied by several artists; but Sonezaki (1703) used one operator per puppet, and the three-operator staging dates from about 1734, after Chikamatsu.",
        "sourceRefs": [
         {
          "sourceId": "gerstle-circles",
-         "locator": "the discussion of bunraku, puppets, chanter, and shamisen"
+         "locator": "the discussion of Chikamatsu, puppet theatre, and performance"
         }
        ]
       },
@@ -1703,7 +1707,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-walls",
-         "locator": "the discussion of Edo literature, Saikaku, and town culture"
+         "locator": "the discussion of Edo-period literature, Saikaku, and town culture"
         }
        ]
       }
@@ -1723,11 +1727,11 @@
        ]
       },
       {
-       "text": "Donald Keene surveys Edo literature as a world within walls, inventive under political restriction and status rules.",
+       "text": "Donald Keene surveys Edo-period literature as a world within walls, inventive under political restriction and status rules.",
        "sourceRefs": [
         {
          "sourceId": "keene-walls",
-         "locator": "the discussion of Edo literature, Saikaku, and town culture"
+         "locator": "the discussion of Edo-period literature, Saikaku, and town culture"
         }
        ]
       },
@@ -1750,8 +1754,8 @@
        "text": "English haiku counting syllables can distort Japanese sound units, season reference, and the cut.",
        "sourceRefs": [
         {
-         "sourceId": "shirane-traces",
-         "locator": "the discussion of Basho, famous places, and cultural memory (the frog hokku itself is read in the Japanese original above, not in The Narrow Road to Oku)"
+         "sourceId": "reichhold-basho",
+         "locator": "appendix on haiku techniques, and the note to no. 153 (frog hokku)"
         }
        ]
       },
@@ -1769,8 +1773,8 @@
    ],
    "diagram": {
     "kind": "table",
-    "title": "Three Edo arts",
-    "caption": "Poetry, puppet theatre, and merchant prose compared.",
+    "title": "Three Genroku arts",
+    "caption": "Poetry, puppet theatre, and merchant prose compared, in Tokugawa townspeople culture (Kamigata and Edo).",
     "items": [
      {
       "label": "Basho",
@@ -1809,7 +1813,7 @@
      "id": "keene-walls",
      "title": "World Within Walls",
      "author": "Donald Keene",
-     "publisher": "Columbia University Press, 1976",
+     "publisher": "Holt, Rinehart and Winston, 1976",
      "kind": "academic-book"
     },
     {
@@ -1831,6 +1835,13 @@
      "title": "The Life of an Amorous Woman and Other Writings",
      "author": "Ihara Saikaku, translated by Ivan Morris",
      "publisher": "New Directions, 1963",
+     "kind": "primary-text"
+    },
+    {
+     "id": "reichhold-basho",
+     "title": "Basho: The Complete Haiku",
+     "author": "Matsuo Basho, translated by Jane Reichhold",
+     "publisher": "Kodansha International, 2008",
      "kind": "primary-text"
     }
    ],
@@ -1871,11 +1882,11 @@
     {
      "id": "JK4-C4",
      "front": "What is bunraku?",
-     "back": "Japanese puppet theatre with large puppets, a chanter-narrator, and shamisen music.",
+     "back": "The later name, from Osaka's Bunraku-za (1805), for ningyo joruri: Japanese puppet theatre with a chanter-narrator and shamisen. In Chikamatsu's 1703 Sonezaki one operator worked each puppet; today's three-operator staging dates from about 1734.",
      "sourceRefs": [
       {
        "sourceId": "gerstle-circles",
-       "locator": "the discussion of bunraku, puppets, chanter, and shamisen"
+       "locator": "the discussion of Chikamatsu, puppet theatre, and performance"
       }
      ]
     },
@@ -1886,7 +1897,7 @@
      "sourceRefs": [
       {
        "sourceId": "keene-walls",
-       "locator": "the discussion of Edo literature, Saikaku, and town culture"
+       "locator": "the discussion of Edo-period literature, Saikaku, and town culture"
       }
      ]
     },
@@ -1928,7 +1939,7 @@
       "A merchant's account book of debts",
       "A season word placing the poem",
       "A cutting word that breaks lines",
-      "A puppet operator in bunraku theatre"
+      "A puppet operator in ningyo joruri theatre"
      ],
      "correct": 1,
      "explanation": "Kigo places the poem seasonally; kireji is the cutting word.",
@@ -1971,7 +1982,7 @@
      "sourceRefs": [
       {
        "sourceId": "keene-walls",
-       "locator": "the discussion of Edo literature, Saikaku, and town culture"
+       "locator": "the discussion of Edo-period literature, Saikaku, and town culture"
       }
      ]
     },
@@ -2000,7 +2011,7 @@
       "Cultural memory carried by famous places",
       "Translation into European languages and anthologies",
       "Puppet construction, carving, and stage technique",
-      "Printing prices in Edo bookshops"
+      "Printing prices in Osaka bookshops"
      ],
      "correct": 0,
      "explanation": "Places in Basho carry earlier poetry into present seeing.",
@@ -2015,7 +2026,7 @@
    "practice": {
     "id": "JK4-P1",
     "title": "Small forms, city pressures",
-    "prompt": "Compare Basho's frog hokku or a Narrow Road passage in Donald Keene's or Sam Hamill's translation with one Saikaku excerpt in Ivan Morris's translation. Argue how form registers Edo commercial life, directly or by refusal.",
+    "prompt": "Compare Basho's frog hokku in Jane Reichhold's translation (Complete Haiku, no. 153) or a Narrow Road passage in Donald Keene's or Sam Hamill's translation with one Saikaku excerpt in Ivan Morris's translation. Argue how form registers Tokugawa townspeople's commercial life — Kamigata as well as Edo — directly or by refusal.",
     "answerSections": [
      {
       "id": "claim",
@@ -2030,7 +2041,7 @@
      {
       "id": "counter",
       "label": "Counter-reading",
-      "placeholder": "A reading that separates Basho's nature from Edo society, and your reply."
+      "placeholder": "A reading that separates Basho's nature from Tokugawa society, and your reply."
      }
     ],
     "rubric": [

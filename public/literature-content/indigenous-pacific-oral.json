@@ -4720,7 +4720,7 @@
    "entry": {
     "invitation": "Sámi joik, poetry, and prose carry a homeland, Sápmi, divided among four states that long suppressed Sámi languages.",
     "whyItMatters": "Global Indigenous solidarity helps Sámi writers, yet Northern Sámi, Lule Sámi, and other Sámi languages and nations remain distinct. Resurgence means rebuilding language and governance, not performing tradition for outsiders.",
-    "shortAnswer": "Sápmi, the Sámi homeland, stretches across northern Norway, Sweden, Finland, and Russia's Kola Peninsula. Sámi peoples speak several languages, Northern Sámi being the largest, and states long suppressed them through boarding schools and assimilation policy. Joik is a Sámi melodic form that portrays a person, animal, or place rather than singing about it from outside. Johan Turi, a Northern Sámi writer, published An Account of the Sámi in 1910, describing reindeer herding life for outside readers. Nils-Aslak Valkeapää, a Northern Sámi poet and joik artist, joined poem, image, and joik in Trekways of the Wind. Rauni Magga Lukkari and Niillas Holmberg, Northern Sámi poets, write language loss and renewal. Leanne Betasamosake Simpson, a Michi Saagiig Nishnaabeg writer, theorises resurgence as rebuilding Indigenous life and governance from within, a frame Sámi writers can use without becoming interchangeable.",
+    "shortAnswer": "Sápmi, the Sámi homeland, stretches across northern Norway, Sweden, Finland, and Russia's Kola Peninsula. Sámi peoples speak several languages, Northern Sámi being the largest, and states long suppressed them through boarding schools and assimilation policy. Joik is a Sámi melodic form that portrays a person, animal, or place rather than singing about it from outside. Johan Turi, a Northern Sámi writer, published An Account of the Sámi (Muitalus sámiid birra) in 1910, describing reindeer herding life for outside readers; the Danish ethnographer Emilie Demant Hatt edited his manuscript and translated it into Danish for that bilingual first edition, so mediation and unequal power are present from the book's making, not added later. Nils-Aslak Valkeapää, a Northern Sámi poet and joik artist, joined poem, image, and joik in Trekways of the Wind. Rauni Magga Lukkari and Niillas Holmberg, Northern Sámi poets, write language loss and renewal. Leanne Betasamosake Simpson, a Michi Saagiig Nishnaabeg writer, theorises resurgence as rebuilding Indigenous life and governance from within, a frame Sámi writers can use without becoming interchangeable.",
     "canSay": [
      "Sápmi crosses Norway, Sweden, Finland, and Russia.",
      "Joik portrays its subject rather than merely describing it.",
@@ -4734,7 +4734,7 @@
    },
    "primary": {
     "work": "Nils-Aslak Valkeapää, Trekways of the Wind; Rauni Magga Lukkari poems in Kaija Anttonen’s English translations; Johan Turi, An Account of the Sámi; Niillas Holmberg, Underfoot",
-    "edition": "Trekways of the Wind, trans. Ralph Salisbury, Lars Nordström, and Harald Gaski (University of Washington Press); Turi, trans. Thomas A. DuBois (Nordic Studies Press); Holmberg, Underfoot, trans. Jennifer Kwon Dobbs and Johanna Domokos (White Pine Press); Lukkari poems in Kaija Anttonen’s English translations",
+    "edition": "Trekways of the Wind, trans. Ralph Salisbury, Lars Nordström, and Harald Gaski (DAT, 1994; distributed in the USA by the University of Arizona Press); Turi, trans. Thomas A. DuBois (Nordic Studies Press); Holmberg, Underfoot, trans. Jennifer Kwon Dobbs and Johanna Domokos (White Pine Press); Lukkari poems in Kaija Anttonen’s English translations",
     "translator": "Ralph Salisbury, Lars Nordström, and Harald Gaski (Valkeapää); Thomas A. DuBois (Turi); Jennifer Kwon Dobbs and Johanna Domokos (Holmberg); Kaija Anttonen (Lukkari)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
@@ -4749,17 +4749,17 @@
        "text": "Norwegian, Swedish, Finnish, and Russian state policies suppressed Sámi languages through schooling and assimilation, with boarding-school histories across Sápmi.",
        "sourceRefs": [
         {
-         "sourceId": "gaski-sami-culture",
-         "locator": "Introduction, on Sámi culture and revitalisation in Norway"
+         "sourceId": "lehtola-sami-people",
+         "locator": "ch. 3, 'Participants of Modern Society': 'Schools and boarding houses'; 'The Kola Sami: a century of history'; 'Sami politics straddling national borders'; 'Right to one's own language'"
         }
        ]
       },
       {
-       "text": "Johan Turi's 1910 account presented Northern Sámi herding life to outside readers at a moment of intense assimilation pressure.",
+       "text": "Johan Turi's 1910 account presented Northern Sámi herding life to outside readers at a moment of intense assimilation pressure; Emilie Demant Hatt edited his manuscript and translated it into Danish for the bilingual first edition.",
        "sourceRefs": [
         {
          "sourceId": "turi-account-sami",
-         "locator": "An Account of the Sámi (1910), chapters on reindeer herding; DuBois’s introduction"
+         "locator": "An Account of the Sámi (1910), chapters on reindeer herding; DuBois's introduction, on Demant Hatt's editing and Danish translation"
         }
        ]
       },
@@ -4767,8 +4767,8 @@
        "text": "Sámi parliaments and language legislation in Norway, Sweden, and Finland support revitalisation unevenly across Sápmi.",
        "sourceRefs": [
         {
-         "sourceId": "gaski-sami-culture",
-         "locator": "Introduction, on Sámi culture and revitalisation in Norway"
+         "sourceId": "lehtola-sami-people",
+         "locator": "ch. 3, 'Participants of Modern Society': 'Schools and boarding houses'; 'The Kola Sami: a century of history'; 'Sami politics straddling national borders'; 'Right to one's own language'"
         }
        ]
       }
@@ -4815,8 +4815,8 @@
        "text": "Joik melody portrays its subject through contour and repetition; a joik of a person evokes that person rather than narrating facts about them.",
        "sourceRefs": [
         {
-         "sourceId": "gaski-sami-culture",
-         "locator": "Introduction, on Sámi culture and revitalisation in Norway"
+         "sourceId": "lehtola-sami-people",
+         "locator": "ch. 4, 'Sámi Art — New and Old Limits': 'Music between tradition and the stage'; 'From yoik to ethnomusic'"
         }
        ]
       },
@@ -4830,7 +4830,7 @@
        ]
       },
       {
-       "text": "Translation among Northern Sámi, Norwegian, Finnish, and English marks audience and power at every step.",
+       "text": "Translation among Northern Sámi, Danish (Demant Hatt, 1910), Norwegian, Finnish, and English marks audience and power at every step, beginning with the first edition itself.",
        "sourceRefs": [
         {
          "sourceId": "turi-account-sami",
@@ -4845,16 +4845,16 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Harald Gaski, a Northern Sámi scholar and translator, edited Sami Culture in a New Era; its contributors, not the editor alone, document Sámi culture, joik, and revitalisation from inside and outside scholarship.",
+       "text": "Harald Gaski, a Northern Sámi scholar and translator, edited Sami Culture in a New Era, a Norway-focused volume whose contributors document Norwegian Sámi politics, education, media and literature; it is not a source for Sápmi as a whole.",
        "sourceRefs": [
         {
          "sourceId": "gaski-sami-culture",
-         "locator": "Introduction, on Sámi culture and revitalisation in Norway"
+         "locator": "Introduction, 'Sami culture in a new era'; Gaski, 'Voice in the margin: a suitable place for a minority literature?' (Norwegian Sami experience)"
         }
        ]
       },
       {
-       "text": "Thomas A. DuBois introduces Turi for English readers, placing the 1910 account between ethnography, memoir, and advocacy.",
+       "text": "Thomas A. DuBois introduces Turi for English readers, placing the 1910 account between ethnography, memoir, and advocacy; Demant Hatt's earlier editing and Danish translation mean that mediation begins before English.",
        "sourceRefs": [
         {
          "sourceId": "turi-account-sami",
@@ -4881,17 +4881,17 @@
        "text": "Smaller Sámi languages face sharper endangerment than Northern Sámi, so revitalisation claims must name the language at stake.",
        "sourceRefs": [
         {
-         "sourceId": "gaski-sami-culture",
-         "locator": "Introduction, on Sámi culture and revitalisation in Norway"
+         "sourceId": "lehtola-sami-people",
+         "locator": "ch. 1, 'Multifaceted Sápmi': 'A people divided by borders'; 'Sami languages'; ch. 3 sections on the Aanaar (Inari), Skolt and Kola Sámi"
         }
        ]
       },
       {
-       "text": "Joik recordings and performances carry family and community rights; print description does not transfer them.",
+       "text": "Joik recordings and performances raise custodianship and consent questions that print copyright does not settle; describing a joik does not transfer rights to perform or circulate it.",
        "sourceRefs": [
         {
-         "sourceId": "gaski-sami-culture",
-         "locator": "Introduction, on Sámi culture and revitalisation in Norway"
+         "sourceId": "tuominen-sami-heritage-ipr",
+         "locator": "the Sámi case study, on IPR, Indigenous governance and consent norms for cultural heritage"
         }
        ]
       },
@@ -4935,13 +4935,13 @@
      "id": "gaski-sami-culture",
      "title": "Sami Culture in a New Era: The Norwegian Sami Experience",
      "author": "Harald Gaski, ed.",
-     "publisher": "Davvi Girji",
+     "publisher": "Davvi Girji (distributed in North America by the University of Washington Press)",
      "kind": "academic-book"
     },
     {
      "id": "turi-account-sami",
      "title": "An Account of the Sámi",
-     "author": "Johan Turi, trans. Thomas A. DuBois",
+     "author": "Johan Turi, ed. and Danish trans. Emilie Demant Hatt (1910); English trans. Thomas A. DuBois",
      "publisher": "Nordic Studies Press",
      "kind": "primary-text"
     },
@@ -4956,7 +4956,7 @@
      "id": "valkeapaa-trekways",
      "title": "Trekways of the Wind",
      "author": "Nils-Aslak Valkeapää, trans. Ralph Salisbury, Lars Nordström, and Harald Gaski",
-     "publisher": "University of Washington Press",
+     "publisher": "DAT (1994); distributed in the USA by the University of Arizona Press",
      "kind": "primary-text"
     },
     {
@@ -4965,6 +4965,20 @@
      "author": "Rauni Magga Lukkari; Niillas Holmberg",
      "publisher": "Davvi Girji; White Pine Press",
      "kind": "primary-text"
+    },
+    {
+     "id": "lehtola-sami-people",
+     "title": "The Sámi People: Traditions in Transition, trans. Linna Weber Müller-Wille",
+     "author": "Veli-Pekka Lehtola",
+     "publisher": "University of Alaska Press (2004)",
+     "kind": "academic-book"
+    },
+    {
+     "id": "tuominen-sami-heritage-ipr",
+     "title": "Protecting and Accessing Indigenous Peoples' Digital Cultural Heritage through Sustainable Governance and IPR Structures — The Case of Sámi Culture, Arctic Review on Law and Politics 14 (2023), 194–219",
+     "author": "Iiris Tuominen, Rosa Ballardini, Jukka Mähönen, and Taina Pihlajarinne",
+     "publisher": "Arctic Review on Law and Politics",
+     "kind": "paper"
     }
    ],
    "cards": [
@@ -4974,8 +4988,8 @@
      "back": "The Sámi homeland across northern Norway, Sweden, Finland, and Russia's Kola Peninsula.",
      "sourceRefs": [
       {
-       "sourceId": "gaski-sami-culture",
-       "locator": "Introduction, on Sámi culture and revitalisation in Norway"
+       "sourceId": "lehtola-sami-people",
+       "locator": "ch. 1, 'Multifaceted Sápmi': 'A people divided by borders'; 'Sami languages'"
       }
      ]
     },
@@ -4985,15 +4999,15 @@
      "back": "A Sámi melodic form that portrays a person, animal, or place rather than merely singing about it.",
      "sourceRefs": [
       {
-       "sourceId": "gaski-sami-culture",
-       "locator": "Introduction, on Sámi culture and revitalisation in Norway"
+       "sourceId": "lehtola-sami-people",
+       "locator": "ch. 4, 'Sámi Art — New and Old Limits': 'Music between tradition and the stage'; 'From yoik to ethnomusic'"
       }
      ]
     },
     {
      "id": "IN10-C3",
      "front": "Who was Johan Turi?",
-     "back": "A Northern Sámi writer whose An Account of the Sámi (1910) describes reindeer herding life.",
+     "back": "A Northern Sámi writer whose An Account of the Sámi (1910), edited and translated into Danish by Emilie Demant Hatt, describes reindeer herding life.",
      "sourceRefs": [
       {
        "sourceId": "turi-account-sami",
@@ -5029,8 +5043,8 @@
      "back": "Northern, Inari, Skolt, Lule, and other Sámi languages face different endangerment and revitalisation conditions.",
      "sourceRefs": [
       {
-       "sourceId": "gaski-sami-culture",
-       "locator": "Introduction, on Sámi culture and revitalisation in Norway"
+       "sourceId": "lehtola-sami-people",
+       "locator": "ch. 1, 'Multifaceted Sápmi': 'A people divided by borders'; 'Sami languages'"
       }
      ]
     }
@@ -5049,8 +5063,8 @@
      "explanation": "Sápmi crosses those four northern states.",
      "sourceRefs": [
       {
-       "sourceId": "gaski-sami-culture",
-       "locator": "Introduction, on Sámi culture and revitalisation in Norway"
+       "sourceId": "lehtola-sami-people",
+       "locator": "ch. 1, 'Multifaceted Sápmi': 'A people divided by borders'; 'Sami languages'"
       }
      ]
     },
@@ -5067,8 +5081,8 @@
      "explanation": "Joik evokes its subject rather than describing from outside.",
      "sourceRefs": [
       {
-       "sourceId": "gaski-sami-culture",
-       "locator": "Introduction, on Sámi culture and revitalisation in Norway"
+       "sourceId": "lehtola-sami-people",
+       "locator": "ch. 4, 'Sámi Art — New and Old Limits': 'Music between tradition and the stage'; 'From yoik to ethnomusic'"
       }
      ]
     },
@@ -5082,7 +5096,7 @@
       "Northern Sámi reindeer herding life, described for outside readers"
      ],
      "correct": 3,
-     "explanation": "Turi accounts for Sámi herding life.",
+     "explanation": "Turi accounts for Sámi herding life; Emilie Demant Hatt edited the manuscript and translated it into Danish for the 1910 edition.",
      "sourceRefs": [
       {
        "sourceId": "turi-account-sami",

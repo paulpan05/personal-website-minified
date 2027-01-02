@@ -4586,7 +4586,7 @@
   {
    "code": "US10",
    "slug": "jewish-immigrant-ethnic-american",
-   "title": "Jewish, Immigrant & Ethnic American Writing",
+   "title": "Jewish American Writing: Immigrant Generations & Accent",
    "question": "How does American literature sound in translation, in accent, and between generations?",
    "prereqs": [
     "US6",
@@ -4597,7 +4597,7 @@
    "entry": {
     "invitation": "A peddler becomes a manufacturer, a son begs his father for love and help, and the novel learns to hear America in more than one language.",
     "whyItMatters": "Immigrant writing tests the national literature's ear: whose English counts as literary, and what happens to the old language inside the new one.",
-    "shortAnswer": "Abraham Cahan's The Rise of David Levinsky (1917) follows a Russian Jewish immigrant who trades religious study for the garment business and succeeds at the cost of the self he brought with him. Anzia Yezierska wrote Lower East Side hunger and ambition in an English bent by Yiddish cadence. A generation later, Saul Bellow's Seize the Day (1956) and Bernard Malamud's stories show American-born sons negotiating fathers whose accents carry the old country into postwar prosperity. The module's question is linguistic as much as thematic: code-switching, meaning movement between languages or registers, and translated idiom are formal choices that decide whose speech sounds literary and whose sounds like local colour. Listening for the old language inside the new one turns small scenes — a shop, a plea, a joke — into evidence.",
+    "shortAnswer": "Abraham Cahan's The Rise of David Levinsky (1917) follows a Russian Jewish immigrant who trades religious study for the garment business and succeeds at the cost of the self he brought with him. Anzia Yezierska wrote Lower East Side hunger and ambition: in Bread Givers, Sara's narration and her father's speech bend English syntax toward Yiddish idiom, while 'Soap and Water' narrates mostly in standard literary English and makes the immigrant speaker's exclusion, not her accent, the subject. A generation later, Saul Bellow's Seize the Day (1956) shows an American-born son, Tommy Wilhelm, pleading with his polished, successful, thoroughly Americanised father, Dr Adler, who refuses him love and money; Bernard Malamud's 'The First Seven Years' stays with the immigrant generation itself — Feld the shoemaker, his daughter Miriam, and his refugee assistant Sobel — weighing education against worth. The module's question is linguistic as much as thematic: code-switching, meaning movement between languages or registers, and translated idiom are formal choices that decide whose speech sounds literary and whose sounds like local colour. Listening for the old language inside the new one, and noticing where it is absent, turns small scenes — a shop, a plea, a joke — into evidence.",
     "canSay": [
      "Levinsky's rise prices assimilation in lost selfhood.",
      "Accented English is a formal, not decorative, choice.",
@@ -4607,18 +4607,18 @@
      "Immigrant writing is only about arrival.",
      "Assimilation in these texts is simple success."
     ],
-    "sixtySeconds": "Cahan's Levinsky rises in the garment trade and loses the self he immigrated with. Yezierska bends English with Yiddish cadence; Bellow's sons argue with fathers whose accents carry the old country. Whose English sounds literary is the question."
+    "sixtySeconds": "Cahan's Levinsky rises in the garment trade and loses the self he immigrated with. Yezierska's Sara narrates in English bent by Yiddish idiom; Bellow's Tommy Wilhelm pleads with a polished, Americanised father who will not help him, and Malamud's Feld must learn what his daughter Miriam and his assistant Sobel are worth. Whose English sounds literary is the question."
    },
    "primary": {
-    "work": "Abraham Cahan, The Rise of David Levinsky (chapters 1–3 and the garment-trade rise chapters); Anzia Yezierska, 'Soap and Water' and Bread Givers, Book I, chapters 1–3; Saul Bellow, Seize the Day (chapters 1–2); Bernard Malamud, 'The First Seven Years'",
-    "edition": "Public domain in the US: Cahan, The Rise of David Levinsky (1917), via Project Gutenberg, and Yezierska's 1920s books such as Hungry Hearts (1920) and Bread Givers (1925). In copyright: Bellow, Seize the Day (1956, Penguin), Malamud's stories, and Yezierska's later work, read in lawful-access editions with brief quotation only",
+    "work": "the novelist Abraham Cahan, The Rise of David Levinsky (chapters 1–3 and the garment-trade rise chapters); the writer Anzia Yezierska, 'Soap and Water' and Bread Givers, Book I, chapters 1–3; the novelist Saul Bellow, Seize the Day (chapters 1–2); the story writer Bernard Malamud, 'The First Seven Years'",
+    "edition": "The 1917 Cahan novel and Hungry Hearts (1920) are in the public domain in the United States and are available at Project Gutenberg. Bread Givers (1925) is also in the public domain by publication date, but it is not at Project Gutenberg, so read it in a library copy or another lawful-access edition. The Bellow novel (1956, Penguin) and the Malamud stories are in copyright: read them in publisher editions, with brief quotation only.",
     "translator": null,
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "When it came to concealing his troubles, Tommy Wilhelm was not less capable than the next fellow.",
      "attribution": "Saul Bellow, Seize the Day (1956), opening, brief quotation"
     },
-    "readingNote": "Read the excerpt first. Read Cahan and 1920s Yezierska openly at Project Gutenberg (public domain in the US), and Bellow and Malamud's 'The First Seven Years' in the named publisher editions, with brief quotation only in notes."
+    "readingNote": "Read the excerpt first. Then read the Cahan novel and the story 'Soap and Water' in the open Project Gutenberg texts. Bread Givers is not available there, so read Book I, chapters 1 to 3, in a library or lawful-access edition. Read the Bellow chapters and the Malamud story in the named publisher editions, and keep any quotation in your notes brief."
    },
    "sections": [
     {
@@ -4635,7 +4635,7 @@
        ]
       },
       {
-       "text": "Postwar prosperity and suburbanisation form Bellow's and Malamud's: the question shifts from survival to what success and Americanisation cost.",
+       "text": "Postwar prosperity forms Bellow's world and presses on Malamud's immigrant shopkeepers: the question shifts from survival to what success, Americanisation, and a child's future cost.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-jewish-american",
@@ -4668,7 +4668,7 @@
        ]
       },
       {
-       "text": "Yezierska's narrators hunger in both senses — for food and for education — and her syntax presses Yiddish exclamation into English sentences.",
+       "text": "Yezierska's narrators hunger in both senses — for food and for education. In Bread Givers, Sara's narration and her father's speech bend English syntax toward Yiddish idiom; in 'Soap and Water', by contrast, the narration is mostly standard literary English, and the drama is a college dean judging the speaker's appearance, not her accent.",
        "sourceRefs": [
         {
          "sourceId": "us10-primary-texts",
@@ -4677,7 +4677,7 @@
        ]
       },
       {
-       "text": "In Seize the Day, Tommy Wilhelm's plea to his father fails across a generational and linguistic gap: the father's polished dismissal refuses the son's need.",
+       "text": "In Seize the Day, Tommy Wilhelm's plea to his father fails across a generational gap of success and need: Dr Adler's polished, Americanised dismissal refuses the son's need for love and money.",
        "sourceRefs": [
         {
          "sourceId": "us10-primary-texts",
@@ -4705,7 +4705,7 @@
        "sourceRefs": [
         {
          "sourceId": "us10-primary-texts",
-         "locator": "Yezierska, 'Soap and Water'; Cahan, The Rise of David Levinsky, chapters 1–3"
+         "locator": "Yezierska, Bread Givers, Book I, chapters 1–3; Cahan, The Rise of David Levinsky, chapters 1–3"
         }
        ]
       },
@@ -4792,8 +4792,8 @@
       "detail": "Levinsky performs Americanness; narration counts the cost."
      },
      {
-      "label": "Second generation",
-      "detail": "Bellow's sons inherit accents as family weather."
+      "label": "Postwar",
+      "detail": "Tommy Wilhelm pleads with his polished, Americanised father; Feld weighs Miriam's and Sobel's worth."
      },
      {
       "label": "Later echoes",
@@ -4820,7 +4820,7 @@
      "id": "us10-primary-texts",
      "title": "The Rise of David Levinsky, chapters 1–3 and garment-trade rise; 'Soap and Water' and Bread Givers, Book I, chapters 1–3; Seize the Day, chapters 1–2; 'The First Seven Years'",
      "author": "Abraham Cahan; Anzia Yezierska; Saul Bellow; Bernard Malamud",
-     "publisher": "Project Gutenberg (Cahan) / Penguin and other lawful-access editions",
+     "publisher": "Project Gutenberg (Cahan; Yezierska's Hungry Hearts) / library and other lawful-access editions (Bread Givers; Bellow; Malamud)",
      "kind": "primary-text"
     },
     {
@@ -4857,7 +4857,7 @@
      "sourceRefs": [
       {
        "sourceId": "us10-primary-texts",
-       "locator": "Yezierska, 'Soap and Water'; Cahan, The Rise of David Levinsky, chapters 1–3"
+       "locator": "Yezierska, Bread Givers, Book I, chapters 1–3; Cahan, The Rise of David Levinsky, chapters 1–3"
       }
      ]
     },
@@ -4885,8 +4885,8 @@
     },
     {
      "id": "US10-C5",
-     "front": "How does Yezierska bend English?",
-     "back": "Her syntax and exclamation carry Yiddish cadence, making immigrant speech the narration's own voice.",
+     "front": "How does Yezierska bend English in Bread Givers?",
+     "back": "Sara's syntax and her father's speech carry Yiddish idiom into English, making immigrant speech the narration's own voice; contrast 'Soap and Water', whose narration is mostly standard literary English.",
      "sourceRefs": [
       {
        "sourceId": "us10-primary-texts",
@@ -4939,7 +4939,7 @@
      "sourceRefs": [
       {
        "sourceId": "us10-primary-texts",
-       "locator": "Yezierska, 'Soap and Water'; Cahan, The Rise of David Levinsky, chapters 1–3"
+       "locator": "Yezierska, Bread Givers, Book I, chapters 1–3; Cahan, The Rise of David Levinsky, chapters 1–3"
       }
      ]
     },
@@ -4949,7 +4949,7 @@
      "options": [
       "Editor of the Yiddish daily Forverts",
       "A senator representing New York immigrants",
-      "An opera singer in Yiddish theatre",
+      "Editor of an English-language daily newspaper",
       "A railroad owner in the garment district"
      ],
      "correct": 0,
@@ -5003,7 +5003,7 @@
      "options": [
       "Return to Europe and the old country",
       "Food alone, in a hungry immigrant household",
-      "Both food and education, in equal measure",
+      "Both food and education, material and intellectual hunger",
       "Political office in the new country"
      ],
      "correct": 2,
@@ -5058,8 +5058,8 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Accent becomes voice when narration shares it and local colour when narration stands outside it, so the narrator's position decides the politics.",
-     "evidence": "Yezierska's narration in 'Soap and Water' itself carries Yiddish cadence, granting her speaker interiority; Levinsky's polished retrospective English measures how far he has travelled from the speech he reports.",
+     "claim": "Accent becomes voice when narration shares it, as Sara's Yiddish-bent syntax does in Bread Givers, and local colour when narration stands outside it; where narration is standard, as in 'Soap and Water', exclusion can be shown without dialect at all.",
+     "evidence": "In Bread Givers, Sara's syntax and Reb Smolinsky's speech carry Yiddish idiom inside the narration, granting interiority; Levinsky's polished retrospective English measures how far he has travelled from the speech he reports; and 'Soap and Water' narrates in mostly standard literary English while Miss Whiteside judges the speaker's appearance, so the barrier is social, not phonetic.",
      "counter": "A rival reading treats dialect spelling as simple realism; but identical speech reads differently depending on who narrates around it, which is the formal point."
     },
     "sourceRefs": [

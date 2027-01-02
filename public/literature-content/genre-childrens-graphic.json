@@ -4608,7 +4608,7 @@
    "entry": {
     "invitation": "Stories now arrive in instalments, get rewritten by fans, and sometimes never officially end.",
     "whyItMatters": "Serial and fan forms are old, from Dickens in parts to pulp magazines. Platforms change their scale, speed, and who counts as an author.",
-    "shortAnswer": "Serial publication is not new: Dickens issued novels in monthly parts (A Tale of Two Cities weekly in All the Year Round), and pulp magazines built loyal readerships issue by issue. Fan fiction extends a source text, called canon, with new stories by readers who become writers. Henry Jenkins called such fans textual poachers, not passive consumers but makers who rework shared material. Digital platforms change the conditions. Archives tag and search vast bodies of fan work, web serials publish chapter by chapter with reader comments between instalments, and webtoons scroll vertically on phones, often free with paid fast passes. Authorship becomes layered: original creators, fan writers, translators, and platform algorithms all shape what is read. Endings weaken too, since a serial can pause, reboot, or be continued by others. The critical questions become permission, credit, and preservation.",
+    "shortAnswer": "Serial publication is not new: Dickens issued novels in monthly parts (A Tale of Two Cities weekly in All the Year Round), and pulp magazines built loyal readerships issue by issue. Fan fiction extends a source text, called canon, with new stories by readers who become writers. Henry Jenkins, adapting Michel de Certeau's figure of readers as poachers, called such fans textual poachers, not passive consumers but makers who rework shared material. Digital platforms change the conditions. Archives tag and search vast bodies of fan work, web serials publish chapter by chapter with reader comments between instalments, and webtoons, as Nicolle Lamerichs shows for the WEBTOON platform, scroll vertically in episodes that waiting readers get free while paid Fast Passes buy early access. Authorship becomes layered: original creators, fan writers, translators, and platform algorithms all shape what is read. Endings weaken too, since a serial can pause, reboot, or be continued by others. The critical questions become permission, credit, and preservation.",
     "canSay": [
      "Serial instalments long predate digital platforms.",
      "Fans are makers who rework canon, not only consumers.",
@@ -4618,7 +4618,7 @@
      "Fan fiction began with the internet.",
      "Unofficial writing has no craft, rules, or criticism."
     ],
-    "sixtySeconds": "Dickens in parts and pulp magazines already trained serial readers. Fan writers rework canon as makers, and platforms add tagging, comments, scrolling, and algorithmic visibility. Authorship and endings become layered, so permission, credit, and preservation are the key questions."
+    "sixtySeconds": "Dickens in parts and pulp magazines already trained serial readers. Fan writers rework canon as makers, and platforms add tagging, comments, vertical-scrolling webtoon episodes with paid Fast Pass early access, and algorithmic visibility. Authorship and endings become layered, so permission, credit, and preservation are the key questions."
    },
    "primary": {
     "work": "Charles Dickens serial parts; pulp magazine excerpts, rights checked per issue; fan fiction, web serials, and webtoons discussed and linked, quoted briefly with attribution only",
@@ -4626,7 +4626,7 @@
     "translator": null,
     "rights": "in-copyright-brief-quote",
     "excerpt": {
-     "text": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness.",
+     "text": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness…",
      "attribution": "Charles Dickens, A Tale of Two Cities (1859), chapter 1, Project Gutenberg text"
     },
     "readingNote": "Read Dickens excerpts openly at Project Gutenberg and note the original part-publication. Fan and digital works are explored on their platforms and quoted only briefly with attribution, respecting creators' stated permissions; nothing is bulk-reproduced."
@@ -4637,20 +4637,20 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Dickens's monthly parts and magazine serials made cliffhangers and reader letters part of composition.",
+       "text": "Dickens's monthly parts and magazine serials made instalment endings, suspense across the interval, and reader letters to the author part of serial composition and reception, as Linda K. Hughes and Michael Lund show for the Victorian serial.",
        "sourceRefs": [
         {
-         "sourceId": "dickens",
-         "locator": "chapter 1 and part-publication history"
+         "sourceId": "hughes-lund-serial",
+         "locator": "on instalment intervals, reader speculation and letters to serial authors"
         }
        ]
       },
       {
-       "text": "Pulp magazines built genre readerships through cheap issues, letters pages, and recurring heroes.",
+       "text": "Cheap pulp magazines built genre readerships through recurring heroes and direct address to their readers; Erin A. Smith reconstructs the working-class readers of hard-boiled detective pulps from their advertising, memoirs, and reading studies.",
        "sourceRefs": [
         {
-         "sourceId": "de-kosnik",
-         "locator": "Introduction"
+         "sourceId": "smith-hard-boiled",
+         "locator": "Introduction and ch. 1, 'The Hard-Boiled Writer and the Literary Marketplace'"
         }
        ]
       },
@@ -4683,16 +4683,16 @@
        "sourceRefs": [
         {
          "sourceId": "coppa",
-         "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
+         "locator": "Introduction, 'Five Things That Fanfiction Is, and One Thing It Isn’t', pp. 1-17"
         }
        ]
       },
       {
-       "text": "Tags, summaries, and comments between chapters make reception part of the serial’s visible text, framing consent and expectation before and between instalments.",
+       "text": "Webtoons replace the page-turn with vertical scroll: Nicolle Lamerichs shows WEBTOON episodes, comments, likes, and paid Fast Pass early access making timing and visibility part of reading, while readers who wait receive episodes free.",
        "sourceRefs": [
         {
-         "sourceId": "coppa",
-         "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
+         "sourceId": "lamerichs-webtoons",
+         "locator": "case study of the WEBTOON platform: vertical scrolling, comments, coins and fast passes"
         }
        ]
       }
@@ -4716,7 +4716,7 @@
        "sourceRefs": [
         {
          "sourceId": "coppa",
-         "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
+         "locator": "Introduction, 'Five Things That Fanfiction Is, and One Thing It Isn’t', pp. 1-17"
         }
        ]
       },
@@ -4724,8 +4724,8 @@
        "text": "Comments between chapters make reception part of the serial's visible text.",
        "sourceRefs": [
         {
-         "sourceId": "de-kosnik",
-         "locator": "Introduction"
+         "sourceId": "coppa",
+         "locator": "Introduction, 'Five Things That Fanfiction Is, and One Thing It Isn’t', pp. 1-17"
         }
        ]
       }
@@ -4736,11 +4736,15 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Henry Jenkins argues fans are textual poachers who actively rework mass-media material.",
+       "text": "Henry Jenkins, adapting Michel de Certeau's account of reading as poaching, argues fans are textual poachers who actively rework mass-media material.",
        "sourceRefs": [
         {
          "sourceId": "jenkins",
          "locator": "Introduction and ch. 1, 'Get a Life!'"
+        },
+        {
+         "sourceId": "de-certeau",
+         "locator": "ch. 12, 'Reading as Poaching'"
         }
        ]
       },
@@ -4758,7 +4762,7 @@
        "sourceRefs": [
         {
          "sourceId": "coppa",
-         "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
+         "locator": "Introduction, 'Five Things That Fanfiction Is, and One Thing It Isn’t', pp. 1-17"
         }
        ]
       }
@@ -4808,7 +4812,7 @@
      },
      {
       "label": "Feedback",
-      "detail": "Comments, fanon, and sometimes canon reply"
+      "detail": "Comments, fanon, webtoon Fast Pass timing, and sometimes canon reply"
      }
     ]
    },
@@ -4840,17 +4844,49 @@
      "author": "Charles Dickens",
      "publisher": "Project Gutenberg",
      "kind": "primary-text"
+    },
+    {
+     "id": "hughes-lund-serial",
+     "title": "The Victorian Serial",
+     "author": "Linda K. Hughes and Michael Lund",
+     "publisher": "University Press of Virginia, 1991",
+     "kind": "academic-book"
+    },
+    {
+     "id": "smith-hard-boiled",
+     "title": "Hard-Boiled: Working-Class Readers and Pulp Magazines",
+     "author": "Erin A. Smith",
+     "publisher": "Temple University Press, 2000",
+     "kind": "academic-book"
+    },
+    {
+     "id": "lamerichs-webtoons",
+     "title": "Scrolling, swiping, selling: Understanding Webtoons and the data-driven participatory culture around comics",
+     "author": "Nicolle Lamerichs",
+     "publisher": "Participations: Journal of Audience & Reception Studies 17(2), 2020",
+     "kind": "academic-article"
+    },
+    {
+     "id": "de-certeau",
+     "title": "The Practice of Everyday Life",
+     "author": "Michel de Certeau, trans. Steven Rendall",
+     "publisher": "University of California Press, 1984",
+     "kind": "academic-book"
     }
    ],
    "cards": [
     {
      "id": "GE10-C1",
      "front": "What does Jenkins mean by textual poachers?",
-     "back": "Fans who actively rework mass-media material rather than only consuming it.",
+     "back": "Fans who actively rework mass-media material rather than only consuming it; Jenkins adapts Michel de Certeau's figure of readers as poachers.",
      "sourceRefs": [
       {
        "sourceId": "jenkins",
        "locator": "Introduction and ch. 1, 'Get a Life!'"
+      },
+      {
+       "sourceId": "de-certeau",
+       "locator": "ch. 12, 'Reading as Poaching'"
       }
      ]
     },
@@ -4861,7 +4897,7 @@
      "sourceRefs": [
       {
        "sourceId": "coppa",
-       "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
+       "locator": "Introduction, 'Five Things That Fanfiction Is, and One Thing It Isn’t', pp. 1-17"
       }
      ]
     },
@@ -4871,8 +4907,8 @@
      "back": "In serial parts, with instalment hooks and reader response between numbers.",
      "sourceRefs": [
       {
-       "sourceId": "dickens",
-       "locator": "A Tale of Two Cities, weekly serial publication in All the Year Round (1859); part-publication history"
+       "sourceId": "hughes-lund-serial",
+       "locator": "on instalment intervals, reader speculation and letters to serial authors"
       }
      ]
     },
@@ -4883,7 +4919,7 @@
      "sourceRefs": [
       {
        "sourceId": "coppa",
-       "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
+       "locator": "Introduction, 'Five Things That Fanfiction Is, and One Thing It Isn’t', pp. 1-17"
       }
      ]
     },
@@ -4905,7 +4941,7 @@
      "sourceRefs": [
       {
        "sourceId": "coppa",
-       "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
+       "locator": "Introduction, 'Five Things That Fanfiction Is, and One Thing It Isn’t', pp. 1-17"
       }
      ]
     }
@@ -4921,11 +4957,15 @@
       "Discuss stories without reworking them"
      ],
      "correct": 0,
-     "explanation": "Fans make new texts from materials they do not own.",
+     "explanation": "Fans make new texts from materials they do not own; Jenkins adapts de Certeau's poaching figure.",
      "sourceRefs": [
       {
        "sourceId": "jenkins",
        "locator": "Introduction and ch. 1, 'Get a Life!'"
+      },
+      {
+       "sourceId": "de-certeau",
+       "locator": "ch. 12, 'Reading as Poaching'"
       }
      ]
     },
@@ -4943,7 +4983,7 @@
      "sourceRefs": [
       {
        "sourceId": "coppa",
-       "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
+       "locator": "Introduction, 'Five Things That Fanfiction Is, and One Thing It Isn’t', pp. 1-17"
       }
      ]
     },
@@ -4960,8 +5000,12 @@
      "explanation": "Instalment hooks long predate digital platforms.",
      "sourceRefs": [
       {
-       "sourceId": "dickens",
-       "locator": "A Tale of Two Cities, weekly serial publication in All the Year Round (1859); part-publication history"
+       "sourceId": "hughes-lund-serial",
+       "locator": "on instalment intervals and suspense between serial parts"
+      },
+      {
+       "sourceId": "smith-hard-boiled",
+       "locator": "Introduction and ch. 1, 'The Hard-Boiled Writer and the Literary Marketplace'"
       }
      ]
     },
@@ -4979,7 +5023,7 @@
      "sourceRefs": [
       {
        "sourceId": "coppa",
-       "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
+       "locator": "Introduction, 'Five Things That Fanfiction Is, and One Thing It Isn’t', pp. 1-17"
       }
      ]
     },
@@ -5015,7 +5059,7 @@
      "sourceRefs": [
       {
        "sourceId": "coppa",
-       "locator": "'Five Things Fan Fiction Is and One Thing It Isn’t'"
+       "locator": "Introduction, 'Five Things That Fanfiction Is, and One Thing It Isn’t', pp. 1-17"
       }
      ]
     }
@@ -5070,6 +5114,10 @@
      {
       "sourceId": "jenkins",
       "locator": "ch. 5, 'Scribbling in the Margins: Fan Readers/Fan Writers'"
+     },
+     {
+      "sourceId": "hughes-lund-serial",
+      "locator": "on instalment intervals, reader speculation and letters to serial authors"
      }
     ]
    }

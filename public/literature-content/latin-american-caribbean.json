@@ -5070,25 +5070,25 @@
    "entry": {
     "invitation": "A return to the native land in volcanic French, then a philosophy that refuses to be fully understood.",
     "whyItMatters": "Aimé Césaire and Édouard Glissant, both from Martinique, gave the French Caribbean two of the twentieth century's great ideas: Négritude and the poetics of Relation. This module sets root against rhizome, return against opacity.",
-    "shortAnswer": "Aimé Césaire, a Martinican poet and politician, published the first version of Notebook of a Return to the Native Land in 1939, expanding it in later editions (1947, 1956). With Léopold Sédar Senghor and Léon-Gontran Damas the three had developed Négritude in 1930s Paris, a word Césaire's Notebook made famous, the affirmation of Black identity and culture against French assimilation, which demanded colonised people become French by ceasing to be themselves. The Notebook journeys home to a poverty-stricken Martinique and turns shame into volcanic affirmation. His Discourse on Colonialism (1950) argues, in paraphrase, that colonisation dehumanises the coloniser too, reducing people to things. A generation later Édouard Glissant, also Martinican, proposed a poetics of Relation: identity not as a single root but as rhizome, a network of connections, with a right to opacity — the right not to be fully transparent to another's understanding. Where Césaire returns to a root to stand, Glissant spreads into relation to move; the Caribbean archipelago is his model.",
+    "shortAnswer": "Aimé Césaire, a Martinican poet and politician, published the first version of Notebook of a Return to the Native Land in 1939, expanding it in later editions (1947, 1956). In 1930s Paris Césaire developed Négritude with Léopold Sédar Senghor and Léon-Gontran Damas; the Notebook made the word famous for the affirmation of Black identity and culture against French assimilation, which demanded colonised people become French by ceasing to be themselves. The Notebook journeys home to a poverty-stricken Martinique and turns shame into volcanic affirmation. His Discourse on Colonialism (1950) argues, in paraphrase, that colonisation dehumanises the coloniser too, reducing people to things. A generation later Édouard Glissant, also Martinican, proposed a poetics of Relation: identity not as a single root but as rhizome — Gilles Deleuze and Félix Guattari's image, which Glissant takes up and credits to them at the opening of ‘Errantry, Exile’ — a network of connections, with a right to opacity, argued directly in his chapter ‘For Opacity’: the right not to be fully transparent to another's understanding. Where Césaire returns to a root to stand, Glissant spreads into relation to move; the Caribbean archipelago is his model.",
     "canSay": [
      "Négritude affirmed Black identity against French assimilation's demand to disappear.",
      "Césaire argues colonisation dehumanises coloniser and colonised alike.",
-     "Glissant's Relation replaces the single root with rhizome and a right to opacity."
+     "Glissant's Relation replaces the single root with the rhizome he takes from Deleuze and Guattari, and claims a right to opacity."
     ],
     "shouldNotClaim": [
      "Do not call Négritude simple essentialism without reading Césaire's poem, which dramatises identity being made.",
      "Do not treat opacity as obscurity for its own sake; it is a right against forced transparency."
     ],
-    "sixtySeconds": "Césaire developed Négritude with Senghor and Damas, affirming Black identity against French assimilation, and sailed home in the Notebook to turn shame into fire. Glissant answered with Relation: identity as rhizome, not root, and a right to opacity. Root and network remain the Caribbean's two great models of selfhood."
+    "sixtySeconds": "Césaire developed Négritude with Senghor and Damas, affirming Black identity against French assimilation, and sailed home in the Notebook to turn shame into fire. Glissant answered with Relation: identity as rhizome (Deleuze and Guattari's image, taken up by Glissant), not root, and a right to opacity. Root and network remain the Caribbean's two great models of selfhood."
    },
    "primary": {
-    "work": "Aimé Césaire, Notebook of a Return to the Native Land (1939/1956), complete poem, and Discourse on Colonialism (1950), opening pages and the 'colonisation = thingification' passage; Édouard Glissant, Poetics of Relation (1990), ‘Errantry, Exile’ and ‘Transparency and Opacity’",
+    "work": "Aimé Césaire, Notebook of a Return to the Native Land (1939/1956), complete poem, and Discourse on Colonialism (1950), opening pages and the 'colonisation = thingification' passage; Édouard Glissant, Poetics of Relation (1990), ‘Errantry, Exile’, ‘Transparency and Opacity’ and ‘For Opacity’",
     "edition": "Notebook, trans. Clayton Eshleman and Annette Smith (Wesleyan University Press); Discourse, trans. Joan Pinkham (Monthly Review Press); Poetics of Relation, trans. Betsy Wing (University of Michigan Press)",
-    "translator": "Clayton Eshleman and Annette Smith (Notebook); Joan Pinkham (Discourse); Betsy Wing (Glissant)",
+    "translator": "Clayton Eshleman and Annette Smith translated the Notebook; Joan Pinkham translated the Discourse; Betsy Wing translated the Glissant chapters.",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the Notebook complete, the opening pages of the Discourse, and Glissant's ‘Errantry, Exile’ and ‘Transparency and Opacity’ from library or purchased copies in the named translations. All are in copyright, so this module paraphrases; quote only briefly in your own work, naming the translator."
+    "readingNote": "Read the Notebook complete, the opening pages of the Discourse, and Glissant's ‘Errantry, Exile’, ‘Transparency and Opacity’ and ‘For Opacity’ from library or purchased copies in the named translations. All are in copyright, so this module paraphrases; quote only briefly in your own work, naming the translator."
    },
    "sections": [
     {
@@ -5147,11 +5147,11 @@
        ]
       },
       {
-       "text": "Glissant's opacity claims the right to remain partly unknowable to others, against the colonial demand that the other be fully legible.",
+       "text": "Glissant's opacity claims the right to remain partly unknowable to others, against the colonial demand that the other be fully legible; in ‘For Opacity’ he argues directly for that right, as a foundation of Relation rather than enclosure within an impenetrable autarchy.",
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "Poetics of Relation, ‘Errantry, Exile’ and ‘Transparency and Opacity’"
+         "locator": "Poetics of Relation, ‘Transparency and Opacity’ and ‘For Opacity’"
         },
         {
          "sourceId": "s2",
@@ -5188,7 +5188,7 @@
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "Poetics of Relation, ‘Errantry, Exile’ and ‘Transparency and Opacity’"
+         "locator": "Poetics of Relation, ‘Errantry, Exile’, ‘Transparency and Opacity’ and ‘For Opacity’"
         }
        ]
       }
@@ -5232,11 +5232,15 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Négritude's affirmation could harden into the essentialism it opposed, a risk later Caribbean writers and critics pressed.",
+       "text": "Négritude's affirmation could harden into the essentialism it opposed: Wole Soyinka objected that it stayed within Eurocentric terms for defining the African, and Jean Bernabé, Patrick Chamoiseau and Raphaël Confiant argued in Éloge de la créolité (1989) that its racial definition was fixist and essentialising, slighting Caribbean mixture.",
        "sourceRefs": [
         {
-         "sourceId": "s3",
-         "locator": "introduction, on memory and subjectivity in French Caribbean writing"
+         "sourceId": "s4",
+         "locator": "pp. 129, 136, on Négritude's Eurocentric terms of definition"
+        },
+        {
+         "sourceId": "s5",
+         "locator": "pp. 27–29, on Caribbean complexity against fixist identity"
         }
        ]
       },
@@ -5276,7 +5280,7 @@
      },
      {
       "label": "Relation",
-      "detail": "Identity as rhizome: connection without a single origin."
+      "detail": "Identity as rhizome (Deleuze and Guattari's image, taken up by Glissant): connection without a single origin."
      },
      {
       "label": "Opacity",
@@ -5312,6 +5316,20 @@
      "author": "Nick Nesbitt",
      "publisher": "University of Virginia Press (2003)",
      "kind": "academic-book"
+    },
+    {
+     "id": "s4",
+     "title": "Myth, Literature and the African World",
+     "author": "Wole Soyinka",
+     "publisher": "Cambridge University Press (1976)",
+     "kind": "academic-book"
+    },
+    {
+     "id": "s5",
+     "title": "Éloge de la créolité (In Praise of Creoleness)",
+     "author": "Jean Bernabé, Patrick Chamoiseau and Raphaël Confiant",
+     "publisher": "Gallimard (1989)",
+     "kind": "academic-book"
     }
    ],
    "cards": [
@@ -5340,11 +5358,11 @@
     {
      "id": "LA11-C3",
      "front": "What is Glissant's Relation?",
-     "back": "Identity as rhizome, a network of connections, modelled on the Caribbean archipelago.",
+     "back": "Identity as rhizome — Deleuze and Guattari's image, taken up and credited by Glissant — a network of connections modelled on the Caribbean archipelago.",
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "Poetics of Relation, ‘Errantry, Exile’ and ‘Transparency and Opacity’"
+       "locator": "Poetics of Relation, ‘Errantry, Exile’ (opening, crediting Deleuze and Guattari on the rhizome)"
       }
      ]
     },
@@ -5355,7 +5373,7 @@
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "Poetics of Relation, ‘Errantry, Exile’ and ‘Transparency and Opacity’"
+       "locator": "Poetics of Relation, ‘Transparency and Opacity’ and ‘For Opacity’"
       }
      ]
     },
@@ -5429,11 +5447,11 @@
       "A straight road back to a single native home"
      ],
      "correct": 1,
-     "explanation": "Relation spreads by connection, like the archipelago itself.",
+     "explanation": "Relation spreads by connection, like the archipelago itself; Glissant credits the rhizome image to Deleuze and Guattari.",
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "Poetics of Relation, ‘Errantry, Exile’ and ‘Transparency and Opacity’"
+       "locator": "Poetics of Relation, ‘Errantry, Exile’ (opening, crediting Deleuze and Guattari on the rhizome)"
       }
      ]
     },
@@ -5451,7 +5469,7 @@
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "Poetics of Relation, ‘Errantry, Exile’ and ‘Transparency and Opacity’"
+       "locator": "Poetics of Relation, ‘Transparency and Opacity’ and ‘For Opacity’"
       }
      ]
     },
@@ -5475,7 +5493,7 @@
     },
     {
      "id": "LA11-Q6",
-     "question": "A fair criticism of Négritude is that it risked what?",
+     "question": "Critics such as Wole Soyinka and the Créolité writers Bernabé, Chamoiseau and Confiant argued that Négritude risked what?",
      "options": [
       "Accepting assimilation into the dominant culture",
       "Abandoning poetry for economics and party organisation",
@@ -5483,11 +5501,15 @@
       "Hardening into the essentialism it had set out to oppose"
      ],
      "correct": 3,
-     "explanation": "Affirmation could freeze identity, as later writers argued.",
+     "explanation": "Soyinka objected to its Eurocentric terms of definition, and Bernabé, Chamoiseau and Confiant to a fixist, essentialising racial identity.",
      "sourceRefs": [
       {
-       "sourceId": "s3",
-       "locator": "introduction, on memory and subjectivity in French Caribbean writing"
+       "sourceId": "s4",
+       "locator": "pp. 129, 136, on Négritude's Eurocentric terms of definition"
+      },
+      {
+       "sourceId": "s5",
+       "locator": "pp. 27–29, on Caribbean complexity against fixist identity"
       }
      ]
     }
@@ -5535,13 +5557,13 @@
     ],
     "modelAnswer": {
      "claim": "They are successive answers: Césaire's root gave a colonised self ground to stand on, and Glissant's rhizome then freed that self from having to be one thing.",
-     "evidence": "The Notebook must first affirm Black being against assimilation before relation is possible on equal terms. Glissant's ‘Errantry, Exile’ and ‘Transparency and Opacity’, writing after departmentalisation and decolonisation, can claim opacity and connection because that affirmation already happened.",
+     "evidence": "The Notebook must first affirm Black being against assimilation before relation is possible on equal terms. Glissant's ‘Errantry, Exile’, ‘Transparency and Opacity’ and ‘For Opacity’, writing after departmentalisation and decolonisation, can claim opacity and connection because that affirmation already happened.",
      "counter": "A counter-reading stresses real tension: Glissant criticised root-identity, and Césaire's affirmation still answers racisms Relation alone cannot. The succession is therefore also an argument, carried on inside one island's literature."
     },
     "sourceRefs": [
      {
       "sourceId": "prim",
-      "locator": "Poetics of Relation, ‘Errantry, Exile’ and ‘Transparency and Opacity’ and Notebook of a Return to the Native Land"
+      "locator": "Poetics of Relation, ‘Errantry, Exile’, ‘Transparency and Opacity’ and ‘For Opacity’, and Notebook of a Return to the Native Land"
      },
      {
       "sourceId": "s2",

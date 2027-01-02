@@ -2058,17 +2058,17 @@
    "entry": {
     "invitation": "A man comes home in disguise and must prove who he is to everyone who loved him.",
     "whyItMatters": "The Odyssey turns survival into storytelling: Odysseus lives by craft, disguise, and tales. It also asks whether home and marriage can survive twenty years of absence.",
-    "shortAnswer": "The Odyssey follows Odysseus after the Trojan War as he tries to reach Ithaca, where suitors consume his household and pressure his wife Penelope to remarry. The poem begins near the end, with his son Telemachus searching for news. Odysseus tells much of his journey himself to the Phaeacians, including the Cyclops, Circe, the Sirens, and the dead. Because he is a famous liar, listeners must judge his tales as well as enjoy them. Back home in disguise, he is recognised by his old nurse from a scar, by his dog Argus, and finally by Penelope through the secret of their immovable bed. Homecoming, or nostos, therefore means more than arrival: identity must be tested, loyalty proved, and a household violently restored.",
+    "shortAnswer": "The Odyssey follows Odysseus after the Trojan War as he tries to reach Ithaca, where suitors consume his household and pressure his wife Penelope to remarry. The poem begins near the end, with his son Telemachus searching for news. Odysseus tells much of his journey himself to the Phaeacians, including the Cyclops, Circe, the Sirens, and the dead. Because he is a famous liar, listeners must judge his tales as well as enjoy them. Back home in disguise, he is recognised first by his dog Argus (Book 17), then by his old nurse Eurycleia from a scar (Book 19), then by Penelope through the secret of their immovable bed (Book 23), and finally by his father Laertes (Book 24). Homecoming, or nostos, therefore means more than arrival: identity must be tested, loyalty proved, and a household violently restored.",
     "canSay": [
      "Nostos means homecoming, and the poem tests whether return is possible.",
-     "Recognition scenes — scar, dog, bow, bed — structure the second half.",
+     "Recognition scenes — dog, scar, bow, bed — structure the second half.",
      "Odysseus narrates his adventures, so reliability is part of the reading."
     ],
     "shouldNotClaim": [
      "That Penelope is merely passive while waiting at home.",
      "That every adventure Odysseus reports is presented as verified fact."
     ],
-    "sixtySeconds": "Odysseus returns in disguise after twenty years. A scar, a dog, a bow, and a secret bed prove his identity in stages. The Odyssey asks whether a storyteller can come home, and what homecoming costs everyone waiting there."
+    "sixtySeconds": "Odysseus returns in disguise after twenty years. A dog, a scar, a bow, and a secret bed prove his identity in stages. The Odyssey asks whether a storyteller can come home, and what homecoming costs everyone waiting there."
    },
    "primary": {
     "work": "Odyssey, Books 1, 5, 9-12, 17, 19, 21-23 (core excerpts)",
@@ -2079,7 +2079,7 @@
      "text": "Tell me, O muse, of that ingenious hero who travelled far and wide after he had sacked the famous town of Troy.",
      "attribution": "Odyssey, Book 1, translated by Samuel Butler (1900, public domain)"
     },
-    "readingNote": "Read Butler excerpt-first: Books 1, 5, 9-12, 17 (Argus), 19 (scar), and 21-23 (bow, killing of the suitors and maids, bed test). Compare a brief Wilson passage (in copyright, brief quotation only) for diction and line. The full Odyssey is optional."
+    "readingNote": "Butler uses Roman names — Ulysses for Odysseus, Minerva for Athena, Neptune for Poseidon, and Jove for Zeus; this module uses the Greek names. Read Butler excerpt-first: Books 1, 5, 9-12, 17 (Argus), 19 (scar), and 21-23 (bow, killing of the suitors and maids, bed test). Compare a brief Wilson passage (in copyright, brief quotation only) for diction and line. The full Odyssey is optional."
    },
    "sections": [
     {
@@ -2120,7 +2120,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "The Cyclops episode celebrates and indicts cleverness: Nobody tricks Polyphemus, then Odysseus shouts his name and brings Poseidon's curse. Fame-seeking nearly undoes survival.",
+       "text": "The Cyclops episode celebrates and indicts cleverness: Nobody tricks Polyphemus, then Odysseus shouts his name and brings Poseidon's curse. Fame-seeking — kleos, the renown carried in what others hear and repeat of a person — nearly undoes survival.",
        "sourceRefs": [
         {
          "sourceId": "primary-odyssey",
@@ -2171,11 +2171,11 @@
        ]
       },
       {
-       "text": "Type-scenes of arrival, bathing, feasting, and storytelling recur with variation, marking civilised, monstrous, or divine hosts.",
+       "text": "Type-scenes of arrival, bathing, feasting, and storytelling recur with variation, marking civilised, monstrous, or divine hosts; Odysseus' arrival and feasting among the Phaeacians fall in Books 6–8, which frame the tales he tells them in Books 9–12.",
        "sourceRefs": [
         {
          "sourceId": "primary-odyssey",
-         "locator": "Books 9-12 (arrival and feasting among the Phaeacians)"
+         "locator": "Books 9–12 (tales told to the Phaeacians, whose reception of Odysseus is in Books 6–8)"
         }
        ]
       }
@@ -2228,11 +2228,15 @@
        ]
       },
       {
-       "text": "Modern translations differ sharply over epithets and gendered language, so arguments from a single English word need checking.",
+       "text": "Translations differ sharply over names, epithets, and gendered language — Butler's Roman Ulysses, Minerva, and Neptune are this module's Greek Odysseus, Athena, and Poseidon — so arguments from a single English word or name need checking against the translator used.",
        "sourceRefs": [
         {
          "sourceId": "wilson-odyssey",
          "locator": "Translator's Note"
+        },
+        {
+         "sourceId": "primary-odyssey",
+         "locator": "Book 1 (Butler's Ulysses, Minerva, Neptune, and Jove)"
         }
        ]
       }
@@ -2388,7 +2392,7 @@
     },
     {
      "id": "AW5-Q2",
-     "question": "Penelope's final test uses:",
+     "question": "Penelope's test of Odysseus uses:",
      "options": [
       "A scar from a boar hunt",
       "A bow Odysseus strings before the suitors",
@@ -2432,7 +2436,7 @@
       "A plan to gain guest-gifts from the Phaeacians"
      ],
      "correct": 1,
-     "explanation": "Kleos and craft pull against each other.",
+     "explanation": "Kleos — renown, what others hear and repeat of a person — and craft pull against each other.",
      "sourceRefs": [
       {
        "sourceId": "primary-odyssey",

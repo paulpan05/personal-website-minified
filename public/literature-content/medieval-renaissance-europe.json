@@ -1609,12 +1609,12 @@
     "sixtySeconds": "Troubadours sang the canso, casting the lover as a vassal serving an exalted lady. Longing delayed became joy, worth, and song. That vocabulary travelled across Europe and still shapes how lyric poetry speaks of desire."
    },
    "primary": {
-    "work": "Cansos by Bernart de Ventadorn, Arnaut Daniel, and the Comtessa de Dia; Andreas Capellanus, De amore excerpts",
-    "edition": "Lyrics of the Troubadours and Trouvères, trans. Frederick Goldin (Anchor Books); De amore, trans. John Jay Parry (Columbia University Press)",
-    "translator": "Frederick Goldin (cansos); John Jay Parry (De amore)",
+    "work": "Cansos by Bernart de Ventadorn, Arnaut Daniel, and the Comtessa de Dia; Andreas Capellanus, The Art of Courtly Love (De amore) excerpts",
+    "edition": "Lyrics of the Troubadours and Trouvères, trans. Frederick Goldin (Anchor Books); The Art of Courtly Love (De amore), trans. John Jay Parry (Columbia University Press)",
+    "translator": "Frederick Goldin (cansos); John Jay Parry (The Art of Courtly Love)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read about forty short poems in Goldin’s translation and De amore excerpts in Parry’s, in library copies; both translations are in copyright, so quote only briefly and always with the translator named. Occitan originals are public domain and can be checked beside the translation."
+    "readingNote": "Read about forty short poems in Goldin’s translation and excerpts from The Art of Courtly Love (De amore) in Parry’s, in library copies; both translations are in copyright, so quote only briefly and always with the translator named. Occitan originals are public domain and can be checked beside the translation."
    },
    "sections": [
     {
@@ -1664,7 +1664,7 @@
        ]
       },
       {
-       "text": "Arnaut Daniel’s sestina, “Lo ferm voler,” with its rotating end-words, make form enact obsession: the same end-words return as desire returns.",
+       "text": "Arnaut Daniel’s sestina, “Lo ferm voler,” with its rotating end-words, makes form enact obsession: the same end-words return as desire returns.",
        "sourceRefs": [
         {
          "sourceId": "goldin-troubadours",
@@ -1697,7 +1697,7 @@
        ]
       },
       {
-       "text": "Difficult style, trobar clus, prized obscure, dense craft; plainer style, trobar leu, prized clarity and songfulness.",
+       "text": "Difficult style, trobar clus, prized obscure, dense craft; rich style, trobar ric, prized ornate rhyme and form; plainer style, trobar leu, prized clarity and songfulness. Scholars place Arnaut Daniel variously in trobar clus and in trobar ric, so that label is contested, not settled.",
        "sourceRefs": [
         {
          "sourceId": "gaunt-kay-troubadours",
@@ -1823,7 +1823,7 @@
     },
     {
      "id": "capellanus-de-amore",
-     "title": "De amore, translated by John Jay Parry",
+     "title": "The Art of Courtly Love (De amore), translated by John Jay Parry",
      "author": "Andreas Capellanus, trans. John Jay Parry",
      "publisher": "Columbia University Press",
      "kind": "primary-text"
@@ -1880,7 +1880,7 @@
     {
      "id": "MR4-C4",
      "front": "What distinguishes trobar clus?",
-     "back": "A difficult, dense, obscure style prizing virtuoso craft.",
+     "back": "A difficult, dense, obscure style prizing virtuoso craft. Arnaut Daniel is placed in it by some scholars and in the ornate trobar ric by others.",
      "sourceRefs": [
       {
        "sourceId": "gaunt-kay-troubadours",
@@ -1952,13 +1952,13 @@
      "id": "MR4-Q3",
      "question": "Arnaut Daniel is especially famed for",
      "options": [
-      "Virtuoso rhyme, repetition, and difficult style, trobar clus",
+      "Virtuoso rhyme, repetition, and ornate difficult style",
       "Prose romance cycles about Arthur and his Round Table knights",
       "Latin theological treatises on love and marriage law",
       "Plain narrative ballads sung for dancing in village squares at festivals"
      ],
      "correct": 0,
-     "explanation": "His dense craft exemplifies trobar clus.",
+     "explanation": "His dense, ornate craft is placed by some scholars in trobar clus and by others in trobar ric, the 'rich' style; the virtuosity, not the label, is settled.",
      "sourceRefs": [
       {
        "sourceId": "goldin-troubadours",
@@ -1986,7 +1986,7 @@
     },
     {
      "id": "MR4-Q5",
-     "question": "Andreas Capellanus's De amore is best read as",
+     "question": "Andreas Capellanus's The Art of Courtly Love (De amore) is best read as",
      "options": [
       "A church condemnation of love poetry and little more than that",
       "A troubadour song collection with melodies preserved for cansos",
@@ -1998,7 +1998,7 @@
      "sourceRefs": [
       {
        "sourceId": "capellanus-de-amore",
-       "locator": "De amore, books 1–2: rules of love"
+       "locator": "The Art of Courtly Love (De amore), books 1–2: rules of love"
       }
      ]
     },

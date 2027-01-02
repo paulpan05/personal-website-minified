@@ -2065,7 +2065,7 @@
     "sixtySeconds": "Li Bai sings like weather, Du Fu records a collapsing world, Wang Wei empties the scene. Later critics hardened them into types. Regulated form shows the craft beneath each temperament."
    },
    "primary": {
-    "work": "Du Fu, 'Spring View' and other regulated verse; Li Bai moon-and-wine poems; Wang Wei, 'Deer Enclosure' and other quatrains",
+    "work": "Du Fu, 'Spring View' and other regulated verse; Li Bai, 'Drinking Alone by Moonlight' and other moon-and-wine poems; Wang Wei, 'Deer Enclosure' and other quatrains",
     "edition": "Stephen Owen, The Poetry of Du Fu (De Gruyter, open access) and An Anthology of Chinese Literature (Norton); Pauline Yu, The Poetry of Wang Wei (Indiana University Press, 1980); Li Bai selections in Owen's anthology; Chinese texts via Chinese Text Project",
     "translator": "Stephen Owen; Pauline Yu",
     "rights": "in-copyright-brief-quote",
@@ -2073,7 +2073,7 @@
      "text": "國破山河在，城春草木深。",
      "attribution": "Du Fu, Spring View, opening lines in the public-domain Chinese original. The module's literal gloss: the state is broken, mountains and rivers remain; spring in the city, grass and trees grow deep. No published translation is quoted here; read Stephen Owen's open-access Du Fu."
     },
-    "readingNote": "Read a set of each poet in Owen and Yu, including one regulated verse scanned for parallelism. Owen's Du Fu is openly available from De Gruyter; Yu's Wang Wei and Owen's anthology are in copyright, so use library copies for those. Chinese originals are at the Chinese Text Project, whose machine renderings are not scholarly translations."
+    "readingNote": "Read a set of each poet in Owen and Yu — Li Bai's 'Drinking Alone by Moonlight' in Owen's anthology, Wang Wei's 'Deer Enclosure' in Yu's Wang Wei — including one regulated verse scanned for parallelism. Owen's Du Fu is openly available from De Gruyter; Yu's Wang Wei and Owen's anthology are in copyright, so use library copies for those. Chinese originals are at the Chinese Text Project, whose machine renderings are not scholarly translations."
    },
    "sections": [
     {
@@ -2123,20 +2123,28 @@
        ]
       },
       {
-       "text": "Li Bai's moon and wine scenes turn solitude into companionship through imagined company.",
+       "text": "In 'Drinking Alone by Moonlight', Li Bai's moon and wine scenes turn solitude into companionship: he invites the moon and his shadow to make three drinkers.",
        "sourceRefs": [
         {
          "sourceId": "owen-great-age",
          "locator": "the discussion of Li Bai, Du Fu, Wang Wei, and regulated verse"
+        },
+        {
+         "sourceId": "owen-anthology",
+         "locator": "Li Bai selections, including 'Drinking Alone by Moonlight'"
         }
        ]
       },
       {
-       "text": "Wang Wei's short quatrains withhold explanation; a sound or empty mountain completes the scene.",
+       "text": "Wang Wei's short quatrains, such as 'Deer Enclosure', withhold explanation; a sound or empty mountain completes the scene.",
        "sourceRefs": [
         {
          "sourceId": "yu-imagery",
          "locator": "the discussion of imagery, Wang Wei, and categorical correspondence"
+        },
+        {
+         "sourceId": "yu-wang-wei",
+         "locator": "the Wang River poems, including 'Deer Enclosure', in Yu's translation"
         }
        ]
       }
@@ -2335,6 +2343,10 @@
       {
        "sourceId": "yu-imagery",
        "locator": "the discussion of imagery, Wang Wei, and categorical correspondence"
+      },
+      {
+       "sourceId": "yu-wang-wei",
+       "locator": "'Deer Enclosure', in Yu's translation"
       }
      ]
     },
@@ -2525,7 +2537,7 @@
     ],
     "modelAnswer": {
      "claim": "The types name real tendencies but each poem complicates its label through form, occasion, or a turn the type cannot predict.",
-     "evidence": "Du Fu's 'Spring View' in Owen's open-access translation joins witness to supreme formal control in parallel couplets; Wang Wei's 'Deer Enclosure' in Pauline Yu's translation stages emptiness by courtly craft; Li Bai's moon-and-wine poems in Owen's anthology build spontaneity from inherited allusion.",
+     "evidence": "Du Fu's 'Spring View' in Owen's open-access translation joins witness to supreme formal control in parallel couplets; Wang Wei's 'Deer Enclosure' in Pauline Yu's translation stages emptiness by courtly craft; Li Bai's 'Drinking Alone by Moonlight' in Owen's anthology builds spontaneity from inherited moon-and-wine allusion.",
      "counter": "Defenders of the types reply that tendencies need not cover every poem; granted, provided the type stays a starting question, not a verdict."
     },
     "sourceRefs": [
@@ -2536,6 +2548,14 @@
      {
       "sourceId": "owen-du-fu",
       "locator": "'Spring View'"
+     },
+     {
+      "sourceId": "owen-anthology",
+      "locator": "Li Bai selections, including 'Drinking Alone by Moonlight'"
+     },
+     {
+      "sourceId": "yu-wang-wei",
+      "locator": "'Deer Enclosure' and the Wang River poems, in Yu's translation"
      }
     ]
    }

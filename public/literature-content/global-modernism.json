@@ -1591,29 +1591,29 @@
    "accelerated": true,
    "entry": {
     "invitation": "A poem built from quotations asks whether a broken culture can still speak.",
-    "whyItMatters": "The Waste Land set the terms for modern poetry in English: allusion, fragmentation, and notes. Pound's career forces the harder question of how fascist politics bears on formally innovative work.",
-    "shortAnswer": "Allusion means a reference that imports another text into a poem, so the earlier work comments on the present one. The Waste Land, published in 1922 and edited by Ezra Pound, moves through a drought-stricken modern city, quotations from Dante, Shakespeare, the Bible, and popular song, and several languages, ending with a fragmentary shoring against ruin and the Sanskrit word shantih, a peace benediction. Eliot's own notes point readers to sources and to Jessie Weston's book on the Grail legend and Frazer's The Golden Bough, though the notes are partly a performance. Pound's Cantos extend quotation into an epic of history, economics, and art across decades. Pound also broadcast for fascist Italy during the Second World War, as Matthew Feldman documents; he was detained in Italy and then confined for over a decade in St Elizabeths psychiatric hospital in Washington. Readers must hold formal achievement and political disgrace together without letting either erase the other.",
+    "whyItMatters": "The Waste Land set the terms for modern poetry in English: allusion, fragmentation, and notes. Pound's career forces the harder question of how fascist politics and antisemitism bear on formally innovative work.",
+    "shortAnswer": "Allusion means a reference that imports another text into a poem, so the earlier work comments on the present one. The Waste Land, published in 1922 and edited by Ezra Pound, moves through a drought-stricken modern city, quotations from Dante, Shakespeare, the Bible, and a ragtime song, and several languages, ending with shored fragments — the ‘London Bridge’ nursery rhyme, Dante's Italian, Latin and French lines, and Kyd's Hieronymo — and the Sanskrit word shantih, a peace benediction. That method enacts Eliot's essay ‘Tradition and the Individual Talent’ (1919), where the poet needs a historical sense of the past as present, in a simultaneous order with new work. Eliot's own notes point readers to sources and to Jessie Weston's book on the Grail legend and Frazer's The Golden Bough, though the notes are partly a performance. Pound's Cantos extend quotation into an epic of history, economics, and art across decades: Canto I retells Odyssey Book 11 through Andreas Divus's 1538 Latin version, so myth arrives already translated, and Canto XLV's refrain ‘with usura’ makes a litany against usury as a sin against nature that ruins houses, painting, and craft. Pound also broadcast for fascist Italy during the Second World War; those broadcasts, as Matthew Feldman documents, were antisemitic as well as fascist, and Robert Casillo argues that Pound's antisemitism underpins his politics, economics, and aesthetics rather than sitting outside the poetry. He was detained in Italy and then confined for over a decade in St Elizabeths psychiatric hospital in Washington.",
     "canSay": [
      "The Waste Land was published in 1922 and edited by Pound.",
      "Quotation and foreign languages are structural, not decoration.",
-     "Pound broadcast for fascist Italy and was detained after the war."
+     "Pound broadcast fascist and antisemitic propaganda for Italy and was detained after the war."
     ],
     "shouldNotClaim": [
      "Do not claim Eliot's notes are a complete key to the poem.",
-     "Do not excuse Pound's politics as irrelevant, or reduce all the poetry to them."
+     "Do not excuse Pound's fascism or antisemitism as irrelevant, or reduce all the poetry to them without argument."
     ],
-    "sixtySeconds": "Eliot builds a city poem from quotations, myth, and many languages. Pound extends that method into the Cantos. Pound's fascist broadcasts must be judged alongside, not instead of, the poetry."
+    "sixtySeconds": "Eliot builds a city poem from quotations, myth, and many languages, enacting his 1919 account of tradition. Pound extends that method into the Cantos. Pound's fascist, antisemitic broadcasts must be reckoned with alongside, not instead of, the poetry."
    },
    "primary": {
     "work": "T. S. Eliot, The Waste Land (1922) with notes, complete; Ezra Pound, Hugh Selwyn Mauberley (1920), poems I–II, and Cantos I and XLV complete",
-    "edition": "The Waste Land public-domain text in the United States; Mauberley and Cantos I and XLV, New Directions",
+    "edition": "The Waste Land and Hugh Selwyn Mauberley (1920) public-domain texts in the United States; Cantos I and XLV, New Directions",
     "translator": "No translator for the assigned English texts; foreign-language lines in The Waste Land are read untranslated, as Eliot printed them",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
-     "text": "April is the cruellest month, breeding Lilacs out of the dead land, mixing Memory and desire, stirring Dull roots with spring rain.",
+     "text": "April is the cruellest month, breeding / Lilacs out of the dead land, mixing / Memory and desire, stirring / Dull roots with spring rain.",
      "attribution": "T. S. Eliot, The Waste Land (1922), opening lines; public domain in the United States, still in copyright in life-plus-70 jurisdictions until 2036, so quote briefly there."
     },
-    "readingNote": "Read The Waste Land complete with Eliot's notes, then Mauberley poems I–II and Cantos I and XLV complete from a library copy. The Waste Land is public domain in the United States and openly readable there; Eliot died in 1965, so life-plus-70 jurisdictions still protect it and quotation should stay brief there. Pound's poems are in copyright."
+    "readingNote": "Read The Waste Land complete with Eliot's notes, then Mauberley poems I–II and Cantos I and XLV complete from a library copy. The Waste Land is public domain in the United States and openly readable there; Eliot died in 1965, so life-plus-70 jurisdictions still protect it and quotation should stay brief there. Mauberley (1920) is likewise public domain in the United States by age, but Pound died in 1972, so life-plus-70 jurisdictions protect his work until 2043 and quotation should stay brief there; treat the assigned Cantos excerpts, including Canto XLV (1937), as in copyright and quote them only briefly."
    },
    "sections": [
     {
@@ -1621,11 +1621,15 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "The poem appeared in 1922, after the First World War, alongside Joyce's Ulysses, in a year often taken as a modernist landmark.",
+       "text": "Eliot's essay ‘Tradition and the Individual Talent’ (1919) argued that the poet needs a historical sense — the past perceived as present, in a simultaneous order that new work alters. The poem appeared in 1922, after the First World War, alongside Joyce's Ulysses, in a year often taken as a modernist landmark.",
        "sourceRefs": [
         {
          "sourceId": "eliot-waste-land",
          "locator": "The Waste Land (1922) with Eliot's notes"
+        },
+        {
+         "sourceId": "eliot-tradition",
+         "locator": "part I, on the historical sense and the simultaneous order"
         }
        ]
       },
@@ -1663,16 +1667,16 @@
        ]
       },
       {
-       "text": "The Thames, typist, and clerk scenes render modern London through flat diction set against quoted grandeur.",
+       "text": "The Thames, typist, and clerk scenes render modern London through flat diction set against quoted grandeur. Pound's Canto I works the other way round: its voyage to the dead retells Odyssey Book 11 through Andreas Divus's Latin, in heavy alliterating lines, while Mauberley I presents a poet ‘out of key with his time’ striving to revive poetry in a botched civilisation.",
        "sourceRefs": [
         {
          "sourceId": "eliot-waste-land",
-         "locator": "The Waste Land, sections I–V, with Eliot's notes"
+         "locator": "The Waste Land, sections I–V, with Eliot's notes; Mauberley I; Canto I"
         }
        ]
       },
       {
-       "text": "The closing fragments and repeated Sanskrit word shantih offer peace as quotation, not as achieved statement.",
+       "text": "The closing fragments — the ‘London Bridge’ nursery rhyme, Dante's Italian, a Latin line, a French line, and Kyd's Hieronymo — and the repeated Sanskrit word shantih offer peace as quotation, not as achieved statement.",
        "sourceRefs": [
         {
          "sourceId": "eliot-waste-land",
@@ -1696,11 +1700,11 @@
        ]
       },
       {
-       "text": "Foreign languages and untranslated quotation make the reader experience cultural fragmentation directly.",
+       "text": "Foreign languages and untranslated quotation make the reader experience cultural fragmentation directly. In Canto XLV Pound's Latin refrain ‘with usura’ turns that method into an economic litany, counting what usury ruins — good stone houses, painted paradises, the stonecutter's and weaver's craft — so quotation and refrain carry the argument.",
        "sourceRefs": [
         {
          "sourceId": "eliot-waste-land",
-         "locator": "The Waste Land, sections I–V, with Eliot's notes"
+         "locator": "The Waste Land, sections I–V, with Eliot's notes; Canto XLV"
         }
        ]
       },
@@ -1762,16 +1766,20 @@
        ]
       },
       {
-       "text": "Judging Pound, as Feldman's study of the broadcasts shows, requires distinguishing poems, periods, and acts, while refusing to quarantine the propaganda from the work.",
+       "text": "Judging Pound requires naming antisemitism, not only fascism: Feldman documents the antisemitic broadcasts, and Casillo argues that Pound's antisemitism underpins his politics, economics, and aesthetics, so quarantining the propaganda from the poetry is a position to argue for, not assume — while still distinguishing poems, periods, and acts.",
        "sourceRefs": [
         {
          "sourceId": "feldman-pound",
          "locator": "on Pound's fascist broadcasts and propaganda, 1935–45"
+        },
+        {
+         "sourceId": "casillo-demons",
+         "locator": "introduction and ‘The Jews as Negative Principle’, on antisemitism as inherent, not marginal"
         }
        ]
       },
       {
-       "text": "Mauberley poems I–II and Cantos I and XLV show Pound's method at two scales; they cannot stand for the whole Cantos or settle judgement of the broadcasts.",
+       "text": "Mauberley poems I–II and Cantos I and XLV show Pound's method at two scales; they cannot stand for the whole Cantos. Canto XLV attacks usura without naming Jews, so readers must argue, with Casillo and Feldman in view, how it connects to the antisemitic broadcasts rather than assume either identity or separation.",
        "sourceRefs": [
         {
          "sourceId": "eliot-waste-land",
@@ -1797,7 +1805,7 @@
      },
      {
       "label": "Popular song",
-      "detail": "Music-hall flatness beside grandeur"
+      "detail": "‘Shakespeherian Rag’ flatness beside grandeur (section II, not the close)"
      },
      {
       "label": "Weston and Frazer",
@@ -1814,7 +1822,7 @@
      "id": "eliot-waste-land",
      "title": "The Waste Land; Hugh Selwyn Mauberley; Cantos excerpts",
      "author": "T. S. Eliot; Ezra Pound",
-     "publisher": "Public-domain text in the United States; New Directions for Cantos",
+     "publisher": "Public-domain texts in the United States (The Waste Land; Mauberley, 1920); New Directions for Cantos",
      "kind": "primary-text"
     },
     {
@@ -1844,6 +1852,20 @@
      "author": "Matthew Feldman",
      "publisher": "Palgrave Macmillan (2013)",
      "kind": "academic-book"
+    },
+    {
+     "id": "eliot-tradition",
+     "title": "Tradition and the Individual Talent",
+     "author": "T. S. Eliot",
+     "publisher": "The Egoist (1919); The Sacred Wood (1920)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "casillo-demons",
+     "title": "The Genealogy of Demons: Anti-Semitism, Fascism, and the Myths of Ezra Pound",
+     "author": "Robert Casillo",
+     "publisher": "Northwestern University Press (1988)",
+     "kind": "academic-book"
     }
    ],
    "cards": [
@@ -1872,7 +1894,7 @@
     {
      "id": "GM4-C3",
      "front": "What do Eliot's notes point to?",
-     "back": "Sources including Weston's Grail book and Frazer's Golden Bough, partly performatively.",
+     "back": "Sources including Weston's Grail book and Frazer's Golden Bough; the apparatus both guides and misleads, partly as performance.",
      "sourceRefs": [
       {
        "sourceId": "eliot-waste-land",
@@ -1904,12 +1926,16 @@
     },
     {
      "id": "GM4-C6",
-     "front": "What must judgement of Pound hold together?",
-     "back": "Formal achievement and fascist broadcasts, neither erasing the other.",
+     "front": "What must judgement of Pound reckon with, on Casillo's and Feldman's accounts?",
+     "back": "Formal achievement together with fascist, antisemitic broadcasts; Casillo argues the antisemitism underpins the politics, economics, and aesthetics.",
      "sourceRefs": [
       {
        "sourceId": "feldman-pound",
        "locator": "on Pound's fascist broadcasts and propaganda, 1935–45"
+      },
+      {
+       "sourceId": "casillo-demons",
+       "locator": "introduction and ‘The Jews as Negative Principle’, on antisemitism as inherent, not marginal"
       }
      ]
     }
@@ -1937,13 +1963,13 @@
      "id": "GM4-Q2",
      "question": "Eliot's notes to The Waste Land are best treated as what?",
      "options": [
-      "A misleading guide that performs",
+      "An apparatus that both guides and misleads, partly as performance",
       "A complete key decoding line after line and allusion",
       "A translation of foreign passages into English",
       "A later addition by his publishers"
      ],
      "correct": 0,
-     "explanation": "The apparatus guides readers and stages scholarship.",
+     "explanation": "The notes point to real sources and stage scholarship; they guide and mislead at once.",
      "sourceRefs": [
       {
        "sourceId": "eliot-waste-land",
@@ -1989,19 +2015,23 @@
     },
     {
      "id": "GM4-Q5",
-     "question": "A defensible judgement of Pound must do which of the following?",
+     "question": "Which position do Casillo and Feldman, as presented in this module, support on judging Pound?",
      "options": [
-      "Hold achievement and disgrace together",
-      "Ignore the Cantos after a set date",
-      "Excuse broadcasts as irrelevant to poetry",
-      "Reduce the poems to fascist propaganda"
+      "Reckon with achievement, fascism, and antisemitism together, without quarantining propaganda from poetry",
+      "Judge only the early poems and set the later Cantos aside",
+      "Treat the broadcasts as biography with no bearing on reading the poems",
+      "Treat every poem as nothing but fascist propaganda"
      ],
      "correct": 0,
-     "explanation": "Neither formal achievement nor politics erases the other.",
+     "explanation": "Feldman documents the antisemitic broadcasts; Casillo argues antisemitism underpins Pound's politics, economics, and aesthetics.",
      "sourceRefs": [
       {
        "sourceId": "feldman-pound",
        "locator": "on Pound's fascist broadcasts and propaganda, 1935–45"
+      },
+      {
+       "sourceId": "casillo-demons",
+       "locator": "introduction and ‘The Jews as Negative Principle’, on antisemitism as inherent, not marginal"
       }
      ]
     },
@@ -2067,7 +2097,7 @@
     ],
     "modelAnswer": {
      "claim": "The closing Sanskrit quotation judges the poem's fragments by importing a peace the modern city has not achieved.",
-     "evidence": "The quotation is the poem's last line, ‘Shantih shantih shantih’, which Eliot's note glosses from the Upanishads as a formal ending and 'the Peace which passeth understanding'. Placed after the shored fragments — nursery rhyme, Dante, popular song — the benediction arrives as quotation, not as a statement the speaker can make in his own voice, so peace is cited rather than secured.",
+     "evidence": "The quotation is the poem's last line, ‘Shantih shantih shantih’, which Eliot's note glosses from the Upanishads as a formal ending and 'the Peace which passeth understanding'. Placed after the shored fragments — the ‘London Bridge’ nursery rhyme, Dante's Italian, Latin and French lines, and Kyd's Hieronymo — the benediction arrives as quotation, not as a statement the speaker can make in his own voice, so peace is cited rather than secured.",
      "counter": "Some quotations function as texture or private reference, and Eliot's notes partly perform scholarship rather than decode the poem. Source-hunting that stops at identification has not yet said what the quotation does in the line."
     },
     "sourceRefs": [

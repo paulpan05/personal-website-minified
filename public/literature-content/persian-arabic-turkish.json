@@ -5097,26 +5097,26 @@
    "accelerated": false,
    "entry": {
     "invitation": "An institute is founded to regulate the nation's clocks, and Istanbul's miniaturists argue over whether a painting may show the world as one man sees it.",
-    "whyItMatters": "Turkey's alphabet reform and secularising republic made the Ottoman past suddenly hard to read. Tanpinar and Pamuk turn that rupture into form, and their Istanbul is an archive, not a bridge cliché.",
-    "shortAnswer": "Ahmet Hamdi Tanpinar's The Time Regulation Institute, serialised in 1954 and published as a book in 1961, is narrated by Hayri Irdal, a drifting man recruited by the charismatic Halit Ayarci to staff an institute that will synchronise Turkey's clocks and fine citizens for unregulated time. The satire is gentle and devastating: modernisation becomes bureaucracy, and Hayri's memories of Ottoman Istanbul keep interrupting the republican present. The 1928 alphabet reform, replacing Arabic with Latin script, stands behind the novel's anxiety about a past that new readers literally cannot read. Orhan Pamuk's My Name Is Red, set among Ottoman court miniaturists in 1591, rotates narrators, including a corpse, a dog and a coin, to stage a debate about image, style and individual vision under pressure from European painting. Sabahattin Ali's Madonna in a Fur Coat, from 1943, gives the early republic a quieter register: a shy Turkish clerk's love in Berlin, recovered through a diary. None of these books is about East meeting West in the abstract; each is about specific institutions, crafts and scripts.",
+    "whyItMatters": "Turkey's alphabet reform and secularising republic made the Ottoman past suddenly hard to read. Tanpınar and Pamuk turn that rupture into form, and their Istanbul is an archive, not a bridge cliché.",
+    "shortAnswer": "Ahmet Hamdi Tanpınar's The Time Regulation Institute, serialised in 1954 and published as a book in 1961, is narrated by Hayri Irdal, a drifting man recruited by the charismatic Halit Ayarci to staff an institute that will synchronise Turkey's clocks and fine citizens for unregulated time. The satire is gentle and devastating: modernisation becomes bureaucracy, and Hayri's memories of Ottoman Istanbul keep interrupting the republican present. The 1928 alphabet reform, replacing Arabic with Latin script, stands behind the novel's anxiety about a past that new readers literally cannot read. Orhan Pamuk's My Name Is Red, set among Ottoman court miniaturists in 1591, rotates narrators, including a corpse, a dog and a coin, to stage a debate about image, style and individual vision under pressure from European painting. Sabahattin Ali's Madonna in a Fur Coat, from 1943, gives the early republic a quieter register: Raif, a quiet German translator in a 1930s Ankara office, leaves a notebook that a younger colleague reads as Raif lies ill; it looks back on Raif's youthful Berlin love for the painter Maria Puder. East–West language is present, not absent — My Name Is Red opens with Qur'an epigraphs including 'To God belongs the East and the West' (2:115, in Göknar's translation) — but Azade Seyhan's crossed-destinies reading directs attention from abstract civilisational allegory to specific institutions, crafts and scripts.",
     "canSay": [
-     "Tanpinar satirises modernisation as bureaucracy while memory keeps interrupting the present.",
+     "Tanpınar satirises modernisation as bureaucracy while memory keeps interrupting the present.",
      "The 1928 alphabet reform made Ottoman texts unreadable to new generations, a literary rupture.",
      "Pamuk rotates narrators, including objects and the dead, to debate image and style."
     ],
     "shouldNotClaim": [
-     "Do not reduce these novels to East-meets-West allegory; institutions, crafts and scripts are their real subjects.",
+     "Do not treat East-meets-West as either sufficient or absent: Pamuk's Qur'an epigraph and his characters invoke it, while Seyhan's crossed-destinies reading stresses concrete institutions, crafts and scripts over civilisational allegory.",
      "Do not treat My Name Is Red as a historical document about 1591; it is a modern novel staging a debate."
     ],
-    "sixtySeconds": "Tanpinar's clock institute satirises bureaucratic modernisation while Ottoman memory interrupts republican time. Pamuk's miniaturists debate image and style through rotating narrators. Behind both stands the 1928 alphabet reform, which made the Ottoman archive hard to read."
+    "sixtySeconds": "Tanpınar's clock institute satirises bureaucratic modernisation while Ottoman memory interrupts republican time. Pamuk's miniaturists debate image and style through rotating narrators. Behind both stands the 1928 alphabet reform, which made the Ottoman archive hard to read."
    },
    "primary": {
-    "work": "Ahmet Hamdi Tanpinar, The Time Regulation Institute; Orhan Pamuk, My Name Is Red; Sabahattin Ali, Madonna in a Fur Coat (excerpt)",
+    "work": "Ahmet Hamdi Tanpınar, The Time Regulation Institute; Orhan Pamuk, My Name Is Red; Sabahattin Ali, Madonna in a Fur Coat (excerpt)",
     "edition": "The Time Regulation Institute, trans. Maureen Freely and Alexander Dawe (Penguin); My Name Is Red, trans. Erdag M. Goknar (Knopf/Vintage); Madonna in a Fur Coat, trans. Maureen Freely and Alexander Dawe (Penguin)",
     "translator": "Maureen Freely and Alexander Dawe; Erdag M. Goknar",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Excerpt-first: read substantial excerpts of Tanpinar and Pamuk and the opening of Sabahattin Ali in the named translations; full novels are optional. Track every clock, script and image reference as you go. All three translations are in copyright: quote briefly."
+    "readingNote": "Excerpt-first: read substantial excerpts of Tanpınar and Pamuk and the opening of Sabahattin Ali in the named translations; full novels are optional. Track every clock, script and image reference as you go. All three translations are in copyright: quote briefly."
    },
    "sections": [
     {
@@ -5128,7 +5128,7 @@
        "sourceRefs": [
         {
          "sourceId": "erturk-grammatology",
-         "locator": "the alphabet-reform chapters, on Tanpinar and the 1928 script change"
+         "locator": "the alphabet-reform chapters, on Tanpınar and the 1928 script change"
         }
        ]
       },
@@ -5137,7 +5137,7 @@
        "sourceRefs": [
         {
          "sourceId": "seyhan-crossed-destinies",
-         "locator": "the Tanpinar and Pamuk chapters, on Istanbul and the republic"
+         "locator": "ch. 'Istanbul: City as Trope and Topos of Crossed Destinies', incl. 'Ahmet Hamdi Tanpınar: The Dialects of Art's Memory'"
         }
        ]
       },
@@ -5175,11 +5175,11 @@
        ]
       },
       {
-       "text": "Sabahattin Ali's diary structure lets a dead love be recovered slowly, making reticence itself the emotional form.",
+       "text": "Sabahattin Ali's notebook structure lets Raif's youthful Berlin love be recovered slowly from his later Ankara office life, making reticence itself the emotional form.",
        "sourceRefs": [
         {
          "sourceId": "freely-sabahattin-ali",
-         "locator": "diary chapters in Freely and Dawe's translation"
+         "locator": "Ankara frame and Raif's Berlin notebook in Freely and Dawe's translation"
         }
        ]
       }
@@ -5190,7 +5190,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Tanpinar's comic bureaucracy is built from reports, fines and ceremonies that parody reformist rationality.",
+       "text": "Tanpınar's comic bureaucracy is built from reports, fines and ceremonies that parody reformist rationality.",
        "sourceRefs": [
         {
          "sourceId": "freely-tanpinar",
@@ -5208,11 +5208,15 @@
        ]
       },
       {
-       "text": "All three novels use Istanbul or its absence as an archive of objects, streets and crafts.",
+       "text": "Read together, Tanpınar and Pamuk make Istanbul an archive of objects, streets and crafts, while Sabahattin Ali's Ankara frame and Berlin notebook archive a private past the office present cannot read.",
        "sourceRefs": [
         {
          "sourceId": "seyhan-crossed-destinies",
-         "locator": "the Tanpinar and Pamuk chapters, on Istanbul and the republic"
+         "locator": "ch. 'Istanbul: City as Trope and Topos of Crossed Destinies', incl. 'Ahmet Hamdi Tanpınar: The Dialects of Art's Memory'"
+        },
+        {
+         "sourceId": "freely-sabahattin-ali",
+         "locator": "Ankara frame and Raif's Berlin notebook in Freely and Dawe's translation"
         }
        ]
       }
@@ -5223,11 +5227,11 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Azade Seyhan reads the modern Turkish novel in global context, stressing crossed destinies rather than a bridge metaphor.",
+       "text": "Azade Seyhan reads the modern Turkish novel in a comparative context, stressing crossed destinies rather than a bridge metaphor; her Istanbul chapter treats Tanpınar (and Pamuk's The Black Book), and a later section treats My Name Is Red — she has no Sabahattin Ali section.",
        "sourceRefs": [
         {
          "sourceId": "seyhan-crossed-destinies",
-         "locator": "the Tanpinar, Sabahattin Ali and Pamuk chapters"
+         "locator": "ch. 'Istanbul: City as Trope and Topos of Crossed Destinies', incl. 'Ahmet Hamdi Tanpınar: The Dialects of Art's Memory'; ch. 'Scheherazade's Progeny: The Modern-Postmodern Will to Fiction', section 'Orhan Pamuk's My Name Is Red: Deadly Representations'"
         }
        ]
       },
@@ -5245,7 +5249,7 @@
        "sourceRefs": [
         {
          "sourceId": "erturk-grammatology",
-         "locator": "the alphabet-reform chapters, on Tanpinar and the 1928 script change"
+         "locator": "the alphabet-reform chapters, on Tanpınar and the 1928 script change"
         }
        ]
       }
@@ -5256,16 +5260,24 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "English readers meet these books through celebrated translators; Freely, Dawe and Goknar shape tone and humour decisively.",
+       "text": "English readers meet these books through translators who shape tone and humour decisively: Erdağ Göknar's My Name Is Red (2001) predates Seyhan's 2008 book, while Maureen Freely and Alexander Dawe's Tanpınar (2014) and Sabahattin Ali (2016) postdate it, so Seyhan cannot be cited for their translations.",
        "sourceRefs": [
         {
-         "sourceId": "seyhan-crossed-destinies",
-         "locator": "the Tanpinar, Sabahattin Ali and Pamuk chapters"
+         "sourceId": "goknar-my-name-is-red",
+         "locator": "title page, trans. Erdağ M. Göknar (Knopf, 2001)"
+        },
+        {
+         "sourceId": "freely-tanpinar",
+         "locator": "title page, trans. Maureen Freely and Alexander Dawe (Penguin, 2014)"
+        },
+        {
+         "sourceId": "freely-sabahattin-ali",
+         "locator": "title page, trans. Maureen Freely and Alexander Dawe (Penguin, 2016)"
         }
        ]
       },
       {
-       "text": "Pamuk's global fame can overshadow Tanpinar and Sabahattin Ali, whose republican-era contexts differ sharply.",
+       "text": "Pamuk's global fame can overshadow Tanpınar and Sabahattin Ali, whose republican-era contexts differ sharply.",
        "sourceRefs": [
         {
          "sourceId": "goknar-pamuk-secularism",
@@ -5283,7 +5295,7 @@
     "items": [
      {
       "label": "Clock institute",
-      "detail": "Tanpinar: synchronised time as bureaucratic satire and memory trigger."
+      "detail": "Tanpınar: synchronised time as bureaucratic satire and memory trigger."
      },
      {
       "label": "Alphabet reform 1928",
@@ -5294,15 +5306,15 @@
       "detail": "Pamuk: divine viewpoint and memory against European perspective."
      },
      {
-      "label": "Diary in Berlin",
-      "detail": "Sabahattin Ali: private love recovered against public reticence."
+      "label": "Notebook: Ankara / Berlin",
+      "detail": "Sabahattin Ali: Raif's youthful Berlin love recovered from his later Ankara office life."
      }
     ]
    },
    "sources": [
     {
      "id": "seyhan-crossed-destinies",
-     "title": "Tales of Crossed Destinies: The Modern Turkish Novel in a Global Context",
+     "title": "Tales of Crossed Destinies: The Modern Turkish Novel in a Comparative Context",
      "author": "Azade Seyhan",
      "publisher": "Modern Language Association",
      "kind": "academic-book"
@@ -5331,7 +5343,7 @@
     {
      "id": "freely-tanpinar",
      "title": "The Time Regulation Institute",
-     "author": "Ahmet Hamdi Tanpinar, trans. Maureen Freely and Alexander Dawe",
+     "author": "Ahmet Hamdi Tanpınar, trans. Maureen Freely and Alexander Dawe",
      "publisher": "Penguin Classics",
      "kind": "primary-text"
     },
@@ -5357,7 +5369,7 @@
     },
     {
      "id": "PA11-C2",
-     "front": "Who narrates Tanpinar's novel?",
+     "front": "Who narrates Tanpınar's novel?",
      "back": "Hayri Irdal, recruited by Halit Ayarci, drifting between institute absurdity and Ottoman memory.",
      "sourceRefs": [
       {
@@ -5373,7 +5385,7 @@
      "sourceRefs": [
       {
        "sourceId": "erturk-grammatology",
-       "locator": "the alphabet-reform chapters, on Tanpinar and the 1928 script change"
+       "locator": "the alphabet-reform chapters, on Tanpınar and the 1928 script change"
       }
      ]
     },
@@ -5395,18 +5407,18 @@
      "sourceRefs": [
       {
        "sourceId": "erturk-grammatology",
-       "locator": "the alphabet-reform chapters, on Tanpinar and the 1928 script change"
+       "locator": "the alphabet-reform chapters, on Tanpınar and the 1928 script change"
       }
      ]
     },
     {
      "id": "PA11-C6",
      "front": "How does Madonna in a Fur Coat recover its story?",
-     "back": "Through a diary, making reticence and slow recovery its emotional form.",
+     "back": "Through Raif's notebook, read by a younger colleague, making reticence and slow recovery its emotional form.",
      "sourceRefs": [
       {
        "sourceId": "freely-sabahattin-ali",
-       "locator": "diary chapters in Freely and Dawe's translation"
+       "locator": "Ankara frame and Raif's Berlin notebook in Freely and Dawe's translation"
       }
      ]
     }
@@ -5444,7 +5456,7 @@
      "sourceRefs": [
       {
        "sourceId": "erturk-grammatology",
-       "locator": "the alphabet-reform chapters, on Tanpinar and the 1928 script change"
+       "locator": "the alphabet-reform chapters, on Tanpınar and the 1928 script change"
       }
      ]
     },
@@ -5498,25 +5510,29 @@
      "sourceRefs": [
       {
        "sourceId": "erturk-grammatology",
-       "locator": "the alphabet-reform chapters, on Tanpinar and the 1928 script change"
+       "locator": "the alphabet-reform chapters, on Tanpınar and the 1928 script change"
       }
      ]
     },
     {
      "id": "PA11-Q6",
-     "question": "Reducing these novels to East-meets-West allegory misses what?",
+     "question": "Which reading best fits Seyhan's crossed-destinies frame for these novels?",
      "options": [
       "Pamuk's novels avoid painting and representation altogether",
-      "Tanpinar's satire contains no humour or bureaucracy",
+      "Tanpınar's satire contains no humour or bureaucracy",
       "Any reference to Istanbul or Ottoman history",
-      "Their novels engage concrete institutions, crafts and scripts"
+      "Concrete institutions, crafts and scripts, even where East–West language appears"
      ],
      "correct": 3,
-     "explanation": "Specific mechanisms replace a vague civilisational slogan.",
+     "explanation": "Seyhan's comparative reading stresses crossed destinies over a bridge or civilisational slogan; Pamuk's Qur'an epigraph ('To God belongs the East and the West', 2:115) shows the East–West language is present in the novels, not absent.",
      "sourceRefs": [
       {
        "sourceId": "seyhan-crossed-destinies",
-       "locator": "the Tanpinar, Sabahattin Ali and Pamuk chapters"
+       "locator": "ch. 'Istanbul: City as Trope and Topos of Crossed Destinies', incl. 'Ahmet Hamdi Tanpınar: The Dialects of Art's Memory'; ch. 'Scheherazade's Progeny: The Modern-Postmodern Will to Fiction', section 'Orhan Pamuk's My Name Is Red: Deadly Representations'"
+      },
+      {
+       "sourceId": "goknar-my-name-is-red",
+       "locator": "Qur'an epigraphs, incl. \"The Cow,\" 115, in Göknar's translation"
       }
      ]
     }
@@ -5524,7 +5540,7 @@
    "practice": {
     "id": "PA11-P1",
     "title": "Archive, not allegory",
-    "prompt": "Take one institution or craft (clock institute, alphabet, miniature painting, diary). Show how Tanpinar, Pamuk or Sabahattin Ali makes it carry the Ottoman-to-Republic transition, and answer the East-meets-West reading.",
+    "prompt": "Take one institution or craft (clock institute, alphabet, miniature painting, notebook). Show how Tanpınar, Pamuk or Sabahattin Ali makes it carry the Ottoman-to-Republic transition, and answer the East-meets-West reading.",
     "answerSections": [
      {
       "id": "claim",
@@ -5563,7 +5579,7 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Tanpinar's clocks make modernisation measurable and absurd at once: the institute fines wasted time while Hayri's narration wastes institute time on memory.",
+     "claim": "Tanpınar's clocks make modernisation measurable and absurd at once: the institute fines wasted time while Hayri's narration wastes institute time on memory.",
      "evidence": "Reports, fines and ceremonies parody reformist rationality, but the remembered neighbourhoods that interrupt them carry the novel's real knowledge of Istanbul.",
      "counter": "An allegorical reading maps institute to West and memory to East. The novel refuses that split: Hayri serves the institute happily, and memory itself is comic, selective and self-deceiving."
     },
@@ -5574,7 +5590,7 @@
      },
      {
       "sourceId": "seyhan-crossed-destinies",
-      "locator": "the Tanpinar, Sabahattin Ali and Pamuk chapters"
+      "locator": "ch. 'Istanbul: City as Trope and Topos of Crossed Destinies', incl. 'Ahmet Hamdi Tanpınar: The Dialects of Art's Memory'"
      }
     ]
    }

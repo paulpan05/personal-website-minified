@@ -2048,11 +2048,11 @@
    },
    "primary": {
     "work": "Kuruntokai and Purananuru selections; Nammalvar (Alvar) and Andal bhakti selections; Nayanar hymns discussed through Cutler, not assigned in translation",
-    "edition": "Poems of Love and War trans. A. K. Ramanujan (Columbia UP, 1985); Hymns for the Drowning trans. Ramanujan (Princeton UP, 1981); Andal trans. Priya Sarukkai Chabria (Zubaan, 2019)",
-    "translator": "A. K. Ramanujan; Priya Sarukkai Chabria",
+    "edition": "Poems of Love and War trans. A. K. Ramanujan (Columbia UP, 1985); Hymns for the Drowning trans. Ramanujan (Princeton UP, 1981); Andal: The Autobiography of a Goddess trans. Priya Sarukkai Chabria and Ravi Shankar (Zubaan, 2015)",
+    "translator": "A. K. Ramanujan; Priya Sarukkai Chabria and Ravi Shankar",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Kuruntokai akam poems and Purananuru puram poems in Ramanujan, Nammalvar's hymns in Ramanujan's Hymns for the Drowning (Alvar selections; Nayanar hymns are discussed through Cutler), and Andal selections in Chabria, from library copies; brief quotation only. Use Ramanujan's introductions to learn the landscape code before reading poems without notes."
+    "readingNote": "Read Kuruntokai akam poems and Purananuru puram poems in Ramanujan, Nammalvar's hymns in Ramanujan's Hymns for the Drowning (Alvar selections; Nayanar hymns are discussed through Cutler), and Andal selections in Chabria and Shankar, from library copies; brief quotation only. Some Andal hymns are translated collaboratively, others separately by each translator, so name whose version you quote. Use Ramanujan's afterword (pp. 229-300) to learn the landscape code, reading it alongside the poems."
    },
    "sections": [
     {
@@ -2064,7 +2064,7 @@
        "sourceRefs": [
         {
          "sourceId": "ramanujan-love-war",
-         "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+         "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
         }
        ]
       },
@@ -2073,7 +2073,7 @@
        "sourceRefs": [
         {
          "sourceId": "ramanujan-love-war",
-         "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+         "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
         }
        ]
       },
@@ -2130,7 +2130,7 @@
        "sourceRefs": [
         {
          "sourceId": "ramanujan-love-war",
-         "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+         "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
         }
        ]
       },
@@ -2139,7 +2139,7 @@
        "sourceRefs": [
         {
          "sourceId": "ramanujan-love-war",
-         "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+         "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
         }
        ]
       },
@@ -2163,11 +2163,11 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Ramanujan's introductions present the interior-exterior system as a poetics readers can learn, not exotic decoration.",
+       "text": "Ramanujan's afterword presents the interior-exterior system as a poetics readers can learn, not exotic decoration.",
        "sourceRefs": [
         {
          "sourceId": "ramanujan-love-war",
-         "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+         "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
         }
        ]
       },
@@ -2200,7 +2200,7 @@
        "sourceRefs": [
         {
          "sourceId": "ramanujan-love-war",
-         "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+         "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
         }
        ]
       },
@@ -2209,7 +2209,7 @@
        "sourceRefs": [
         {
          "sourceId": "ramanujan-love-war",
-         "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+         "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
         }
        ]
       },
@@ -2276,9 +2276,9 @@
     },
     {
      "id": "chabria-andal",
-     "title": "Andal: The Autobiography of a Goddess, translated by Priya Sarukkai Chabria",
-     "author": "Priya Sarukkai Chabria, trans.",
-     "publisher": "Zubaan",
+     "title": "Andal: The Autobiography of a Goddess, translated by Priya Sarukkai Chabria and Ravi Shankar",
+     "author": "Priya Sarukkai Chabria and Ravi Shankar, trans.",
+     "publisher": "Zubaan, 2015",
      "kind": "primary-text"
     },
     {
@@ -2297,7 +2297,7 @@
      "sourceRefs": [
       {
        "sourceId": "ramanujan-love-war",
-       "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+       "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
       }
      ]
     },
@@ -2308,7 +2308,7 @@
      "sourceRefs": [
       {
        "sourceId": "ramanujan-love-war",
-       "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+       "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
       }
      ]
     },
@@ -2319,7 +2319,7 @@
      "sourceRefs": [
       {
        "sourceId": "ramanujan-love-war",
-       "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+       "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
       }
      ]
     },
@@ -2352,7 +2352,7 @@
      "sourceRefs": [
       {
        "sourceId": "ramanujan-love-war",
-       "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+       "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
       }
      ]
     }
@@ -2372,7 +2372,7 @@
      "sourceRefs": [
       {
        "sourceId": "ramanujan-love-war",
-       "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+       "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
       }
      ]
     },
@@ -2390,7 +2390,7 @@
      "sourceRefs": [
       {
        "sourceId": "ramanujan-love-war",
-       "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+       "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
       }
      ]
     },
@@ -2422,11 +2422,11 @@
       "A list of Tamil musical instruments"
      ],
      "correct": 2,
-     "explanation": "His introductions teach the poetics as a working system.",
+     "explanation": "His afterword teaches the poetics as a working system.",
      "sourceRefs": [
       {
        "sourceId": "ramanujan-love-war",
-       "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+       "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
       }
      ]
     },
@@ -2435,7 +2435,7 @@
      "question": "Cutler emphasises that the Tamil devotee may speak as:",
      "options": [
       "A servant, child, lover, or mother",
-      "A merchant auditing temple accounts",
+      "A court poet praising a king's victories in puram style",
       "A grammarian correcting manuscripts",
       "A king addressing his army before battle"
      ],
@@ -2462,7 +2462,7 @@
      "sourceRefs": [
       {
        "sourceId": "ramanujan-love-war",
-       "locator": "introduction, on akam and puram, tinai landscapes, and speakers' roles"
+       "locator": "Afterword (pp. 229-300), on akam and puram, tinai landscapes, and speakers' roles"
       }
      ]
     }
@@ -2470,7 +2470,7 @@
    "practice": {
     "id": "SA5-P1",
     "title": "Landscape as feeling",
-    "prompt": "Take a neytal (seashore) akam poem from the Kuruntokai in Ramanujan's translation and an Andal bridal hymn in Chabria's translation. Show how a landscape or love situation carries feeling in each, and what changes when God is addressed.",
+    "prompt": "Take a neytal (seashore) akam poem from the Kuruntokai in Ramanujan's translation and an Andal bridal hymn in Chabria and Shankar's translation, naming which translator's version you use where they give separate versions. Show how a landscape or love situation carries feeling in each, and what changes when God is addressed.",
     "answerSections": [
      {
       "id": "claim",
@@ -2510,7 +2510,7 @@
     ],
     "modelAnswer": {
      "claim": "Both poems trust convention to speak indirectly, but bhakti redirects the lover's longing from a human partner to God.",
-     "evidence": "A neytal seashore cue in a Kuruntokai akam poem signals anxious lament without narration, in Ramanujan's translation; Andal's bridal waiting, in Chabria's translation, turns adornment and longing into devotion to Vishnu.",
+     "evidence": "A neytal seashore cue in a Kuruntokai akam poem signals anxious lament without narration, in Ramanujan's translation; Andal's bridal waiting, in Chabria and Shankar's translation (naming the version used), turns adornment and longing into devotion to Vishnu.",
      "counter": "A rival reading treats landscape as scenery, which Ramanujan's code reading resists; the tinai code shows it functioning as emotional grammar."
     },
     "sourceRefs": [
