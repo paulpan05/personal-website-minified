@@ -7,7 +7,8 @@ import {
   artUnitHref,
   artUnitsInSection,
 } from '@/lib/art/content'
-import { ART_IMAGE_RECORDS } from '@/lib/art/images'
+import { loadArtImageRecords } from '@/lib/art/image-data'
+import type { ArtImageRecord } from '@/lib/art/images'
 import {
   ART_MATERIALS_COSTS,
   ART_PATHS,
@@ -36,13 +37,13 @@ function hoursLabel(hours: number): string {
  * image visuals minus units with both a record and an image
  * visual; extra records render as additional figures.
  */
-function figureCounts(units: typeof ART_UNIT_INDEX) {
+function figureCounts(units: typeof ART_UNIT_INDEX, records: ArtImageRecord[]) {
   const unitIds = new Set(units.map((u) => u.id))
-  const hosted = ART_IMAGE_RECORDS.filter((r) =>
+  const hosted = records.filter((r) =>
     r.unitIds.some((id) => unitIds.has(id)),
   ).length
   const hostedUnitIds = new Set(
-    ART_IMAGE_RECORDS.flatMap((r) => r.unitIds),
+    records.flatMap((r) => r.unitIds),
   )
   const replaced = units.filter(
     (u) => u.imageCount > 0 && hostedUnitIds.has(u.id),
@@ -55,8 +56,8 @@ function figureCounts(units: typeof ART_UNIT_INDEX) {
   }
 }
 
-function figureLabel(units: typeof ART_UNIT_INDEX): string {
-  const figures = figureCounts(units)
+function figureLabel(units: typeof ART_UNIT_INDEX, records: ArtImageRecord[]): string {
+  const figures = figureCounts(units, records)
   return (
     `${figures.diagrams} original diagrams · ` +
     `${figures.hosted} hosted images · ` +
@@ -70,9 +71,9 @@ function figureLabel(units: typeof ART_UNIT_INDEX): string {
  * do not carry. Library of Congress "no known restrictions" is a
  * rights advisory, not a licence, and is worded as one.
  */
-function rightsBasisLabel(): string {
+function rightsBasisLabel(records: ArtImageRecord[]): string {
   const groups = new Map<string, number>()
-  for (const record of ART_IMAGE_RECORDS) {
+  for (const record of records) {
     const key = record.rights.program.startsWith('Library of Congress')
       ? 'loc-advisory'
       : record.rights.license
@@ -87,7 +88,8 @@ function rightsBasisLabel(): string {
   return parts.join(' and ')
 }
 
-export function ArtHub({ homeHref }: { homeHref: string }) {
+export async function ArtHub({ homeHref }: { homeHref: string }) {
+  const records = await loadArtImageRecords()
   const counts = artCounts()
   const firstUnit = ART_UNIT_INDEX[0]
   return (
@@ -107,7 +109,7 @@ export function ArtHub({ homeHref }: { homeHref: string }) {
         <p className="art-meta">
           {counts.sections} sections · {counts.units} units ·{' '}
           {counts.cards} flashcards · {counts.quiz} quiz questions ·{' '}
-          {figureLabel(ART_UNIT_INDEX)}
+          {figureLabel(ART_UNIT_INDEX, records)}
         </p>
         {firstUnit && (
           <p className="art-actions">
@@ -212,20 +214,21 @@ export function ArtHub({ homeHref }: { homeHref: string }) {
       <p className="art-meta">
         <Link href={homeHref}>Art home</Link> · Hosted images are
         shown only with a credit line and a recorded rights basis:{' '}
-        {rightsBasisLabel()}. Works still in copyright are described
+        {rightsBasisLabel(records)}. Works still in copyright are described
         and linked, never imitated.
       </p>
     </main>
   )
 }
 
-export function ArtSectionPage({
+export async function ArtSectionPage({
   section,
   homeHref,
 }: {
   section: ArtSectionDef
   homeHref: string
 }) {
+  const records = await loadArtImageRecords()
   const units = artUnitsInSection(section.number)
   const counts = artCounts(units)
   return (
@@ -244,7 +247,7 @@ export function ArtSectionPage({
           · Accelerated {counts.acceleratedUnits} units,{' '}
           {hoursLabel(counts.acceleratedHours)} · {counts.cards}{' '}
           flashcards · {counts.quiz} quiz questions ·{' '}
-          {figureLabel(units)}
+          {figureLabel(units, records)}
         </p>
       </header>
       <ol className="art-unit-list">
@@ -261,7 +264,7 @@ export function ArtSectionPage({
             <p>{unit.outcome}</p>
             <p className="art-meta">
               {unit.cardCount} flashcards · {unit.quizCount} quiz ·{' '}
-              {figureLabel([unit])}
+              {figureLabel([unit], records)}
             </p>
           </li>
         ))}
