@@ -8184,7 +8184,7 @@
        ]
       },
       {
-       "text": "Magnetic depth estimation uses anomaly wavelength: shallow sources give short-wavelength, high-amplitude anomalies, deep sources broad gentle ones. Curie depth, where temperature reaches about 580 degrees Celsius for magnetite, limits magnetic sources to the crust, typically 15 to 30 kilometres in continents.",
+       "text": "Magnetic depth estimation uses anomaly wavelength: shallow sources give short-wavelength, high-amplitude anomalies, deep sources broad gentle ones. Curie depth, where temperature reaches about 580 degrees Celsius for magnetite, limits magnetic sources to rock cooler than that isotherm, typically 15 to 30 kilometres in continents and usually within the crust — but the isotherm follows thermal structure and can extend below the crust in sufficiently cold lithosphere, so crustal-only is an approximation, not a bound.",
        "claimIds": [
         "C03"
        ],
@@ -8196,7 +8196,7 @@
        ]
       },
       {
-       "text": "Tomographic damping choices trade anomaly amplitude against smoothness: strongly damped models underestimate slab velocity contrasts by factors of two or more. Checkerboard and spike resolution tests, recovering known synthetic patterns through the same inversion, are the standard way to state what a tomogram can and cannot show.",
+       "text": "Tomographic damping choices trade anomaly amplitude against smoothness: strongly damped models shrink recovered slab velocity contrasts, in resolution studies by factors of two or more for the geometries tested. Checkerboard and spike resolution tests, recovering known synthetic patterns through the same inversion, are the standard way to state what a tomogram can and cannot show; a data archive alone does not substantiate a quantitative amplitude factor, which must come from such a resolution study.",
        "claimIds": [
         "C08"
        ],
@@ -8239,7 +8239,7 @@
        ]
       },
       {
-       "text": "Satellite missions measure gravity at wavelengths longer than about 200 kilometres and magnetics from crustal sources after main-field removal. They excel at global patterns, ice-mass change, and ocean circulation, but cannot replace ground surveys for kilometre-scale exploration targets, a resolution limit set by orbital altitude.",
+       "text": "Satellite missions measure gravity at wavelengths longer than about 200 kilometres (GRACE and GRACE-FO) and, on separate magnetometer missions such as Swarm, magnetics from crustal sources after main-field removal; the gravity products do not themselves supply the magnetic survey. They excel at global patterns, ice-mass change, and ocean circulation, but cannot replace ground surveys for kilometre-scale exploration targets, a resolution limit set by orbital altitude.",
        "claimIds": [
         "C11"
        ],
@@ -8360,7 +8360,7 @@
     {
      "id": "k3",
      "front": "What limits magnetic source depth?",
-     "back": "The Curie temperature near 580 C for magnetite; below it rocks lose magnetization, typically at 15 to 30 km.",
+     "back": "The Curie temperature near 580 C for magnetite; hotter rock loses magnetization, typically below 15 to 30 km, deeper where lithosphere is cold.",
      "claimIds": [
       "C03"
      ],
@@ -8620,7 +8620,7 @@
     },
     {
      "id": "q8",
-     "question": "Joint inversion risk arises mainly when which assumption is wrong?",
+     "question": "Joint inversion adds a specific risk beyond ordinary travel-time modelling when which coupling assumption is wrong?",
      "options": [
       "The units chosen for reporting anomaly values",
       "The spherical shape used for Earth models",

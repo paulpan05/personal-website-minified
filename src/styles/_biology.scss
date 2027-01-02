@@ -185,6 +185,15 @@
   font-family: $font-meta;
 }
 
+.biology-diagram-edge-label {
+  fill: $dim;
+  font-size: 12px;
+  font-family: $font-meta;
+  paint-order: stroke;
+  stroke: $surface;
+  stroke-width: 4px;
+}
+
 .biology-diagram-edge {
   stroke: $accent;
   fill: none;

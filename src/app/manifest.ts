@@ -1,63 +1,41 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
-import {
-  isApologeticsHost,
-  isArtHost,
-  isCookingHost,
-  isEtchHost,
-  isGeographyHost,
-  isHistoryHost,
-  isMathHost,
-  isBiologyHost,
-  isLiteratureHost,
-  isFaithTechHost,
-  isLifeHost,
-  isPhysicsHost,
-  isStudyHost,
-  isTravelHost,
-  isWritingHost,
-} from '@/lib/study/hosts'
+import registry from '@/lib/surface-registry.json'
+import { SITE_NAME } from '@/lib/site'
 import { SERIES_TITLE } from '@/lib/writing/series'
 
-// Host-aware web app manifest: each surface names itself instead
-// of every subdomain claiming the personal-site name. Icons,
-// colors, and display match the former public/manifest.json.
+// Host-aware web app manifest derived from the surface registry
+// (src/lib/surface-registry.json): each live/owner-only surface
+// names itself by its registry label instead of every subdomain
+// claiming the personal-site name. Apex/dev hosts use SITE_NAME.
+// Not-live and unknown hosts name only themselves (the bare host)
+// — no apex or surface fallthrough.
 export const dynamic = 'force-dynamic'
 
 export default async function manifest(): Promise<MetadataRoute.Manifest> {
-  const host = (await headers()).get('host') ?? ''
-  const name = isWritingHost(host)
-    ? `Writing · ${SERIES_TITLE}`
-    : isCookingHost(host)
-      ? 'Cooking'
-      : isEtchHost(host)
-        ? 'Etch'
-        : isApologeticsHost(host)
-          ? 'Apologetics'
-            : isArtHost(host)
-              ? 'Art'
-              : isGeographyHost(host)
-                ? 'Geography'
-                : isHistoryHost(host)
-                  ? 'History'
-                  : isMathHost(host)
-                    ? 'Math'
-                    : isBiologyHost(host)
-                      ? 'Biology'
-                      : isLiteratureHost(host)
-                        ? 'Literature'
-                        : isFaithTechHost(host)
-                          ? 'Faith Tech'
-                          : isPhysicsHost(host)
-                            ? 'Physics'
-                          : isLifeHost(host)
-                            ? 'Practical Life'
-                            : isStudyHost(host)
-            ? 'Study Hub'
-            : isTravelHost(host)
-              ? 'Travel'
-              : 'Paul Pan'
-  const shortName = isWritingHost(host) ? 'Writing' : name
+  const host = ((await headers()).get('host') ?? '')
+    .toLowerCase()
+    .split(':')[0]
+  const { mainHosts, surfaces } = registry
+  const isApex = mainHosts.some((m) => host === m || host === `www.${m}`)
+  const isDev =
+    host === 'localhost' ||
+    host === '127.0.0.1' ||
+    host.endsWith('.workers.dev')
+  const domain = mainHosts.find((m) => host.endsWith(`.${m}`))
+  const surface = domain
+    ? surfaces.find((s) => host === `${s.subdomain}.${domain}`)
+    : undefined
+  const name =
+    surface && surface.status !== 'not-live'
+      ? surface.id === 'writing'
+        ? `${surface.label} · ${SERIES_TITLE}`
+        : surface.label
+      : isApex || isDev
+        ? SITE_NAME
+        : host
+  const shortName =
+    surface && surface.status !== 'not-live' ? surface.label : name
   return {
     name,
     short_name: shortName,

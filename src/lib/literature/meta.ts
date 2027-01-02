@@ -8,7 +8,7 @@ import type { LitModuleMeta } from './types'
 
 export const LITERATURE_CONTENT_PIN: ContentPin = {
  "surface": "literature",
- "version": "16ea9f9aceec53d7",
+ "version": "75634c7d49ac2ee9",
  "counts": {
   "sections": 18,
   "units": 224,
@@ -17,93 +17,93 @@ export const LITERATURE_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "foundations-of-reading": {
-   "sha256": "701ecc5e5bf71495ae50c0ebbe4e2a90ea3412dc0f5d3e39d91e0d57b8ea2315",
-   "bytes": 296654,
+   "sha256": "4a3633e6399967892dee9bf94d7e49419d320fdc649d06c448aac49afe64d5e1",
+   "bytes": 299946,
    "units": 12
   },
   "literary-theory-criticism": {
-   "sha256": "8fd91b0955afdad8434f4e61b91a77ffc0a1849bdcd48cfb42bdd56e6c4566e3",
-   "bytes": 310834,
+   "sha256": "91ff52e73bb04d8bb6304f89ec06842407aa25dce899565d6d14eb5b876a30dd",
+   "bytes": 315187,
    "units": 14
   },
   "ancient-worlds": {
-   "sha256": "b894c39328aa71e8c2d0dc2c23d3b292941c0d2f4676e6d9e840768f595663f5",
-   "bytes": 259067,
+   "sha256": "9daf44d79af0a5bf41abad78848a1d64a670db53a9052998b7fa7a3a6880b3ce",
+   "bytes": 260503,
    "units": 14
   },
   "south-asian": {
-   "sha256": "ebec1313b2863429f035dae5a772343a5387bf626846cbabe4cb9a811b67c212",
-   "bytes": 240661,
+   "sha256": "9ea677cb7f94ec4c5b5d49409b9073c2ceb1b8061ce01c076a4bea95528eed23",
+   "bytes": 243653,
    "units": 12
   },
   "chinese": {
-   "sha256": "92f84ec755e5c50cb119d790105e5bc2e29cc36caee6b07d7543d1bdafb2d357",
-   "bytes": 264731,
+   "sha256": "539dc91ec82bc38eb66068cd6bc0e7e98cbe191e8999ce8767ced8ca70079271",
+   "bytes": 268343,
    "units": 14
   },
   "japanese-korean": {
-   "sha256": "290c834dce9b6882ec665130b96d73349bdc2d8eca66c98ea4751b473de3ead2",
-   "bytes": 235206,
+   "sha256": "45fb562685dd8e07d8044199bd73395722f1ebe70ce91bcb3e9d5cceeca5540e",
+   "bytes": 239374,
    "units": 12
   },
   "persian-arabic-turkish": {
-   "sha256": "501dcb05b00b23462adb42fe8d84a81e3e60286b721cde255f3e60ce18cfe7ce",
-   "bytes": 259727,
+   "sha256": "c19ac9f83df0c50b0a4765ad2914d4362f4730549dc252364dc70c05b2dc992a",
+   "bytes": 262240,
    "units": 12
   },
   "african": {
-   "sha256": "56d526a7e5641df381c50fc2d7674b337371f265dc5e1a450e30f20915a57117",
-   "bytes": 251862,
+   "sha256": "201afeb4fa12d903f508a6ecef9fca6fae35ccabd2107e64ac25dd48abf1ca4c",
+   "bytes": 254495,
    "units": 12
   },
   "indigenous-pacific-oral": {
-   "sha256": "eeed89ec1c21497e800db958901ce27cb121fb7e20d3eb088f30fbf523da41a5",
-   "bytes": 229276,
+   "sha256": "99c29e4b4c0cec30475abdfd46e9658d6b97511b1513aed57125c69e94ff336c",
+   "bytes": 231251,
    "units": 10
   },
   "medieval-renaissance-europe": {
-   "sha256": "13fb4afeca285f14633a2a2eab48a76237763ec12839979cd8473197142201e5",
-   "bytes": 277466,
+   "sha256": "33f7ca7785a8f2f98381c66cee23512c7cbb72c82fbff2836c83cdb4bcb70461",
+   "bytes": 280968,
    "units": 14
   },
   "europe-russia-18-19": {
-   "sha256": "09e0b140510a6f70499b881ff2af266e8ae5a02c43dd2b729b5460ea7a49769a",
-   "bytes": 276752,
+   "sha256": "1eb40964e8622abc9fa74b73777a30a544090b63835d0fd13c771aefb3ea07e9",
+   "bytes": 278689,
    "units": 14
   },
   "united-states": {
-   "sha256": "913947e0254c43a5ee3c322960d36a23877757f3e8d46e1be8e9d13f2c602707",
-   "bytes": 246457,
+   "sha256": "06c9dd71e89fa1c485a563d995c4417385c62b375aa41001c7319146844dfe3e",
+   "bytes": 249036,
    "units": 12
   },
   "latin-american-caribbean": {
-   "sha256": "87dd5cdec5115bf3e050a6bd24dc258c4d47839f2e8e46370f13163e99950cfc",
-   "bytes": 254803,
+   "sha256": "6dcc51bd3e622dc3b8b86fe8f8ce1ddbb3b279f409ed54e37c41c5321cdd8da8",
+   "bytes": 258173,
    "units": 12
   },
   "global-modernism": {
-   "sha256": "c303505d0c08df94ebd6a08c8528e0d23ebff72a1d3baab83812e0b0c6cbc6f0",
-   "bytes": 246238,
+   "sha256": "c4cf29eae62c26f9f437955a8ca753bcf8b25b74c744079013269198e615d6d2",
+   "bytes": 250471,
    "units": 12
   },
   "postcolonial-contemporary": {
-   "sha256": "4f753ff672cc1689eb10674011f2cdde716acc6f4e770fd5a6d23b6d29964e2c",
-   "bytes": 307725,
+   "sha256": "3658a8ce8e83f311baa40662c4f1375691f2d23e65f5fca0f408ad3c64a9288e",
+   "bytes": 310012,
    "units": 14
   },
   "drama-performance": {
-   "sha256": "c72c49f2a47337bab66df27523b32f8c10aa48359b6cfed72c73ef692484c54d",
-   "bytes": 254947,
+   "sha256": "03a4cac103fa2994de99db847de073dbdf6682689eb3ba1c69f02270f8010683",
+   "bytes": 256562,
    "units": 12
   },
   "poetry-poetics": {
-   "sha256": "8a40758e37978164939060b11552f036abb5df2bc7df24b33f493a2bba53f171",
-   "bytes": 253082,
+   "sha256": "881602cbdea85e4d8b420e6eed0c81cfd91d81d9742df65ff59da6285b2b9633",
+   "bytes": 255142,
    "units": 12
   },
   "genre-childrens-graphic": {
-   "sha256": "ada53393fff0f4092a70ec29c3223b359bab6aaefcd8e93d573703a49f1994ef",
-   "bytes": 197149,
+   "sha256": "5198ab31ba2c75684bcc6c9a015c5b48f5377fdd22c5c3c6eba4328f0537fa19",
+   "bytes": 200001,
    "units": 10
   }
  }
@@ -1082,7 +1082,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "JK1",
   "slug": "manyoshu-early-poetry",
   "title": "Man'yoshu and Early Japanese Poetry",
-  "question": "How does Japan's first anthology — poems in Chinese characters used phonetically — record court, frontier, and commoner voices?",
+  "question": "How does the earliest surviving anthology of Japanese-language poetry — written in Chinese characters used for meaning, for sound, and in mixture — record court, frontier, and commoner voices?",
   "hours": 3.5,
   "accelerated": true,
   "sectionSlug": "japanese-korean",
@@ -1629,7 +1629,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
  {
   "code": "IN2",
   "slug": "popol-vuh-mesoamerican",
-  "title": "*Popol Vuh* and Mesoamerican Literatures",
+  "title": "Popol Vuh and Mesoamerican Literatures",
   "question": "How does the K'iche' Maya *Popol Vuh* — creation, Hero Twins, kingly lineage — survive through alphabetic transcription under colonisation, and how do Nahua song-poems (cuicatl) work as literature?",
   "hours": 8,
   "accelerated": true,
@@ -2731,7 +2731,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
  {
   "code": "CW2",
   "slug": "rushdie-midnights-children",
-  "title": "Rushdie: *Midnight's Children* and the Nation",
+  "title": "Rushdie: Midnight's Children and the Nation",
   "question": "How does Saleem's unreliable, pickle-jar narration both found and fracture the Indian national story?",
   "hours": 8,
   "accelerated": true,
@@ -3120,7 +3120,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "PO2",
   "slug": "meter-rhyme-form-craft",
   "title": "Meter, Rhyme & Form: The Craft",
-  "question": "How do stress, syllable-count, rhyme, and stanza create meaning — and how do quantitative (Greek/Latin/Arabic), syllabic (French/Japanese), and accentual systems differ?",
+  "question": "How do stress, syllable-count, rhyme, and stanza create meaning — and how do quantitative (Greek/Latin/Arabic), syllable- and mora-counting (French/Japanese), and accentual systems differ?",
   "hours": 3.5,
   "accelerated": true,
   "sectionSlug": "poetry-poetics",

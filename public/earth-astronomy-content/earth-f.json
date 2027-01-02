@@ -7101,9 +7101,9 @@
    "entry": {
     "invitation": "The Arctic is warming faster than the rest of the planet, and its ice and frozen soil are both victims and amplifiers. Understanding the feedbacks separates a regional change from a global driver.",
     "whyItMatters": "Cryosphere feedbacks are central to Arctic amplification, carbon budgets, and northern community infrastructure. Sea-ice loss is among the clearest observed climate signals; permafrost carbon release is among the largest uncertainties.",
-    "shortAnswer": "Sea ice forms when ocean surface water freezes, growing by conduction of heat through the ice to cold air, thickening roughly with the square root of freezing degree-days (the accumulated number of degrees below freezing, summed over days) and rarely exceeding a few metres. It insulates the relatively warm ocean from frigid winter air and, with snow on top, reflects most incoming solar radiation in spring. When ice retreats earlier and thinner, dark ocean absorbs summer sunlight, warms, and delays autumn freeze-up: the ice-albedo feedback that helps the Arctic warm several times faster than the global average. Antarctic sea ice behaves differently, ringed around a continent, wind-driven, and showing no comparable long-term decline through the IPCC AR6 assessment period to 2020, despite sharp low-extent years since, a contrast that tests understanding of ocean circulation and winds. On land, permafrost, ground frozen for at least two years, underlies roughly 15 million square kilometres of northern land and stores about one and a half to twice the carbon currently in the atmosphere. Seasonal thaw of the active layer deepens as climate warms, and where ice-rich ground thaws, thermokarst collapse, lakes, and erosion release carbon dioxide and methane. The rate and form of that release, gradual or abrupt, is a major open term in the carbon budget.",
+    "shortAnswer": "Sea ice forms when ocean surface water freezes, growing by conduction of heat through the ice to cold air, thickening roughly with the square root of freezing degree-days (the accumulated number of degrees below freezing, summed over days) and rarely exceeding a few metres. It insulates the relatively warm ocean from frigid winter air and, with snow on top, reflects most incoming solar radiation in spring. When ice retreats earlier and thinner, dark ocean absorbs summer sunlight, warms, and delays autumn freeze-up: the ice-albedo feedback that helps the Arctic warm several times faster than the global average. Antarctic sea ice behaves differently, ringed around a continent, wind-driven, and showing no comparable long-term decline through the IPCC AR6 assessment period to 2020; NSIDC observations after that assessment then recorded the four lowest summer minima of the satellite record in 2022 to 2025, a contrast that tests understanding of ocean circulation and winds. On land, permafrost, ground remaining at or below 0 degrees Celsius for at least two consecutive years whether or not it contains ice, underlies roughly 15 million square kilometres of northern land and stores about one and a half to twice the carbon currently in the atmosphere. Seasonal thaw of the active layer deepens as climate warms, and where ice-rich ground thaws, thermokarst collapse, lakes, and erosion release carbon dioxide and methane. The rate and form of that release, gradual or abrupt, is a major open term in the carbon budget.",
     "canSay": [
-     "Sea-ice growth is conduction-limited and thickness scales with freezing degree-days.",
+     "Sea-ice growth is conduction-limited and thickness scales with the square root of freezing degree-days.",
      "Ice-albedo feedback amplifies Arctic warming as dark ocean replaces reflective ice.",
      "Permafrost carbon stock is about one and a half to twice the atmospheric carbon stock.",
      "Thaw releases carbon dioxide, and waterlogged oxygen-poor thaw also produces methane, which warms more per molecule near-term."
@@ -7138,7 +7138,7 @@
     },
     {
      "id": "C06",
-     "claim": "Permafrost is ground frozen at least two consecutive years, with a seasonally thawed active layer."
+     "claim": "Permafrost is ground remaining at or below 0°C for at least two consecutive years, ice-bearing or not, with a seasonally thawed active layer above it."
     },
     {
      "id": "C07",
@@ -7183,7 +7183,7 @@
        ]
       },
       {
-       "text": "Freezing seawater rejects most salt, producing brine that makes surface water denser and sinks, driving convection in polar oceans and contributing to deep-water formation around Antarctica and in the North Atlantic. Sea-ice formation is thus a freshwater and salt flux to the ocean, not merely a surface covering. Melt reverses it, freshening and stratifying surface waters in spring.",
+       "text": "Freezing seawater rejects most salt, producing brine that makes surface water denser and sinks, driving convection in polar oceans and contributing to deep-water formation around Antarctica and in the North Atlantic. The effective fluxes have opposite signs: freezing removes relatively fresh water from the liquid ocean into the ice while rejecting most salt back into the ocean, so the liquid ocean loses freshwater and gains salt. Melt reverses both, returning freshwater and freshening and stratifying surface waters in spring.",
        "claimIds": [
         "C02"
        ],
@@ -7241,14 +7241,18 @@
        ]
       },
       {
-       "text": "Antarctic sea ice surrounds a continent, is pushed by winds, and grows over a stratified Southern Ocean; its extent showed a slight increase into the 2010s then sharp low years, with no long-term trend comparable to the Arctic through 2020, the period assessed in IPCC AR6, followed by sharp low-extent years in the 2020s. Models struggle to reproduce this history, implicating wind, ocean heat, and freshwater influences. The hemispheric contrast is evidence about mechanisms, not a contradiction.",
+       "text": "Antarctic sea ice surrounds a continent, is pushed by winds, and grows over a stratified Southern Ocean; its extent showed a slight increase into the 2010s, with no long-term trend comparable to the Arctic through 2020, the period assessed in IPCC AR6. The later observational record is separate from that assessment: NSIDC reported the Antarctic summer minima of 2022, 2023, 2024 and 2025 as the four lowest in the satellite record, with the record low of 1.79 million square kilometres on 21 February 2023 and the 1 March 2025 minimum at 1.98 million. Models struggle to reproduce this history, implicating wind, ocean heat, and freshwater influences. The hemispheric contrast is evidence about mechanisms, not a contradiction.",
        "claimIds": [
         "C05"
        ],
        "sourceRefs": [
         {
          "sourceId": "ipcc-ar6",
-         "locator": "WG1 ch. 9, Antarctic sea ice"
+         "locator": "WG1 ch. 9, Antarctic sea ice through 2020"
+        },
+        {
+         "sourceId": "nsidc-antarctic-2025",
+         "locator": "2022-2025 summer minima four lowest on record; record low 2023-02-21"
         }
        ]
       },
@@ -7517,7 +7521,7 @@
     {
      "id": "k6",
      "front": "Define permafrost and active layer.",
-     "back": "Ground frozen at least two years; the surface layer above it thaws each summer, its depth estimated by Stefan-type square-root-of-degree-days models and deepening as summers warm.",
+     "back": "Ground at or below 0°C for at least two consecutive years, with or without ice; the surface layer above it thaws each summer, its depth estimated by Stefan-type square-root-of-degree-days models and deepening as summers warm.",
      "claimIds": [
       "C06",
       "C07"
@@ -7677,7 +7681,7 @@
     },
     {
      "id": "q5",
-     "question": "Permafrost is defined as ground that remains frozen for at least:",
+     "question": "Permafrost is defined as ground that remains at or below 0°C for at least:",
      "options": [
       "Two consecutive years",
       "One winter season only",
@@ -7685,7 +7689,7 @@
       "A full century"
      ],
      "answerIndex": 0,
-     "explanation": "Two years is the standard definition.",
+     "explanation": "Two consecutive years at or below 0°C is the standard definition, regardless of ice content.",
      "claimIds": [
       "C06"
      ],
@@ -7874,6 +7878,10 @@
     {
      "sourceId": "talley-oceanography-6e",
      "note": "Sea-ice physics, brine rejection, and polar oceans"
+    },
+    {
+     "sourceId": "nsidc-antarctic-2025",
+     "note": "Antarctic summer minima 2022-2025, the four lowest in the satellite record"
     }
    ],
    "datedFacts": [
@@ -7883,9 +7891,9 @@
      "sourceId": "nsidc"
     },
     {
-     "fact": "Antarctic sea-ice extent showed no long-term trend comparable to the Arctic through 2020, followed by sharp low-extent years in the 2020s",
-     "asOf": "through 2020 assessed in IPCC AR6 WG1 (2021), ch. 9; NSIDC record since",
-     "sourceId": "ipcc-ar6"
+     "fact": "Antarctic sea-ice extent showed no long-term trend comparable to the Arctic through 2020; the summer minima of 2022-2025 were then the four lowest in the satellite record, record low 1.79 million km2 on 21 February 2023",
+     "asOf": "through 2020 in IPCC AR6 WG1 (2021), ch. 9; NSIDC observations through 1 March 2025",
+     "sourceId": "nsidc-antarctic-2025"
     },
     {
      "fact": "Northern permafrost soils store an estimated 1,400-1,600 Gt carbon",

@@ -501,7 +501,7 @@
    "code": "PO2",
    "slug": "meter-rhyme-form-craft",
    "title": "Meter, Rhyme & Form: The Craft",
-   "question": "How do stress, syllable-count, rhyme, and stanza create meaning — and how do quantitative (Greek/Latin/Arabic), syllabic (French/Japanese), and accentual systems differ?",
+   "question": "How do stress, syllable-count, rhyme, and stanza create meaning — and how do quantitative (Greek/Latin/Arabic), syllable- and mora-counting (French/Japanese), and accentual systems differ?",
    "prereqs": [
     "LF4"
    ],
@@ -509,29 +509,29 @@
    "accelerated": true,
    "entry": {
     "invitation": "Meter is the pattern of beats a poem promises, and meaning often lives where the poem keeps or breaks that promise.",
-    "whyItMatters": "Once you can scan a line — mark its strong and weak beats — you can hear choices instead of just feeling them. Different languages build the pattern from different materials: stress in English, syllable length in Greek and Arabic, syllable count in French and Japanese.",
-    "shortAnswer": "Meter is a recurring pattern that a poem sets up so your ear can predict the next beat. In English the pattern usually alternates weak and strong syllables: iambic pentameter is five weak-strong pairs, da-DUM da-DUM da-DUM da-DUM da-DUM, the line of Shakespeare's sonnets. Other languages count different things. Greek, Latin, and Arabic verse is quantitative, built from long and short syllables. French and Japanese verse is syllabic, counting syllables or sound-units rather than stresses. Older English and much song verse is accentual, counting only the strong beats and letting weak syllables vary. Rhyme links line-endings by sound, and a stanza groups lines into a repeatable block. Form creates meaning because expectation lets a poet delay, clash, or satisfy a beat at a chosen word.",
+    "whyItMatters": "Once you can scan a line — mark its strong and weak beats — you can hear choices instead of just feeling them. Different languages build the pattern from different materials: stress in English, syllable length in Greek and Arabic, syllable count in French and mora count in Japanese.",
+    "shortAnswer": "Meter is a recurring pattern that a poem sets up so your ear can predict the next beat. In English the pattern usually alternates weak and strong syllables: iambic pentameter is five weak-strong pairs, da-DUM da-DUM da-DUM da-DUM da-DUM, the line of Shakespeare's sonnets. Other languages count different things. Greek, Latin, and Arabic verse is quantitative, built from long and short syllables. French verse is syllabic, counting syllables; Japanese verse counts morae (timing units, not the same as syllables); neither counts stresses as English does. Older English and much song verse is accentual, counting only the strong beats and letting weak syllables vary. Rhyme links line-endings by sound, and a stanza groups lines into a repeatable block. Form creates meaning because expectation lets a poet delay, clash, or satisfy a beat at a chosen word.",
     "canSay": [
      "Scansion marks beats so choices become audible and arguable.",
-     "English counts stress; Greek and Arabic count length; French and Japanese count syllables.",
+     "English counts stress; Greek and Arabic count length; French counts syllables; Japanese counts morae, a different unit.",
      "A broken or delayed beat is meaningful only against an established pattern."
     ],
     "shouldNotClaim": [
      "Do not claim every line of a metrical poem scans perfectly; variation is normal.",
      "Do not claim syllable-counting forms are failed stress metre; they follow other rules."
     ],
-    "sixtySeconds": "Meter is a promised pattern of beats. English builds it from stress, Greek and Arabic from syllable length, French and Japanese from counting. Scan the line, find where the pattern bends, and you have found a choice worth interpreting."
+    "sixtySeconds": "Meter is a promised pattern of beats. English builds it from stress, Greek and Arabic from syllable length, French from syllable count and Japanese from mora count. Scan the line, find where the pattern bends, and you have found a choice worth interpreting."
    },
    "primary": {
     "work": "Shakespeare sonnets; poems by John Donne, Alexander Pope, and Gerard Manley Hopkins",
     "edition": "Folger Shakespeare Library sonnet texts (Folger Digital Texts, CC BY-NC 3.0: attribution, non-commercial); Donne, Pope, and Hopkins in public-domain editions via Project Gutenberg",
     "translator": null,
-    "rights": "public-domain",
+    "rights": "in-copyright-brief-quote",
     "excerpt": {
-     "text": "Shall I compare thee to a summer's day?\nThou art more lovely and more temperate:\nRough winds do shake the darling buds of May,\nAnd summer's lease hath all too short a date:",
-     "attribution": "William Shakespeare, Sonnet 18, lines 1-4 (Folger Shakespeare Library text)"
+     "text": "Shall I compare thee to a summer's day?\nThou art more lovely and more temperate.\nRough winds do shake the darling buds of May,\nAnd summer's lease hath all too short a date.",
+     "attribution": "William Shakespeare, Sonnet 18, lines 1-4, Folger Shakespeare Library text (Folger Digital Texts, CC BY-NC 3.0, https://creativecommons.org/licenses/by-nc/3.0/ ; punctuation as in Folger, unmodified: full stops after 'temperate' and 'date')"
     },
-    "readingNote": "Read Sonnet 18 aloud and scan every line before reading any commentary. Then scan a Pope couplet and a Hopkins line to feel regular and sprung rhythm. The exemplar poems are public-domain works; the Folger edition's text is CC BY-NC 3.0 (non-commercial, with attribution), and Donne, Pope, and Hopkins are open at Project Gutenberg; do the scansion exercises on these lines only."
+    "readingNote": "Read Sonnet 18 aloud and scan every line before reading any commentary. Then scan a Pope couplet and a Hopkins line to feel regular and sprung rhythm. The exemplar poems are public-domain works, but the Folger edition's text is not: it is CC BY-NC 3.0 (non-commercial, with attribution and licence link, modifications identified; the excerpt above follows Folger punctuation unmodified), so the rights field records brief quotation, not public domain. Donne, Pope, and Hopkins are open at Project Gutenberg; do the scansion exercises on these lines only."
    },
    "sections": [
     {
@@ -548,7 +548,7 @@
        ]
       },
       {
-       "text": "Arabic 'arud, codified by al-Khalil ibn Ahmad in the eighth century, classifies metres by patterns of long and short syllables across sixteen classical buhur (metres).",
+       "text": "Arabic 'arud, codified by al-Khalil ibn Ahmad in the eighth century, classifies metres by patterns of long and short syllables: al-Khalil is traditionally credited with fifteen buhur (metres), and a sixteenth was added later, associated with al-Akhfash, giving the classical sixteen.",
        "sourceRefs": [
         {
          "sourceId": "princeton-encyclopedia",
@@ -572,7 +572,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Scan line 1: 'shall I comPARE thee TO a SUMmer's DAY' — five iambs, with the question's lift landing on 'day', the word the poem will argue with.",
+       "text": "Scan line 1 in five iambs — (shall I) (com-PARE) (thee TO) (a SUM-) (mer's DAY): beats on I, PARE, TO, SUM, and DAY, with the question's lift landing on 'day', the word the poem will argue with.",
        "sourceRefs": [
         {
          "sourceId": "folger-sonnets",
@@ -614,7 +614,7 @@
        ]
       },
       {
-       "text": "Pope's heroic couplet — two rhyming iambic pentameters, often end-stopped — makes balance and antithesis audible; Hopkins's sprung rhythm counts stresses only, packing variable weak syllables between beats.",
+       "text": "Pope's heroic couplet — two rhyming iambic pentameters, often end-stopped — makes balance and antithesis audible; Donne's Holy Sonnets keep the iambic frame under rougher, speech-driven stress, so substitutions enact argument under pressure; Hopkins's sprung rhythm counts stresses only, packing variable weak syllables between beats.",
        "sourceRefs": [
         {
          "sourceId": "adams-designs",
@@ -705,7 +705,7 @@
       "detail": "Long and short syllables: dactylic hexameter, Arabic buhur"
      },
      {
-      "label": "Syllabic (French, Japanese)",
+      "label": "Syllable/mora-counting (French, Japanese)",
       "detail": "Syllable or mora count: alexandrine 12, haiku 5-7-5"
      },
      {
@@ -738,7 +738,7 @@
     },
     {
      "id": "folger-sonnets",
-     "title": "Shakespeare's Sonnets (open texts)",
+     "title": "Shakespeare's Sonnets (Folger Digital Texts, CC BY-NC 3.0)",
      "author": "William Shakespeare",
      "publisher": "Folger Shakespeare Library",
      "kind": "primary-text"
@@ -869,15 +869,15 @@
     },
     {
      "id": "PO2-Q4",
-     "question": "In Sonnet 18 line 3, 'Rough winds do shake' creates:",
+     "question": "On the scansion defended in this module, Sonnet 18 line 3, 'Rough winds do shake', opens with:",
      "options": [
-      "a clash enacting rough weather",
+      "two heavy stresses clashing against the iambic pattern",
       "a perfect run of five regular iambs",
       "a change into trochaic tetrameter lines",
       "a rhyme with the following line"
      ],
      "correct": 0,
-     "explanation": "Two heavy opening stresses break the iambic pattern to enact roughness.",
+     "explanation": "ROUGH WINDS puts two heavy stresses where the iambic pattern expects weak-strong; hearing that clash as enacting rough weather is this module's reading, and another competent performance may weight the beats differently.",
      "sourceRefs": [
       {
        "sourceId": "folger-sonnets",
@@ -907,13 +907,13 @@
      "id": "PO2-Q6",
      "question": "A rhyme scheme written ABCB means:",
      "options": [
-      "lines one and three rhyme together, lines two and four differ",
-      "lines two and four rhyme together, lines one and three differ",
-      "lines one and three rhyme together",
-      "all four lines share a single rhyme sound"
+      "lines one and three rhyme, and lines two and four do not",
+      "lines two and four rhyme, and lines one and three do not",
+      "all four lines rhyme with one another",
+      "no two of the four lines rhyme"
      ],
      "correct": 1,
-     "explanation": "Matching letters mark matching end-sounds: B appears in lines 2 and 4.",
+     "explanation": "Matching letters mark matching end-sounds: B appears in lines 2 and 4, while A and C differ.",
      "sourceRefs": [
       {
        "sourceId": "adams-designs",
@@ -964,14 +964,18 @@
      }
     ],
     "modelAnswer": {
-     "claim": "The opening stress clash on 'Rough winds' makes summer's violence audible inside an otherwise regular iambic frame, preparing the turn to the beloved's steadier beauty.",
-     "evidence": "Lines 1-2 scan as regular iambic pentameter ending on 'day'/'temperate'; line 3 opens ROUGH WINDS, two stresses colliding, and line 4's 'all too short a date' compresses stresses around 'short'; lines 5-8 return to steadier iambs ('Sometime too hot the eye of heaven shines') while the sense keeps summer excessive and brief, so regularity frames, rather than cancels, decay.",
-     "counter": "A rival hears only metrical accident; but the clash falls exactly on the words for roughness and shaking, and regularity returns when the poem turns to the beloved, which accident would not predict."
+     "claim": "The opening stress clash on 'Rough winds' makes summer's violence audible inside an otherwise regular iambic frame, and the steadier lines that follow still describe summer's excess and brevity, so regularity frames decay rather than cancelling it; the turn to the beloved comes only at line 9, 'But thy eternal summer shall not fade'.",
+     "evidence": "Complete scansion, lines 1-8 (beats in capitals). 1: (shall I)(com-PARE)(thee TO)(a SUM-)(mer's DAY) — regular. 2: (thou ART)(more LOVE-)(ly AND)(more TEM-)(per-ATE) — regular, light beat on 'and'. 3: (ROUGH WINDS)(do SHAKE)(the DAR-)(ling BUDS)(of MAY) — opening spondaic clash, the marked substitution. 4: (and SUM-)(mer's LEASE)(hath ALL)(too SHORT)(a DATE) — regular frame, stresses crowding 'all too short'. 5: (SOME-time)(too HOT)(the EYE)(of HEAV-)(en SHINES) — initial trochaic inversion. 6: (and OF-)(ten IS)(his GOLD)(com-PLEX-)(ion DIMMED) — regular. 7: (and EV-)(ery FAIR)(from FAIR)(SOME-time)(de-CLINES) — 'every' compressed to two syllables, heavy 'sometime'. 8: (by CHANCE)(or NA-)(ture's CHANG-)(ing COURSE)(un-TRIMMED) — regular. Lines 5-8 are steadier than line 3 yet still about summer too hot, dimmed, and declining, so the frame holds while the sense keeps summer excessive and brief.",
+     "counter": "A rival hears only metrical accident, or hears regularity returning as the poem turns to the beloved. The second fails on the text: lines 5-8, where steadier iambs return, are still about summer, and the turn is line 9. Accident remains possible for any single clash, but the heaviest clash falls exactly on 'rough winds' and 'shake', which accident would not predict."
     },
     "sourceRefs": [
      {
       "sourceId": "adams-designs",
       "locator": "Appendix 2, 'Sample Scansions, with Commentary'"
+     },
+     {
+      "sourceId": "folger-sonnets",
+      "locator": "Sonnet 18, lines 1-9 (Folger Digital Texts, CC BY-NC 3.0)"
      }
     ]
    }

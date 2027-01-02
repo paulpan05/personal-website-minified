@@ -807,7 +807,7 @@
    ],
    "accelerated": true,
    "hours": 3.5,
-   "question": "Why is Earth's surface about 33 degrees warmer than a bare rock receiving the same sunlight, and how is that budget measured?",
+   "question": "Why is Earth's mean surface temperature about 33 K above the effective emission temperature calculated from absorbed sunlight at Earth's present planetary albedo, and how is that budget measured?",
    "summary": "Earth absorbs about 240 watts per square metre of solar radiation and must emit the same to space, implying an effective temperature near 255 kelvin. Greenhouse gases absorb outgoing infrared and re-emit, raising surface temperature to about 288 kelvin while emission to space comes from colder air aloft.",
    "entry": {
     "invitation": "Sunlight in, infrared out: Earth's temperature is set by balancing the two. The atmosphere is largely transparent to incoming sunlight but partly opaque to outgoing heat radiation, and that asymmetry warms the surface.",
@@ -816,7 +816,7 @@
     "canSay": [
      "Absorbed solar about 240 W/m2 implies effective temperature near 255 K.",
      "Greenhouse gases absorb infrared, emission to space from colder air aloft.",
-     "Surface near 288 K, about 33 K warmer, is the natural greenhouse effect."
+     "Surface near 288 K, about 33 K above the 255 K effective emission temperature at present albedo, is the natural greenhouse effect; an atmosphere-free planet would reflect and redistribute differently, so 255 K is not a bare-rock prediction."
     ],
     "shouldNotClaim": [
      "That greenhouse gases create energy or block all heat escape.",
@@ -903,7 +903,7 @@
        ]
       },
       {
-       "text": "Molecular vibration and rotation make water vapour, carbon dioxide, methane, and ozone infrared-active, while nitrogen and oxygen, symmetric diatomic molecules, are largely transparent. Carbon dioxide absorbs strongly near 15 micrometres, near peak terrestrial emission, so even parts-per-million abundance saturates band centres while wings keep absorbing as concentration rises.",
+       "text": "Molecular vibration and rotation make water vapour, carbon dioxide, methane, and ozone infrared-active, while nitrogen and oxygen are largely transparent: symmetric molecules such as carbon dioxide do have infrared-active vibrations, but ordinary vibrations of the homonuclear diatomics N2 and O2 produce no changing electric dipole, so they absorb infrared only very weakly. Carbon dioxide absorbs strongly near 15 micrometres, near peak terrestrial emission, so even parts-per-million abundance saturates band centres while wings keep absorbing as concentration rises.",
        "claimIds": [
         "C04",
         "C05"
@@ -1344,13 +1344,13 @@
      "id": "q3",
      "question": "Nitrogen and oxygen are weak greenhouse gases because what? ",
      "options": [
-      "Symmetric molecules lack infrared modes",
+      "Homonuclear diatomic vibrations make no changing dipole",
       "They are too abundant to absorb infrared",
       "They absorb only visible light from the Sun",
       "They condense out at surface"
      ],
      "answerIndex": 0,
-     "explanation": "Symmetric diatomic molecules are largely infrared transparent.",
+     "explanation": "Homonuclear diatomics are largely infrared transparent because their vibrations create no changing dipole.",
      "claimIds": [
       "C04"
      ],
@@ -6401,16 +6401,16 @@
    "accelerated": true,
    "hours": 3,
    "question": "How do tropical cyclones draw energy from the ocean, what steers them, and which hazards kill?",
-   "summary": "Tropical cyclones are heat engines powered by ocean evaporation and condensation, requiring warm water, moist air, weak shear, and planetary rotation. Potential-intensity theory bounds their winds, steering currents and beta drift guide tracks, and surge plus inland flooding dominate mortality.",
+   "summary": "Tropical cyclones are heat engines powered by ocean evaporation and condensation, requiring warm water, moist air, weak shear, and planetary rotation. Potential-intensity theory bounds their winds, steering currents and beta drift guide tracks, and surge plus inland flooding have dominated recorded tropical-cyclone mortality in studied basins such as the Atlantic United States.",
    "entry": {
     "invitation": "A hurricane is the ocean's heat made visible as a spinning vortex hundreds of kilometres wide, calm at its very centre.",
-    "whyItMatters": "Tropical cyclones drive storm surge, destructive wind, and catastrophic inland flooding on every warm-water coastline. Their physics explains both seasonal outlooks and why intensity forecasts remain harder than track forecasts.",
-    "shortAnswer": "Tropical cyclones form over warm oceans, generally where sea surface temperature exceeds about 26 to 27 degrees Celsius through a deep layer, the air is moist, vertical wind shear is weak, and Earth's rotation provides enough Coriolis deflection, which is why they rarely form within about 5 degrees of the equator. Evaporation from the ocean loads inflowing air with water vapour; condensation in the eyewall releases latent heat, warming the core, lowering surface pressure, and drawing in more air in a self-sustaining heat engine. Potential-intensity theory sets an upper bound on winds from sea surface temperature and outflow temperature aloft, with the strongest storms reaching sustained winds above 70 metres per second. Steering by surrounding winds, plus a self-induced beta drift, determines tracks, which models now forecast well several days ahead. Intensity changes, especially rapid intensification over warm eddies, remain harder. Hazards extend beyond the wind category: storm surge and rainfall flooding far inland cause most deaths; tornadoes are a smaller but real additional hazard.",
+    "whyItMatters": "Tropical cyclones drive storm surge, destructive wind, and catastrophic inland flooding on warm-water coastlines worldwide. Their physics explains both seasonal outlooks and why intensity forecasts remain harder than track forecasts.",
+    "shortAnswer": "Tropical cyclones form over warm oceans, generally where sea surface temperature exceeds about 26 to 27 degrees Celsius through a deep layer, the air is moist, vertical wind shear is weak, and Earth's rotation provides enough Coriolis deflection, which is why they rarely form within about 5 degrees of the equator. Evaporation from the ocean loads inflowing air with water vapour; condensation in the eyewall releases latent heat, warming the core, lowering surface pressure, and drawing in more air in a self-sustaining heat engine. Potential-intensity theory sets an upper bound on winds from sea surface temperature and outflow temperature aloft, with the strongest storms reaching sustained winds above 70 metres per second. Steering by surrounding winds, plus a self-induced beta drift, determines tracks, which models now forecast well several days ahead. Intensity changes, especially rapid intensification over warm eddies, remain harder. Hazards extend beyond the wind category: storm surge and rainfall flooding far inland have caused most recorded deaths in studied Atlantic landfalls; tornadoes are a smaller but real additional hazard.",
     "canSay": [
      "Formation needs warm deep ocean water, moist air, weak shear, and sufficient Coriolis effect.",
      "Latent heat release in the eyewall powers the warm core and pressure fall.",
      "Potential intensity bounds maximum winds from ocean and outflow temperatures.",
-     "Surge and inland rainfall flooding, not wind category alone, drive mortality."
+     "Surge and inland rainfall flooding, not wind category alone, have driven recorded mortality in studied basins."
     ],
     "shouldNotClaim": [
      "That wind category describes total hazard from a tropical cyclone.",
@@ -6434,7 +6434,7 @@
     },
     {
      "id": "C04",
-     "claim": "Angular momentum conservation concentrates inflowing air into the eyewall radius of maximum wind."
+     "claim": "Approximate angular-momentum conservation above the surface friction layer spins inflowing air faster toward the eyewall."
     },
     {
      "id": "C05",
@@ -6450,7 +6450,7 @@
     },
     {
      "id": "C08",
-     "claim": "Rainfall flooding inland is a leading cause of tropical cyclone deaths away from coasts."
+     "claim": "In the US Atlantic record, rainfall flooding is the leading cause of direct tropical-cyclone deaths (Rappaport 2014)."
     },
     {
      "id": "C09",
@@ -6495,7 +6495,7 @@
        ]
       },
       {
-       "text": "Air spiralling inward conserves angular momentum, so tangential wind grows as radius shrinks toward the eyewall, typically 20 to 60 kilometres from centre. Inside the eye, subsiding air warms and clears skies, while the strongest winds and heaviest rain ring the eye in the eyewall.",
+       "text": "Air spiralling inward above the friction-dominated surface layer approximately conserves angular momentum, so tangential wind grows as radius shrinks toward the eyewall, typically 20 to 60 kilometres from centre. Inside the eye, subsiding air warms and clears skies, while the strongest winds and heaviest rain ring the eye in the eyewall.",
        "claimIds": [
         "C04"
        ],
@@ -6538,7 +6538,7 @@
        ]
       },
       {
-       "text": "Aircraft dropsondes and flight-level winds in some basins measure central pressure and maximum winds directly, anchoring satellite estimates. Best-track archives such as HURDAT2 compile six-hourly position and intensity after each season, enabling climatology, forecast verification, and accumulated cyclone energy statistics.",
+       "text": "In some basins aircraft sample the storm directly: dropsondes measure pressure, temperature and wind along their fall, including near the centre, and flight-level winds are measured at altitude. Neither is the maximum sustained surface wind itself — flight-level winds must be converted down to the surface, and individual observations sample only part of the circulation — so the analysed maximum is an estimate anchored by those direct measurements, not a direct reading. Best-track archives such as HURDAT2 compile six-hourly position and intensity after each season, enabling climatology, forecast verification, and accumulated cyclone energy statistics.",
        "claimIds": [
         "C10"
        ],
@@ -6571,7 +6571,7 @@
        "sourceRefs": [
         {
          "sourceId": "noaa-ncei",
-         "locator": "NOAA National Hurricane Center forecast verification against best tracks (HURDAT2)"
+         "locator": "NOAA National Hurricane Center forecast verification against best tracks (HURDAT2), official forecast-error statistics table for the 2021-2025 five-year average"
         }
        ]
       }
@@ -6582,7 +6582,7 @@
      "title": "Quantitative treatment: intensity, steering, surge",
      "bullets": [
       {
-       "text": "A simplified potential-intensity estimate scales maximum wind with the square root of efficiency times enthalpy disequilibrium. Warming sea surface by 1 kelvin, other factors fixed, raises the theoretical ceiling by roughly 3 to 5 percent, though actual storms also depend on shear, moisture, and ocean depth.",
+       "text": "A simplified potential-intensity estimate scales maximum wind with the square root of efficiency times enthalpy disequilibrium: V squared is proportional to (Ck/CD) times ((Ts-To)/To) times (k0*-k), with Ts the sea-surface temperature, To the outflow temperature, and k0*-k the air-sea enthalpy disequilibrium. Holding enthalpy disequilibrium, outflow temperature and exchange coefficients fixed, warming the sea surface by 1 kelvin raises the efficiency factor only slightly — with Ts-To near 100 kelvin the ceiling rises by roughly 0.5 percent per kelvin. Larger sensitivities quoted for warming climates come from the enthalpy disequilibrium itself growing as saturation humidity rises with temperature, partly offset if the outflow layer also warms; the number therefore depends on which quantities are allowed to change. Actual storms also depend on shear, moisture, and ocean depth.",
        "claimIds": [
         "C03"
        ],
@@ -6606,7 +6606,7 @@
        ]
       },
       {
-       "text": "Storm surge height scales with wind stress over shallow water and inverse barometer effect near 1 centimetre per hectopascal of pressure deficit. Large storms approaching gently sloping coasts at high tide produce the worst surges, exceeding 6 metres in historic landfalls, independent of category alone.",
+       "text": "Storm surge height scales with wind stress over shallow water and inverse barometer effect near 1 centimetre per hectopascal of pressure deficit. Storm surge is the meteorological water-level anomaly above the predicted astronomical tide; storm tide is surge plus that tide. Large storms approaching gently sloping coasts produce the largest surges, exceeding 6 metres in historic landfalls, and when landfall coincides with high tide the total storm tide and inundation are generally worst, with possible nonlinear tide-surge interaction — none of which category alone determines.",
        "claimIds": [
         "C07",
         "C09"
@@ -6637,20 +6637,24 @@
      "title": "Limits: hazards, change, and communication",
      "bullets": [
       {
-       "text": "Rainfall flooding is now a leading killer in many landfalls, as slow storms drop 500 millimetres or more over days far inland. Hurricane Harvey in 2017 and similar events show that weakening wind category after landfall does not end the water hazard, a key communication challenge.",
+       "text": "In the United States Atlantic record analysed by Rappaport (2014), rainfall flooding was the leading cause of direct tropical-cyclone deaths, ahead of storm surge, as slow storms drop 500 millimetres or more over days far inland; that ranking is for that basin, period and direct-death definition, not a universal landfall statistic. Hurricane Harvey in 2017 and similar events show that weakening wind category after landfall does not end the water hazard, a key communication challenge.",
        "claimIds": [
         "C08",
         "C09"
        ],
        "sourceRefs": [
         {
+         "sourceId": "rappaport-2014-mortality",
+         "locator": "US Atlantic direct fatalities by cause; rainfall flooding leading"
+        },
+        {
          "sourceId": "ipcc-ar6",
-         "locator": "WG1 Ch.11 (weather and climate extreme events), tropical cyclone rainfall and flooding"
+         "locator": "WG1 ch. 11, tropical cyclone rainfall extremes"
         }
        ]
       },
       {
-       "text": "The Saffir–Simpson scale rates only sustained wind, from Category 1 at 33 metres per second to Category 5 above 70. Surge, rainfall, storm size, and forward speed vary independently, so two storms of equal category can produce vastly different impacts on different coastlines.",
+       "text": "The Saffir–Simpson scale rates only sustained wind, from Category 1 at 33 metres per second to Category 5 above 70. Wind category alone cannot determine surge, rainfall, storm size, or forward speed — and those quantities are not independent of each other: storm size affects surge, and forward speed affects rainfall accumulation. Two storms of equal category can therefore produce vastly different impacts on different coastlines.",
        "claimIds": [
         "C09",
         "C07"
@@ -6659,6 +6663,10 @@
         {
          "sourceId": "wallace-hobbs-2e",
          "locator": "chapters on tropical cyclones: structure, genesis, and hazards"
+        },
+        {
+         "sourceId": "nhc-saffir-simpson",
+         "locator": "wind-only scale, operational since 2010"
         }
        ]
       },
@@ -6952,15 +6960,15 @@
     },
     {
      "id": "q4",
-     "question": "Maximum winds occur at the eyewall because inflowing air:",
+     "question": "Maximum winds occur at the eyewall mainly because:",
      "options": [
       "air is heated directly by ocean friction there",
-      "inflow conserves angular momentum inward",
+      "inflowing air roughly conserves angular momentum as radius shrinks",
       "air descends from the tropopause at that radius",
       "wind moves fastest where pressure is highest"
      ],
      "answerIndex": 1,
-     "explanation": "Shrinking radius spins air faster, peaking at radius of maximum wind.",
+     "explanation": "Above the friction-dominated surface layer, inflowing air approximately conserves angular momentum, so tangential wind grows as radius shrinks; surface friction removes angular momentum, and conservation alone does not fix the radius of maximum wind.",
      "claimIds": [
       "C04"
      ],
@@ -6994,15 +7002,15 @@
     },
     {
      "id": "q6",
-     "question": "Storm surge is worst when a large storm approaches:",
+     "question": "For storms of the same size, total coastal water level (storm tide and inundation) is generally worst when the storm approaches:",
      "options": [
-      "steep coasts at low tide, moving very quickly",
-      "deep water with a small wind-field area",
-      "gently sloping coasts near high tide, large storm",
-      "land already dried by a preceding drought"
+      "steep coast at low tide, moving very quickly",
+      "deep offshore water, arriving at low tide",
+      "gently sloping coast near high tide",
+      "steep coast near high tide, moving slowly"
      ],
      "answerIndex": 2,
-     "explanation": "Shallow bathymetry, size, angle, and tide amplify surge height.",
+     "explanation": "Shallow bathymetry, size and angle set the surge anomaly; arriving near high tide adds the astronomical tide on top, giving the highest storm tide and inundation.",
      "claimIds": [
       "C07"
      ],
@@ -7023,7 +7031,7 @@
       "storm surge and rainfall flooding inland"
      ],
      "answerIndex": 3,
-     "explanation": "Category rates wind only; water hazards vary independently.",
+     "explanation": "Category rates wind only; surge and rainfall are not determined by category and depend on size, speed, coast and tide.",
      "claimIds": [
       "C08"
      ],
@@ -7169,6 +7177,14 @@
     {
      "sourceId": "nasa-earthdata",
      "note": "Satellite imagery and ocean surface wind products for cyclone monitoring."
+    },
+    {
+     "sourceId": "rappaport-2014-mortality",
+     "note": "United States Atlantic tropical-cyclone fatalities by cause: water hazards dominate direct deaths in that record"
+    },
+    {
+     "sourceId": "nhc-saffir-simpson",
+     "note": "Operational wind-only Saffir-Simpson Hurricane Wind Scale"
     }
    ],
    "datedFacts": [

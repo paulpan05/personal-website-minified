@@ -1686,7 +1686,7 @@
        ]
       },
       {
-       "text": "Silica content organizes chemistry: felsic rocks exceed about sixty-five weight percent silica, intermediate rocks span fifty-two to sixty-five, mafic rocks forty-five to fifty-two, and ultramafic rocks below forty-five. Silica governs melt viscosity and mineralogy together, linking classification to eruption behaviour examined in later units.",
+       "text": "Silica content organizes chemistry into approximate teaching categories: felsic rocks exceed about sixty-five weight percent silica, intermediate rocks span fifty-two to sixty-five, mafic rocks forty-five to fifty-two, and ultrabasic rocks fall below forty-five. That chemical scale is not the same as modal mineral classification: ultramafic names a rock dominated by olivine and pyroxene with little feldspar, whatever its exact silica percentage, so an ultramafic rock need not be ultrabasic and the two labels must not be interchanged. Silica governs melt viscosity and mineralogy together, linking classification to eruption behaviour examined in later units.",
        "claimIds": [
         "C04"
        ],
@@ -1755,7 +1755,7 @@
        ]
       },
       {
-       "text": "Columnar joints polygonally fracture cooling lava flows and shallow intrusions as contraction stresses organize into hexagonal columns perpendicular to cooling surfaces, spectacularly at the Giant's Causeway and Devils Tower. Column diameter correlates with cooling rate, narrower where cooling was faster, giving a field-measurable thermal indicator.",
+       "text": "Columnar joints polygonally fracture cooling lava flows and shallow intrusions as contraction stresses organize into hexagonal columns whose axes lie perpendicular to cooling surfaces, the longitudinal joint planes running along each column, spectacularly at the Giant's Causeway and Devils Tower. Column diameter correlates with cooling rate, narrower where cooling was faster, giving a field-measurable thermal indicator.",
        "claimIds": [
         "C09"
        ],
@@ -1767,7 +1767,7 @@
        ]
       },
       {
-       "text": "Contacts order events and conditions: chilled fine margins against baked, recrystallized host rock prove intrusion into cooler solid rock, xenoliths sample wall rock and deeper levels, and contact aureoles of metamorphosed host map the thermal footprint. Flow tops, by contrast, oxidize, vesiculate, and weather before burial by the next flow.",
+       "text": "Contacts order events and conditions: chilled fine margins against baked, recrystallized host rock show emplacement against cooler solid material, but alone they do not prove intrusion — a lava flow can chill against and bake the substrate beneath it. Intrusion is established by the contact geometry as a whole: cross-cutting relations, chilled and baked margins above as well as below the body, xenoliths sampling wall rock and deeper levels, and contact aureoles of metamorphosed host mapping the thermal footprint. Flow tops, by contrast, oxidize, vesiculate, and weather before burial by the next flow.",
        "claimIds": [
         "C10"
        ],
@@ -1869,14 +1869,14 @@
    "code": null,
    "practice": {
     "title": "Name the rocks",
-    "prompt": "Specimen A: coarse crystals of quartz, pink feldspar, and biotite, grains 5 mm. Specimen B: black, fine-grained, olivine and pyroxene phenocrysts, vesicles. Specimen C: large plagioclase phenocrysts in fine grey groundmass. Name each, give intrusive or volcanic, and justify.",
+    "prompt": "Specimen A: coarse crystals of quartz, pink feldspar, and biotite, grains 5 mm. Specimen B: black, fine-grained, olivine and pyroxene phenocrysts, vesicles. Specimen C: large plagioclase phenocrysts in fine grey groundmass. Name each as far as the evidence allows, give intrusive or volcanic, justify, and state what extra evidence would firm up any tentative name.",
     "checker": {
      "type": "rubric"
     },
     "rubric": [
      "Names A granite, plutonic, from coarse felsic mineralogy.",
      "Names B basalt, volcanic, from mafic phenocrysts, fine grain, vesicles.",
-     "Names C porphyritic andesite, two-stage cooling.",
+     "Names C porphyritic, two-stage cooling; andesite only tentative from texture and plagioclase alone — mineral proportions or chemistry needed to distinguish it from porphyritic basalt or dacite.",
      "Uses texture plus mineralogy, not colour alone."
     ],
     "solution": "A is granite: phaneritic texture and quartz-feldspar-biotite mineralogy, slow subsurface cooling. B is basalt: aphanitic mafic lava with olivine-pyroxene phenocrysts and vesicles. C is porphyritic andesite: phenocrysts grew at depth, groundmass froze rapidly after eruption."
@@ -1997,7 +1997,7 @@
     {
      "id": "k9",
      "front": "Columnar joints form by what?",
-     "back": "Contraction fracturing perpendicular to cooling surfaces in flows and sills.",
+     "back": "Contraction fracturing in flows and sills; column axes perpendicular to cooling surfaces, joint planes along the columns.",
      "claimIds": [
       "C09"
      ],
@@ -2091,13 +2091,13 @@
      "id": "q4",
      "question": "A tabular intrusion parallel to bedding is a:",
      "options": [
-      "Dike cutting across strata",
-      "Volcanic neck conduit",
-      "Sill parallel to bedding",
-      "Batholith composite pluton"
+      "Dike",
+      "Volcanic neck",
+      "Sill",
+      "Batholith"
      ],
      "answerIndex": 2,
-     "explanation": "Sills spread along layering planes.",
+     "explanation": "A sill is the tabular intrusion emplaced parallel to bedding; dikes cut across layering.",
      "claimIds": [
       "C06"
      ],
@@ -2131,7 +2131,7 @@
     },
     {
      "id": "q6",
-     "question": "Columnar joints orient perpendicular to:",
+     "question": "Column axes in columnar jointing generally orient perpendicular to:",
      "options": [
       "Regional stress direction",
       "Bedding in host strata",
@@ -2139,7 +2139,7 @@
       "Cooling surfaces of flows"
      ],
      "answerIndex": 3,
-     "explanation": "Contraction columns grow from cooling surfaces.",
+     "explanation": "Column axes grow perpendicular to cooling surfaces; the longitudinal joint planes run along the columns.",
      "claimIds": [
       "C09"
      ],
@@ -3159,7 +3159,7 @@
      "title": "Mechanism: crystal separation, partitioning, assimilation",
      "bullets": [
       {
-       "text": "In fractional crystallization, crystals are physically separated from melt by settling, flotation, filter pressing, or growth on chamber walls, so they no longer re-equilibrate fully. Removing olivine and pyroxene, typically 40 to 50 weight percent silica, from basalt near 50 weight percent drives residual liquid toward andesite and rhyolite compositions.",
+       "text": "In fractional crystallization, crystals are physically separated from melt by settling, flotation, filter pressing, or growth on chamber walls, so they no longer re-equilibrate fully. Olivine is silica-poor, near 40 weight percent silica, so removing it from basalt near 50 weight percent raises the residual liquid silica share; many pyroxenes, by contrast, exceed 50 weight percent silica, and removing a phase richer in silica than the liquid would lower, not raise, liquid silica. Whether residual liquid moves toward andesite and rhyolite therefore follows from mass balance over the complete crystallizing assemblage — olivine, pyroxene, plagioclase and oxides in their actual proportions and mineral-specific compositions — together with alkali enrichment as magnesium, iron, calcium and nickel are stripped out.",
        "claimIds": [
         "C01"
        ],
@@ -3183,7 +3183,7 @@
        ]
       },
       {
-       "text": "Bowen's reaction series captures the cooling order olivine, pyroxene, amphibole, biotite on one branch and calcium-rich to sodium-rich plagioclase on the other, ending with potassium feldspar, muscovite and quartz. It is a useful map for dry, low-pressure basaltic systems, not a law when water, pressure, or alkalinity change phase stability.",
+       "text": "Bowen's reaction series captures the cooling order olivine, pyroxene, amphibole, biotite on one branch and calcium-rich to sodium-rich plagioclase on the other, ending with potassium feldspar, muscovite and quartz. It is an idealized framework, not a law: amphibole, biotite and muscovite in the sequence are hydrous minerals, so that full sequence cannot crystallize from a genuinely dry system. Dry, low-pressure basaltic fractionation follows the anhydrous part of the series (olivine, pyroxene, plagioclase, oxides); hydrous magmas follow different paths in which amphibole and micas appear and plagioclase is suppressed, and pressure or alkalinity likewise change phase stability.",
        "claimIds": [
         "C03"
        ],
@@ -3295,7 +3295,7 @@
        ]
       },
       {
-       "text": "Mixing is linear in concentration space but curved in ratio-ratio plots, because denominators change as end members blend. A 50:50 mix of basalt at 50 weight percent silica and rhyolite at 75 weight percent gives 62.5 weight percent silica only if masses are equal and no crystals are added or removed during blending.",
+       "text": "Mixing is linear in concentration space and generally curved in ratio-ratio plots, because denominators change as end members blend — though ratio-ratio mixing can be linear when the ratios share a denominator or the denominator concentrations vary proportionally. A 50:50 mix of basalt at 50 weight percent silica and rhyolite at 75 weight percent gives 62.5 weight percent silica only if masses are equal and no crystals are added or removed during blending.",
        "claimIds": [
         "C04"
        ],
@@ -3307,7 +3307,7 @@
        ]
       },
       {
-       "text": "Diffusion chronometry uses element gradients in crystals: with diffusivities near $10^{-16}$ to $10^{-20}$ square metres per second at magmatic temperatures, zoning over tens of micrometres can relax in years to millennia, depending on the element and temperature. Those times date the last recharge or heating event, not necessarily the total lifetime of the magmatic system.",
+       "text": "Diffusion chronometry uses element gradients in crystals: with diffusivities for some element-mineral systems near $10^{-16}$ to $10^{-20}$ square metres per second at magmatic temperatures (values are system- and temperature-specific), zoning over tens of micrometres can relax in years to millennia, depending on the element and temperature. Those times constrain elapsed time since an identifiable compositional or thermal disturbance, conditional on the assumed thermal history and initial profile; interpreting that disturbance as a recharge or heating event takes additional evidence, and the time is not necessarily the total lifetime of the magmatic system.",
        "claimIds": [
         "C11"
        ],
@@ -3555,7 +3555,7 @@
     {
      "id": "k10",
      "front": "What does diffusion chronometry date?",
-     "back": "Time since a zoning gradient was created, often the last recharge/heating, not total chamber lifetime.",
+     "back": "Elapsed time since a zoning gradient was disturbed, conditional on thermal history and initial profile; not total chamber lifetime, and a recharge event needs extra evidence.",
      "claimIds": [
       "C11"
      ],
@@ -3722,13 +3722,13 @@
      "id": "q8",
      "question": "Diffusion profiles in crystals primarily constrain:",
      "options": [
-      "Last heating timing",
+      "Time since a thermal/compositional disturbance",
       "Eruption column height",
       "Mantle source age",
       "Plate velocity rate"
      ],
      "answerIndex": 0,
-     "explanation": "Gradient relaxation dates recent thermal/compositional disturbance.",
+     "explanation": "Gradient relaxation constrains time since a disturbance, given an assumed thermal history and initial profile.",
      "claimIds": [
       "C11"
      ],
@@ -3841,7 +3841,7 @@
    "sources": [
     {
      "sourceId": "earle-physical-geology-2e",
-     "note": "Open entry spine for crystallization and textures"
+     "note": "Introductory treatment of crystallization, textures and igneous rock classification"
     },
     {
      "sourceId": "marshak-earth-7e",
@@ -3850,6 +3850,10 @@
     {
      "sourceId": "langmuir-broecker-habitable",
      "note": "Crust formation and reservoir-scale differentiation context"
+    },
+    {
+     "sourceId": "philpotts-ague-2009",
+     "note": "Specialist petrology: mineral compositions, partition coefficients, olivine-melt iron-magnesium exchange, diffusion chronometry assumptions"
     }
    ],
    "datedFacts": [

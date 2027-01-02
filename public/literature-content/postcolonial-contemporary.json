@@ -588,7 +588,7 @@
   {
    "code": "CW2",
    "slug": "rushdie-midnights-children",
-   "title": "Rushdie: *Midnight's Children* and the Nation",
+   "title": "Rushdie: Midnight's Children and the Nation",
    "question": "How does Saleem's unreliable, pickle-jar narration both found and fracture the Indian national story?",
    "prereqs": [
     "CW1",
@@ -599,7 +599,7 @@
    "entry": {
     "invitation": "Saleem Sinai is born at the exact moment India becomes independent, and he insists his life and the nation's are handcuffed together. The novel then spends hundreds of pages showing why that claim cannot be trusted straight.",
     "whyItMatters": "Midnight's Children changed what an English-language novel about India could sound like and how national history could be told. It is also a training ground for reading unreliable narration, where errors are evidence, not accidents.",
-    "shortAnswer": "Salman Rushdie's Midnight's Children is narrated by Saleem Sinai, born at midnight on 15 August 1947, the moment of Indian independence, and swapped at birth with another baby, Shiva. Saleem claims a telepathic link to the other children born in that first hour and treats his body and family as a map of the new nation, through Partition, wars, and the Emergency of the 1970s. He tells the story to Padma, a listener who interrupts and doubts him, and he preserves his chapters like pickles in jars, admitting that memory selects, flavours, and sometimes falsifies. The narration therefore founds a national story and fractures it at once: the nation appears as something narrated into being by a fallible, self-interested teller, not as a fact the novel simply reports.",
+    "shortAnswer": "Salman Rushdie's Midnight's Children is narrated by Saleem Sinai, born at midnight on 15 August 1947, the moment of Indian independence, and swapped at birth with another baby, Shiva. The family history he tells reaches back to his grandfather Aadam Aziz in Kashmir in 1915, and his narration runs past the Emergency of 1975–77 to the frame in which, approaching his thirty-first birthday, he tells the story to Padma. Saleem claims a telepathic link to the other children born in that first hour and treats his body and family as a map of the new nation, through Partition, wars, and the Emergency. Padma interrupts and doubts him, and he preserves his chapters like pickles in jars, admitting that memory selects, flavours, and sometimes falsifies. The narration therefore founds a national story and fractures it at once: the nation appears as something narrated into being by a fallible, self-interested teller, not as a fact the novel simply reports.",
     "canSay": [
      "Saleem's birth at independence makes his body a deliberate, unstable symbol of the Indian nation.",
      "Padma's interruptions and the pickle-jar chapters mark the narration as constructed, not transparent.",
@@ -625,11 +625,11 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "India became independent and was partitioned in August 1947; the novel runs from that midnight through the wars with Pakistan and China to the Emergency declared in 1975.",
+       "text": "India became independent and was partitioned in August 1947, but the novel's chronology is wider than that midnight: the family history begins with Aadam Aziz in Kashmir in 1915, runs through Partition, the wars with China and Pakistan, and the Emergency declared in 1975, and ends in a narration frame after the Emergency, as Saleem approaches his thirty-first birthday.",
        "sourceRefs": [
         {
          "sourceId": "rushdie-midnights",
-         "locator": "Book One, Saleem's birth at midnight, 15 August 1947, and the baby-swap narration to Padma"
+         "locator": "Book One, ch. 1, 'The Perforated Sheet' (Kashmir, 1915); Saleem's birth at midnight, 15 August 1947; closing chapters and the narration frame"
         }
        ]
       },
@@ -658,7 +658,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "The opening sentences pile subordinate clauses and self-corrections, so the narrator's authority is performed and undermined in the same breath.",
+       "text": "The opening works by short, broken-off restarts and self-corrections — Saleem begins, retracts, and begins again — so the narrator's authority is performed and undermined in the same breath, before the long, accumulating sentences of the family saga take over.",
        "sourceRefs": [
         {
          "sourceId": "rushdie-midnights",
@@ -704,7 +704,7 @@
        "sourceRefs": [
         {
          "sourceId": "afzal-khan-indo-english",
-         "locator": "chapter on Rushdie and the Indo-English novel, on genre mixing and English in postcolonial India"
+         "locator": "ch. 4, 'Salman Rushdie: The Debunking of Myth' (pp. 143–176)"
         }
        ]
       },
@@ -728,7 +728,7 @@
        "sourceRefs": [
         {
          "sourceId": "brennan-rushdie",
-         "locator": "chapter on Rushdie, cosmopolitanism and myths of the nation"
+         "locator": "ch. 4, 'The National Longing for Form'; ch. 1, 'National Fictions, Fictional Nations'"
         }
        ]
       },
@@ -737,16 +737,16 @@
        "sourceRefs": [
         {
          "sourceId": "afzal-khan-indo-english",
-         "locator": "chapter on Rushdie and the Indo-English novel, on genre mixing and English in postcolonial India"
+         "locator": "Introduction; ch. 4, 'Salman Rushdie: The Debunking of Myth' (pp. 143–176)"
         }
        ]
       },
       {
-       "text": "Priyamvada Gopal situates Indian writing in a longer history of radical politics, refusing to let 1947 or 1981 stand as absolute beginnings.",
+       "text": "Priyamvada Gopal situates Indian writing in a longer history of radical politics: the Progressive Writers Association and the writers around it were arguing about gender, nation, and form through the transition to independence, so 1947 is no absolute beginning for politically engaged Indian writing. Applying that longer history to Rushdie's 1981 novel is this module's inference, not a claim Gopal's book makes about 1981.",
        "sourceRefs": [
         {
          "sourceId": "gopal-literary-radicalism",
-         "locator": "introduction and chapters on literary radicalism before independence"
+         "locator": "Introduction (pp. 1–12); ch. 1, 'The critical spirit: decolonisation and the Progressive Writers Association' (pp. 13–38)"
         }
        ]
       }
@@ -761,16 +761,16 @@
        "sourceRefs": [
         {
          "sourceId": "afzal-khan-indo-english",
-         "locator": "chapter on Rushdie and the Indo-English novel, on genre mixing and English in postcolonial India"
+         "locator": "ch. 4, 'Salman Rushdie: The Debunking of Myth' (pp. 143–176)"
         }
        ]
       },
       {
-       "text": "Celebrating the book's linguistic energy can slide into treating one exported novel as the voice of a subcontinent.",
+       "text": "Timothy Brennan's caution about cosmopolitan writing for Western readers and markets applies to the novel's reception: celebrating its linguistic energy can slide into treating one exported, prize-winning novel as the voice of a subcontinent.",
        "sourceRefs": [
         {
-         "sourceId": "rushdie-midnights",
-         "locator": "Book One, Aadam Aziz and the Bombay family saga framing Saleem's partial map of India"
+         "sourceId": "brennan-rushdie",
+         "locator": "ch. 1, 'National Fictions, Fictional Nations'; ch. 2, 'Anti-Colonial Liberalism'; ch. 4, 'The National Longing for Form'"
         }
        ]
       },
@@ -779,7 +779,7 @@
        "sourceRefs": [
         {
          "sourceId": "rushdie-midnights",
-         "locator": "Saleem's admitted chronological errors, including the Gandhi assassination misdating, in the frame narration"
+         "locator": "Book Two, Saleem's rereading admission that Gandhi's assassination occurs on the wrong date in his pages"
         }
        ]
       }
@@ -789,11 +789,19 @@
    "diagram": {
     "kind": "timeline",
     "title": "Saleem against the national chronology",
-    "caption": "Public dates on the left; Saleem's personal version, with its divergences, on the right.",
+    "caption": "Documented dates against Saleem's personal version: the Gandhi row is the documented divergence, admitted by Saleem himself.",
     "items": [
+     {
+      "label": "1915",
+      "detail": "Aadam Aziz in Kashmir; the family history Saleem inherits begins decades before independence."
+     },
      {
       "label": "1947",
       "detail": "Independence and Partition; Saleem and Shiva are born and swapped."
+     },
+     {
+      "label": "1948 — divergence",
+      "detail": "Documented: Gandhi assassinated 30 January 1948. Saleem's narration places the assassination on the wrong date; rereading, he admits the error and leaves it uncorrected."
      },
      {
       "label": "1956-62",
@@ -808,8 +816,8 @@
       "detail": "The Emergency; the midnight children are hunted and sterilised."
      },
      {
-      "label": "Narration",
-      "detail": "Saleem pickles the story for Padma, admitting selection and error."
+      "label": "Narration frame",
+      "detail": "After the Emergency, approaching his thirty-first birthday, Saleem pickles the story for Padma, admitting selection and error."
      }
     ]
    },
@@ -855,6 +863,13 @@
      "title": "Booker Prize records for Midnight's Children (1981 and anniversary awards)",
      "publisher": "thebookerprizes.com",
      "kind": "primary-text"
+    },
+    {
+     "id": "gandhi-smriti",
+     "title": "Mahatma Gandhi: assassination at Birla House (now Gandhi Smriti), 30 January 1948",
+     "author": "Gandhi Smriti and Darshan Samiti, Government of India",
+     "publisher": "gandhismriti.gov.in",
+     "kind": "reference"
     }
    ],
    "cards": [
@@ -920,7 +935,7 @@
      "sourceRefs": [
       {
        "sourceId": "brennan-rushdie",
-       "locator": "chapter on Rushdie, cosmopolitanism and myths of the nation"
+       "locator": "ch. 4, 'The National Longing for Form'; ch. 1, 'National Fictions, Fictional Nations'"
       }
      ]
     }
@@ -966,7 +981,7 @@
      "id": "CW2-Q3",
      "question": "Padma's function in the narration is chiefly to do what?",
      "options": [
-      "Translate his story into another language, for Padma",
+      "Authenticate his story for an English-language publisher",
       "Confirm his dates, against the official record",
       "Supply documents, correcting his memory",
       "Doubt, interrupt, and demand plain telling"
@@ -1022,15 +1037,15 @@
      "options": [
       "Reading novels for their political content",
       "Using English-language sources as evidence",
-      "Treating 1947 or 1981 as absolute beginnings",
+      "Treating 1947 as an absolute beginning for radical Indian writing",
       "Comparing Indian writing with other traditions"
      ],
      "correct": 2,
-     "explanation": "She traces radical writing well before independence and Rushdie.",
+     "explanation": "Gopal traces Progressive Writers Association radicalism through the transition to independence, well before and across 1947; she makes no claim that 1981 was such a beginning.",
      "sourceRefs": [
       {
        "sourceId": "gopal-literary-radicalism",
-       "locator": "introduction and chapters on literary radicalism before independence"
+       "locator": "Introduction (pp. 1–12); ch. 1, 'The critical spirit: decolonisation and the Progressive Writers Association' (pp. 13–38)"
       }
      ]
     }
@@ -1078,13 +1093,17 @@
     ],
     "modelAnswer": {
      "claim": "Saleem's misdating of Gandhi's assassination, which he notices on rereading, leaves uncorrected, and worries over, is not carelessness but the novel's argument that national memory is pickled by whoever tells it.",
-     "evidence": "Gandhi was assassinated on 30 January 1948; Saleem places the killing on the wrong day; noticing the error, he refuses to correct it, insisting that in his India Gandhi will continue to die at the wrong time. Saleem flags that memory selects and flavours, Padma challenges his digressions, and the error enlarges his own centrality: even a national trauma is rearranged around his birth and family.",
+     "evidence": "The documented date is independent of the novel: Gandhi was assassinated on 30 January 1948 at Birla House in New Delhi, as the Gandhi Smriti memorial records. Saleem's narration places the assassination on the wrong date; noticing the error on rereading, he refuses to correct it, insisting that ‘in my India, Gandhi will continue to die at the wrong time’. Saleem flags that memory selects and flavours, Padma challenges his digressions, and the error enlarges his own centrality: even a national trauma is rearranged around his birth and family.",
      "counter": "A counter-reading could call the error simple unreliability; that reading must still explain why the novel advertises the error instead of hiding it."
     },
     "sourceRefs": [
      {
       "sourceId": "rushdie-midnights",
-      "locator": "Saleem's admitted, uncorrected misdating of Gandhi's assassination, in the narration to Padma"
+      "locator": "Book Two, Saleem's admitted, uncorrected misdating of Gandhi's assassination, in the narration to Padma"
+     },
+     {
+      "sourceId": "gandhi-smriti",
+      "locator": "assassination of Mahatma Gandhi, 30 January 1948, Birla House, New Delhi"
      }
     ]
    }

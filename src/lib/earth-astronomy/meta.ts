@@ -8,7 +8,7 @@ import type { EarthAstronomyUnitMeta } from './types'
 
 export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  "surface": "earth-astronomy",
- "version": "aa84c6773e872c1d",
+ "version": "77d0edabd549379a",
  "counts": {
   "sections": 19,
   "units": 185,
@@ -17,33 +17,33 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "astronomy-a": {
-   "sha256": "75ca9c5f13d5d8b79f85bb4c37f18a7c971f31905f9e345d637ece31a9c22b0e",
-   "bytes": 346911,
+   "sha256": "76165d159149c1bc963b3725af1e196667a83579080b708b7f5f21055b416f08",
+   "bytes": 348019,
    "units": 12
   },
   "astronomy-b": {
-   "sha256": "7f2cb87e1f9651ec685af37364535dd596c88c59aa0dbb58a0192a2179c68cf0",
-   "bytes": 422229,
+   "sha256": "036a163957ffaa1f32c16d80f06bfa7539b3103bcb00d337e87ddadbc0b3c4be",
+   "bytes": 425822,
    "units": 14
   },
   "astronomy-c": {
-   "sha256": "7dbe27672bfaaa28315bb872087d2525c0c9f052d4af42c8c86ea5d82f8f0e7c",
-   "bytes": 243884,
+   "sha256": "27b142403b74d53991323454e265c443a066c93a09c5129f47f2d6aff0e131a1",
+   "bytes": 244331,
    "units": 8
   },
   "astronomy-d": {
-   "sha256": "6478daedec01c83a2e4d95dd1d06395b78f672211d319d83749f878f0a794694",
-   "bytes": 474768,
+   "sha256": "99e13cb17a7b7f59e4960f12d5cd020e027281b98a7c4c293a400010438541d4",
+   "bytes": 475808,
    "units": 16
   },
   "astronomy-e": {
-   "sha256": "6f724ae7a646c40019df0f849b62f2e78dd9f1728ecf8f1723aa6ffc1e92f627",
-   "bytes": 228175,
+   "sha256": "f1f6491cda67bd1d624accf2b3f009a3018aa494c8f6d615bd7e51e5553bf9a8",
+   "bytes": 229300,
    "units": 8
   },
   "astronomy-f": {
-   "sha256": "5070c4568d40bedde5057685d159c8b4777de2756ce9ea1148857f87a7690262",
-   "bytes": 285280,
+   "sha256": "8ffc30f46dc9d42396e26bf045d88010fd793239993c9f4920454402b07e97f7",
+   "bytes": 287070,
    "units": 10
   },
   "astronomy-g": {
@@ -52,8 +52,8 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 10
   },
   "astronomy-h": {
-   "sha256": "7ba453f820c04feac2242f9b224a8138562980e44134d04e08b63d18f3978928",
-   "bytes": 292824,
+   "sha256": "9acfd616cf3e3907e18a76b73b688c6453c73de5bbbe07080f4af7d491bd3bf4",
+   "bytes": 293660,
    "units": 10
   },
   "astronomy-i": {
@@ -62,18 +62,18 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 6
   },
   "earth-a": {
-   "sha256": "bce2fe1028213363937302f7fb88132113f4234d28a4c6012d9740b152280745",
-   "bytes": 235393,
+   "sha256": "6feff3ed7cf5e8c9cb8bacc56b6c644d2ee2625b4eb01bc58cfb02bb419b31d3",
+   "bytes": 236462,
    "units": 8
   },
   "earth-b": {
-   "sha256": "6976b67c0e0de626c896e3a2816fcedcb0cc5e4f73bf0eeea6701cad73a807c6",
-   "bytes": 276742,
+   "sha256": "426f62df566e75f91c78c8d6ad067ab15071186c9ec4fa897ad19937d3ce85e2",
+   "bytes": 279376,
    "units": 10
   },
   "earth-c": {
-   "sha256": "681806fa0261bb4e00a6264ba3a56411c7b17b7bcbcd7394bc9df72ae273549a",
-   "bytes": 396262,
+   "sha256": "5a0b3b23a7da5b040d1f9f04aee0f384de6c2c71236eb9ea0aa91fe2dd6be250",
+   "bytes": 396869,
    "units": 14
   },
   "earth-d": {
@@ -82,39 +82,39 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 6
   },
   "earth-e": {
-   "sha256": "a6182a592001740b1b224a0228285350d02ad6b609301d1e5bd15907df29e78d",
-   "bytes": 271518,
+   "sha256": "17651bfee13ee3bebd762bc8d32a4ff011f5ace8678bc624ca9b81249e25bf81",
+   "bytes": 272174,
    "units": 10
   },
   "earth-f": {
-   "sha256": "dcf93d1d4708889cea6ff45d073e6f3ca4a1cdb994c27851576b8d996dfa0357",
-   "bytes": 300349,
+   "sha256": "90f4cb9e692b65a4b261990688148f3c6b7e7d360bf56a7c05cf7bdd60dd6509",
+   "bytes": 301495,
    "units": 10
   },
   "earth-g": {
-   "sha256": "e2205b2bed7a214cf42fff69274f0cf81661589ab56cd6ed4a89588b1dd8d338",
-   "bytes": 289665,
+   "sha256": "c2f44d02612e3a197a819eada37c3baa4af49b11daaa35d3fe246037e446e8d5",
+   "bytes": 290019,
    "units": 10
   },
   "earth-h": {
-   "sha256": "96bfb1d02e7e29ae4b92c783e4511b22465742d0482c60528fd15fdb69f7424d",
-   "bytes": 293386,
+   "sha256": "8ec20e59bdc81bf3895f8ad74dc23f3d27d3891eaa5686e9911c69fd156f00e1",
+   "bytes": 296768,
    "units": 10
   },
   "earth-i": {
-   "sha256": "7bcde0fe958c2db36b14f92c7ac70276e52ea621df1e88fd29db85b249bc4504",
-   "bytes": 241314,
+   "sha256": "e2c0d09a065a53f00362cdb4df53745220cefa013c23cb742cdc8dc4c3878c44",
+   "bytes": 242423,
    "units": 8
   },
   "earth-j": {
-   "sha256": "860545ca291cdec3e78643004aa7a2f04b764a00a105c74e29d932bda9063f52",
-   "bytes": 167648,
+   "sha256": "8ba0e0964c7f733a59e73d1a839d9946a8af0f8adb2e9a7d7f9f92148bf288fc",
+   "bytes": 168715,
    "units": 5
   },
   "sources": {
-   "sha256": "1bc1ddab91cb217c4ce2897c36e69911a14ed16122566934352a5f2ad7ec6fbb",
-   "bytes": 16954,
-   "units": 100
+   "sha256": "97a55ce18790bdaf2516d225f08d58512eff1e2a236ab6d182686a4286565620",
+   "bytes": 19598,
+   "units": 113
   }
  }
 }
@@ -1340,7 +1340,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   ],
   "accelerated": true,
   "hours": 3.5,
-  "question": "Why is Earth's surface about 33 degrees warmer than a bare rock receiving the same sunlight, and how is that budget measured?",
+  "question": "Why is Earth's mean surface temperature about 33 K above the effective emission temperature calculated from absorbed sunlight at Earth's present planetary albedo, and how is that budget measured?",
   "summary": "Earth absorbs about 240 watts per square metre of solar radiation and must emit the same to space, implying an effective temperature near 255 kelvin. Greenhouse gases absorb outgoing infrared and re-emit, raising surface temperature to about 288 kelvin while emission to space comes from colder air aloft.",
   "cardCount": 10,
   "quizCount": 8
@@ -1464,7 +1464,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "accelerated": true,
   "hours": 3,
   "question": "How do tropical cyclones draw energy from the ocean, what steers them, and which hazards kill?",
-  "summary": "Tropical cyclones are heat engines powered by ocean evaporation and condensation, requiring warm water, moist air, weak shear, and planetary rotation. Potential-intensity theory bounds their winds, steering currents and beta drift guide tracks, and surge plus inland flooding dominate mortality.",
+  "summary": "Tropical cyclones are heat engines powered by ocean evaporation and condensation, requiring warm water, moist air, weak shear, and planetary rotation. Potential-intensity theory bounds their winds, steering currents and beta drift guide tracks, and surge plus inland flooding have dominated recorded tropical-cyclone mortality in studied basins such as the Atlantic United States.",
   "cardCount": 10,
   "quizCount": 8
  },

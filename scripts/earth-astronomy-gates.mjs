@@ -84,6 +84,28 @@
  *   two topic words across other sections fires (the E42 case:
  *   Manning/Shields/power heading over meandering/gauge bullets).
  *
+ * - science-contradiction class: defective phrasings from the
+ *   reaudit6 musts (surge/tide, redshift addition, freeze-out
+ *   direction, unqualified spin/inner-edge, inner-edge temperature
+ *   normalisation, force-vs-stress, pre-animal Proterozoic, dry
+ *   Bowen, dissipation power vs k2/Q, stale inventories) and the
+ *   reaudit7 musts (chilled-margin proof, permafrost definition,
+ *   sea-ice flux signs, bare-rock 33 K, symmetric-molecule IR,
+ *   direct maximum-wind measurement, per-mole-silicate CO2,
+ *   extinction-free modulus, impact-isotope overstatement,
+ *   forbidden-line definition, one-galaxy resolution, neutron
+ *   lifetime, BBN channels, Curie crust bound, horizon surface)
+ *   fire wherever they appear; one chart version per unit.
+ * - quiz cueing: the correct option must not repeat a three-word
+ *   phrase from the question that no distractor shares (the
+ *   "Sill parallel to bedding" case; exactly 1 of 1480 fired).
+ * - quiz answer positions: per question number, each position
+ *   holds 15-35% of answers across the inventory.
+ * - dated-fact grammar: asOf is a complete dating phrase and the
+ *   component must not prefix it with "as of" ("as of as
+ *   summarised in", "as of assessed in", "as of through 2020").
+ * - source-note residue: editorial specifications ("readability
+ *   floor") must not appear in public source notes.
  * --self-test proves every gate can fail on known-bad fixtures; it must
  * pass before trusting a green run.
  */
@@ -349,6 +371,8 @@ export function componentGateErrors(componentSources) {
       errors.push(`${name}: unresolved lecture checking placeholder in server-rendered state`)
     if (src.includes('codeNaReason') || src.includes('Quantitative work'))
       errors.push(`${name}: renders internal codeNaReason template metadata`)
+    if (src.includes('(as of {fact.asOf}'))
+      errors.push(`${name}: prefixes complete asOf dating phrase with "as of" (grammar defect class)`)
   }
   return errors
 }
@@ -546,6 +570,7 @@ const AUTHORING_NOTE_PATTERNS = [
   [/\bprovenance as in (?:E|AS)\d{2}\b/i, 'cross-unit provenance note residue'],
   [/\bsupports post-\d{4}\b/i, 'authoring-note residue "supports post-YYYY"'],
   [/\bpostdating the\b/i, 'authoring-note residue "postdating the"'],
+  [/\breadability floor\b/i, 'editorial specification "readability floor" in public text'],
 ]
 
 // Template metadata is only residue where a student can read it.
@@ -611,8 +636,148 @@ export function residueClassErrors(units) {
   return errors
 }
 
+// Science-contradiction class (loop7, reaudit6 musts): phrasings that
+// are wrong as stated wherever they appear — surge/tide conflation,
+// hazard independence, redshift addition, freeze-out direction,
+// unqualified spin/inner-edge and inner-edge temperature
+// normalisation, force-vs-stress, pre-animal Proterozoic, dry
+// Bowen sequence with hydrous phases, silica-removal mass balance,
+// overstated lower-stratospheric trend, inert outer-system comets,
+// stale survey/interstellar inventories, and dissipation-power vs
+// effective-factor conflation. Each pattern is the defective
+// phrasing class, not a topic ban: corrected qualified wording
+// passes. Also: one Chronostratigraphic Chart version per unit.
+const SCIENCE_CONTRADICTION_PATTERNS = [
+  [/pre-animal|animals to explain (the )?proterozoic/i, 'animals existed in late Proterozoic; restrict anachronism to early deposits'],
+  [/useful map for dry|dry, low-pressure basaltic systems/i, 'Bowen sequence with hydrous phases is not a dry-system path'],
+  [/removing olivine and pyroxene, typically/i, 'silica enrichment needs assemblage mass balance, pyroxene can exceed liquid silica'],
+  [/force water exerts on the bed is boundary shear stress/i, 'shear stress is tangential force per unit area'],
+  [/worst surges|surge is worst when|at high tide produce the worst/i, 'surge is anomaly above tide; storm tide is the total'],
+  [/ceiling by roughly 3 to 5 percent/i, 'potential-intensity sensitivity needs stated held-fixed quantities'],
+  [/vary independently/i, 'hazard quantities are coupled; category alone does not determine them'],
+  [/half a degree per decade in the lower stratosphere/i, 'lower-stratospheric trend overstated; give layer/dataset/interval'],
+  [/the two add for a galaxy|redshifts (simply )?add\b/i, 'redshift factors multiply: 1+z_obs=(1+z_cos)(1+z_pec)'],
+  [/light speed for quasars/i, 'quasar systemic redshift is cosmological, not Doppler'],
+  [/depletion inside its freeze-out|inside its freeze-out radius/i, 'CO freeze-out depletes gas outside the snow line'],
+  [/implies the impact must have/i, 'isotopic similarity has candidate mechanisms, not a forced dichotomy'],
+  [/lower average past dissipation|past average dissipation was lower|lower past ocean dissipation/i, 'effective dissipation factor (k2/Q), not total dissipated power'],
+  [/is inert in the outer system/i, 'supervolatiles sustain distant comet activity'],
+  [/largely complete for kilometre-scale|none known on impact trajectories/i, 'survey completeness needs dated contemporary assessment'],
+  [/spin moves the inner edge and raises efficiency/i, 'qualify prograde vs retrograde spin'],
+  [/temperature relative to inner edge|normalised to inner-edge|normalized to inner-edge|normalised at its inner edge|normalized at its inner edge/i, 'zero-torque disk temperature tends to zero at inner edge; normalise to maximum'],
+  [/two objects cannot define a population|two interstellar objects,/i, 'stale interstellar-object inventory (3I/ATLAS 2025)'],
+  // Loop 8 (reaudit7 musts): defective phrasing classes, corrected
+  // qualified wording passes.
+  [/prove intrusion into cooler/i, 'chilled/baked margin alone does not prove intrusion; lava flows bake substrates'],
+  [/ground (that )?remains frozen|ground frozen (for )?at least/i, 'permafrost is at/below 0C for 2+ years regardless of ice'],
+  [/freshwater and salt flux to the ocean/i, 'freezing removes freshwater from and rejects salt into the liquid ocean: opposite signs'],
+  [/warmer than a bare rock/i, '33 K compares surface with effective temperature at present albedo, not a bare rock'],
+  [/symmetric molecules lack infrared|symmetric diatomic molecules are largely infrared/i, 'CO2 has IR-active modes; homonuclear diatomics lack a changing dipole'],
+  [/measure central pressure and maximum winds directly/i, 'flight-level winds need surface conversion; maximum sustained wind is analysed, not directly read'],
+  [/per mole of silicate weathered|each mole of silicate weathered/i, 'CO2 stoichiometry is per divalent cation / specified mineral, not per mole of any silicate'],
+  [/M equals m minus five log\(d over ten parsecs\)\./i, 'distance modulus needs extinction term or corrected magnitude stated'],
+  [/best explains the Moon's size, small core, and Earth-like isotopes/i, 'isotopic similarity constrains impact/mixing models; it is not explained by the bare impact'],
+  [/slow atomic transitions possible only in thin gas|transition is slow, needing low density/i, 'forbidden = selection-rule violation; low density lets slow decay beat collisions'],
+  [/one galaxy whose stars we can resolve individually/i, 'stars are resolved in Magellanic Clouds/Andromeda; Milky Way precision/coverage is exceptional'],
+  [/decayed with 10-minute lifetime/i, 'neutron mean life ~880 s; half-life ~10.2 min'],
+  [/helium-3 plus neutron or deuterium to helium-4/i, 'balanced BBN channels: 3He+D->4He+p, T+D->4He+n, 3He+n->T+p'],
+  [/limits magnetic sources to the crust/i, 'Curie isotherm follows thermal structure, can pass below crust in cold lithosphere'],
+  [/horizon is not a surface/i, 'event horizon is a null hypersurface without a material surface'],
+  [/all paths in the relativistic geometry lead inward/i, 'restrict to future-directed causal paths inside the horizon'],
+]
+
+export function scienceContradictionErrors(units) {
+  const errors = []
+  for (const u of units) {
+    const chartVersions = new Set()
+    const walk = (value, path) => {
+      if (typeof value === 'string') {
+        for (const [pattern, label] of SCIENCE_CONTRADICTION_PATTERNS)
+          if (pattern.test(value)) errors.push(`${path}: ${label}`)
+        for (const m of value.matchAll(/Chronostratigraphic Chart v(\d{4}\/\d{2})/g))
+          chartVersions.add(m[1])
+      } else if (Array.isArray(value))
+        value.forEach((v, i) => walk(v, `${path}[${i}]`))
+      else if (value && typeof value === 'object')
+        for (const [k, v] of Object.entries(value)) {
+          if (k === 'code' && path.endsWith('.code')) continue
+          walk(v, `${path}.${k}`)
+        }
+    }
+    walk(u, u.id)
+    if (chartVersions.size > 1)
+      errors.push(`${u.id}: multiple Chronostratigraphic Chart versions ${[...chartVersions].join(', ')}`)
+  }
+  return errors
+}
+
 const PROSPECTIVE_OBSERVATION =
   /\b(?:aims to (?:resolve|image|detect|measure)|would (?:image|resolve)|will (?:detect|image|resolve))\b/i
+
+// Loop 8 quiz gates. Cueing: correct option repeating a 3-word
+// question phrase no distractor shares is answer leakage by
+// wording (reaudit7 E11 Q4; sweep fired exactly that 1 of 1480).
+// Positions: inventory balance per question number, so a sampled
+// positional pattern can be checked against the whole corpus.
+export function quizCueErrors(units) {
+  const errors = []
+  const toks = (s) => String(s).toLowerCase().match(/[a-z0-9]+/g) ?? []
+  const grams = (s) => {
+    const t = toks(s)
+    const out = new Set()
+    for (let i = 0; i + 3 <= t.length; i++) out.add(t.slice(i, i + 3).join(' '))
+    return out
+  }
+  for (const u of units)
+    for (const q of u.quiz ?? []) {
+      const correct = q.options?.[q.answerIndex]
+      if (!correct) continue
+      const shared = new Set([...grams(correct)].filter((g) => grams(q.question).has(g)))
+      q.options.forEach((option, i) => {
+        if (i !== q.answerIndex)
+          for (const g of grams(option)) shared.delete(g)
+      })
+      if (shared.size)
+        errors.push(`${u.id}.quiz.${q.id}: correct option repeats question phrase "${[...shared][0]}" (cueing)`)
+    }
+  return errors
+}
+
+export function quizPositionErrors(units) {
+  const errors = []
+  const byQuestion = new Map()
+  for (const u of units)
+    (u.quiz ?? []).forEach((q, i) => {
+      if (!byQuestion.has(i)) byQuestion.set(i, [0, 0, 0, 0])
+      if (q.answerIndex >= 0 && q.answerIndex < 4)
+        byQuestion.get(i)[q.answerIndex]++
+    })
+  for (const [i, counts] of byQuestion) {
+    const total = counts.reduce((a, b) => a + b, 0)
+    if (total < 40) continue
+    counts.forEach((n, pos) => {
+      const share = n / total
+      if (share < 0.15 || share > 0.35)
+        errors.push(`quiz Q${i + 1} position ${pos}: ${n}/${total} (${(share * 100).toFixed(1)}%) outside 15-35% balance`)
+    })
+  }
+  return errors
+}
+
+// Dated-fact grammar: asOf must be a complete dating phrase, not a
+// fragment trailing off ("NSIDC record since") and not itself
+// prefixed for the old "(as of ...)" render.
+export function datedFactGrammarErrors(units) {
+  const errors = []
+  for (const u of units)
+    for (const [i, fact] of (u.datedFacts ?? []).entries()) {
+      const asOf = String(fact.asOf ?? '').trim()
+      if (!asOf) errors.push(`${u.id}.datedFacts[${i}]: empty asOf`)
+      if (/\b(since|from|to|through|as of)$/i.test(asOf))
+        errors.push(`${u.id}.datedFacts[${i}]: incomplete asOf phrase "${asOf}"`)
+    }
+  return errors
+}
 
 export function datedFactStalenessErrors(units, sources) {
   const errors = []
@@ -1413,6 +1578,36 @@ function selfTest() {
       codeNaReason: 'The quantitative work here is a hand calculation; the diagrams carry the geometry.',
       quiz: [{ id: 'q1', question: 'Rain-on-snow floods are largest when:', options: ['Rain falls on a ripe snowpack', 'The pack is cold and dry'], explanation: '', sourceRefs: [] }],
     })]), 0)
+  // Loop 7 science-contradiction class: each defective phrasing
+  // fires; corrected qualified wording and one chart version pass.
+  const sciBad = [
+    'Late Proterozoic eon, pre-animal',
+    "It is a useful map for dry, low-pressure basaltic systems.",
+    'Removing olivine and pyroxene, typically 40 to 50 weight percent silica, drives melt onward.',
+    'The force water exerts on the bed is boundary shear stress.',
+    'Large storms at high tide produce the worst surges.',
+    'Warming raises the ceiling by roughly 3 to 5 percent.',
+    'Surge, rainfall, size, and speed vary independently.',
+    'Cooling of roughly half a degree per decade in the lower stratosphere.',
+    'The two add for a galaxy with recession and peculiar motion.',
+    'Velocities to large fractions of light speed for quasars.',
+    'Carbon monoxide depletion inside its freeze-out radius.',
+    'Isotopic identity implies the impact must have mixed material.',
+    'Geology requires lower average past dissipation.',
+    'A comet nucleus is inert in the outer system.',
+    'Surveys were largely complete for kilometre-scale objects.',
+    'Spin moves the inner edge and raises efficiency.',
+    'Disk temperature relative to inner edge (log scale)',
+    'Two interstellar objects, 1I and 2I, had been observed.',
+  ]
+  sciBad.forEach((text, i) => expect(`science contradiction ${i + 1} fires`,
+    scienceContradictionErrors([chronUnit({ summary: text })]), 1))
+  expect('science corrected qualified wording passes',
+    scienceContradictionErrors([chronUnit({ summary: 'Prograde spin moves the inner edge inward; surge is the anomaly above the tide and storm tide is the total; redshift factors multiply; CO depletes outside its snow line; a lower past effective dissipation factor (k2/Q) is required.' })]), 0)
+  expect('science two chart versions in one unit fire',
+    scienceContradictionErrors([chronUnit({ summary: 'International Chronostratigraphic Chart v2024/12', datedFacts: [{ fact: 'International Chronostratigraphic Chart v2026/06 ages', asOf: '2026', sourceId: 'old-book' }] })]), 1)
+  expect('science one chart version passes',
+    scienceContradictionErrors([chronUnit({ summary: 'International Chronostratigraphic Chart v2026/06' })]), 0)
   expect('component codeNaReason render fires',
     componentGateErrors({ 'EarthAstronomyApp.tsx': '<section aria-label="Quantitative work"><p>{unit.codeNaReason}</p></section>' }), 1)
   // Dated-fact staleness: prospective EHT wording and edition-year
@@ -1433,6 +1628,46 @@ function selfTest() {
     datedFactStalenessErrors([chronUnit({
       datedFacts: [{ fact: 'Bankfull recurrence near 1.5 years', asOf: '2015 (Dingman 3rd ed.)', sourceId: 'dingman' }],
     })], [{ id: 'dingman', cite: 'Dingman, Physical Hydrology 3rd ed. (Waveland 2015)' }]), 0)
+  // Loop 8 science class: reaudit7 defective phrasings fire,
+  // corrected qualified wording passes.
+  const sci8Bad = [
+    'Chilled margins prove intrusion into cooler solid rock.',
+    'Permafrost is ground frozen at least two consecutive years.',
+    'Sea-ice formation is a freshwater and salt flux to the ocean.',
+    'The surface is 33 degrees warmer than a bare rock.',
+    'Symmetric molecules lack infrared modes.',
+    'Aircraft measure central pressure and maximum winds directly.',
+    'Net removal is one mole of CO2 per mole of silicate weathered.',
+    'M equals m minus five log(d over ten parsecs).',
+    "A giant impact best explains the Moon's size, small core, and Earth-like isotopes.",
+    'Forbidden lines are slow atomic transitions possible only in thin gas.',
+    'The Milky Way is the one galaxy whose stars we can resolve individually and date.',
+    'Free neutrons decayed with 10-minute lifetime.',
+    'Helium-3 plus neutron or deuterium to helium-4.',
+    'Curie depth limits magnetic sources to the crust.',
+    'The horizon is not a surface.',
+    'Inside, all paths in the relativistic geometry lead inward.',
+  ]
+  sci8Bad.forEach((text, i) => expect(`science8 contradiction ${i + 1} fires`,
+    scienceContradictionErrors([chronUnit({ summary: text })]), 1))
+  expect('science8 corrected wording passes',
+    scienceContradictionErrors([chronUnit({ summary: 'Permafrost remains at or below 0C for two years; freezing removes freshwater and rejects salt; the horizon is a null hypersurface with no material surface; neutron mean life is about 880 seconds.' })]), 0)
+  expect('quiz cue correct-option phrase repeat fires',
+    quizCueErrors([chronUnit({ quiz: [{ id: 'q4', question: 'A tabular intrusion parallel to bedding is a:', options: ['Dike', 'Sill parallel to bedding', 'Batholith', 'Neck'], answerIndex: 1 }] })]), 1)
+  expect('quiz cue names-only options pass',
+    quizCueErrors([chronUnit({ quiz: [{ id: 'q4', question: 'A tabular intrusion parallel to bedding is a:', options: ['Dike', 'Sill', 'Batholith', 'Neck'], answerIndex: 1 }] })]), 0)
+  expect('quiz position imbalance fires',
+    quizPositionErrors(Array.from({ length: 40 }, (_, i) => chronUnit({ id: `E${String(i + 1).padStart(2, '0')}`, quiz: [{ id: 'q1', question: 'Q?', options: ['a', 'b', 'c', 'd'], answerIndex: 0 }] }))), 1)
+  expect('quiz position balance passes',
+    quizPositionErrors(Array.from({ length: 40 }, (_, i) => chronUnit({ id: `E${String(i + 1).padStart(2, '0')}`, quiz: [{ id: 'q1', question: 'Q?', options: ['a', 'b', 'c', 'd'], answerIndex: i % 4 }] }))), 0)
+  expect('dated-fact incomplete asOf fires',
+    datedFactGrammarErrors([chronUnit({ datedFacts: [{ fact: 'Low years', asOf: 'NSIDC record since', sourceId: 'x' }] })]), 1)
+  expect('dated-fact complete asOf passes',
+    datedFactGrammarErrors([chronUnit({ datedFacts: [{ fact: 'Low years', asOf: 'NSIDC observations through 1 March 2025', sourceId: 'x' }] })]), 0)
+  expect('component as-of prefix fires',
+    componentGateErrors({ 'EarthAstronomyApp.tsx': '<span>(as of {fact.asOf}; cite)</span>' }), 1)
+  expect('readability floor residue fires',
+    residueClassErrors([chronUnit({ sources: [{ sourceId: 'x', note: 'Plain-entry readability floor.' }] })]), 1)
   // Heading/content mismatch: E42 old arrangement fires; corrected
   // arrangement (headings over their own bullets) passes.
   const headingUnit = (evidenceBullets, quantitativeBullets) => chronUnit({
@@ -1483,7 +1718,11 @@ if (isMain) {
     ...citationChronologyErrors(units, sources),
     ...editorialResidueErrors(units),
     ...residueClassErrors(units),
+    ...scienceContradictionErrors(units),
     ...datedFactStalenessErrors(units, sources),
+    ...quizCueErrors(units),
+    ...quizPositionErrors(units),
+    ...datedFactGrammarErrors(units),
     ...headingContentErrors(units),
     ...crossUnitReferenceErrors(units),
     ...(metaArg >= 0

@@ -195,7 +195,11 @@ function wrapLabel(label: string, width: number): string[] {
   const lines: string[] = []
   let line = ''
   for (const word of words) {
-    if (line && (line + ' ' + word).length > width) {
+    if (word.length > width) {
+      if (line) lines.push(line)
+      for (let i = 0; i < word.length; i += width) lines.push(word.slice(i, i + width))
+      line = ''
+    } else if (line && (line + ' ' + word).length > width) {
       lines.push(line)
       line = word
     } else {
@@ -234,7 +238,7 @@ function layoutTree(
   }
   return {
     label,
-    lines: wrapLabel(label, 17),
+    lines: wrapLabel(label, Math.max(8, Math.floor((Math.min(leafWidth - 8, 184) - 14) / 9.6))),
     x,
     y: depth * levelHeight + levelHeight / 2,
     children,
@@ -260,7 +264,9 @@ function TreeSvg({ root }: { root: MathTreeNode }) {
   const depth = treeDepth(root)
   const leafWidth = Math.max(110, W / leaves)
   const width = Math.max(W, leaves * leafWidth)
-  const levelHeight = 96
+  const probe = layoutTree(root, 0, { leaf: 0 }, leafWidth, 96)
+  const maxLines = Math.max(1, ...(() => { const acc: number[] = []; const w = (n: LaidOutNode) => { acc.push(n.lines.length); n.children.forEach(w) }; w(probe); return acc })())
+  const levelHeight = Math.max(96, 34 + maxLines * 19 + 24)
   const height = depth * levelHeight + 16
   const laid = layoutTree(root, 0, { leaf: 0 }, leafWidth, levelHeight)
   const nodes: LaidOutNode[] = []
@@ -331,7 +337,8 @@ function FlowSvg({
   layer.forEach((l, i) => byLayer[l].push(i))
   const colWidth = Math.max(150, W / layers)
   const width = Math.max(W, layers * colWidth)
-  const rowHeight = 104
+  const flowPerLine = Math.max(8, Math.floor((Math.min(colWidth - 16, 190) - 14) / 9.6))
+  const rowHeight = Math.max(104, 34 + Math.max(1, ...data.nodes.map((n) => wrapLabel(n, flowPerLine).length)) * 19 + 24)
   const height = Math.max(...byLayer.map((l) => l.length)) * rowHeight + 24
   const pos = data.nodes.map((_, i) => {
     const l = layer[i]
@@ -393,7 +400,7 @@ function FlowSvg({
         )
       })}
       {data.nodes.map((node, i) => {
-        const lines = wrapLabel(node, 15)
+        const lines = wrapLabel(node, flowPerLine)
         const boxW = Math.min(colWidth - 16, 190)
         return (
           <g key={i}>

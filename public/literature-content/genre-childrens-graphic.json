@@ -536,8 +536,12 @@
        ]
       },
       {
-       "text": "Magazine publication suited self-contained cases that could be read in any order.",
+       "text": "Poe's Dupin tales of 1841-44 — 'The Murders in the Rue Morgue', 'The Mystery of Marie Rogêt', and 'The Purloined Letter' — set the template Doyle inherits: a brilliant amateur, an admiring companion-narrator, baffled police, and reasoning performed for the reader. Magazine publication then suited the self-contained cases that followed.",
        "sourceRefs": [
+        {
+         "sourceId": "primary-texts",
+         "locator": "'The Murders in the Rue Morgue' (1841), opening essay on analysis and Dupin's introduction"
+        },
         {
          "sourceId": "knight",
          "locator": "ch. 1, 'Beginnings'; ch. 2, 'The Development of Detection'"
@@ -545,7 +549,7 @@
        ]
       },
       {
-       "text": "Christie's 1926 narrator twist tested the fair-play contract and remains a reference point for its limits.",
+       "text": "Christie's The Murder of Roger Ackroyd (1926) tested the fair-play contract from inside the narration: Dr Sheppard, the Watson-like narrator, withholds his own part in the crime, so the clues shown to the reader are filtered by the culprit — a limit case for what 'shown' means.",
        "sourceRefs": [
         {
          "sourceId": "knight",
@@ -563,7 +567,7 @@
        "text": "Watson's admiration frames Holmes's deductions as performance, delaying explanation to create wonder.",
        "sourceRefs": [
         {
-         "sourceId": "doyle",
+         "sourceId": "primary-texts",
          "locator": "“A Scandal in Bohemia”"
         }
        ]
@@ -572,17 +576,17 @@
        "text": "In “A Scandal in Bohemia,” Irene Adler outwits Holmes, qualifying the myth of the infallible detective.",
        "sourceRefs": [
         {
-         "sourceId": "doyle",
+         "sourceId": "primary-texts",
          "locator": "“A Scandal in Bohemia”"
         }
        ]
       },
       {
-       "text": "Clues such as mud, ash, or a timetable are ordinary details promoted into evidence by the detective's gaze.",
+       "text": "In Poe's 'The Murders in the Rue Morgue', the locked fourth-floor room, the witnesses who disagree about the voice's language, and a nail that only looks fastened are ordinary details promoted into evidence: Dupin reads them against the police assumption that the killer must be human and must have left by the door.",
        "sourceRefs": [
         {
-         "sourceId": "doyle",
-         "locator": "the Adventures stories, clue episodes"
+         "sourceId": "primary-texts",
+         "locator": "'The Murders in the Rue Morgue', newspaper reports and Dupin's inspection of the room"
         }
        ]
       }
@@ -611,11 +615,11 @@
        ]
       },
       {
-       "text": "Red herrings are not random: they must be plausible enough to absorb suspicion without cheating.",
+       "text": "Japanese honkaku, 'orthodox' detective fiction, makes the puzzle contract explicit: the investigation's logical reconstruction is the centre, clues are fairly shown, and the solution must be reachable by deduction — as in Yokomizo's The Honjin Murders (1946), where a locked-room killing at a wedding is solved from physical traces and testimony rather than a late revelation. Kawana traces this orthodox ideal, against 'unorthodox' (henkaku) sensationalism, in interwar Japanese debates.",
        "sourceRefs": [
         {
-         "sourceId": "knight",
-         "locator": "ch. 1, 'Beginnings'; ch. 2, 'The Development of Detection'"
+         "sourceId": "japanese-crime-studies",
+         "locator": "Introduction, 'Detective Fiction, Diphtheria, and Modernity', on orthodox (honkaku) and unorthodox (henkaku) detective fiction"
         }
        ]
       }
@@ -644,11 +648,11 @@
        ]
       },
       {
-       "text": "Tzvetan Todorov's typology separates whodunit, thriller, and suspense by how knowledge is distributed.",
+       "text": "Scandinavian noir, in Barry Forshaw's survey, runs from Sjöwall and Wahlöö's Martin Beck police procedurals through Henning Mankell's Wallander to Stieg Larsson: the investigation exposes cracks in the Swedish welfare-state ideal — institutions, social damage, and compromised investigators carry weight the classic puzzle gave to clueing alone.",
        "sourceRefs": [
         {
-         "sourceId": "todorov-detective",
-         "locator": "'The Typology of Detective Fiction', in The Poetics of Prose, trans. Richard Howard"
+         "sourceId": "forshaw-noir",
+         "locator": "'Crime and the Left'; 'The Cracks Appear: Henning Mankell'; 'Last Orders: The Larsson Phenomenon'"
         }
        ]
       }
@@ -668,15 +672,15 @@
        ]
       },
       {
-       "text": "Translated traditions reach Anglophone readers unevenly: Silver's study ends in 1937, before postwar honkaku, so claims about honkaku here rest on named translated examples such as Yokomizo's The Honjin Murders (trans. Louise Heal Kawai), not on Silver.",
+       "text": "Translated traditions reach Anglophone readers unevenly: Silver's and Kawana's studies centre on the decades before and around the Second World War, so the definition of honkaku here rests on Kawana's account of the orthodox/unorthodox debate, and its postwar life is illustrated by a named translated example, Yokomizo's The Honjin Murders (trans. Louise Heal Kawai), not by either study alone.",
        "sourceRefs": [
         {
-         "sourceId": "doyle",
-         "locator": "Yokomizo, The Honjin Murders, trans. Louise Heal Kawai, opening chapters"
+         "sourceId": "japanese-crime-studies",
+         "locator": "Introduction, 'Detective Fiction, Diphtheria, and Modernity'"
         },
         {
-         "sourceId": "silver-japanese",
-         "locator": "Introduction (coverage ends in 1937)"
+         "sourceId": "japanese-crime-studies",
+         "locator": "Introduction (coverage 1868-1937)"
         }
        ]
       }
@@ -733,13 +737,6 @@
      "kind": "academic-book"
     },
     {
-     "id": "doyle",
-     "title": "The Adventures of Sherlock Holmes (1892); The Murder of Roger Ackroyd (1926); The Honjin Murders, trans. Louise Heal Kawai; Japanese Tales of Mystery and Imagination, trans. James B. Harris",
-     "author": "Arthur Conan Doyle; Agatha Christie; Seishi Yokomizo, trans. Louise Heal Kawai; Edogawa Ranpo, trans. James B. Harris",
-     "publisher": "Project Gutenberg (Doyle, public domain); library copies, brief quotation (Christie; Yokomizo trans. Louise Heal Kawai; Ranpo trans. James B. Harris)",
-     "kind": "primary-text"
-    },
-    {
      "id": "forshaw-noir",
      "title": "Death in a Cold Climate: A Guide to Scandinavian Crime Fiction",
      "author": "Barry Forshaw",
@@ -747,10 +744,17 @@
      "kind": "academic-book"
     },
     {
-     "id": "silver-japanese",
-     "title": "Purloined Letters: Cultural Borrowing and Japanese Crime Literature, 1868-1937",
-     "author": "Mark Silver",
-     "publisher": "University of Hawaii Press",
+     "id": "primary-texts",
+     "title": "Edgar Allan Poe, the Dupin tales (1841-44); Arthur Conan Doyle, The Adventures of Sherlock Holmes (1892); Agatha Christie, The Murder of Roger Ackroyd (1926); Seishi Yokomizo, The Honjin Murders, trans. Louise Heal Kawai; Edogawa Ranpo, Japanese Tales of Mystery and Imagination, trans. James B. Harris",
+     "author": "Edgar Allan Poe; Arthur Conan Doyle; Agatha Christie; Seishi Yokomizo, trans. Louise Heal Kawai; Edogawa Ranpo, trans. James B. Harris",
+     "publisher": "Project Gutenberg (Poe and Doyle, public domain); library copies, brief quotation (Christie; Yokomizo trans. Louise Heal Kawai; Ranpo trans. James B. Harris)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "japanese-crime-studies",
+     "title": "Sari Kawana, Murder Most Modern: Detective Fiction and Japanese Culture (University of Minnesota Press, 2008); Mark Silver, Purloined Letters: Cultural Borrowing and Japanese Crime Literature, 1868-1937 (University of Hawai'i Press, 2008)",
+     "author": "Sari Kawana; Mark Silver",
+     "publisher": "University of Minnesota Press, 2008; University of Hawai'i Press, 2008",
      "kind": "academic-book"
     }
    ],
@@ -783,8 +787,8 @@
      "back": "Japanese orthodox puzzle mystery prizing logical construction and fair clueing.",
      "sourceRefs": [
       {
-       "sourceId": "doyle",
-       "locator": "Yokomizo, The Honjin Murders, trans. Louise Heal Kawai, opening chapters"
+       "sourceId": "japanese-crime-studies",
+       "locator": "Introduction, 'Detective Fiction, Diphtheria, and Modernity', on orthodox (honkaku) detective fiction"
       }
      ]
     },
@@ -794,7 +798,7 @@
      "back": "His admiration stages deduction as performance and delays its explanation.",
      "sourceRefs": [
       {
-       "sourceId": "doyle",
+       "sourceId": "primary-texts",
        "locator": "“A Scandal in Bohemia”"
       }
      ]
@@ -817,7 +821,7 @@
      "sourceRefs": [
       {
        "sourceId": "forshaw-noir",
-       "locator": "Introduction"
+       "locator": "Introduction; 'Crime and the Left'; 'The Cracks Appear: Henning Mankell'"
       }
      ]
     }
@@ -827,10 +831,10 @@
      "id": "GE2-Q1",
      "question": "Todorov's whodunit contains which pair of stories?",
      "options": [
-      "Childhood story and adult memoir combined",
-      "Crime story and investigation story together",
-      "Journey and homecoming stories in parallel",
-      "Love story and war story told in parallel"
+      "Two investigation stories, police and amateur, with no earlier crime story to reconstruct",
+      "A hidden story of the crime and the investigation story that reconstructs it",
+      "An investigation story told first, then the crime story repeated unchanged by the culprit",
+      "A crime story in one volume and its investigation story in a sequel volume"
      ],
      "correct": 1,
      "explanation": "The investigation reconstructs the earlier, hidden story of the crime.",
@@ -845,12 +849,12 @@
      "id": "GE2-Q2",
      "question": "Fair play in golden-age detection means what?",
      "options": [
+      "Clues are available before the solution is revealed",
       "Violence is kept largely off the page",
       "The detective never makes a mistaken guess",
-      "The culprit is the least likely person present",
-      "Clues are available before the solution is revealed"
+      "The culprit is the least likely person present"
      ],
-     "correct": 3,
+     "correct": 0,
      "explanation": "Readers must in principle be able to solve from shown evidence.",
      "sourceRefs": [
       {
@@ -869,10 +873,10 @@
       "Confesses to a murder she did not commit"
      ],
      "correct": 1,
-     "explanation": "Adler anticipates Holmes's disguise and leaves with the photograph.",
+     "explanation": "Holmes's disguise and staged fire alarm at first deceive Adler into revealing the photograph's hiding place; her letter says she grew suspicious only afterwards, then outwits him, leaves, and keeps the photograph, leaving him her portrait instead.",
      "sourceRefs": [
       {
-       "sourceId": "doyle",
+       "sourceId": "primary-texts",
        "locator": "“A Scandal in Bohemia”"
       }
      ]
@@ -890,8 +894,8 @@
      "explanation": "Honkaku means orthodox, puzzle-centred detective fiction.",
      "sourceRefs": [
       {
-       "sourceId": "doyle",
-       "locator": "Yokomizo, The Honjin Murders, trans. Louise Heal Kawai, opening chapters"
+       "sourceId": "japanese-crime-studies",
+       "locator": "Introduction, 'Detective Fiction, Diphtheria, and Modernity', on orthodox (honkaku) detective fiction"
       }
      ]
     },
@@ -900,11 +904,11 @@
      "question": "Moretti links clue-reading to which broader belief?",
      "options": [
       "Detectives explain solutions to clients",
-      "Signs can be decoded and order restored",
       "Evidence misleads readers in modern city life generally",
+      "Signs can be decoded and order restored",
       "Readers prefer endings left unresolved"
      ],
-     "correct": 1,
+     "correct": 2,
      "explanation": "Clues rehearse confidence in legible signs and restored order.",
      "sourceRefs": [
       {
@@ -927,7 +931,7 @@
      "sourceRefs": [
       {
        "sourceId": "forshaw-noir",
-       "locator": "Introduction"
+       "locator": "Introduction; 'Crime and the Left'; 'The Cracks Appear: Henning Mankell'"
       }
      ]
     }
@@ -982,6 +986,10 @@
      {
       "sourceId": "knight",
       "locator": "ch. 2, 'The Development of Detection', section 'Detective Apotheosis: Sherlock Holmes'"
+     },
+     {
+      "sourceId": "primary-texts",
+      "locator": "“A Scandal in Bohemia”, Adler's letter and the portrait she leaves"
      }
     ]
    }

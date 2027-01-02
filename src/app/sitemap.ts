@@ -1,69 +1,53 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
-import {
-  isBiologyHost,
-  isArtHost,
-  isCookingHost,
-  isEarthAstronomyHost,
-  isEconomicsHost,
-  isEtchHost,
-  isGeographyHost,
-  isHistoryHost,
-  isMathHost,
-  isLiteratureHost,
-  isFaithTechHost,
-  isLifeHost,
-  isApologeticsHost,
-  isTravelHost,
-  isPhysicsHost,
-  mainSiteForHost,
-} from '@/lib/study/hosts'
+import registry from '@/lib/surface-registry.json'
 
-// Per-host sitemap: both apexes are production and mirror each
-// other, so each serves a sitemap naming its own domain
-// (paulpan.net -> https://paulpan.net, panpaul.com ->
-// https://panpaul.com), derived from the request host like every
-// other link. Homepage and Sites Hub are indexable; the subdomain
-// surfaces are public but noindex and stay out, and the retired
-// /blog route (clean 404 on both apexes) is not listed.
+// Per-host sitemap derived from the surface registry
+// (src/lib/surface-registry.json), the single source of truth for
+// main hosts, subdomains, status, and indexability. Both apexes
+// are production and mirror each other, so each serves a sitemap
+// naming its own domain. Only a live, indexable surface lists its
+// own URLs; live noindex surfaces, the owner-only surface,
+// not-live surfaces, and unknown hosts get an empty sitemap —
+// never the apex homepage under a surface/unknown URL.
 export const dynamic = 'force-dynamic'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const host = (await headers()).get('host') ?? ''
-  // Noindex surface hosts: every page intentionally noindex, so
-  // the honest sitemap is empty — not the apex homepage under a
-  // surface URL (Dec 30 audit).
-  if (
-    isEtchHost(host) ||
-    isCookingHost(host) ||
-    isGeographyHost(host) ||
-    isHistoryHost(host) ||
-    isMathHost(host) ||
-    isBiologyHost(host) ||
-    isLiteratureHost(host) ||
-    isArtHost(host) ||
-    isFaithTechHost(host) ||
-    isApologeticsHost(host) ||
-    isTravelHost(host) ||
-    isEarthAstronomyHost(host) ||
-    isPhysicsHost(host) ||
-    isEconomicsHost(host)
-  )
+  const host = ((await headers()).get('host') ?? '')
+    .toLowerCase()
+    .split(':')[0]
+  const { mainHosts, surfaces } = registry
+  const apex = mainHosts.find((m) => host === m || host === `www.${m}`)
+  const isDev =
+    host === 'localhost' ||
+    host === '127.0.0.1' ||
+    host.endsWith('.workers.dev')
+  if (apex || isDev) {
+    const domain = apex ?? mainHosts[0]
+    return [
+      { url: `https://${domain}` },
+      { url: `https://${domain}${registry.sitesHubRoute}` },
+    ]
+  }
+  const domain = mainHosts.find((m) => host.endsWith(`.${m}`))
+  const surface = domain
+    ? surfaces.find((s) => host === `${s.subdomain}.${domain}`)
+    : undefined
+  if (!surface || !domain || surface.status !== 'live' || !surface.indexable)
     return []
-  const { domain } = mainSiteForHost(host)
-  if (isLifeHost(host)) {
-    // Practical Life is public and indexable (owner-approved plan
-    // default): its sitemap names the life origin paired with the
-    // serving domain, derived from the registry summaries.
+  const origin = `https://${surface.subdomain}.${domain}`
+  if (surface.id === 'life') {
+    // Practical Life module URLs derive from its content summaries.
     const { LIFE_SUMMARIES, LIFE_TRACKS } = await import('@/lib/life/content')
-    const origin = `https://life.${domain}`
     return [
       { url: origin },
       { url: `${origin}/life/review` },
       { url: `${origin}/life/sources` },
       ...LIFE_TRACKS.map((t) => ({ url: `${origin}/life/${t.slug}` })),
-      ...LIFE_SUMMARIES.map((m) => ({ url: `${origin}/life/${m.trackSlug}/${m.id}` })),
+      ...LIFE_SUMMARIES.map((m) => ({
+        url: `${origin}/life/${m.trackSlug}/${m.id}`,
+      })),
     ]
   }
-  return [{ url: `https://${domain}` }, { url: `https://${domain}/sites` }]
+  return [{ url: origin }]
 }

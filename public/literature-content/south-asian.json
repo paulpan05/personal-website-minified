@@ -1516,25 +1516,25 @@
    "entry": {
     "invitation": "Watch a king fail to recognise the woman he married, and ask why the audience savours the pain of the scene.",
     "whyItMatters": "Sanskrit poetics offers a major alternative to Greek theories of drama. Rasa explains art as tasted emotion, refined by form and shared by prepared spectators.",
-    "shortAnswer": "Kalidasa's Shakuntala tells of King Dushyanta, who loves and marries Shakuntala in a forest hermitage, forgets her through a curse, rejects her at court, and recovers his memory when the lost ring is found, and is reunited with her. The play mixes Sanskrit and Prakrit speech, prose and verse, comedy through the king's jester friend, and lyrical nature imagery. Bharata's Natyashastra and later commentators explain such theatre through rasa, literally flavour or juice: emotions presented on stage — love, sorrow, wonder, heroism — are relished by a trained spectator as aesthetic experience, not suffered as personal pain. The aim is neither purging emotion nor copying life exactly. It is tasting a shaped feeling in company, until recognition, of a character and of one's own capacity to feel, becomes the pleasure.",
+    "shortAnswer": "Kalidasa's Shakuntala tells of King Dushyanta, who meets Shakuntala in a forest hermitage in Act 1, agrees a gandharva marriage — marriage by mutual consent — with her in Act 3, and leaves her before Act 4; a curse then makes him forget her, he rejects her at court in Act 5, and memory returns when the lost ring is found, before the Act 7 reunion. The play mixes Sanskrit and Prakrit speech, prose and verse, comedy through the king's jester friend (the vidushaka, who first enters in Act 2), and lyrical nature imagery. Bharata's Natyashastra and later commentators explain such theatre through rasa, literally flavour or juice: emotions presented on stage — love, sorrow, wonder, heroism — are relished by a trained spectator as aesthetic experience, not suffered as personal pain. The contrast is not with a crude purging of emotion or an exact copying of life: Aristotle's catharsis is itself read variously as purgation, purification, or clarification, and his mimesis is representation of action, not transcription. Rasa theory's distinctive claim is that tasting shaped feeling, in company, until recognition — of a character and of one's own capacity to feel — is itself the pleasure and the point.",
     "canSay": [
      "Rasa is relished aesthetic emotion, not raw personal feeling.",
      "Shakuntala joins romance, forgetting, recognition, and lyrical nature.",
      "Language choice on stage marks status, gender, and intimacy."
     ],
     "shouldNotClaim": [
-     "That rasa is simply Aristotle's catharsis under another name.",
+     "That rasa is simply Aristotle's catharsis under another name, or that catharsis plainly means purging and mimesis exact copying.",
      "That Miller's English lines reproduce Kalidasa's Sanskrit and Prakrit textures."
     ],
-    "sixtySeconds": "A curse makes a king forget his wife, and a ring restores recognition. Sanskrit theory calls the audience's savoured emotion rasa. The play is for tasting shaped feeling, not merely copying life."
+    "sixtySeconds": "A curse makes a king forget his wife, and a ring restores recognition. Sanskrit theory calls the audience's savoured emotion rasa: the play is for tasting shaped feeling, with relishing — not representation alone — as its end."
    },
    "primary": {
     "work": "Kalidasa, Shakuntala excerpts; Bharata, Natyashastra chapters 6-7 excerpts",
-    "edition": "Shakuntala trans. Barbara Stoler Miller, Theatre of Memory (Columbia UP, 1984); Natyashastra excerpts in Pollock, A Rasa Reader (Columbia UP, 2016), brief quotation",
+    "edition": "Shakuntala trans. Barbara Stoler Miller, in Theater of Memory: The Plays of Kalidasa (Columbia UP, 1984); Natyashastra excerpts in Pollock, A Rasa Reader (Columbia UP, 2016), brief quotation",
     "translator": "Barbara Stoler Miller; Sheldon Pollock (rasa texts)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read Shakuntala Acts 1, 5, and 7 (hermitage, rejection, recognition) in Miller and Natyashastra chapters 6-7 on rasa in Pollock's Rasa Reader, from library copies. No open scholarly translation is assigned for long quotation here, so paraphrase in your own words and quote only briefly."
+    "readingNote": "Read Shakuntala Acts 1, 3, 4, 5, and 7 (meeting, agreed gandharva marriage, curse and parting, rejection, recognition) in Miller's translation and Natyashastra chapters 6-7 on rasa in Pollock's Rasa Reader, from library copies. No open scholarly translation is assigned for long quotation here, so paraphrase in your own words and quote only briefly."
    },
    "sections": [
     {
@@ -1546,7 +1546,7 @@
        "sourceRefs": [
         {
          "sourceId": "miller-theatre-memory",
-         "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+         "locator": "Miller, 'Kalidasa's World and His Plays' (introductory essay)"
         }
        ]
       },
@@ -1555,7 +1555,7 @@
        "sourceRefs": [
         {
          "sourceId": "miller-theatre-memory",
-         "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+         "locator": "Gerow, 'Sanskrit Dramatic Theory and Kalidasa's Plays' (introductory essay)"
         }
        ]
       },
@@ -1564,7 +1564,7 @@
        "sourceRefs": [
         {
          "sourceId": "gerow-indian-poetics",
-         "locator": "introduction, on Indian poetics as a systematic tradition"
+         "locator": "§1, 'Introduction'; §7, 'Natyasastra: Rasa in Dramatic Criticism'"
         }
        ]
       }
@@ -1584,8 +1584,12 @@
        ]
       },
       {
-       "text": "Shakuntala's rejection at court is painful partly because the audience remembers what the cursed king cannot.",
+       "text": "Shakuntala's rejection at court is painful partly because the audience remembers the Act 1 meeting, the marriage agreed in Act 3, and the curse and parting of Act 4, which the cursed king cannot.",
        "sourceRefs": [
+        {
+         "sourceId": "miller-theatre-memory",
+         "locator": "Shakuntala, Acts 3-4 (marriage agreed; curse and parting)"
+        },
         {
          "sourceId": "miller-theatre-memory",
          "locator": "Shakuntala, Act 5 (rejection at court)"
@@ -1617,11 +1621,11 @@
        ]
       },
       {
-       "text": "The vidushaka, the king's jester companion, punctures royal dignity and gives exposition a comic register.",
+       "text": "The vidushaka, the king's jester companion, first enters in Act 2; he punctures royal dignity and gives exposition a comic register.",
        "sourceRefs": [
         {
          "sourceId": "miller-theatre-memory",
-         "locator": "Shakuntala, Acts 1-2 (vidushaka scenes)"
+         "locator": "Shakuntala, Act 2 (the vidushaka's first entrance)"
         }
        ]
       },
@@ -1630,7 +1634,7 @@
        "sourceRefs": [
         {
          "sourceId": "pollock-rasa-reader",
-         "locator": "Bharata, Natyashastra Chapter 6 (in Pollock)"
+         "locator": "ch. 1, §1, 'The Basis of Rasa Theory in Drama: Treatise on Drama of Bharata'"
         }
        ]
       }
@@ -1641,11 +1645,15 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Pollock's Rasa Reader shows commentators debating how rasa is produced and who can experience it.",
+       "text": "Pollock's Rasa Reader shows commentators debating how rasa is produced and who can experience it — Bhatta Nayaka and Abhinavagupta move it toward the prepared spectator.",
        "sourceRefs": [
         {
          "sourceId": "pollock-rasa-reader",
-         "locator": "introduction, on rasa, its production, and the prepared spectator"
+         "locator": "Introduction, 'An Intellectual History of Rasa'"
+        },
+        {
+         "sourceId": "pollock-rasa-reader",
+         "locator": "ch. 3, 'An Aesthetics Revolution'; ch. 4, 'Abhinavagupta and His School'"
         }
        ]
       },
@@ -1654,7 +1662,7 @@
        "sourceRefs": [
         {
          "sourceId": "gerow-indian-poetics",
-         "locator": "introduction, on Indian poetics as a systematic tradition"
+         "locator": "§1, 'Introduction'; §7, 'Natyasastra: Rasa in Dramatic Criticism'; §12, 'Abhinavagupta'"
         }
        ]
       },
@@ -1663,7 +1671,7 @@
        "sourceRefs": [
         {
          "sourceId": "miller-theatre-memory",
-         "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+         "locator": "Miller, 'Kalidasa's World and His Plays' (introductory essay)"
         }
        ]
       }
@@ -1678,7 +1686,7 @@
        "sourceRefs": [
         {
          "sourceId": "miller-theatre-memory",
-         "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+         "locator": "Gitomer, 'The Theater in Kalidasa's Art' (introductory essay)"
         }
        ]
       },
@@ -1687,7 +1695,11 @@
        "sourceRefs": [
         {
          "sourceId": "pollock-rasa-reader",
-         "locator": "Bharata, Natyashastra Chapters 6-7 (in Pollock)"
+         "locator": "ch. 1, §1, 'The Basis of Rasa Theory in Drama: Treatise on Drama of Bharata'"
+        },
+        {
+         "sourceId": "pollock-rasa-reader",
+         "locator": "ch. 1, §5, Rudrata, 'There Are No Rules for the Number of Rasas'"
         }
        ]
       },
@@ -1696,7 +1708,7 @@
        "sourceRefs": [
         {
          "sourceId": "miller-theatre-memory",
-         "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+         "locator": "Gerow, 'Sanskrit Dramatic Theory and Kalidasa's Plays' (introductory essay)"
         }
        ]
       }
@@ -1731,21 +1743,28 @@
      "id": "pollock-rasa-reader",
      "title": "A Rasa Reader: Classical Indian Aesthetics",
      "author": "Sheldon Pollock, ed. and trans.",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press, 2016",
      "kind": "academic-book"
     },
     {
      "id": "gerow-indian-poetics",
      "title": "Indian Poetics",
      "author": "Edwin Gerow",
-     "publisher": "Harrassowitz",
+     "publisher": "Otto Harrassowitz, 1977",
      "kind": "academic-book"
     },
     {
      "id": "miller-theatre-memory",
-     "title": "Theatre of Memory: The Plays of Kalidasa",
-     "author": "Barbara Stoler Miller, trans.",
-     "publisher": "Columbia University Press",
+     "title": "Theater of Memory: The Plays of Kalidasa",
+     "author": "Barbara Stoler Miller, ed.; Shakuntala trans. Barbara Stoler Miller",
+     "publisher": "Columbia University Press, 1984",
+     "kind": "primary-text"
+    },
+    {
+     "id": "aristotle-poetics-butcher",
+     "title": "Poetics, trans. S. H. Butcher (1895)",
+     "author": "Aristotle, trans. S. H. Butcher (1895)",
+     "publisher": "Project Gutenberg / Perseus Digital Library",
      "kind": "primary-text"
     }
    ],
@@ -1757,18 +1776,22 @@
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
-       "locator": "Bharata, Natyashastra Chapter 6 (in Pollock)"
+       "locator": "ch. 1, §1, 'The Basis of Rasa Theory in Drama: Treatise on Drama of Bharata'"
       }
      ]
     },
     {
      "id": "SA4-C2",
      "front": "How does rasa differ from catharsis?",
-     "back": "It savours shaped feeling rather than purging emotion through pity and fear.",
+     "back": "Rasa is shaped feeling relished by a prepared spectator. Catharsis is not a settled synonym for purging — it is read as purgation, purification, or clarification — and mimesis is representation of action, not exact copying.",
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
-       "locator": "introduction, on rasa, its production, and the prepared spectator"
+       "locator": "Introduction, 'An Intellectual History of Rasa'"
+      },
+      {
+       "sourceId": "aristotle-poetics-butcher",
+       "locator": "ch. 6, definition of tragedy"
       }
      ]
     },
@@ -1786,11 +1809,11 @@
     {
      "id": "SA4-C4",
      "front": "What does the vidushaka do?",
-     "back": "Provides comedy, exposition, and a deflating companion voice for the king.",
+     "back": "First entering in Act 2, he provides comedy, exposition, and a deflating companion voice for the king.",
      "sourceRefs": [
       {
        "sourceId": "miller-theatre-memory",
-       "locator": "Shakuntala, Acts 1-2 (vidushaka scenes)"
+       "locator": "Shakuntala, Act 2 (the vidushaka's first entrance)"
       }
      ]
     },
@@ -1801,7 +1824,7 @@
      "sourceRefs": [
       {
        "sourceId": "miller-theatre-memory",
-       "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+       "locator": "Gerow, 'Sanskrit Dramatic Theory and Kalidasa's Plays' (introductory essay)"
       }
      ]
     },
@@ -1812,7 +1835,11 @@
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
-       "locator": "introduction, on rasa, its production, and the prepared spectator"
+       "locator": "Introduction, 'An Intellectual History of Rasa'"
+      },
+      {
+       "sourceId": "pollock-rasa-reader",
+       "locator": "ch. 3, 'An Aesthetics Revolution' (Bhatta Nayaka)"
       }
      ]
     }
@@ -1832,7 +1859,7 @@
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
-       "locator": "Bharata, Natyashastra Chapter 6 (in Pollock)"
+       "locator": "ch. 1, §1, 'The Basis of Rasa Theory in Drama: Treatise on Drama of Bharata'"
       }
      ]
     },
@@ -1846,11 +1873,11 @@
       "The audience has forgotten the hermitage scenes"
      ],
      "correct": 0,
-     "explanation": "Dramatic irony makes memory itself the wound.",
+     "explanation": "Dramatic irony makes memory itself the wound: the audience holds the Act 3 marriage and Act 4 curse that the king has lost.",
      "sourceRefs": [
       {
        "sourceId": "miller-theatre-memory",
-       "locator": "Shakuntala, Act 5 (rejection at court)"
+       "locator": "Shakuntala, Acts 3-5 (marriage agreed; curse; rejection)"
       }
      ]
     },
@@ -1868,7 +1895,7 @@
      "sourceRefs": [
       {
        "sourceId": "miller-theatre-memory",
-       "locator": "Shakuntala, Acts 1-2 (vidushaka scenes)"
+       "locator": "Shakuntala, Act 2 (the vidushaka's first entrance)"
       }
      ]
     },
@@ -1877,16 +1904,16 @@
      "question": "Verse set pieces that pause the action serve, in rasa terms, to:",
      "options": [
       "Let feeling be savoured and refined",
-      "Summarise tax policy for the audience",
-      "Hide weaknesses in the plot construction",
-      "Give actors time to change their costumes"
+      "Advance the plot by revealing a secret the king has concealed",
+      "Mark a change of place from the hermitage to the court",
+      "Give the vidushaka a solo turn of comic improvisation"
      ],
      "correct": 0,
      "explanation": "Savouring is the purpose, not an interruption of it.",
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
-       "locator": "Bharata, Natyashastra Chapter 6 (in Pollock)"
+       "locator": "ch. 1, §1, 'The Basis of Rasa Theory in Drama: Treatise on Drama of Bharata'"
       }
      ]
     },
@@ -1904,7 +1931,11 @@
      "sourceRefs": [
       {
        "sourceId": "pollock-rasa-reader",
-       "locator": "introduction, on rasa, its production, and the prepared spectator"
+       "locator": "Introduction, 'An Intellectual History of Rasa'"
+      },
+      {
+       "sourceId": "pollock-rasa-reader",
+       "locator": "ch. 3, 'An Aesthetics Revolution'; ch. 4, 'Abhinavagupta and His School'"
       }
      ]
     },
@@ -1922,7 +1953,7 @@
      "sourceRefs": [
       {
        "sourceId": "miller-theatre-memory",
-       "locator": "introduction, on Kalidasa's plays, memory, and stage language"
+       "locator": "Gerow, 'Sanskrit Dramatic Theory and Kalidasa's Plays' (introductory essay)"
       }
      ]
     }
@@ -1970,17 +2001,21 @@
     ],
     "modelAnswer": {
      "claim": "In the Act 5 rejection scene Kalidasa shapes sorrow through memory, verse, and dramatic irony so spectators taste recognition approaching before the king achieves it.",
-     "evidence": "The audience remembers the Act 1 hermitage marriage while the cursed Dushyanta does not; Shakuntala's pleading and the absent ring (lost, so the curse holds) stretch the moment in verse, in Miller's translation, and Pollock's Bharata chapters name the relishing of presented sorrow as rasa.",
-     "counter": "A rival reading calls the scene simple melodrama; Pollock's rasa commentators, debating how presented emotion is relished, answer it — its patterned delay and lyrical pause show emotion being refined for tasting."
+     "evidence": "The audience remembers the Act 1 meeting, the gandharva marriage agreed in Act 3, and the Act 4 curse and parting, while the cursed Dushyanta in Act 5 does not; Shakuntala's pleading and the absent ring (lost, so the curse holds) stretch the moment in verse, in Miller's translation, and Pollock's Bharata selection names the relishing of presented sorrow as rasa.",
+     "counter": "An Aristotelian rival, from Poetics ch. 6, would centre the scene on representation of a serious action working through pity and fear toward catharsis — however that disputed term is read. That account explains the pain but not the patterned delay and lyrical pause, which Pollock's rasa commentators, debating how presented emotion is relished, treat as the point: emotion refined for tasting, not only discharged or clarified."
     },
     "sourceRefs": [
      {
       "sourceId": "miller-theatre-memory",
-      "locator": "Shakuntala, Act 5 (rejection at court)"
+      "locator": "Shakuntala, Acts 3-5 (marriage agreed; curse and parting; rejection at court)"
      },
      {
       "sourceId": "pollock-rasa-reader",
-      "locator": "Introduction; Bharata, Natyashastra chs. 6-7 in Pollock's selection"
+      "locator": "Introduction, 'An Intellectual History of Rasa'; ch. 1, §1, 'The Basis of Rasa Theory in Drama: Treatise on Drama of Bharata'"
+     },
+     {
+      "sourceId": "aristotle-poetics-butcher",
+      "locator": "ch. 6, definition of tragedy"
      }
     ]
    }

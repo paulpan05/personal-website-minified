@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/ui-parity-gate.mjs --self-test && node scripts/ui-parity-gate.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
@@ -46,7 +47,8 @@
     "ui-parity:gates": "node scripts/ui-parity-gate.mjs --self-test && node scripts/ui-parity-gate.mjs",
     "deploy:smoke": "node scripts/deploy-smoke.mjs",
     "screenshot:parity": "node scripts/screenshot-parity.mjs",
-    "content:reconcile": "node scripts/content-reconciliation.mjs --self-test && node scripts/content-reconciliation.mjs"
+    "content:reconcile": "node scripts/content-reconciliation.mjs --self-test && node scripts/content-reconciliation.mjs",
+    "diagram:gates": "node scripts/diagram-gates.mjs --self-test"
   },
   "dependencies": {
     "@amap/amap-jsapi-loader": "^1.0.1",
