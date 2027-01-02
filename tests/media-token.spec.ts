@@ -53,7 +53,7 @@ test("missing, tampered, and expired tokens are rejected", async () => {
 });
 
 test("player removes download affordance", () => {
-	const src = readFileSync("src/components/Study/LecturePlayer.tsx", "utf8");
+	const src = readFileSync("src/components/shared/LecturePlayer.tsx", "utf8");
 	expect(src).toContain('controlsList="nodownload"');
 	expect(src).toContain("disablePictureInPicture");
 	expect(src).toContain("onContextMenu");

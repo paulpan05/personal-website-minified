@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import MapFigure from './MapFigure'
 import GeographyLecturePlayer from './LecturePlayer'
+import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 import { PlanList, UnitAssessment } from './GeographyProgress'
 import {
   GEOGRAPHY_SECTIONS,
@@ -240,7 +241,11 @@ export function GeographyUnitPage({
         ))}
       </section>
 
-      {lecture && <GeographyLecturePlayer lecture={lecture} />}
+      {lecture ? (
+        <GeographyLecturePlayer lecture={lecture} title={unit.title} />
+      ) : (
+        <SharedLecturePlaceholder sectionClassName="geo-card" />
+      )}
 
       {unit.maps.map((map) => (
         <MapFigure key={map.id} map={map} mapData={mapData} />

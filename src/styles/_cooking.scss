@@ -31,7 +31,7 @@
   padding: 1.75rem $card-pad;
 
   h1 {
-    font-size: clamp(2rem, 5vw, 2.75rem);
+    font-size: var(--h1-study);
     overflow-wrap: anywhere;
   }
 

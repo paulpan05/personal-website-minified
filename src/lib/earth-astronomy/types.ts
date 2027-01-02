@@ -152,5 +152,5 @@ export interface SectionDef {
  * internal diagram spec) stays server-rendered. */
 export type UnitInteractiveData = Pick<
   EarthAstronomyUnit,
-  'id' | 'slug' | 'sectionId' | 'practice' | 'cards' | 'quiz'
+  'id' | 'slug' | 'sectionId' | 'title' | 'practice' | 'cards' | 'quiz'
 >

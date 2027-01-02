@@ -62,6 +62,46 @@ export const ECONOMICS_HOSTS = [
 	"economics.panpaul.com",
 ] as const;
 export const LIFE_HOSTS = ["life.paulpan.net", "life.panpaul.com"] as const;
+/**
+ * Subdomains reserved for surfaces that are NOT live yet. Their DNS
+ * already resolves to this Worker (wildcard), so without an explicit
+ * guard the root route falls through to the apex homepage and the
+ * not-live surface silently masquerades as the personal site with a
+ * 200 (chemistry/philosophy/language/practical-life, Jan 1 2027
+ * audit). Every path on these hosts answers an honest 404 instead
+ * (middleware host matchers + root/sites guards as fallback).
+ * Launching one = remove it here, add its real host set above, and
+ * flip its status in src/lib/surfaces.ts, in the same change that
+ * attaches the custom domains. `practical-life.*` is the wrong name
+ * for the Practical Life surface (canonical: life.*), so it stays
+ * 404 even after Life launches.
+ */
+export const NOT_LIVE_SURFACE_HOSTS: ReadonlyArray<{
+	host: string;
+	label: string;
+}> = [
+	{ host: "chemistry.paulpan.net", label: "Chemistry" },
+	{ host: "chemistry.panpaul.com", label: "Chemistry" },
+	{ host: "philosophy.paulpan.net", label: "Philosophy" },
+	{ host: "philosophy.panpaul.com", label: "Philosophy" },
+	{ host: "language.paulpan.net", label: "Language" },
+	{ host: "language.panpaul.com", label: "Language" },
+	{ host: "practical-life.paulpan.net", label: "Practical Life" },
+	{ host: "practical-life.panpaul.com", label: "Practical Life" },
+];
+
+/** The not-live surface a host is reserved for, or null. */
+export function notLiveSurfaceForHost(
+	host: string,
+): { host: string; label: string } | null {
+	const h = bareHost(host);
+	return NOT_LIVE_SURFACE_HOSTS.find((entry) => entry.host === h) ?? null;
+}
+
+export function isNotLiveSurfaceHost(host: string): boolean {
+	return notLiveSurfaceForHost(host) !== null;
+}
+
 export const MAIN_HOSTS = ["paulpan.net", "panpaul.com"] as const;
 /** Sites Hub route on both apexes: the single listing of public surfaces. */
 export const SITES_HUB_ROUTE = "/sites";

@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { LocalMergePrompt } from '@/components/Study/AuthForms'
 import { RubricAttemptView } from '@/components/Study/RubricPractice'
+import { ModuleTabs } from '@/components/StudyForm/StudyForm'
 import type { SectionContext, SectionState } from '@/components/Study/StudySection'
 import type { LitLectureEntry } from '@/lib/literature/lecture'
 import type {
@@ -18,13 +19,14 @@ import type { PracticePrompt, PromptRubric } from '@/lib/study/types'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import { gradeCardSm2 } from '@/lib/study/polish-logic'
 import { LiteratureLecturePlayer } from './LecturePlayer'
+import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 
 const SECTION = 'literature'
 const TABS = ['read', 'cards', 'quiz', 'practice', 'lecture'] as const
 type Tab = (typeof TABS)[number]
 const TAB_LABELS: Record<Tab, string> = {
-  read: 'Read',
-  cards: 'Flashcards',
+  read: 'Learn',
+  cards: 'Cards',
   quiz: 'Quiz',
   practice: 'Practice',
   lecture: 'Lecture',
@@ -341,6 +343,7 @@ function CardsTab({ m, ctx }: { m: LitModule; ctx: SectionContext | null }) {
         <p>{done} cards reviewed.</p>
         <button
           type="button"
+          className="sf-pill sf-pill-primary"
           onClick={() => {
             setSession([...m.cards])
             setDone(0)
@@ -394,14 +397,14 @@ function CardsTab({ m, ctx }: { m: LitModule; ctx: SectionContext | null }) {
           <p>{card.back}</p>
           <CitationLine m={m} refs={card.sourceRefs} />
           <p className="literature-actions">
-            <button type="button" onClick={() => grade(0)}>Again</button>{' '}
-            <button type="button" onClick={() => grade(3)}>Hard</button>{' '}
-            <button type="button" onClick={() => grade(4)}>Good</button>{' '}
-            <button type="button" onClick={() => grade(5)}>Easy</button>
+            <button type="button" className="sf-pill sf-pill-again" onClick={() => grade(0)}>Again</button>{' '}
+            <button type="button" className="sf-pill" onClick={() => grade(3)}>Hard</button>{' '}
+            <button type="button" className="sf-pill" onClick={() => grade(4)}>Good</button>{' '}
+            <button type="button" className="sf-pill sf-pill-easy" onClick={() => grade(5)}>Easy</button>
           </p>
         </>
       ) : (
-        <button type="button" onClick={() => setRevealed(true)}>
+        <button type="button" className="sf-pill sf-pill-primary" onClick={() => setRevealed(true)}>
           Reveal answer
         </button>
       )}
@@ -423,6 +426,7 @@ function QuizTab({ m, ctx }: { m: LitModule; ctx: SectionContext | null }) {
         </h2>
         <button
           type="button"
+          className="sf-pill sf-pill-primary"
           onClick={() => {
             setIndex(0)
             setPicked(null)
@@ -467,15 +471,15 @@ function QuizTab({ m, ctx }: { m: LitModule; ctx: SectionContext | null }) {
               onClick={() => pick(i)}
               disabled={picked !== null}
               aria-pressed={picked === i}
-              className={
+              className={`sf-pill sf-quiz-option${
                 picked === null
                   ? ''
                   : i === q.correct
-                    ? 'literature-option-correct'
+                    ? ' sf-option-correct'
                     : picked === i
-                      ? 'literature-option-wrong'
+                      ? ' sf-option-wrong'
                       : ''
-              }
+              }`}
             >
               {option}
             </button>
@@ -486,7 +490,7 @@ function QuizTab({ m, ctx }: { m: LitModule; ctx: SectionContext | null }) {
         <>
           <p role="status">{picked === q.correct ? 'Correct.' : 'Not quite.'} {q.explanation}</p>
           <CitationLine m={m} refs={q.sourceRefs} />
-          <button type="button" onClick={next}>
+          <button type="button" className="sf-pill sf-pill-primary" onClick={next}>
             {index + 1 >= m.quiz.length ? 'See result' : 'Next question'}
           </button>
         </>
@@ -548,20 +552,12 @@ export function LiteratureModulePage({
         ) : null}
       </p>
       {error ? <p className="literature-meta">{error}</p> : null}
-      <div className="literature-tabs" role="tablist" aria-label="Module">
-        {TABS.map((t) => (
-          <button
-            key={t}
-            type="button"
-            role="tab"
-            aria-selected={tab === t}
-            className={tab === t ? 'literature-tab active' : 'literature-tab'}
-            onClick={() => setTab(t)}
-          >
-            {TAB_LABELS[t]}
-          </button>
-        ))}
-      </div>
+      <ModuleTabs
+        ariaLabel="Module"
+        tabs={TABS.map((t) => ({ id: t, label: TAB_LABELS[t] }))}
+        value={tab}
+        onChange={setTab}
+      />
       {tab === 'read' ? <ReadTab m={m} ctx={ctx} /> : null}
       {tab === 'cards' ? <CardsTab key={m.slug} m={m} ctx={ctx} /> : null}
       {tab === 'quiz' ? <QuizTab key={m.slug} m={m} ctx={ctx} /> : null}
@@ -584,12 +580,12 @@ export function LiteratureModulePage({
       ) : null}
       {tab === 'lecture' ? (
         lecture ? (
-          <LiteratureLecturePlayer lecture={lecture} />
+          <LiteratureLecturePlayer lecture={lecture} title={m.title} />
         ) : (
-          <section className="literature-card" aria-label="Lecture">
-            <h2>Lecture</h2>
-            <p>No lecture is published for this module yet.</p>
-          </section>
+          <SharedLecturePlaceholder
+            sectionClassName="literature-card"
+            message="No lecture is published for this module yet."
+          />
         )
       ) : null}
       <nav className="literature-prevnext" aria-label="Modules">

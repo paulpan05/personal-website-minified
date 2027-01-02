@@ -10,6 +10,7 @@ import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import { gradeCardSm2 } from '@/lib/study/polish-logic'
 import type { SectionState } from '@/components/Study/StudySection'
 import { ArtLecturePlayer } from './ArtLecturePlayer'
+import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 import { readerText } from './readerText'
 import { diagramAlt, diagramStructure } from '@/lib/art/diagram-spec'
 
@@ -780,38 +781,27 @@ export function ArtUnitPage(props: ArtUnitPageProps) {
         ))}
       </section>
 
-      <section aria-labelledby="art-lecture" className="art-card">
-        <h2 id="art-lecture">Lecture</h2>
-        {lecture ? (
-          <ArtLecturePlayer lecture={lecture} />
-        ) : (
-          <>
-            <p>
-              Short and deep slide lectures are planned for this unit;
-              the reading, visuals, cards, quiz, and practice below
-              are the complete unit meanwhile.
-            </p>
-            <div className="art-grid">
-              <div>
-                <h3>Short lecture outline</h3>
-                <ol>
-                  {unit.lecture.shortBeats.map((beat) => (
-                    <li key={beat}>{readerText(beat)}</li>
-                  ))}
-                </ol>
-              </div>
-              <div>
-                <h3>Deep lecture outline</h3>
-                <ol>
-                  {unit.lecture.deepBeats.map((beat) => (
-                    <li key={beat}>{readerText(beat)}</li>
-                  ))}
-                </ol>
-              </div>
-            </div>
-          </>
-        )}
-      </section>
+      {lecture ? (
+        <section aria-labelledby="art-lecture" className="art-card">
+          <h2 id="art-lecture">Lecture</h2>
+          <ArtLecturePlayer lecture={lecture} title={unit.title} />
+        </section>
+      ) : (
+        <SharedLecturePlaceholder
+          sectionClassName="art-card"
+          message="Short and deep slide lectures are planned for this unit; the reading, visuals, cards, quiz, and practice below are the complete unit meanwhile. The lecture outline:"
+          outline={[
+            {
+              heading: 'Short lecture outline',
+              chapters: unit.lecture.shortBeats.map((beat) => readerText(beat)),
+            },
+            {
+              heading: 'Deep lecture outline',
+              chapters: unit.lecture.deepBeats.map((beat) => readerText(beat)),
+            },
+          ]}
+        />
+      )}
 
       <section aria-labelledby="art-study">
         <h2 id="art-study">Study</h2>

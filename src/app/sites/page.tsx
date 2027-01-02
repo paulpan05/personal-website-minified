@@ -15,7 +15,10 @@ import {
   isHistoryHost,
   isMathHost,
   isFaithTechHost,
+  isEconomicsHost,
   isLifeHost,
+  isNotLiveSurfaceHost,
+  isPhysicsHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -67,6 +70,9 @@ export default async function SitesHubPage() {
     isBiologyHost(host) ||
     isLiteratureHost(host) ||
     isEarthAstronomyHost(host) ||
+    isPhysicsHost(host) ||
+    isEconomicsHost(host) ||
+    isNotLiveSurfaceHost(host) ||
     isTravelHost(host)
   ) {
     notFound()
