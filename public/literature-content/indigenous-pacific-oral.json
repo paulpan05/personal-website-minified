@@ -3135,27 +3135,29 @@
    "hours": 8.5,
    "accelerated": true,
    "entry": {
-    "invitation": "Māori writing grows from whaikōrero, waiata, and whakapapa, and from a language revitalisation movement that reversed colonial suppression.",
-    "whyItMatters": "Te Tiriti o Waitangi promised Māori authority that colonisation violated, and language loss followed. Contemporary Māori novels and poems answer that history in English, te reo, and the space between them.",
-    "shortAnswer": "Māori literature includes whaikōrero, formal oratory; waiata, song; and whakapapa, genealogy that links people, land, and ancestors. Te Tiriti o Waitangi, signed in 1840, promised Māori tino rangatiratanga, full authority, yet colonisation, land confiscation, and schooling that punished te reo Māori caused severe language loss. Apirana Ngata of Ngāti Porou collected waiata in Ngā Mōteatea to preserve song traditions. Revitalisation through kōhanga reo, Māori-language preschools, and later immersion schooling helped te reo become an official language in 1987. Witi Ihimaera of Te Aitanga-a-Māhaki, Patricia Grace of Ngāti Toa, Ngāti Raukawa, and Te Āti Awa, and Keri Hulme of Kāi Tahu built novels from whakapapa, community voice, and place. Poets from Hone Tuwhare of Ngāpuhi to Tayi Tibble extend that work in lyric form.",
+    "invitation": "Māori writing grows from whaikōrero (formal oratory), waiata (song), and whakapapa (genealogy linking people, ancestors and land), and from an ongoing language-revitalisation movement answering colonial suppression — a recovery still incomplete.",
+    "whyItMatters": "Te Tiriti o Waitangi's Māori and English texts diverge on authority itself, colonisation violated Māori authority, and language loss followed. Contemporary Māori novels and poems answer that history in English, te reo, and the space between them.",
+    "shortAnswer": "Māori literature includes whaikōrero, formal oratory; waiata, song; and whakapapa, genealogy that links people, land, and ancestors. Writers belong to iwi, Māori tribal nations or polities. Te Tiriti o Waitangi was signed in 1840 in two texts that diverge: the Māori text grants the Queen kāwanatanga, governance, and guarantees rangatira tino rangatiratanga, full chiefly authority, over lands, villages and taonga (treasures), while the English text cedes sovereignty and guarantees possession of property. Colonisation, land confiscation, and schooling that punished te reo Māori caused severe language loss. Apirana Ngata of Ngāti Porou collected waiata in Ngā Mōteatea to preserve song traditions. Revitalisation through kōhanga reo, Māori-language preschools, and immersion schooling helped te reo become an official language in 1987, but recovery is unfinished and many Māori still do not speak te reo fluently. Witi Ihimaera of Te Aitanga-a-Māhaki, Patricia Grace of Ngāti Toa, Ngāti Raukawa, and Te Āti Awa, and Keri Hulme of Kāi Tahu built novels from whakapapa, community voice, and place. Poets from Hone Tuwhare of Ngāpuhi to Tayi Tibble extend that work in lyric form.",
     "canSay": [
      "Whakapapa links people, ancestors, and land as narrative structure.",
-     "Te reo revitalisation answered colonial suppression through kōhanga reo and schooling.",
-     "Ihimaera, Grace, and Hulme write from named iwi and places."
+     "Te reo revitalisation answers colonial suppression through kōhanga reo and schooling, but recovery is ongoing and incomplete.",
+     "Ihimaera, Grace, and Hulme write from named iwi and places.",
+     "Te Tiriti's Māori text (kāwanatanga; tino rangatiratanga retained) and English text (sovereignty ceded) diverge on authority."
     ],
     "shouldNotClaim": [
      "That te Tiriti decided Māori authority questions in 1840 without later violation.",
-     "That Māori writing in English is separate from te reo tradition and revitalisation."
+     "That Māori writing in English is separate from te reo tradition and revitalisation.",
+     "That revitalisation has completed a reversal of colonial suppression, or that Grace's own iwi affiliations are thereby the fictional Tamihana family's affiliations in Potiki."
     ],
-    "sixtySeconds": "Whaikōrero, waiata, and whakapapa shape Māori writing in te reo and English. Colonisation suppressed te reo despite te Tiriti, and kōhanga reo revitalisation answered that loss. Ihimaera, Grace, Hulme, Tuwhare, and Tibble write from named iwi, places, and genealogies."
+    "sixtySeconds": "Whaikōrero (oratory), waiata (song), and whakapapa (genealogy) shape Māori writing in te reo and English. Te Tiriti's two texts diverge on authority; colonisation suppressed te reo, and kōhanga reo revitalisation is answering that loss without yet completing recovery. Ihimaera, Grace, Hulme, Tuwhare, and Tibble write from named iwi — tribal nations — places, and genealogies."
    },
    "primary": {
-    "work": "Witi Ihimaera, The Whale Rider and Pounamu Pounamu; Patricia Grace, Potiki; Keri Hulme, the bone people; Hone Tuwhare, Jacq Carter, and Tayi Tibble poems; Apirana Ngata, Ngā Mōteatea excerpts in translations by Ngata and Pei Te Hurinui Jones",
-    "edition": "Potiki (University of Hawai'i Press); The Whale Rider, Pounamu Pounamu, the bone people, and Tuwhare, Carter, and Tibble poems in library or purchased copies; Ngā Mōteatea waiata in translations by Apirana Ngata and Pei Te Hurinui Jones",
-    "translator": "Apirana Ngata and Pei Te Hurinui Jones (Ngā Mōteatea waiata)",
+    "work": "Witi Ihimaera, The Whale Rider and Pounamu Pounamu; Patricia Grace, Potiki; Keri Hulme, the bone people; Hone Tuwhare, Jacq Carter, and Tayi Tibble poems; Apirana Ngata, Ngā Mōteatea Part I excerpts (assigned volume) in translations by Ngata and Pei Te Hurinui Jones",
+    "edition": "Potiki (University of Hawai'i Press); The Whale Rider, Pounamu Pounamu, the bone people, and Tuwhare, Carter, and Tibble poems in library or purchased copies; Ngā Mōteatea Part I waiata in translations by Apirana Ngata and Pei Te Hurinui Jones (Parts I–III are Ngata's and Jones's; Part IV is translated by Hirini Moko Mead and is not the assigned volume)",
+    "translator": "Apirana Ngata and Pei Te Hurinui Jones (Ngā Mōteatea Parts I–III, incl. assigned Part I); Hirini Moko Mead translated Part IV, not assigned here",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read The Whale Rider excerpt or complete, Grace and Hulme excerpts, Tuwhare and Tibble poems, and Ngā Mōteatea waiata in Ngata’s and Pei Te Hurinui Jones’s translations, naming each waiata’s iwi provenance. No excerpt is reproduced here; Ihimaera’s, Grace’s, Hulme’s, Tuwhare’s, Carter’s, and Tibble’s works and Ngata’s and Jones’s translations are in copyright."
+    "readingNote": "Read The Whale Rider excerpt or complete, Grace and Hulme excerpts, Tuwhare and Tibble poems, and named waiata from Ngā Mōteatea Part I in Ngata's and Pei Te Hurinui Jones's translations, recording each waiata's title, iwi provenance, volume and translator. Do not extend that credit to Part IV, which Hirini Moko Mead translated. No excerpt is reproduced here; the named works and translations are in copyright."
    },
    "sections": [
     {
@@ -3163,11 +3165,15 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Te Tiriti o Waitangi (1840) promised tino rangatiratanga; colonisation, land confiscation, and English-only schooling then drove te reo decline.",
+       "text": "Te Tiriti o Waitangi (1840) exists in divergent Māori and English texts: the Māori text grants kāwanatanga (governance) and guarantees tino rangatiratanga (full chiefly authority) over lands, villages and taonga, while the English text cedes sovereignty and guarantees possession of property; colonisation, land confiscation, and English-only schooling then drove te reo decline.",
        "sourceRefs": [
         {
          "sourceId": "oxford-nz-literature",
          "locator": "Jane McRae, “Māori Literature: A Survey”"
+        },
+        {
+         "sourceId": "nzhistory-treaty-te-reo",
+         "locator": "'Differences between the texts', Articles 1–2 (kāwanatanga/sovereignty; tino rangatiratanga/possession)"
         }
        ]
       },
@@ -3181,11 +3187,15 @@
        ]
       },
       {
-       "text": "Kōhanga reo preschools from the early 1980s and te reo official status in 1987 anchor revitalisation that contemporary writers inherit.",
+       "text": "Kōhanga reo preschools from the early 1980s and te reo official status in 1987 anchor a revitalisation contemporary writers inherit — real gains, but an unfinished recovery, with fluency still far from universal among Māori.",
        "sourceRefs": [
         {
          "sourceId": "somerville-once-were-pacific",
          "locator": "Introduction, on Māori connections to Oceania"
+        },
+        {
+         "sourceId": "nzhistory-treaty-te-reo",
+         "locator": "'History of the Māori language', decline and revival"
         }
        ]
       }
@@ -3200,7 +3210,7 @@
        "sourceRefs": [
         {
          "sourceId": "grace-potiki",
-         "locator": "Potiki, opening chapters"
+         "locator": "the Tamihana family, ancestral-land and development conflict, urupā and wharenui episodes"
         }
        ]
       },
@@ -3313,6 +3323,10 @@
         {
          "sourceId": "somerville-once-were-pacific",
          "locator": "Introduction, on Māori connections to Oceania"
+        },
+        {
+         "sourceId": "nzhistory-treaty-te-reo",
+         "locator": "'History of the Māori language', decline and revival"
         }
        ]
       },
@@ -3322,6 +3336,10 @@
         {
          "sourceId": "oxford-nz-literature",
          "locator": "Jane McRae, “Māori Literature: A Survey”"
+        },
+        {
+         "sourceId": "nzhistory-treaty-te-reo",
+         "locator": "'Differences between the texts', on the two texts' continuing significance"
         }
        ]
       }
@@ -3335,7 +3353,7 @@
     "items": [
      {
       "label": "1840 te Tiriti",
-      "detail": "Māori authority promised; colonisation proceeds regardless."
+      "detail": "Two texts diverge: kāwanatanga and tino rangatiratanga in Māori; sovereignty ceded in English. Colonisation proceeds regardless."
      },
      {
       "label": "Schooling and loss",
@@ -3351,7 +3369,7 @@
      },
      {
       "label": "1987 official te reo",
-      "detail": "Legal recognition supports immersion schooling and publishing."
+      "detail": "Legal recognition supports immersion schooling and publishing; recovery remains unfinished."
      }
     ]
    },
@@ -3394,9 +3412,23 @@
     {
      "id": "ngata-nga-moteatea",
      "title": "Ngā Mōteatea: He Maramara Rere nō Ngā Waka Maha",
-     "author": "Apirana Ngata, ed.; translations by Apirana Ngata and Pei Te Hurinui Jones",
+     "author": "Apirana Ngata, ed.; translations and annotations by Ngata and Pei Te Hurinui Jones (Parts I–III) and Hirini Moko Mead (Part IV)",
      "publisher": "Auckland University Press",
      "kind": "primary-text"
+    },
+    {
+     "id": "nzhistory-treaty-te-reo",
+     "title": "Differences between the texts; History of the Māori language",
+     "author": "NZ History (Manatū Taonga Ministry for Culture and Heritage)",
+     "publisher": "NZ History",
+     "kind": "reference"
+    },
+    {
+     "id": "read-nz-grace",
+     "title": "Patricia Grace (writer file)",
+     "author": "Read NZ Te Pou Muramura",
+     "publisher": "Read NZ Te Pou Muramura",
+     "kind": "reference"
     }
    ],
    "cards": [
@@ -3425,7 +3457,7 @@
     {
      "id": "IN7-C3",
      "front": "Who collected Ngā Mōteatea?",
-     "back": "Apirana Ngata of Ngāti Porou, preserving waiata with iwi provenance.",
+     "back": "Apirana Ngata of Ngāti Porou, preserving waiata with iwi provenance; assigned Part I is translated by Ngata and Pei Te Hurinui Jones, Part IV by Hirini Moko Mead.",
      "sourceRefs": [
       {
        "sourceId": "ngata-nga-moteatea",
@@ -3439,8 +3471,8 @@
      "back": "Ngāti Toa, Ngāti Raukawa, and Te Āti Awa.",
      "sourceRefs": [
       {
-       "sourceId": "somerville-once-were-pacific",
-       "locator": "Introduction, on Māori connections to Oceania"
+       "sourceId": "read-nz-grace",
+       "locator": "Patricia Grace writer file, iwi affiliations"
       }
      ]
     },
@@ -3492,29 +3524,29 @@
      "options": [
       "1860, when war in Taranaki tested the Treaty's promises on land",
       "1835, when northern chiefs declared independence at Waitangi",
-      "1840, promising Māori tino rangatiratanga, full authority",
+      "1840; its Māori and English texts diverge on authority",
       "1987, when te reo Māori gained official language status in law"
      ],
      "correct": 2,
-     "explanation": "Te Tiriti dates to 1840; 1987 marks official te reo.",
+     "explanation": "Te Tiriti dates to 1840; the Māori text grants kāwanatanga and guarantees tino rangatiratanga, while the English text cedes sovereignty. 1987 marks official te reo.",
      "sourceRefs": [
       {
-       "sourceId": "oxford-nz-literature",
-       "locator": "Jane McRae, “Māori Literature: A Survey”"
+       "sourceId": "nzhistory-treaty-te-reo",
+       "locator": "'Differences between the texts', Articles 1–2"
       }
      ]
     },
     {
      "id": "IN7-Q3",
-     "question": "Apirana Ngata is associated with which collection?",
+     "question": "Ngata's Ngā Mōteatea (Part I, as assigned) is distinguished by what editorial practice?",
      "options": [
-      "Ngā Mōteatea, waiata printed without iwi provenance noted",
-      "Ngā Mōteatea, waiata collected with iwi provenance noted",
-      "Pounamu Pounamu, short stories of Māori village life",
-      "The Whale Rider, a novel of iwi leadership and succession"
+      "Waiata printed in English only, with Māori texts omitted",
+      "Waiata collected with iwi provenance and notes recorded",
+      "Songs composed by Ngata himself in traditional waiata forms",
+      "Waiata arranged by European musical notation and harmony"
      ],
      "correct": 1,
-     "explanation": "Ngata edited Ngā Mōteatea.",
+     "explanation": "Ngata edited Ngā Mōteatea recording each waiata's iwi provenance; Part I is translated by Ngata and Pei Te Hurinui Jones (Part IV, not assigned, by Hirini Moko Mead).",
      "sourceRefs": [
       {
        "sourceId": "ngata-nga-moteatea",
@@ -3550,7 +3582,7 @@
       "Māori broadcasting in radio and television programmes"
      ],
      "correct": 1,
-     "explanation": "Kōhanga reo rebuilt language transmission.",
+     "explanation": "Kōhanga reo rebuilt language transmission; revitalisation is ongoing and incomplete, not a completed reversal.",
      "sourceRefs": [
       {
        "sourceId": "somerville-once-were-pacific",
@@ -3620,17 +3652,21 @@
     ],
     "modelAnswer": {
      "claim": "Genealogy in Patricia Grace’s Potiki establishes who may speak for land and community, so whakapapa argues authority and obligation rather than supplying family background.",
-     "evidence": "In Potiki, Grace braids named community voices around the defence of ancestral land against development, so the genealogy of the Tamihana family and its place establishes who may speak and what obligations follow; the argument depends on Ngāti Toa, Ngāti Raukawa, and Te Āti Awa affiliations and on te Tiriti history, not on generic family background.",
-     "counter": "A rival view reads genealogy as exposition to skip; that view imports individual-biography expectations and misses Māori narrative order."
+     "evidence": "In Potiki, Grace braids named community voices — Hemi, Roimata, Toko and their kin — around the defence of the Tamihana family's ancestral land, urupā and wharenui against a developer, so descent, place and obligation together establish who may speak and what must be protected. Grace's own Ngāti Toa, Ngāti Raukawa and Te Āti Awa affiliations are author context, not evidence for the fictional family's affiliations; te Tiriti history frames the land conflict without settling it.",
+     "counter": "A stronger rival reading warns that genealogy can essentialise belonging by descent, excluding urban or disconnected Māori and turning whakapapa into a blood test for authority. Potiki partly answers that cost: belonging is also enacted through care, return and adoption — Toko is taken into Hemi and Roimata's household — so the novel's whakapapa binds obligation and practice, not ancestry alone. The risk remains real wherever descent is invoked without that enacted care."
     },
     "sourceRefs": [
+     {
+      "sourceId": "grace-potiki",
+      "locator": "the Tamihana family, ancestral-land and development conflict, urupā and wharenui episodes"
+     },
      {
       "sourceId": "somerville-once-were-pacific",
       "locator": "Introduction, on Māori connections to Oceania"
      },
      {
-      "sourceId": "grace-potiki",
-      "locator": "Potiki, opening chapters"
+      "sourceId": "read-nz-grace",
+      "locator": "Patricia Grace writer file, iwi affiliations (author context only)"
      }
     ]
    }

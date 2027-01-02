@@ -1500,7 +1500,7 @@
    "entry": {
     "invitation": "A walk remembered, a mariner cursed, an urn that outlasts its lovers, a wind asked to scatter a poet's words.",
     "whyItMatters": "Romantic poets claimed imagination as a way of knowing, not decoration. That claim still shapes how we talk about nature, childhood, and art — and its failures are part of the lesson.",
-    "shortAnswer": "British Romantic poetry argues that imagination knows things analysis misses. Wordsworth, revisiting the Wye in 'Tintern Abbey' (1798), finds memory layering present perception: nature remembered, in Wordsworth's phrase felt in the blood, steadies the mind. Coleridge distinguishes imagination, which unifies, from fancy, which merely recombines, and dramatises guilt and blessing in 'The Rime of the Ancient Mariner'. Keats, dying young, tests beauty against mortality in odes where an urn's stillness both consoles and mocks. Shelley asks the west wind to carry his words like leaves, turning the poet into prophet and victim at once. The cost is visible too: solitude, opium, early death, and a self that may be projecting onto nature what it claims to find there. Reading them slowly, aloud where possible, lets sound and syntax carry part of that argument.",
+    "shortAnswer": "British Romantic poetry argues that imagination knows things analysis misses. Wordsworth, revisiting the Wye in 'Tintern Abbey' (1798), finds memory layering present perception: nature remembered, in Wordsworth's phrase felt in the blood, steadies the mind. Coleridge distinguishes imagination, which unifies, from fancy, which merely recombines, and dramatises guilt and blessing in 'The Rime of the Ancient Mariner'. Keats tests beauty against mortality in odes where an urn's stillness can seem to console and to mock at once. Shelley asks the west wind to carry his words like leaves: the poet wants to be a prophet scattering words, yet also a leaf-like thing scattered and spent by the force he invokes. The poems register strain — solitude, guilt, mortality, and a self that may be projecting onto nature what it claims to find there. Biographical facts such as Coleridge's opium use or Keats's early death from illness belong to their lives and histories; they are not shown to be a price exacted by imagination. Reading slowly, aloud where possible, lets sound and syntax carry part of the argument.",
     "canSay": [
      "Wordsworth treats memory as a moral and perceptual power, not mere recall.",
      "Coleridge separates imagination (unifying) from fancy (recombining).",
@@ -1513,15 +1513,15 @@
     "sixtySeconds": "Wordsworth trusts memory, Coleridge theorises imagination, Keats interrogates beauty, Shelley prophesies through nature. Each claims knowledge reason alone cannot give. Each also shows the self that might be deceiving itself."
    },
    "primary": {
-    "work": "Wordsworth, 'Tintern Abbey', Preface to Lyrical Ballads (1802) and The Prelude, Book I; Coleridge, 'Kubla Khan', 'The Rime of the Ancient Mariner' and Biographia Literaria, chapter 13; Keats, 'Ode on a Grecian Urn', 'Ode to a Nightingale' and letter to George and Tom Keats (21 December 1817); Shelley, 'Ode to the West Wind' and A Defence of Poetry (closing paragraphs)",
+    "work": "Wordsworth, 'Tintern Abbey', Preface to Lyrical Ballads (1800, expanded 1802) and The Prelude, Book I; Coleridge, 'Kubla Khan', 'The Rime of the Ancient Mariner' and Biographia Literaria, chapter 13; Keats, 'Ode on a Grecian Urn', 'Ode to a Nightingale' and letter to George and Tom Keats (21 December 1817); Shelley, 'Ode to the West Wind' and A Defence of Poetry (closing paragraphs)",
     "edition": "Public-domain texts via Standard Ebooks, Project Gutenberg, and Romantic Circles (University of Maryland)",
     "translator": null,
     "rights": "public-domain",
     "excerpt": {
-     "text": "Five years have passed; five summers, with the length / Of five long winters! and again I hear / These waters, rolling from their mountain-springs / With a soft inland murmur.",
-     "attribution": "William Wordsworth, 'Lines Composed a Few Miles above Tintern Abbey' (1798), opening"
+     "text": "Five years have passed; five summers, with the length / Of five long winters! and again I hear / These waters, rolling from their mountain-springs / With a sweet inland murmur.",
+     "attribution": "William Wordsworth, 'Lines Composed a Few Miles above Tintern Abbey', opening, as printed in Lyrical Ballads (1798); later editions revise 'sweet' to 'soft'"
     },
-    "readingNote": "Read the excerpt aloud, then 'Tintern Abbey', 'The Rime of the Ancient Mariner', Keats's two odes named in the work list and Shelley's 'Ode to the West Wind' slowly, one ode at a time, with Wordsworth's Preface and Coleridge's Biographia Literaria chapter 13 beside them. All named texts are public domain and openly available at Standard Ebooks, Project Gutenberg, and Romantic Circles."
+    "readingNote": "Read the excerpt aloud, then 'Tintern Abbey', 'The Rime of the Ancient Mariner', Keats's two odes named in the work list and Shelley's 'Ode to the West Wind' slowly, one ode at a time, with Wordsworth's Preface and Coleridge's Biographia Literaria chapter 13 beside them. Use public-domain editions via Standard Ebooks, Project Gutenberg, or Romantic Circles, checking which textual version an edition prints."
    },
    "sections": [
     {
@@ -1538,11 +1538,15 @@
        ]
       },
       {
-       "text": "Lyrical Ballads (1798) announced a programme: common life and language, feeling recollected and examined.",
+       "text": "Lyrical Ballads (1798) carried only a short Advertisement presenting the poems as experiments in the language of conversation. Wordsworth's fuller programme — incidents from common life, a selection of language really used, and feeling recollected in tranquillity — came in the Preface added in 1800 and expanded in 1802.",
        "sourceRefs": [
         {
+         "sourceId": "romantic-poems",
+         "locator": "Wordsworth, Advertisement to Lyrical Ballads (1798) and Preface (1800, expanded 1802)"
+        },
+        {
          "sourceId": "cambridge-british-romanticism",
-         "locator": "essays on Wordsworth, Coleridge, and Lyrical Ballads (1798)"
+         "locator": "essays on Wordsworth, Coleridge, and Lyrical Ballads"
         }
        ]
       },
@@ -1599,7 +1603,15 @@
        "sourceRefs": [
         {
          "sourceId": "romantic-poems",
+         "locator": "Shelley, 'Ode to the West Wind'"
+        },
+        {
+         "sourceId": "romantic-poems",
          "locator": "Keats, 'Ode on a Grecian Urn'"
+        },
+        {
+         "sourceId": "romantic-poems",
+         "locator": "Keats, 'Ode to a Nightingale'"
         }
        ]
       },
@@ -1688,7 +1700,7 @@
    "diagram": {
     "kind": "compare",
     "title": "Four imaginations",
-    "caption": "A shared claim — imagination knows — takes four different forms and costs.",
+    "caption": "A shared claim — imagination knows — takes four different forms, each with its own built-in doubt.",
     "items": [
      {
       "label": "Wordsworth",
@@ -1700,7 +1712,7 @@
      },
      {
       "label": "Keats",
-      "detail": "Beauty consoles and mocks a mortal beholder."
+      "detail": "Beauty can seem to console a mortal beholder, and to mock that consolation."
      },
      {
       "label": "Shelley",
@@ -1760,7 +1772,7 @@
      "sourceRefs": [
       {
        "sourceId": "romantic-poems",
-       "locator": "Wordsworth, Preface to Lyrical Ballads (1802)"
+       "locator": "Wordsworth, Preface to Lyrical Ballads (1800, expanded 1802)"
       }
      ]
     },
@@ -1782,7 +1794,11 @@
      "sourceRefs": [
       {
        "sourceId": "romantic-poems",
-       "locator": "Keats, 'Ode on a Grecian Urn'"
+       "locator": "Shelley, 'Ode to the West Wind'"
+      },
+      {
+       "sourceId": "romantic-poems",
+       "locator": "Keats, 'Ode on a Grecian Urn' and 'Ode to a Nightingale'"
       }
      ]
     },
@@ -1859,7 +1875,7 @@
     },
     {
      "id": "ER4-Q3",
-     "question": "Keats's Grecian urn consoles because it:",
+     "question": "In one common reading, Keats's Grecian urn consoles the speaker chiefly because it:",
      "options": [
       "Answers the questions the speaker asks it",
       "Outlasts mortal lovers and their fading joys",
@@ -1867,7 +1883,7 @@
       "Settles beauty and truth as a proved identity"
      ],
      "correct": 1,
-     "explanation": "Permanence consoles and, in the same gesture, mocks mortality.",
+     "explanation": "On that reading, the urn's permanence consoles — and, in the same gesture, mocks mortality. Other readings hear coldness or mockery more than consolation, so consolation is an interpretation to argue for, not the poem's settled verdict.",
      "sourceRefs": [
       {
        "sourceId": "romantic-poems",
@@ -1979,11 +1995,15 @@
     "sourceRefs": [
      {
       "sourceId": "romantic-poems",
+      "locator": "Wordsworth, 'Lines Composed a Few Miles above Tintern Abbey' (1798)"
+     },
+     {
+      "sourceId": "romantic-poems",
       "locator": "Keats, 'Ode on a Grecian Urn'"
      },
      {
-      "sourceId": "cambridge-british-romanticism",
-      "locator": "essays on Romantic theories of imagination"
+      "sourceId": "mcgann-romantic-ideology",
+      "locator": "introduction and opening argument on Romantic ideology and displacement"
      }
     ]
    }

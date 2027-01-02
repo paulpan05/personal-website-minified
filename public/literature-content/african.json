@@ -5721,27 +5721,28 @@
    "hours": 8.5,
    "accelerated": false,
    "entry": {
-    "invitation": "A Nigerian novel of Biafra wins global prizes; a Zimbabwean girl narrator lands in Michigan; a walker crosses New York thinking about Lagos and Brussels.",
-    "whyItMatters": "Contemporary African writing is produced through diaspora, prizes, festivals, and London and New York publishing. The category African literature is itself now an argument, and this module stages it.",
-    "shortAnswer": "Chimamanda Ngozi Adichie's Half of a Yellow Sun in 2006 retells the Biafran war through a houseboy, a professor's circle, and a British writer, reaching a global readership. Teju Cole's Open City in 2011 follows Julius, a Nigerian-German psychiatrist walking New York and remembering Lagos and Brussels, in a digressive first person. Taiye Selasi, who coined the word Afropolitan in a 2005 essay for a generation of Africans of the world, published Ghana Must Go in 2013 about a dispersed Ghanaian-Nigerian family. NoViolet Bulawayo's We Need New Names in 2013 narrates Darling's childhood in Zimbabwe and migration to Michigan in a child's vivid English. Critics debate whether Afropolitan writing centres mobile elites, whether prizes and Western publishers set the terms, and who counts as an African writer. Adichie's named talk The Danger of a Single Story is discussed here as a public argument, not as scholarly authority.",
+    "invitation": "A Nigerian novel of Biafra — the secessionist south-eastern republic whose attempted independence led to the 1967–70 Nigerian Civil War — wins global prizes; a Zimbabwean girl narrator lands in Michigan; a walker crosses New York thinking about Lagos and Brussels.",
+    "whyItMatters": "Contemporary African writing is produced in part through diaspora — African writers and readers living outside their countries of origin — as well as prizes, festivals, and London and New York publishing. The category African literature is itself now an argument, and this module stages it.",
+    "shortAnswer": "Chimamanda Ngozi Adichie's Half of a Yellow Sun in 2006 retells the Biafran war through a houseboy, a professor's circle, and a British writer, reaching a global readership. Teju Cole's Open City in 2011 follows Julius, a Nigerian-German psychiatrist walking New York and remembering Lagos and Brussels, in a digressive first person. Taiye Selasi's 2005 essay 'Bye-Bye Babar' popularised the word Afropolitan for a generation of Africans of the world — she did not demonstrably coin it: Sarah Balakrishnan documents Mark Gevisser already using Afropolitan in a 2004 conversation with Sarah Nuttall, and Achille Mbembe developed a related Afropolitanism in parallel, so priority is disputed. Selasi published Ghana Must Go in 2013 about a dispersed Ghanaian-Nigerian family. NoViolet Bulawayo's We Need New Names in 2013 narrates Darling's childhood in Zimbabwe and migration to Michigan in a child's vivid English. Critics debate whether Afropolitan writing centres mobile elites, whether prizes and Western publishers set the terms, and who counts as an African writer. Adichie's named talk The Danger of a Single Story is discussed here as a public argument, not as scholarly authority.",
     "canSay": [
-     "Selasi coined Afropolitan in 2005 for Africans of the world.",
+     "Selasi's 2005 essay popularised Afropolitan for Africans of the world; the word's coinage is disputed, with earlier use documented in 2004.",
      "Adichie, Cole, Selasi, and Bulawayo write across Africa and diaspora.",
      "Prizes and Western publishing shape which books travel."
     ],
     "shouldNotClaim": [
      "Do not treat diaspora writing as less African by definition.",
-     "Do not treat a popular talk as scholarly evidence."
+     "Do not treat a popular talk as scholarly evidence.",
+     "Do not credit Selasi alone with inventing Afropolitan in 2005; earlier use is documented and priority relative to Mbembe is disputed."
     ],
-    "sixtySeconds": "Adichie retells Biafra for global readers, Cole walks New York between Lagos and Brussels, Selasi names the Afropolitan generation, and Bulawayo moves Darling from Zimbabwe to Michigan. Who counts as an African writer, and who decides, is the module's open argument."
+    "sixtySeconds": "Adichie retells Biafra for global readers, Cole walks New York between Lagos and Brussels, Selasi's 2005 essay popularises the contested label Afropolitan, and Bulawayo moves Darling from Zimbabwe to Michigan. Who counts as an African writer, and who decides, is the module's open argument."
    },
    "primary": {
-    "work": "Chimamanda Ngozi Adichie, Half of a Yellow Sun, excerpt; Teju Cole, Open City, excerpt; NoViolet Bulawayo, We Need New Names, excerpt. Taiye Selasi's Ghana Must Go is discussed through Santana's account, not assigned as an excerpt here",
+    "work": "Chimamanda Ngozi Adichie, Half of a Yellow Sun, excerpt; Teju Cole, Open City, excerpt; NoViolet Bulawayo, We Need New Names, excerpt. Taiye Selasi's Ghana Must Go is discussed through Santana's and Balakrishnan's accounts, not assigned as an excerpt here",
     "edition": "Half of a Yellow Sun (Fourth Estate / Knopf); Open City (Random House); We Need New Names (Little, Brown)",
     "translator": "None: Adichie, Cole and Bulawayo wrote in English",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the three excerpts in order, noting setting, narrator, and implied reader for each; Selasi is met through Santana's account. Adichie's single-story talk is discussed as a named public argument, not assigned as scholarship. Library copies; in copyright, so quote briefly."
+    "readingNote": "Read the three excerpts in order, noting setting, narrator, and implied reader for each; Selasi is met through Santana's and Balakrishnan's accounts, not as a fourth excerpt. Adichie's single-story talk is discussed as a named public argument, not assigned as scholarship. Library copies; in copyright, so quote briefly."
    },
    "sections": [
     {
@@ -5749,17 +5750,25 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Selasi's 2005 essay coined Afropolitan for a mobile generation; Achille Mbembe later developed Afropolitanism as a cultural idea.",
+       "text": "Selasi's 2005 essay 'Bye-Bye Babar' popularised Afropolitan for a mobile, diasporic generation, but coinage is disputed: Balakrishnan documents Mark Gevisser using Afropolitan in a 2004 conversation with Sarah Nuttall, and Achille Mbembe developed a related Afropolitanism in parallel in the mid-2000s.",
        "sourceRefs": [
         {
+         "sourceId": "balakrishnan-afropolitan-idea",
+         "locator": "pp. 1–2, on Gevisser's 2004 use, Selasi (2005) and Mbembe"
+        },
+        {
          "sourceId": "santana-afropolitan",
-         "locator": "'Exorcizing the Future' (2016), on Selasi's 2005 coinage and Afropolitanism's origins"
+         "locator": "'Exorcizing the Future' (2016), on Selasi's 2005 essay and Afropolitanism's origins"
         }
        ]
       },
       {
-       "text": "London and New York publishing, prizes and festivals now mediate much African writing’s global reach, while digital publics in places such as Nigeria, studied by James Yékú, make reputations by other routes.",
+       "text": "The assigned novels reach global readers through London and New York houses (Fourth Estate/Knopf, Random House, Little, Brown), and prizes and festivals concentrate visibility on few titles, while digital publics in places such as Nigeria, studied by James Yékú, make reputations by other routes.",
        "sourceRefs": [
+        {
+         "sourceId": "santana-afropolitan",
+         "locator": "'Exorcizing the Future' (2016), on Afropolitanism, prizes and publishing"
+        },
         {
          "sourceId": "yeku-cultural-netizenship",
          "locator": "the Nigerian social-media chapters, on cultural netizenship and publics"
@@ -5828,8 +5837,12 @@
        ]
       },
       {
-       "text": "Selasi's family saga in Ghana Must Go disperses across continents, so the household plot itself maps diaspora.",
+       "text": "Selasi's family saga in Ghana Must Go (2013, discussed here rather than excerpted) disperses the Sai family across Boston, New York, London and Ghana before a funeral reunion, so the household plot itself maps diaspora.",
        "sourceRefs": [
+        {
+         "sourceId": "selasi-ghana-must-go",
+         "locator": "the Sai family's dispersal and Ghana reunion chapters"
+        },
         {
          "sourceId": "santana-afropolitan",
          "locator": "'Exorcizing the Future' (2016), on Selasi and Afropolitanism"
@@ -5885,7 +5898,7 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Excerpts from four novels cannot show the African-language and locally published writing that continues alongside diaspora success.",
+       "text": "Excerpts from three novels — Adichie, Cole and Bulawayo; Selasi is discussed through criticism, not excerpted — cannot show the African-language and locally published writing that continues alongside diaspora success.",
        "sourceRefs": [
         {
          "sourceId": "yeku-cultural-netizenship",
@@ -5983,24 +5996,42 @@
      "author": "NoViolet Bulawayo",
      "publisher": "Little, Brown",
      "kind": "primary-text"
+    },
+    {
+     "id": "balakrishnan-afropolitan-idea",
+     "title": "The Afropolitan Idea: New Perspectives on Cosmopolitanism in African Studies",
+     "author": "Sarah Balakrishnan",
+     "publisher": "History Compass 15.2 (2017)",
+     "kind": "paper"
+    },
+    {
+     "id": "selasi-ghana-must-go",
+     "title": "Ghana Must Go",
+     "author": "Taiye Selasi",
+     "publisher": "Penguin Press",
+     "kind": "primary-text"
     }
    ],
    "cards": [
     {
      "id": "AF12-C1",
-     "front": "Who coined Afropolitan, and when?",
-     "back": "Taiye Selasi, in a 2005 essay on Africans of the world.",
+     "front": "What did Selasi's 2005 essay do for 'Afropolitan', and why is coinage disputed?",
+     "back": "It popularised the term for a diasporic generation; Balakrishnan documents Gevisser using it in 2004, and Mbembe developed Afropolitanism in parallel, so Selasi cannot simply be credited with coining it.",
      "sourceRefs": [
       {
+       "sourceId": "balakrishnan-afropolitan-idea",
+       "locator": "pp. 1–2, on Gevisser's 2004 use, Selasi (2005) and Mbembe"
+      },
+      {
        "sourceId": "santana-afropolitan",
-       "locator": "'Exorcizing the Future' (2016), on Selasi's 2005 coinage and Afropolitanism's origins"
+       "locator": "'Exorcizing the Future' (2016), on Selasi's 2005 essay and Afropolitanism's origins"
       }
      ]
     },
     {
      "id": "AF12-C2",
      "front": "What war does Half of a Yellow Sun retell?",
-     "back": "The Biafran war, through servant, intellectual, and outsider viewpoints.",
+     "back": "The Biafran war (1967–70), fought over Biafra's attempted secession from Nigeria, through servant, intellectual, and outsider viewpoints.",
      "sourceRefs": [
       {
        "sourceId": "adichie-yellow-sun",
@@ -6056,19 +6087,19 @@
    "quiz": [
     {
      "id": "AF12-Q1",
-     "question": "The word Afropolitan was coined by whom?",
+     "question": "Which statement about the word Afropolitan is best supported?",
      "options": [
-      "NoViolet Bulawayo in interviews",
-      "Taiye Selasi in a 2005 essay",
-      "Chimamanda Ngozi Adichie in a novel",
-      "Teju Cole in Open City"
+      "Selasi invented the word in 2005, with no earlier use documented anywhere",
+      "Selasi popularised it in 2005, though earlier uses are documented",
+      "Mbembe coined it in Ghana Must Go, his 2013 family-saga novel",
+      "Wainaina coined it while declaring himself a Pan-Africanist writer"
      ],
      "correct": 1,
-     "explanation": "Selasi's essay named the Afropolitan generation.",
+     "explanation": "Selasi's 2005 essay popularised Afropolitan; Balakrishnan documents Gevisser using it in 2004, and Mbembe's parallel Afropolitanism makes coinage disputed.",
      "sourceRefs": [
       {
-       "sourceId": "santana-afropolitan",
-       "locator": "'Exorcizing the Future' (2016), on Afropolitanism, mobility and elites"
+       "sourceId": "balakrishnan-afropolitan-idea",
+       "locator": "pp. 1–2, on Gevisser's 2004 use, Selasi (2005) and Mbembe"
       }
      ]
     },
@@ -6131,7 +6162,7 @@
      "question": "Santana's scholarship examines which debate?",
      "options": [
       "Whether Afropolitan centres mobile elites",
-      "Whether Selasi coined the term in a novel or a poem",
+      "Whether diaspora writers should write only in African languages",
       "Whether Ghana Must Go is set wholly in Accra",
       "Whether prizes existed before Afropolitan writing"
      ],
@@ -6146,15 +6177,15 @@
     },
     {
      "id": "AF12-Q6",
-     "question": "Quayson's Oxford Street, Accra grounds reading in what?",
+     "question": "Quayson's study of Oxford Street, Accra chiefly shows transnationalism as what?",
      "options": [
-      "New York walking routes and memory",
-      "One named street, its commerce and neighbourhood life",
-      "London publishing offices and prize lists",
-      "Parisian salon culture and its journals"
+      "Imported styles replacing local street life and commerce entirely",
+      "Global flows remaking, and remade by, one street's everyday life",
+      "Publishing prizes deciding which Accra writers travel abroad next",
+      "Return migrants abandoning Accra for London and New York homes"
      ],
      "correct": 1,
-     "explanation": "His work ties texts to Accra's streets and publics.",
+     "explanation": "Quayson reads one commercial street — its shops, billboards, salsa and gym culture, planning history and inequalities — as a place where global flows and local life reshape each other.",
      "sourceRefs": [
       {
        "sourceId": "quayson-oxford-street",
@@ -6201,13 +6232,13 @@
       "section": "counter",
       "criterion": "Strongest counter-reading considered and answered",
       "points": 4,
-      "guidance": "Rival view stated fairly before reply."
+      "guidance": "Rival view stated fairly before reply; the reply must be attributed — to a named critic or explicitly as the student's own argument."
      }
     ],
     "modelAnswer": {
      "claim": "Diaspora narration splits viewpoint and setting, so home history is told from inside and outside at once.",
      "evidence": "Adichie's rotating Biafra viewpoints and Bulawayo's child language shock both stage that double position.",
-     "counter": "The elite charge Santana examines — pressed by critics such as Binyavanga Wainaina — bites where mobility and Western publishing set the terms; it weakens where child, servant and war viewpoints centre non-elite experience, as in Bulawayo's and Adichie's excerpts."
+     "counter": "The elite charge Santana examines — pressed by critics such as Binyavanga Wainaina, who refused the Afropolitan label — bites where mobility and Western publishing set the terms. My reply, as this answer's own argument rather than Santana's, is that it weakens where child, servant and war viewpoints centre non-elite experience, as in Bulawayo's and Adichie's excerpts."
     },
     "sourceRefs": [
      {
@@ -6221,6 +6252,10 @@
      {
       "sourceId": "bulawayo-new-names",
       "locator": "Darling's Zimbabwe and Michigan chapters"
+     },
+     {
+      "sourceId": "balakrishnan-afropolitan-idea",
+      "locator": "pp. 1–2, on the disputed origins of Afropolitan"
      }
     ]
    }

@@ -487,7 +487,7 @@
    "code": "JK2",
    "slug": "genji-heian-prose",
    "title": "The Tale of Genji and Heian Prose",
-   "question": "How does Murasaki Shikibu's monogatari — written in kana by a court woman — invent psychological interiority, and what do Sei Shonagon's lists do differently?",
+   "question": "How does Murasaki Shikibu's monogatari — written in kana by a court woman, after earlier kana diaries had already explored inner life — represent thought and feeling, and what do Sei Shonagon's lists do differently?",
    "prereqs": [
     "JK1",
     "LF4"
@@ -495,30 +495,31 @@
    "hours": 6,
    "accelerated": true,
    "entry": {
-    "invitation": "Enter a court where rank, marriage, poems, and glimpses through screens decide lives, and where a woman writer made inwardness visible.",
+    "invitation": "Enter a court where rank, marriage, poems, and glimpses through screens decide lives, and where a woman writer showed minds under pressure.",
     "whyItMatters": "The Tale of Genji is often called an early novel, but its real lesson is more precise: prose, exchanged poems, and a commenting narrator can show minds changing over time. Sei Shonagon's Pillow Book offers a rival Heian art of observation and wit.",
-    "shortAnswer": "Murasaki Shikibu wrote The Tale of Genji in the early eleventh century, in kana, the phonetic script strongly associated with women's writing at the Heian court. A monogatari is a tale or narrative. Across fifty-four chapters, Genji, an emperor's son reduced to commoner status, moves through love affairs, exile, return, and ageing, and later chapters follow his descendants. Interiority, meaning access to inner thought and feeling, comes through free indirect narration, remembered poems, seasonal images, and small gestures rather than modern psychological explanation. Rank and marriage politics shape every desire: who may visit whom, behind which screen, matters as much as feeling. Sei Shonagon, serving a rival empress, wrote The Pillow Book as lists, anecdotes, and sharp judgements. Where Murasaki lingers on longing and consequence, Sei Shonagon prizes the apt remark and the noticed detail.",
+    "shortAnswer": "Murasaki Shikibu wrote The Tale of Genji in the early eleventh century, in kana, the phonetic script strongly associated with women's writing at the Heian court. A monogatari is a tale or narrative. Genji did not invent inwardness from nothing: the tenth-century Kagerō Diary had already recorded a court woman's inner life in kana. Across fifty-four chapters, Genji, an emperor's son reduced to commoner status, moves through love affairs, exile, return, and ageing; the later chapters shift to Niou, Genji's grandson, and Kaoru, publicly Genji's son but in fact Kashiwagi's child. Interiority, meaning access to inner thought and feeling, comes through narration that slips toward a character's thought, remembered poems, seasonal images, and small gestures rather than modern psychological explanation. Rank and marriage politics shape every desire: who may visit whom, behind which screen, matters as much as feeling. Sei Shonagon, serving a rival empress, wrote The Pillow Book as lists, anecdotes, and sharp judgements. Where Murasaki lingers on longing and consequence, Sei Shonagon prizes the apt remark and the noticed detail.",
     "canSay": [
      "Genji is an early eleventh-century kana narrative in fifty-four chapters.",
-     "Its inwardness is built from narration, poems, seasons, and gesture.",
+     "Its inwardness, building on earlier kana diaries, is built from narration, poems, seasons, and gesture.",
      "The Pillow Book works by lists and judgements rather than a single plot."
     ],
     "shouldNotClaim": [
      "Do not call Genji simply the first novel without defining the term.",
-     "Do not read court romance as free choice outside rank and marriage politics."
+     "Do not read court romance as free choice outside rank and marriage politics.",
+     "That Genji invented psychological interiority; earlier Heian diaries already represent inner experience."
     ],
-    "sixtySeconds": "Murasaki Shikibu wrote Genji in kana at the Heian court, following desire, exile, and ageing across fifty-four chapters. Its inner life emerges through poems, seasons, and a narrator who slips inside minds. Sei Shonagon's Pillow Book answers with lists, wit, and exact observation."
+    "sixtySeconds": "Murasaki Shikibu wrote Genji in kana at the Heian court, following desire, exile, and ageing, then Niou and Kaoru, across fifty-four chapters. Its inner life emerges through poems, seasons, and a narrator who slips inside minds. Sei Shonagon's Pillow Book answers with lists, wit, and exact observation."
    },
    "primary": {
     "work": "Murasaki Shikibu, The Tale of Genji excerpts (chapters 1-5, 9, 41-42); Sei Shonagon, The Pillow Book selections",
-    "edition": "Royall Tyler translation (Viking/Penguin, 2001) for Genji; Meredith McKinney translation (Penguin, 2006) and Ivan Morris translation (1967) for The Pillow Book; Arthur Waley translation (1925) for the brief excerpt; Japanese texts via Japanese Text Initiative and Aozora Bunko",
-    "translator": "Royall Tyler; Meredith McKinney; Ivan Morris; Arthur Waley (excerpt)",
+    "edition": "Royall Tyler translation (Viking/Penguin, 2001) for Genji; Meredith McKinney translation (Penguin, 2006) and Ivan Morris translation (1967) for The Pillow Book; Arthur Waley translation, first volume (1925), for the brief excerpt — Waley's full translation appeared in six volumes, 1925–1933; Japanese texts via Japanese Text Initiative and Aozora Bunko",
+    "translator": "Royall Tyler; Meredith McKinney; Ivan Morris; Arthur Waley (excerpt, 1925 volume)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "At the Court of an Emperor (he lived it matters not when) there was among the many gentlewomen of the Wardrobe and Chamber one, who though she was not of very high rank was favoured far beyond all the rest.",
-     "attribution": "Murasaki Shikibu, The Tale of Genji, chapter 1, translated by Arthur Waley (1925). Waley's translation is public domain in the United States; it remains in copyright in life-plus-70 countries, so the quotation is kept brief."
+     "attribution": "Murasaki Shikibu, The Tale of Genji, chapter 1, translated by Arthur Waley (first volume, 1925). That 1925 volume is public domain in the United States; Waley's later volumes (1926–1933) are not covered by that statement, and the translation remains in copyright in life-plus-70 countries, so the quotation is kept brief."
     },
-    "readingNote": "Read Tyler's Genji chapters and McKinney's Pillow Book selections first; compare Waley's opening with Tyler's to see translation choices. Japanese texts are openly available through the Japanese Text Initiative and Aozora Bunko; the modern English translations are in copyright, so use library or purchased copies."
+    "readingNote": "Read Tyler's Genji chapters and McKinney's Pillow Book selections first; compare Waley's 1925 opening with Tyler's to see translation choices. Japanese texts are openly available through the Japanese Text Initiative and Aozora Bunko; the modern English translations are in copyright, so use library or purchased copies."
    },
    "sections": [
     {
@@ -535,11 +536,15 @@
        ]
       },
       {
-       "text": "Kana writing, associated especially with women, made long vernacular prose possible beside men's classical Chinese (kanbun).",
+       "text": "Kana writing, associated especially with women, made long vernacular prose possible beside men's classical Chinese (kanbun); the tenth-century Kagerō Diary had already used it for an autobiographical account of a court woman's inner life before Genji.",
        "sourceRefs": [
         {
          "sourceId": "shirane-bridge",
          "locator": "the discussion of kana, women's writing, and vernacular prose"
+        },
+        {
+         "sourceId": "arntzen-kagero",
+         "locator": "introduction, on the Kagerō Diary as a tenth-century woman's autobiographical text"
         }
        ]
       },
@@ -643,7 +648,7 @@
        ]
       },
       {
-       "text": "Ivan Morris reconstructs the court world for general readers, while later critics question taking that reconstruction as transparent fact.",
+       "text": "Ivan Morris reconstructs the court world for general readers from court records and literature, Genji itself among them; because fiction is among his sources, the reconstruction is a guide to the world the tale imagines, not independent confirmation of it.",
        "sourceRefs": [
         {
          "sourceId": "morris-shining",
@@ -683,6 +688,15 @@
          "locator": "the discussion of longing and the limits of the novel label"
         }
        ]
+      },
+      {
+       "text": "Interiority has a history before Genji: the Kagerō Diary's autobiographical kana prose already represents a court woman's inner experience, so Genji's achievement is development and scale, not invention from nothing.",
+       "sourceRefs": [
+        {
+         "sourceId": "arntzen-kagero",
+         "locator": "introduction, on the Kagerō Diary as a tenth-century woman's autobiographical text"
+        }
+       ]
       }
      ]
     }
@@ -694,7 +708,7 @@
     "items": [
      {
       "label": "Genji: narrative",
-      "detail": "Desire and consequence across a lifetime"
+      "detail": "Desire and consequence across lifetimes"
      },
      {
       "label": "Genji: poems",
@@ -745,6 +759,13 @@
      "author": "Sei Shonagon, translated by Meredith McKinney",
      "publisher": "Penguin, 2006",
      "kind": "primary-text"
+    },
+    {
+     "id": "arntzen-kagero",
+     "title": "The Kagero Diary: A Woman's Autobiographical Text from Tenth-Century Japan",
+     "author": "Michitsuna's Mother, translated by Sonja Arntzen",
+     "publisher": "University of Michigan Press, 1997",
+     "kind": "primary-text"
     }
    ],
    "cards": [
@@ -755,7 +776,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-bridge",
-       "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
+       "locator": "the discussion of monogatari, narration, and cultural memory"
       }
      ]
     },
@@ -766,14 +787,14 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-bridge",
-       "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
+       "locator": "the discussion of kana, women's writing, and vernacular prose"
       }
      ]
     },
     {
      "id": "JK2-C3",
      "front": "How is interiority shown in Genji?",
-     "back": "Through narration slipping into thought, exchanged poems, seasonal images, and small gestures.",
+     "back": "Through narration slipping into thought, exchanged poems, seasonal images, and small gestures — building on earlier kana diaries such as the Kagerō Diary.",
      "sourceRefs": [
       {
        "sourceId": "shirane-bridge",
@@ -788,7 +809,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-bridge",
-       "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
+       "locator": "the discussion of mono no aware and seasonal imagery"
       }
      ]
     },
@@ -799,7 +820,7 @@
      "sourceRefs": [
       {
        "sourceId": "mckinney-pillow",
-       "locator": "the list sections, in McKinney's translation"
+       "locator": "'Things that make your heart beat fast' (section 26) and the other list sections, in McKinney's translation"
       }
      ]
     },
@@ -834,7 +855,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-bridge",
-       "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
+       "locator": "the discussion of kana, women's writing, and vernacular prose"
       }
      ]
     },
@@ -878,17 +899,17 @@
      "id": "JK2-Q4",
      "question": "Sei Shonagon's characteristic form is what?",
      "options": [
-      "The five-act puppet play for townspeople",
-      "The sung pansori narrative of Korea",
-      "The frontier-guard tanka of parting",
+      "A continuous kana monogatari narrative",
+      "A court diary (nikki) of daily events",
+      "A sequence of exchanged waka poems",
       "Lists, anecdotes, and judgements"
      ],
      "correct": 3,
-     "explanation": "The Pillow Book classifies experience through lists and sharp observation.",
+     "explanation": "The Pillow Book classifies experience through lists and sharp observation, rather than following one continuous tale.",
      "sourceRefs": [
       {
        "sourceId": "mckinney-pillow",
-       "locator": "the list sections, in McKinney's translation"
+       "locator": "'Things that make your heart beat fast' (section 26) and the other list sections, in McKinney's translation"
       }
      ]
     },
@@ -932,7 +953,7 @@
    "practice": {
     "id": "JK2-P1",
     "title": "Inwardness without explanation",
-    "prompt": "Take Genji chapter 1 in Royall Tyler's translation and one Pillow Book list, such as 'Things that make your heart beat faster' (section 26 in McKinney), in Meredith McKinney's translation. Show how each creates a mind on the page without modern psychological explanation.",
+    "prompt": "Take Genji chapter 1 in Royall Tyler's translation and one Pillow Book list, 'Things that make your heart beat fast' (section 26 in McKinney), in Meredith McKinney's translation. Show how each creates a mind on the page without modern psychological explanation.",
     "answerSections": [
      {
       "id": "claim",
@@ -972,7 +993,7 @@
     ],
     "modelAnswer": {
      "claim": "Genji makes inwardness by indirection: in chapter 1 rank, favour, and exchanged waka carry feeling around the Kiritsubo lady without direct psychological summary. Sei Shonagon makes a mind by selection: what she lists, and how she ranks it, reveals taste in action.",
-     "evidence": "Tyler's chapter 1 lets rank, favour, and exchanged waka carry feeling indirectly around the Kiritsubo lady, while McKinney's list turns noticing into judgement; both avoid direct psychological summary.",
+     "evidence": "In Tyler's chapter 1, feeling is carried by rank and gesture before it is explained: the emperor keeps the low-ranking Kiritsubo lady beside him into the morning, rivals lock a portico door on her route to him and spoil her attendants' dresses, and her dying words turn on going alone on the road she and the emperor had sworn neither would travel without the other; after her death, an autumn messenger crosses the mugwort at her mother's house carrying the emperor's poem of wind and cold dew. In McKinney's section 26, Sei Shonagon's mind appears in the items themselves — a sparrow with nestlings, a slightly clouded Chinese mirror, incense-scented clothes put on though no one special will see, rain rattling in the wind while she waits at night for a visitor. Neither passage pauses for psychological summary: Genji distributes feeling across rank, obstacles, and poems, while the list makes judgement visible as selection.",
      "counter": "Calling Genji only romance ignores rank and ageing; calling the Pillow Book only wit ignores how lists claim authority over court taste."
     },
     "sourceRefs": [
@@ -982,7 +1003,7 @@
      },
      {
       "sourceId": "mckinney-pillow",
-      "locator": "'Things that quicken the heart' and the list sections"
+      "locator": "'Things that make your heart beat fast' (section 26), in McKinney's translation"
      },
      {
       "sourceId": "shirane-bridge",

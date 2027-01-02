@@ -15,7 +15,7 @@
    "entry": {
     "invitation": "Stand at an abandoned campsite in the desert and listen to a poet turn traces in the sand into a whole society's memory.",
     "whyItMatters": "These odes set patterns Arabic poetry kept reworking for centuries, and they show how oral verse stores history without archives. They also teach careful reading: what looks like a fixed formula is often where the poet is most inventive.",
-    "shortAnswer": "A qasida is a long formal ode, usually in one metre and one rhyme throughout. Many early odes open with the nasib, a halt at a ruined campsite where the poet remembers a departed beloved and a vanished encampment. The poem then turns to the rahil, a journey across hard country, often on a camel described in exact, admiring detail. It closes with fakhr, boast of the poet and tribe, or madih, praise of a patron. The sequence is not a travel diary. Moving from loss, through endurance, to honour lets the poem argue that memory survives ruin and that the tribe's worth is proved under pressure. Individual poets bend the pattern: Imru al-Qays lingers over love and the storm, Tarafa over fate and the camel, Labid over what time erases. Reading the shared structure against those differences is the core skill of this module.",
+    "shortAnswer": "A qasida is a long formal ode, usually in one metre and one rhyme throughout. Many early odes open with the nasib, a halt at a ruined campsite where the poet remembers a departed beloved and a vanished encampment. The poem then turns to the rahil, a journey across hard country, often on a camel described in exact, admiring detail. It often closes with fakhr, boast of the poet and tribe, or madih, praise of a patron — but not always: Imru al-Qays's ode ends with a desert storm where a boast might be expected, and that substitution complicates any simple heroic close. The sequence is not a travel diary. Moving from loss, through endurance, to honour lets the poem argue that memory survives ruin and that the tribe's worth is proved under pressure. Individual poets bend the pattern: Imru al-Qays lingers over love and the storm, Tarafa over fate and the camel, Labid over what time erases. Reading the shared structure against those differences is the core skill of this module.",
     "canSay": [
      "The classical qasida commonly moves from campsite memory to journey to boast or praise.",
      "Monorhyme and a single metre bind a long ode into a memorable oral performance.",
@@ -25,15 +25,15 @@
      "Do not claim the odes were literally hung on the Kaaba; that story about the Muallaqat is a later tradition, not established fact.",
      "Do not treat the poems as transparent records of events; they reached us through later transmitters and editors."
     ],
-    "sixtySeconds": "A qasida is a long ode in one metre and rhyme. It often begins at a ruined campsite, crosses the desert in a journey section, and ends in boast or praise. That movement turns private loss into public honour, and each poet makes the inherited pattern his own."
+    "sixtySeconds": "A qasida is a long ode in one metre and rhyme. It often begins at a ruined campsite, crosses the desert in a journey section, and ends in boast or praise — though Imru al-Qays closes with a storm instead. That movement turns private loss toward public honour, and each poet makes the inherited pattern his own."
    },
    "primary": {
     "work": "The Muallaqat: odes by Imru al-Qays, Tarafa, Labid, Antara and others",
-    "edition": "The Seven Odes, trans. A. J. Arberry (1957); selections in Desert Tracings, trans. Michael A. Sells (Wesleyan University Press, 1989); William Jones (1782) for comparison only",
+    "edition": "The Seven Odes, trans. A. J. Arberry (1957), for the four assigned odes (Imru al-Qays, Tarafa, Labid, Antara); Desert Tracings, trans. Michael A. Sells (Wesleyan University Press, 1989), as a supplement for Labid and Antara only among those four — Sells's six poets are 'Alqama, Shanfara, Labid, 'Antara, Al-A'sha and Dhu al-Rumma, so Imru al-Qays and Tarafa are not in Sells; William Jones (1782) for comparison only",
     "translator": "A. J. Arberry; Michael A. Sells; William Jones (1782, comparison passage)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read four odes in full in Arberry or Sells, excerpt-first, then compare one passage with Jones to see how early English versions reshape the poem. Arabic texts are openly available through OpenITI; the assigned English translations are library or bookstore copies."
+    "readingNote": "Read the four assigned odes (Imru al-Qays, Tarafa, Labid, Antara) in full in Arberry's The Seven Odes, excerpt-first; Sells's Desert Tracings cannot supply all four, so use it only to compare Sells's Labid and Antara (and, optionally, his 'Alqama, Shanfara, Al-A'sha and Dhu al-Rumma). Then compare one passage with Jones to see how early English versions reshape the poem. Arabic texts are openly available through OpenITI; the assigned English translations are library or bookstore copies."
    },
    "sections": [
     {
@@ -153,11 +153,11 @@
        ]
       },
       {
-       "text": "Michael Sells emphasises the desert tracings themselves, arguing that signs, tracks and ruins structure how these poems think about loss.",
+       "text": "Michael Sells emphasises the desert tracings themselves, arguing that signs, tracks and ruins structure how these poems think about loss; his Desert Tracings translates 'Alqama, Shanfara, Labid, 'Antara, Al-A'sha and Dhu al-Rumma — not Imru al-Qays or Tarafa.",
        "sourceRefs": [
         {
          "sourceId": "sells-desert-tracings",
-         "locator": "introduction and the Imru al-Qays and Labid odes in Sells's translation"
+         "locator": "introduction and the Labid and 'Antara odes in Sells's translation (the volume's six poets are 'Alqama, Shanfara, Labid, 'Antara, Al-A'sha and Dhu al-Rumma)"
         }
        ]
       },
@@ -212,7 +212,7 @@
      },
      {
       "label": "Fakhr / madih",
-      "detail": "Boast of self and tribe, or praise of a patron, closing the argument."
+      "detail": "Boast of self and tribe, or praise of a patron — the usual close, though some odes end otherwise (Imru al-Qays with a storm)."
      },
      {
       "label": "Monorhyme",
@@ -245,7 +245,7 @@
     {
      "id": "sells-desert-tracings",
      "title": "Desert Tracings: Six Classic Arabian Odes",
-     "author": "Michael A. Sells",
+     "author": "Michael A. Sells, trans. (odes by 'Alqama, Shanfara, Labid, 'Antara, Al-A'sha and Dhu al-Rumma)",
      "publisher": "Wesleyan University Press",
      "kind": "primary-text"
     }
@@ -416,7 +416,7 @@
       "The odes were first written down by European travellers",
       "Later transmission leaves some lines' authorship uncertain",
       "The odes survive chiefly in nineteenth-century translation",
-      "Every ode was composed by a committee of tribal poets"
+      "The odes survive in autograph manuscripts in the poets' own hands"
      ],
      "correct": 1,
      "explanation": "Collectors and editors mediated survival, so interpolation and attribution are real issues.",
@@ -471,8 +471,8 @@
     ],
     "modelAnswer": {
      "claim": "Both poets begin at a ruined campsite, but Imru al-Qays resists departure while Labid accepts erasure, so the same scene carries opposite arguments about memory.",
-     "evidence": "Imru al-Qays lingers over traces and past encounters, delaying the journey; Labid lets rain, torrents and wild animals overwrite the encampment, making nature the active agent.",
-     "counter": "A rival reading says the difference is only conventional variation between poets. That underplays how each opening sets up the journey and boast that follow, which confirm the opening's stance."
+     "evidence": "In A. J. Arberry's translation, The Seven Odes (George Allen and Unwin, 1957), Imru al-Qays lingers over traces and past encounters, delaying the journey; Labid lets rain, torrents and wild animals overwrite the encampment, making nature the active agent.",
+     "counter": "A rival reading says the difference is only conventional variation between poets. That underplays how differently each poem proceeds: Labid's ode moves toward tribal boast, while Imru al-Qays's closes with a storm scene where conventional heroic boasting might be expected, so the endings do not simply confirm one shared stance — they test it in opposite directions."
     },
     "sourceRefs": [
      {

@@ -5871,7 +5871,7 @@
    "entry": {
     "invitation": "A literary argument is only as good as a reader's ability to check it. This module builds that checkability.",
     "whyItMatters": "Research skills decide whether a reader's toolkit produces scholarship or opinion. Editions, databases, and citation are how claims stay honest and findable.",
-    "shortAnswer": "Verifiable literary argument rests on four habits. First, work from a named edition and, in translation, a named translator, so quotations can be located. Second, search the scholarly record systematically: the MLA International Bibliography indexes literary scholarship, JSTOR and Project MUSE host journals and books, and library catalogues record editions and holdings. Third, cite in a consistent system — MLA style is standard in literary studies, Chicago style in much historical and interdisciplinary work — giving author, title, edition, and page or line so any reader can retrace the evidence. Fourth, quote honestly: exact words, ellipses and brackets marked, context respected, paraphrase distinguished from quotation. A Norton Critical Edition illustrates the apparatus — the editor's notes and record of variants — a scholarly text can carry: edited text, contextual documents, and selected criticism. None of this guarantees a good argument, but without it even a good argument cannot be verified, credited, or built upon.",
+    "shortAnswer": "Verifiable literary argument rests on four habits. First, work from a named edition and, in translation, a named translator, so quotations can be located. Second, search the scholarly record systematically: the MLA International Bibliography indexes literary scholarship, JSTOR and Project MUSE host journals and books, and library catalogues record editions and holdings. Third, cite in a consistent system — MLA style is standard in literary studies, Chicago style in much historical and interdisciplinary work — giving author, title, edition, and page or line so any reader can retrace the evidence. Fourth, quote honestly: exact words, ellipses and brackets marked, context respected, paraphrase distinguished from quotation. A Norton Critical Edition illustrates the apparatus a scholarly text can carry: an annotated edited text (here the 1813 text of Pride and Prejudice), contextual documents, and selected criticism. None of this guarantees a good argument, but without it even a good argument cannot be verified, credited, or built upon.",
     "canSay": [
      "Name edition and translator so every quotation can be located and checked.",
      "Search systematically (MLA Bibliography, JSTOR, Project MUSE) before claiming novelty.",
@@ -5901,11 +5901,11 @@
        "sourceRefs": [
         {
          "sourceId": "mla-handbook",
-         "locator": "ch. 2, “Core Elements”"
+         "locator": "ch. 5, “The List of Works Cited” (§5.2, the MLA core elements)"
         },
         {
          "sourceId": "chicago-manual",
-         "locator": "ch. 14, “Notes and Bibliography”"
+         "locator": "ch. 13, “Source Citations: Overview” (notes-and-bibliography format); ch. 14, “Source Citations: Examples”"
         }
        ]
       },
@@ -5923,7 +5923,7 @@
        "sourceRefs": [
         {
          "sourceId": "mla-handbook",
-         "locator": "ch. 1, “The Principles of MLA Style”"
+         "locator": "ch. 4, “Documenting Sources: An Overview” (giving credit to sources)"
         }
        ]
       }
@@ -5934,11 +5934,11 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "In the worked example, every quotation is located by edition and page or line, variants are checked in the apparatus, and translation choices are credited to a named translator before interpretation begins.",
+       "text": "In the worked example, every quotation is located by edition and page or line, the editors' annotations and account of the text are checked before interpretation begins, and translation choices are credited to a named translator where a translation is used.",
        "sourceRefs": [
         {
          "sourceId": "norton-critical-structure",
-         "locator": "“The Text of Pride and Prejudice”, ch. 1"
+         "locator": "the annotated 1813 text and explanatory annotations (4th ed.)"
         }
        ]
       },
@@ -5952,7 +5952,7 @@
        ]
       },
       {
-       "text": "Selected criticism in such editions is an editor's canon in miniature: useful, dated, and partial. Treating it as the whole scholarly conversation repeats the sampling error Moretti warns against.",
+       "text": "Selected criticism in such editions is an editor's canon in miniature: useful, dated, and partial. Treating it as the whole scholarly conversation mistakes a selection for the field it samples.",
        "sourceRefs": [
         {
          "sourceId": "norton-critical-structure",
@@ -5967,11 +5967,11 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "A researchable question is scoped: one text or corpus, one relation or feature, one claim that evidence could disappoint. 'Discuss imagery in poetry' fails; 'how does carriage imagery organise Dickinson's account of death in the poem Franklin numbered 479?' can be answered and checked.",
+       "text": "This module's standard for a researchable question is that it be scoped: one text or corpus, one relation or feature, one claim that evidence could disappoint. 'Discuss imagery in poetry' fails; 'how does carriage imagery organise Dickinson's account of death in the poem Franklin numbered 479?' can be answered and checked.",
        "sourceRefs": [
         {
          "sourceId": "mla-handbook",
-         "locator": "ch. 1, “The Principles of MLA Style”"
+         "locator": "ch. 4, “Documenting Sources: An Overview” (§4.3, “Careful Research”)"
         }
        ]
       },
@@ -5985,11 +5985,11 @@
        ]
       },
       {
-       "text": "Note-taking separates quotation, paraphrase, and own inference at the moment of capture, with locators attached; most accidental plagiarism and misquotation is born in notes that blur these categories.",
+       "text": "Note-taking separates quotation, paraphrase, and own inference at the moment of capture, with locators attached; blurred notes are a common route to accidental plagiarism and misquotation, because the writer later cannot tell whose words these are.",
        "sourceRefs": [
         {
          "sourceId": "mla-handbook",
-         "locator": "ch. 1, “The Principles of MLA Style”"
+         "locator": "ch. 4, “Documenting Sources: An Overview” (§§4.2–4.11, avoiding plagiarism, paraphrasing, and quoting)"
         }
        ]
       }
@@ -6000,11 +6000,11 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "The MLA Handbook presents citation as a core-element system adaptable across media: author, title, container, publisher, date, location — a template for verification rather than a list of formats to memorise.",
+       "text": "The MLA Handbook presents citation as a core-element system adaptable across media — author, title of source, title of container, contributors, version, number, publisher, publication date, and location — a template for verification rather than a list of formats to memorise.",
        "sourceRefs": [
         {
          "sourceId": "mla-handbook",
-         "locator": "ch. 2, “Core Elements”"
+         "locator": "ch. 5, “The List of Works Cited” (§5.2, the MLA core elements)"
         }
        ]
       },
@@ -6013,7 +6013,7 @@
        "sourceRefs": [
         {
          "sourceId": "chicago-manual",
-         "locator": "ch. 14, “Notes and Bibliography”"
+         "locator": "ch. 13, “Source Citations: Overview” (notes-and-bibliography format); ch. 14, “Source Citations: Examples”"
         }
        ]
       },
@@ -6055,7 +6055,7 @@
        "sourceRefs": [
         {
          "sourceId": "mla-handbook",
-         "locator": "ch. 1, “The Principles of MLA Style”"
+         "locator": "ch. 4, “Documenting Sources: An Overview” (§§4.9–4.11, quoting); ch. 6, “Citing Sources in the Text”"
         }
        ]
       }
@@ -6134,7 +6134,7 @@
      "sourceRefs": [
       {
        "sourceId": "mla-handbook",
-       "locator": "ch. 1, “The Principles of MLA Style”"
+       "locator": "ch. 4, “Documenting Sources: An Overview”; ch. 5, “The List of Works Cited”; ch. 6, “Citing Sources in the Text”"
       }
      ]
     },
@@ -6145,7 +6145,7 @@
      "sourceRefs": [
       {
        "sourceId": "research-infrastructure",
-       "locator": "JSTOR (journal and book full-text archive); Project MUSE (journal and book full-text archive)"
+       "locator": "MLA International Bibliography (subject and author search of the field bibliography); JSTOR (journal and book full-text archive); Project MUSE (journal and book full-text archive)"
       }
      ]
     },
@@ -6156,11 +6156,11 @@
      "sourceRefs": [
       {
        "sourceId": "mla-handbook",
-       "locator": "ch. 2, “Core Elements”"
+       "locator": "ch. 5, “The List of Works Cited” (§5.2, the MLA core elements)"
       },
       {
        "sourceId": "chicago-manual",
-       "locator": "ch. 14, “Notes and Bibliography”"
+       "locator": "ch. 13, “Source Citations: Overview” (notes-and-bibliography format); ch. 14, “Source Citations: Examples”"
       }
      ]
     },
@@ -6178,11 +6178,11 @@
     {
      "id": "LF12-C5",
      "front": "Why separate quotation, paraphrase, and inference in notes?",
-     "back": "Blurring them at capture causes most accidental plagiarism and misquotation later.",
+     "back": "Blurred notes are a common route to accidental plagiarism and misquotation, because whose words they are can no longer be told.",
      "sourceRefs": [
       {
        "sourceId": "mla-handbook",
-       "locator": "ch. 1, “The Principles of MLA Style”"
+       "locator": "ch. 4, “Documenting Sources: An Overview” (§§4.2–4.11, avoiding plagiarism, paraphrasing, and quoting)"
       }
      ]
     },
@@ -6213,7 +6213,7 @@
      "sourceRefs": [
       {
        "sourceId": "mla-handbook",
-       "locator": "ch. 1, “The Principles of MLA Style”"
+       "locator": "ch. 5, “The List of Works Cited”; ch. 6, “Citing Sources in the Text”"
       }
      ]
     },
@@ -6224,14 +6224,14 @@
       "Translate criticism between world languages",
       "Supply the full text of every book it indexes",
       "Discover scholarship systematically by subject and author",
-      "Read the full text of most articles indexed there"
+      "Certify which interpretations of a text are correct"
      ],
      "correct": 2,
      "explanation": "It is an index for discovery; JSTOR and Project MUSE host much of the full text.",
      "sourceRefs": [
       {
        "sourceId": "research-infrastructure",
-       "locator": "JSTOR (journal and book full-text archive); Project MUSE (journal and book full-text archive)"
+       "locator": "MLA International Bibliography (subject and author search of the field bibliography); JSTOR (journal and book full-text archive); Project MUSE (journal and book full-text archive)"
       }
      ]
     },
@@ -6240,16 +6240,16 @@
      "question": "Ellipses and brackets in quotation serve to…",
      "options": [
       "Mark omissions and alterations honestly",
-      "Hide weak evidence from examiners",
-      "Make quotations look more scholarly and exact",
-      "Shorten essays to meet word limits"
+      "Signal that the omitted material contradicted the argument",
+      "Replace citation of the edition and page or line",
+      "Convert a paraphrase into a direct quotation"
      ],
      "correct": 0,
      "explanation": "They disclose every change made to quoted wording so readers can judge fairness.",
      "sourceRefs": [
       {
        "sourceId": "mla-handbook",
-       "locator": "ch. 1, “The Principles of MLA Style”"
+       "locator": "ch. 4, “Documenting Sources: An Overview” (§§4.9–4.11, quoting)"
       }
      ]
     },
@@ -6267,7 +6267,7 @@
      "sourceRefs": [
       {
        "sourceId": "mla-handbook",
-       "locator": "ch. 1, “The Principles of MLA Style”"
+       "locator": "ch. 4, “Documenting Sources: An Overview” (§4.3, “Careful Research”)"
       }
      ]
     },
@@ -6303,18 +6303,18 @@
      "sourceRefs": [
       {
        "sourceId": "research-infrastructure",
-       "locator": "MLA International Bibliography (subject and author search of the field bibliography)"
+       "locator": "MLA International Bibliography (subject and author search of the field bibliography); references in items retrieved via JSTOR and Project MUSE"
       }
      ]
     }
    ],
    "practice": {
     "title": "Bibliography and verification exercise",
-    "prompt": "Formulate a scoped research question on a public-domain text studied in this section. Search the MLA International Bibliography (or, without access, JSTOR/Project MUSE) and produce an annotated bibliography of five items: full citation in MLA style, one-sentence claim of each, and how each would confirm, complicate, or counter your provisional answer. Record databases, terms, and limits.",
+    "prompt": "Formulate a scoped research question on a public-domain text studied in this section. Search the MLA International Bibliography (or, without access, JSTOR/Project MUSE) and produce an annotated bibliography of five items you actually retrieved and inspected: full citation in MLA style, a one-sentence statement of each item's scholarly claim, and how each would confirm, complicate, or counter your provisional answer. Record databases, the date(s) you searched, terms, and limits; do not present a search you did not run, or an item you did not inspect, as performed or used.",
     "modelAnswer": {
-     "claim": "On Dickinson's carriage poem (Franklin 479; Johnson 712), the strongest prior criticism divides between consolation and irony readings; my provisional claim — that courtesy staging both invites and undercuts consolation — must engage both at their strongest.",
-     "evidence": "Annotated bibliography (five items, MLA style). Cameron, Sharon. Lyric Time: Dickinson and the Limits of Genre. Johns Hopkins UP, 1979 — temporality, complicates consolation. Miller, Cristanne. Reading in Time: Emily Dickinson in the Nineteenth Century. U of Massachusetts P, 2012 — historical reading, counters timeless-irony claims. Smith, Martha Nell. Rowing in Eden: Rereading Emily Dickinson. U of Texas P, 1992 — manuscript and editorial mediation, confirms variant stakes. Vendler, Helen. Dickinson: Selected Poems and Commentaries. Harvard UP, 2010 — close commentary, supports courtesy/form analysis. Mitchell, Domhnall. Measures of Possibility: Emily Dickinson’s Manuscripts. U of Massachusetts P, 2005 — manuscripts and editorial mediation, complicates print-based claims. Search record: MLA International Bibliography and JSTOR, terms “Dickinson”, “Because I could not stop for Death”, “Franklin 479”; limits — English-language criticism and library holdings only.",
-     "counter": "A rival researcher might claim the divide is outdated and newer work reframes the poem materially or theologically. The search record shows databases and terms used, so that challenge can be tested rather than asserted; limits of access and language coverage are stated."
+     "claim": "On Dickinson's carriage poem (Franklin 479; Johnson 712), my provisional claim is that its courteous staging both invites and undercuts consolation; the bibliography below shows the kinds of prior work that claim must engage — temporal readings of the lyric, historical placement of Dickinson's forms, manuscript and editorial mediation, and close commentary on this poem — at their strongest.",
+     "evidence": "Illustrative model of form, not a record of a search performed for this module: in a student submission, the search record at the end is replaced by the student's own dated record, and only items actually retrieved and inspected are listed. Annotated bibliography (five items, MLA style; each annotation states the book's claim in one sentence, then its bearing on the provisional answer, to be checked against the book itself). Cameron, Sharon. Lyric Time: Dickinson and the Limits of Genre. Johns Hopkins UP, 1979. Cameron argues that temporal structures dominate Dickinson's poetry and exaggerate features that distinguish the lyric as a genre; for this question that complicates consolation by directing attention to the poem's handling of time rather than to arrival or rescue. Miller, Cristanne. Reading in Time: Emily Dickinson in the Nineteenth Century. U of Massachusetts P, 2012. Miller argues that Dickinson's poetry is formally far closer to the verse of her day than generally imagined and that her writing, circulating, and retaining of poems changed after 1865; that counters a timeless reading of the carriage poem and requires its hymn-like measure and imagery to be placed historically. Mitchell, Domhnall. Measures of Possibility: Emily Dickinson's Manuscripts. U of Massachusetts P, 2005. Mitchell tests claims that graphic features of Dickinson's manuscripts — spacing, letter-shapes, direction of writing — are integral to meaning, by contextualising them against her wider practice; that complicates both print-only reading and uncritical appeals to manuscript appearance, so variant claims must be argued, not assumed. Smith, Martha Nell. Rowing in Eden: Rereading Emily Dickinson. U of Texas P, 1992. Smith argues that Dickinson did publish, in letters and in manuscript books circulated among correspondents, and that later editors standardised punctuation, lineation, and other features she had made meaningful; that confirms the stakes of naming the edition and editorial basis for every quotation. Vendler, Helen. Dickinson: Selected Poems and Commentaries. Harvard UP, 2010. Vendler's commentary on poem 479 reads it as an apprehension of real death offering no rescue, and discusses the early editors' titling and omission of a stanza; that supports the undercutting side of the provisional claim against a simple consolation reading. Search-record format to imitate (replace with your own): databases — MLA International Bibliography and JSTOR; date searched — [insert the actual date you searched]; terms — “Dickinson”, “Because I could not stop for Death”, “Franklin 479”; limits — English-language criticism and library holdings only; items retrieved but not inspected are not listed.",
+     "counter": "A rival researcher might claim this selection is dated and that newer work reframes the poem materially or theologically, or that the five books were chosen to fit the provisional claim. A dated search record naming databases, terms, and limits lets that challenge be tested — by rerunning or extending the search — rather than merely asserted; limits of access and language coverage are stated, not performed away."
     },
     "id": "LF12-P1",
     "answerSections": [
@@ -6337,31 +6337,31 @@
     "rubric": [
      {
       "section": "claim",
-      "criterion": "Claim is specific, arguable, and scoped to the evidence offered",
+      "criterion": "Research question and provisional claim are specific, arguable, and scoped to the evidence the bibliography can supply",
       "points": 4,
-      "guidance": "Full marks for a claim a reasonable reader could dispute; summary alone earns at most half."
+      "guidance": "Full marks for a claim a reasonable reader could dispute and that the five items genuinely bear on; a topic announcement alone earns at most half."
      },
      {
       "section": "evidence",
-      "criterion": "Evidence is quoted accurately, attributed to edition/translator where relevant, and analysed rather than listed",
+      "criterion": "Bibliography and search record are accurate and checkable: five real, inspected items in MLA style, a one-sentence scholarly claim per item with its confirm/complicate/counter bearing, and databases, search date(s), terms, and limits recorded",
       "points": 4,
-      "guidance": "Each quotation must be tied to a named feature (word, image, structure, form) and its effect."
+      "guidance": "Full marks only where citations are accurate, annotations state claims rather than topics, and no unperformed search or uninspected item is presented as used; fragmentary annotations or an undated, unverifiable search record earn at most half."
      },
      {
       "section": "counter",
-      "criterion": "Counter-reading is stated in its strongest form and answered with evidence, not dismissed",
+      "criterion": "Counter-reading or rival selection is stated in its strongest form and answered with evidence, not dismissed",
       "points": 4,
-      "guidance": "Credit concessions that narrow the claim; penalise straw-man rivals."
+      "guidance": "Credit concessions that narrow the claim or the search's scope; penalise straw-man rivals and completeness performed beyond the stated limits."
      }
     ],
     "sourceRefs": [
      {
       "sourceId": "mla-handbook",
-      "locator": "ch. 2, “Core Elements”"
+      "locator": "ch. 5, “The List of Works Cited” (§5.2, the MLA core elements; §5.132, annotated bibliographies)"
      },
      {
       "sourceId": "research-infrastructure",
-      "locator": "JSTOR (journal and book full-text archive); Project MUSE (journal and book full-text archive)"
+      "locator": "MLA International Bibliography (subject and author search of the field bibliography); JSTOR (journal and book full-text archive); Project MUSE (journal and book full-text archive)"
      }
     ]
    }

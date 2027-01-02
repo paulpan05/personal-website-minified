@@ -1477,7 +1477,7 @@
    "code": "PO4",
    "slug": "ghazal-qasida-forms",
    "title": "Ghazal & Qaṣīda",
-   "question": "How do monorhyme, refrain (*radīf*), autonomous couplets, and the beloved's cruelty structure Arabic/Persian/Urdu lyric — and what survives translation into English ghazals?",
+   "question": "How do monorhyme, refrain (*radīf*) when present, autonomous couplets, and the beloved's cruelty structure Arabic/Persian/Urdu lyric — and what survives translation into English ghazals?",
    "prereqs": [
     "PO1",
     "PO2"
@@ -1485,27 +1485,29 @@
    "hours": 3.0,
    "accelerated": true,
    "entry": {
-    "invitation": "A ghazal is a string of couplets, each complete in itself, held together by one rhyme and one repeated refrain.",
-    "whyItMatters": "The ghazal is among the world's most travelled lyric forms, from Arabic and Persian courts to Urdu poetry and English today. Its rules are strict and audible, so you can hear exactly what translation keeps and what it drops.",
-    "shortAnswer": "A ghazal is a lyric poem made of couplets, pairs of lines, usually five to fifteen of them. The first couplet, the matla, sets a rhyme and a refrain word or phrase, the radif, and every later couplet must end with that same rhyme and refrain. That single repeated ending is called monorhyme. Each couplet is autonomous, meaning it makes its own complete point, so the poem accumulates flashes rather than telling one story. The beloved is typically beautiful, distant, and cruel, and the lover's suffering is both complaint and boast. The final couplet, the maqta, often signs the poem with the poet's pen name. The older qasida is a longer ode that moves from a remembered campsite and lost love, through a journey, to praise of a patron. English ghazals keep the couplets and refrain most easily; the quantitative metre and dense wordplay travel least well.",
+    "invitation": "A ghazal is a string of couplets, each complete in itself, held together by one rhyme and often by one repeated refrain.",
+    "whyItMatters": "The ghazal is among the world's most travelled lyric forms, from Arabic and Persian courts to Urdu poetry and English today. Its rhyme and metre are strict and audible, while its refrain and signature are common conventions rather than universal requirements, so you can hear exactly what translation keeps and what it drops.",
+    "shortAnswer": "A ghazal is a lyric poem made of couplets, pairs of lines, usually five to fifteen of them. What binds them in the classical Arabic, Persian, and Urdu traditions is a shared metre and a shared rhyme, the qafiya: the second line of each couplet ends in that rhyme, and in the opening couplet, the matla, when present, both lines do. Very often a radif, an exact repeated word or phrase, follows the rhyme, so every couplet ends rhyme-plus-refrain; that repeated ending is common and much prized, but Pritchett and Faruqi stress that it is optional, not compulsory, and a ghazal without one is still a ghazal. Each couplet is autonomous, meaning it makes its own complete point, so the poem accumulates flashes rather than telling one story. The beloved is typically beautiful, distant, and cruel, and the lover's suffering is both complaint and boast. A closing couplet, the maqta, often signs the poem with the poet's pen name, the takhallus, but that signature too is a convention, not a requirement every ghazal meets. The older qasida is a longer ode that moves from a remembered campsite and lost love, through a journey, to praise of a patron. Agha Shahid Ali argued prescriptively that an English ghazal must keep autonomous couplets, monorhyme, and radif; that is his position for English practice, not a universal law of the Arabic, Persian, and Urdu traditions. English ghazals keep the couplets and refrain most easily; the quantitative metre — verse patterned by long and short syllables rather than by stresses, as in English — and dense wordplay travel least well.",
     "canSay": [
-     "Monorhyme plus radif binds autonomous couplets into one poem.",
-     "The maqta signs the poem with the poet's pen name (takhallus).",
-     "The qasida moves nasib to rahil to praise; the ghazal accumulates instead."
+     "Shared metre and qafiya rhyme bind autonomous couplets into one poem; a radif refrain is common but optional.",
+     "A maqta often signs the poem with the poet's pen name (takhallus); the signature is conventional, not compulsory.",
+     "The qasida moves nasib to rahil to praise; the ghazal accumulates instead.",
+     "Agha Shahid Ali's requirement of radif in English ghazals is his prescriptive position, not a universal classical rule."
     ],
     "shouldNotClaim": [
      "Do not claim couplets in a ghazal must narrate one continuous story.",
-     "Do not quote unattributed popular 'Rumi' versions as translations; name the translator."
+     "Do not teach the radif or the takhallus signature as requirements every classical ghazal shares; both are common but optional.",
+     "Do not quote unattributed popular 'Rumi' versions as translations; name the translator or version-maker."
     ],
-    "sixtySeconds": "A ghazal strings self-complete couplets on one rhyme and one refrain, the radif. The beloved stays cruel, the lover keeps returning to the same ending sound. That return, not a story, is the poem's unity."
+    "sixtySeconds": "A ghazal strings self-complete couplets on one metre and one rhyme, very often with one refrain, the radif, and often with a signature couplet. The beloved stays cruel, the lover keeps returning to the same ending sound. That return, not a story, is the poem's unity."
    },
    "primary": {
     "work": "Qasida excerpts by Imru' al-Qays and al-Mutanabbi; ghazals by Hafiz, Ghalib, and Agha Shahid Ali",
-    "edition": "Imru’ al-Qays in Charles Lyall’s translations (1913–14, via Internet Archive); al-Mutanabbi in a named modern translation, library copy; Hafiz trans. Gertrude Bell (1897); Ghalib trans. Frances Pritchett (open Columbia University web edition); Agha Shahid Ali in copyright, brief quotation",
-    "translator": "Charles Lyall (Imru’ al-Qays and other pre-Islamic qasidas in his 1913–14 translations; al-Mutanabbi is read in a named modern translation from a library copy, not Lyall); Gertrude Bell (Hafiz); Frances W. Pritchett (Ghalib)",
+    "edition": "Imru' al-Qays in Charles James Lyall, Translations of Ancient Arabian Poetry: Chiefly Prae-Islamic (Williams and Norgate, 1885), via Internet Archive; al-Mutanabbi in Arthur Wormhoudt's translation, The Diwan of Abu Tayyib Ahmad ibn al-Husain al-Mutanabbi (Kazi Publications, 2002), library copy, brief quotation only; Hafiz trans. Gertrude Bell (1897); Ghalib trans. Frances W. Pritchett, A Desertful of Roses (open web edition), ghazal 219 for the worked example; Agha Shahid Ali in copyright, brief quotation",
+    "translator": "Charles James Lyall (Imru' al-Qays, in Translations of Ancient Arabian Poetry, 1885); Arthur Wormhoudt (al-Mutanabbi, The Diwan of Abu Tayyib Ahmad ibn al-Husain al-Mutanabbi, Kazi Publications, 2002); Gertrude Bell (Hafiz); Frances W. Pritchett (Ghalib)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "No excerpt is reproduced here because the available public-domain translations' exact wording could not be verified line by line; read Bell's Hafiz and Lyall's qasidas open at the Internet Archive, and Ghalib in Pritchett's open Columbia edition, aloud so the refrain is heard. Agha Shahid Ali's English ghazals are in copyright: library copy, brief quotation only."
+    "readingNote": "No excerpt is reproduced here because the available public-domain translations' exact wording could not be verified line by line; read Lyall's 1885 qasida translations and Bell's Hafiz open at the Internet Archive, al-Mutanabbi in Wormhoudt's named translation from a library copy, and Ghalib ghazal 219 in Pritchett's open A Desertful of Roses, aloud so the rhyme and refrain are heard. Agha Shahid Ali's English ghazals are in copyright: library copy, brief quotation only."
    },
    "sections": [
     {
@@ -1518,6 +1520,14 @@
         {
          "sourceId": "meisami-persian",
          "locator": "ch. II, 'The Poetry of Praise: The Qasidah and Its Uses'"
+        },
+        {
+         "sourceId": "lyall-arabian",
+         "locator": "Imru' al-Qays selection in Translations of Ancient Arabian Poetry (1885)"
+        },
+        {
+         "sourceId": "wormhoudt-mutanabbi",
+         "locator": "al-Mutanabbi's odes in Wormhoudt's translation of the Diwan (Kazi Publications, 2002)"
         }
        ]
       },
@@ -1527,15 +1537,23 @@
         {
          "sourceId": "meisami-persian",
          "locator": "ch. I, 'Poet and Court in Persia'"
+        },
+        {
+         "sourceId": "bell-hafiz",
+         "locator": "Bell's rendering of Hafiz, ghazals in Poems from the Divan of Hafiz (1897)"
         }
        ]
       },
       {
-       "text": "Urdu ghazal, perfected by Mir and Ghalib in eighteenth- and nineteenth-century Delhi, kept Persian forms while making the beloved's cruelty a metaphysics of the self.",
+       "text": "Urdu ghazal, as developed by Mir and Ghalib in eighteenth- and nineteenth-century Delhi, kept Persian forms while making the beloved's cruelty a metaphysics of the self.",
        "sourceRefs": [
         {
          "sourceId": "pritchett-nets",
-         "locator": "ch. 8, 'The Mind and Heart in Poetry'; Appendix A, 'A Ghazal Observed'"
+         "locator": "ch. 8, 'The Mind and Heart in Poetry'"
+        },
+        {
+         "sourceId": "pritchett-desertful",
+         "locator": "ghazal 219, verses 1 and 9"
         }
        ]
       }
@@ -1546,7 +1564,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Because each couplet is autonomous, a ghazal can swing from erotic complaint to theology to wit between couplets; the refrain, not logic, stitches the swings.",
+       "text": "Because each couplet is autonomous, a ghazal can swing from erotic complaint to theology to wit between couplets; shared metre and rhyme — and, where present, the refrain — stitch the swings, not narrative logic.",
        "sourceRefs": [
         {
          "sourceId": "ali-ghazals",
@@ -1555,20 +1573,28 @@
        ]
       },
       {
-       "text": "The radif's return makes every couplet end at the same verbal door: whatever the lover tries, the poem arrives back at the beloved's name, cruelty, or absence.",
+       "text": "Where a radif is present, its return makes every couplet end at the same verbal door: whatever the lover tries, the poem arrives back at the beloved's name, cruelty, or absence. A ghazal without a radif achieves its return through rhyme and metre alone.",
        "sourceRefs": [
         {
-         "sourceId": "ali-ghazals",
-         "locator": "Introduction, 'Real Ghazals in English', and the anthology's English ghazals"
-        }
-       ]
-      },
-      {
-       "text": "In the maqta the poet addresses himself by pen name, stepping outside the lover's role to sign and judge the performance.",
-       "sourceRefs": [
+         "sourceId": "faruqi-pritchett",
+         "locator": "'Lyric Poetry in Urdu: The Ghazal', on compulsory rhyme and metre and the optional refrain and signature"
+        },
         {
          "sourceId": "pritchett-nets",
-         "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
+         "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'"
+        }
+       ]
+      },
+      {
+       "text": "In a maqta, where one is present, the poet addresses himself by pen name, stepping outside the lover's role to sign and judge the performance; many ghazals close without such a signature.",
+       "sourceRefs": [
+        {
+         "sourceId": "faruqi-pritchett",
+         "locator": "'Lyric Poetry in Urdu: The Ghazal', on compulsory rhyme and metre and the optional refrain and signature"
+        },
+        {
+         "sourceId": "pritchett-nets",
+         "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'"
         }
        ]
       }
@@ -1579,16 +1605,20 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Anatomy: matla (opening couplet, both lines rhyming with radif), qafiya (the rhyme before the radif), radif (exact refrain), maqta (closing signature couplet).",
+       "text": "Anatomy: qafiya (the compulsory rhyme closing the second line of every couplet) and shared metre bind the poem; matla (an opening couplet in which both lines carry the rhyme, and the radif if there is one), radif (an exact refrain after the rhyme, common but optional), and maqta (a closing signature couplet, also optional) are conventions a given ghazal may or may not use.",
        "sourceRefs": [
         {
+         "sourceId": "faruqi-pritchett",
+         "locator": "'Lyric Poetry in Urdu: The Ghazal', on compulsory rhyme and metre and the optional refrain and signature"
+        },
+        {
          "sourceId": "pritchett-nets",
-         "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
+         "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed' (a different Ghalib ghazal, on walls and doors)"
         }
        ]
       },
       {
-       "text": "Metre is quantitative: Arabic and Persian ghazals scan by long and short syllables, which English stress metre only approximates.",
+       "text": "Metre is quantitative: Arabic, Persian, and Urdu ghazals scan by patterned long and short syllables — duration, not stress — which English stress metre only approximates.",
        "sourceRefs": [
         {
          "sourceId": "meisami-persian",
@@ -1597,7 +1627,7 @@
        ]
       },
       {
-       "text": "Agha Shahid Ali insisted an English ghazal must keep autonomous couplets, monorhyme, and radif; loose 'ghazal-like' free verse, he argued, drops the form's discipline.",
+       "text": "Agha Shahid Ali insisted, as a prescription for English practice, that an English ghazal must keep autonomous couplets, monorhyme, and radif; loose 'ghazal-like' free verse, he argued, drops the form's discipline. That requirement is Ali's position, stricter than the classical traditions, in which the refrain is optional.",
        "sourceRefs": [
         {
          "sourceId": "ali-ghazals",
@@ -1645,7 +1675,7 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "English versions that drop radif and monorhyme keep the couplet look but lose the audible return that structures feeling; say what your translation keeps.",
+       "text": "English versions that drop radif and monorhyme keep the couplet look but, on Ali's criterion, lose the audible return that structures feeling; say what your translation keeps, and do not mistake Ali's prescription for a universal classical rule.",
        "sourceRefs": [
         {
          "sourceId": "ali-ghazals",
@@ -1654,11 +1684,11 @@
        ]
       },
       {
-       "text": "Popular unattributed 'Rumi' quotations circulating online are often modern paraphrases; only named scholarly translations, such as the Bell and Pritchett versions used here, count as evidence.",
+       "text": "Popular 'Rumi' quotations circulating online often come from modern versions, above all Coleman Barks's, made from earlier English translations rather than from the Persian and frequently softening Rumi's Islamic references; unattributed lines may be paraphrases or not Rumi's at all. Only named translations or clearly labelled versions, such as the Bell and Pritchett translations used here, count as evidence.",
        "sourceRefs": [
         {
-         "sourceId": "bell-hafiz",
-         "locator": "Bell's rendering of Hafiz, ghazals in Poems from the Divan of Hafiz (1897)"
+         "sourceId": "rozina-ali-rumi",
+         "locator": "'The Erasure of Islam from the Poetry of Rumi', The New Yorker, 5 January 2017, on Barks's versions and their wide online circulation"
         }
        ]
       }
@@ -1668,15 +1698,15 @@
    "diagram": {
     "kind": "flow",
     "title": "Ghazal anatomy",
-    "caption": "The parts every classical ghazal shares.",
+    "caption": "Common parts of a classical ghazal: metre and rhyme bind it; refrain and signature are frequent but optional.",
     "items": [
      {
       "label": "Matla",
-      "detail": "Opening couplet: both lines carry rhyme plus radif"
+      "detail": "Opening couplet, when present: both lines carry the rhyme, and the radif if there is one"
      },
      {
-      "label": "Qafiya + radif",
-      "detail": "Rhyme, then exact refrain, closing every couplet"
+      "label": "Qafiya (+ radif)",
+      "detail": "Compulsory rhyme closing every couplet; an exact refrain after it is common but optional"
      },
      {
       "label": "Autonomous couplets",
@@ -1684,7 +1714,7 @@
      },
      {
       "label": "Maqta",
-      "detail": "Closing couplet signing the poet's pen name (takhallus)"
+      "detail": "Closing couplet often, not always, signing the poet's pen name (takhallus)"
      }
     ]
    },
@@ -1716,39 +1746,86 @@
      "author": "Hafiz, trans. Gertrude Bell",
      "publisher": "William Heinemann (via Internet Archive)",
      "kind": "primary-text"
+    },
+    {
+     "id": "lyall-arabian",
+     "title": "Translations of Ancient Arabian Poetry: Chiefly Prae-Islamic",
+     "author": "trans. Charles James Lyall",
+     "publisher": "Williams and Norgate, 1885 (via Internet Archive)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "wormhoudt-mutanabbi",
+     "title": "The Diwan of Abu Tayyib Ahmad ibn al-Husain al-Mutanabbi",
+     "author": "al-Mutanabbi, trans. Arthur Wormhoudt",
+     "publisher": "Kazi Publications, 2002",
+     "kind": "primary-text"
+    },
+    {
+     "id": "pritchett-desertful",
+     "title": "A Desertful of Roses: The Urdu Ghazals of Mirza Asadullah Khan Ghalib",
+     "author": "Ghalib, trans. Frances W. Pritchett",
+     "publisher": "Open web edition (franpritchett.com)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "faruqi-pritchett",
+     "title": "Lyric Poetry in Urdu: The Ghazal",
+     "author": "Shamsur Rahman Faruqi and Frances W. Pritchett",
+     "publisher": "Open web text via Frances W. Pritchett's site",
+     "kind": "paper"
+    },
+    {
+     "id": "rozina-ali-rumi",
+     "title": "The Erasure of Islam from the Poetry of Rumi",
+     "author": "Rozina Ali",
+     "publisher": "The New Yorker, 5 January 2017",
+     "kind": "paper"
     }
    ],
    "cards": [
     {
      "id": "PO4-C1",
      "front": "What is the radif?",
-     "back": "The exact refrain word or phrase ending every couplet, after the rhyme.",
+     "back": "The exact refrain word or phrase that, when present, ends every couplet after the rhyme. It is common but optional; the rhyme and metre are what bind the ghazal.",
      "sourceRefs": [
       {
+       "sourceId": "faruqi-pritchett",
+       "locator": "'Lyric Poetry in Urdu: The Ghazal', on the optional refrain"
+      },
+      {
        "sourceId": "pritchett-nets",
-       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
+       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'"
       }
      ]
     },
     {
      "id": "PO4-C2",
      "front": "What is the matla?",
-     "back": "The opening couplet, in which both lines carry rhyme and radif.",
+     "back": "The opening couplet, when present, in which both lines carry the rhyme — and the radif too, if the ghazal has one.",
      "sourceRefs": [
       {
+       "sourceId": "faruqi-pritchett",
+       "locator": "'Lyric Poetry in Urdu: The Ghazal', on the matla and optional refrain"
+      },
+      {
        "sourceId": "pritchett-nets",
-       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
+       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'"
       }
      ]
     },
     {
      "id": "PO4-C3",
      "front": "What is the maqta?",
-     "back": "The closing couplet, often containing the poet's pen name.",
+     "back": "The closing couplet, which often — not always — contains the poet's pen name (takhallus) as a signature.",
      "sourceRefs": [
       {
+       "sourceId": "faruqi-pritchett",
+       "locator": "'Lyric Poetry in Urdu: The Ghazal', on the optional signature couplet"
+      },
+      {
        "sourceId": "pritchett-nets",
-       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
+       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'"
       }
      ]
     },
@@ -1789,7 +1866,7 @@
    "quiz": [
     {
      "id": "PO4-Q1",
-     "question": "The radif in a ghazal is:",
+     "question": "When a ghazal has a radif, the radif is:",
      "options": [
       "the poet's pen name in the closing couplet",
       "an exact refrain closing each couplet",
@@ -1797,11 +1874,15 @@
       "a metre counted chiefly by stresses"
      ],
      "correct": 1,
-     "explanation": "The radif is the repeated word or phrase after the rhyme in each couplet.",
+     "explanation": "The radif is the repeated word or phrase after the rhyme in each couplet; it is common but optional, while rhyme and metre bind the poem.",
      "sourceRefs": [
       {
+       "sourceId": "faruqi-pritchett",
+       "locator": "'Lyric Poetry in Urdu: The Ghazal', on the optional refrain"
+      },
+      {
        "sourceId": "pritchett-nets",
-       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
+       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'"
       }
      ]
     },
@@ -1815,7 +1896,7 @@
       "each makes a complete point on its own"
      ],
      "correct": 3,
-     "explanation": "Each sher stands alone; unity comes from rhyme and refrain, not narrative.",
+     "explanation": "Each sher stands alone; unity comes from shared metre and rhyme, and from the refrain where one is present, not from narrative.",
      "sourceRefs": [
       {
        "sourceId": "ali-ghazals",
@@ -1843,7 +1924,7 @@
     },
     {
      "id": "PO4-Q4",
-     "question": "The maqta of a ghazal typically contains:",
+     "question": "When a ghazal has a maqta, it typically contains:",
      "options": [
       "a list of the patron's ancestors",
       "the poet's pen name as signature",
@@ -1851,11 +1932,15 @@
       "the opening scene at a campsite"
      ],
      "correct": 1,
-     "explanation": "The closing couplet signs the poem with the takhallus.",
+     "explanation": "The closing couplet often signs the poem with the takhallus; the signature is a convention, not a requirement.",
      "sourceRefs": [
       {
+       "sourceId": "faruqi-pritchett",
+       "locator": "'Lyric Poetry in Urdu: The Ghazal', on the optional signature couplet"
+      },
+      {
        "sourceId": "pritchett-nets",
-       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'; Appendix A, 'A Ghazal Observed'"
+       "locator": "ch. 6, 'Poems Two Lines Long'; ch. 7, 'The Art and Craft of Poetry'"
       }
      ]
     },
@@ -1869,7 +1954,7 @@
       "free couplets with a varied refrain"
      ],
      "correct": 0,
-     "explanation": "Ali's anthology insists on the formal discipline, not just the theme.",
+     "explanation": "Ali's anthology insists on the formal discipline, not just the theme — a prescription for English ghazals, stricter than the classical traditions, where the refrain is optional.",
      "sourceRefs": [
       {
        "sourceId": "ali-ghazals",
@@ -1887,7 +1972,7 @@
       "counted by stresses, like English accentual verse forms"
      ],
      "correct": 1,
-     "explanation": "Classical metres pattern long and short syllables.",
+     "explanation": "Classical metres are quantitative, patterning long and short syllables by duration rather than stress.",
      "sourceRefs": [
       {
        "sourceId": "meisami-persian",
@@ -1899,7 +1984,7 @@
    "practice": {
     "id": "PO4-P1",
     "title": "Hear the refrain",
-    "prompt": "Read one Ghalib ghazal in Pritchett's open translation. Mark matla, qafiya, radif, and maqta, and argue how the refrain's return shapes the lover's stance.",
+    "prompt": "Read Ghalib's ghazal 219, beginning 'hazaron khwahishen aisi', in Pritchett's A Desertful of Roses. Mark matla, qafiya, radif, and maqta, and argue how the refrain's return shapes the lover's stance.",
     "answerSections": [
      {
       "id": "claim",
@@ -1939,13 +2024,17 @@
     ],
     "modelAnswer": {
      "claim": "In Ghalib's ghazal beginning 'hazaron khwahishen aisi' (thousands of desires), the radif 'nikle' forces every autonomous couplet back to the same ending — things coming out, breath leaving — so wit, theology, and complaint alike arrive at unfulfilled desire; form enacts obsession.",
-     "evidence": "The matla sets qafiya in -am (dam/kam) before the radif 'nikle' in both lines; each later couplet ends -am nikle while its topic changes (killer, Adam's exile, the beloved's lock, the letter-writer), and the maqta signs 'Ghalib' in the tavern-door couplet, stepping outside the lover's role to judge it. Pritchett's open translation lets the repeated ending be checked against the Urdu.",
+     "evidence": "The matla sets qafiya in -am (dam/kam) before the radif 'nikle' in both lines; each later couplet ends -am nikle while its topic changes (killer, Adam's exile, the beloved's lock, the letter-writer), and the maqta, verse 9, signs 'Ghalib' in the tavern-door couplet, stepping outside the lover's role to judge it. Pritchett's open A Desertful of Roses, ghazal 219, lets the repeated ending be checked against the Urdu. (The ghazal observed in Appendix A of Nets of Awareness is a different Ghalib ghazal, the one ending on walls and doors, and is not the source for this example.)",
      "counter": "A rival reads the couplets as a loose anthology; but the exact refrain and signature show deliberate architecture, and reordering couplets would still preserve the return effect the poem is built on."
     },
     "sourceRefs": [
      {
-      "sourceId": "pritchett-nets",
-      "locator": "ch. 8, 'The Mind and Heart in Poetry'; Appendix A, 'A Ghazal Observed'"
+      "sourceId": "pritchett-desertful",
+      "locator": "ghazal 219, verse 1 (matla, dam/kam before nikle) and verse 9 (tavern-door maqta)"
+     },
+     {
+      "sourceId": "faruqi-pritchett",
+      "locator": "'Lyric Poetry in Urdu: The Ghazal', on rhyme, refrain, and signature"
      }
     ]
    }

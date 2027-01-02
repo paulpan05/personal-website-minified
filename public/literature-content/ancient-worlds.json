@@ -13,19 +13,19 @@
    "hours": 3.5,
    "accelerated": true,
    "entry": {
-    "invitation": "A king who can defeat monsters cannot defeat death, so he goes looking for someone who has.",
+    "invitation": "A king who can defeat monsters cannot defeat death, so he goes looking for the flood survivors who have escaped it.",
     "whyItMatters": "Gilgamesh is among the earliest long poems we can still read, and it already asks what fame, friendship, and grief are for. It also shows that epic did not begin with Greece.",
-    "shortAnswer": "Gilgamesh, king of Uruk, begins as a tyrant whose strength harms his own city. The gods create Enkidu, a wild man, to match him; after they fight, they become close friends and undertake dangerous journeys together, killing the monster Humbaba and the Bull of Heaven. When Enkidu dies, Gilgamesh is terrified by his own mortality and travels to find Utnapishtim, the one human granted eternal life after a great flood. He fails the tests set for him and loses a plant that might renew youth. He returns to Uruk and points to its walls: the lasting work is the city, not an escape from death. The poem therefore treats a good life as friendship, deeds, and what one builds for others, lived inside a limit no hero can remove.",
+    "shortAnswer": "Gilgamesh, king of Uruk, begins as a tyrant whose strength harms his own city. The gods create Enkidu, a wild man, to match him; after they fight, they become close friends and undertake dangerous journeys together, killing the monster Humbaba and the Bull of Heaven. When Enkidu dies, Gilgamesh is terrified by his own mortality and travels to find Utnapishtim, who with his wife was granted eternal life after a great flood — the exceptional, unrepeatable grant of Tablet XI. He fails the tests set for him and loses a plant that might renew youth. He returns to Uruk and points to its walls. One influential reading takes the ending to value friendship, deeds, and what one builds for others inside a limit no hero can remove; whether the walls signify acceptance, civic pride, or fame dependent on others' memory remains contested, so that civic reading is an interpretation, not the poem's settled moral.",
     "canSay": [
      "The Standard Babylonian version survives on cuneiform tablets and is incomplete in places.",
      "Enkidu's death, not a monster, turns the adventure into a search about mortality.",
-     "The flood story in Tablet XI parallels other ancient Near Eastern flood traditions."
+     "The flood story in Tablet XI parallels other ancient Near Eastern flood traditions; Utnapishtim and his wife are its exceptional immortals."
     ],
     "shouldNotClaim": [
      "That Gilgamesh is simply the first draft of later epics or biblical stories.",
      "That its hero learns a single tidy moral that cancels his earlier violence."
     ],
-    "sixtySeconds": "Gilgamesh wants to live forever after his friend Enkidu dies. He crosses the world, hears the flood survivor's story, and still fails to win eternal life. He comes home to Uruk's walls, and the poem asks us to value friendship, work, and memory inside a mortal life."
+    "sixtySeconds": "Gilgamesh wants to live forever after his friend Enkidu dies. He crosses the world, hears the flood story from Utnapishtim — whose wife shares his immortality — and still fails to win eternal life. He comes home to Uruk's walls: one reading values friendship, work, and memory inside a mortal life, while the walls can also be read as civic pride or fame."
    },
    "primary": {
     "work": "Epic of Gilgamesh, Standard Babylonian version, Tablets I, V, VII, X and XI; Old Babylonian Siduri episode (excerpts)",
@@ -33,7 +33,7 @@
     "translator": "Andrew George",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read George's translation excerpt-first: Tablets I, V, VII, X, and XI, then the prologue again at the end. The famous 'eat, drink, enjoy life' counsel of Siduri survives in the older Old Babylonian version (included in George's Penguin volume), not in the Standard Babylonian Tablet X, where she chiefly directs Gilgamesh to Urshanabi — keep the versions distinct. Sumerian Gilgamesh poems are openly available through the Electronic Text Corpus of Sumerian Literature (Oxford); older public-domain translations are dated and should be compared, not relied on alone."
+    "readingNote": "Read George's translation excerpt-first: Tablets I, V, VII, X, and XI, then the prologue again at the end. Siduri's counsel — often paraphrased in shorthand as eat, drink, and enjoy life, which is not George's exact wording — survives in the older Old Babylonian version (included in George's Penguin volume), not in the Standard Babylonian Tablet X, where she chiefly directs Gilgamesh to Urshanabi — keep the versions distinct. Sumerian Gilgamesh poems are openly available through the Electronic Text Corpus of Sumerian Literature (Oxford); older public-domain translations are dated and should be compared, not relied on alone."
    },
    "sections": [
     {
@@ -67,7 +67,7 @@
        ]
       },
       {
-       "text": "Tablet XI's flood account, told by Utnapishtim, belongs to a wider Mesopotamian tradition also seen in Atrahasis. Comparing versions shows shared motifs handled for different ends, rather than a single source copied unchanged.",
+       "text": "Tablet XI's flood account, told by Utnapishtim — who with his wife received the exceptional grant of immortality — belongs to a wider Mesopotamian tradition also seen in Atrahasis. Comparing versions shows shared motifs handled for different ends, rather than a single source copied unchanged.",
        "sourceRefs": [
         {
          "sourceId": "primary-gilgamesh",
@@ -124,7 +124,7 @@
        ]
       },
       {
-       "text": "A frame linking prologue and return to Uruk's walls gives the journeys an interpretive bracket. What looks like failure in the quest becomes the point when read against that frame.",
+       "text": "A frame linking prologue and return to Uruk's walls gives the journeys an interpretive bracket. On a civic reading, what looks like failure in the quest becomes the point when read against that frame; a fame-centred reading keeps the tension open, since the walls still proclaim a name.",
        "sourceRefs": [
         {
          "sourceId": "primary-gilgamesh",
@@ -138,6 +138,10 @@
         {
          "sourceId": "primary-gilgamesh",
          "locator": "Tablet X (Siduri and Urshanabi) and Tablet XI (Utnapishtim)"
+        },
+        {
+         "sourceId": "primary-gilgamesh",
+         "locator": "Old Babylonian version, Siduri episode (in George's Penguin volume)"
         }
        ]
       }
@@ -166,7 +170,7 @@
        ]
       },
       {
-       "text": "Andrew George and Benjamin Foster both stress kinship and difference between Tablet XI and Genesis: a flood, a boat, and birds appear in each, with different gods, motives, and endings, so parallel is not identity.",
+       "text": "Andrew George stresses kinship and difference between Tablet XI and Genesis: a flood, a boat, and birds appear in each, with different gods, motives, and endings, so parallel is not identity.",
        "sourceRefs": [
         {
          "sourceId": "george-babylonian",
@@ -194,7 +198,7 @@
        ]
       },
       {
-       "text": "Whether the ending consoles or rebukes Gilgamesh remains open: the walls can signify acceptance, civic pride, or a fame that still depends on other people's memory.",
+       "text": "Whether the ending consoles or rebukes Gilgamesh remains open: the walls can signify acceptance and a good life of friendship and civic work, or civic pride and a fame that still depends on other people's memory. The module's civic reading is one position in that dispute, not a settled teaching.",
        "sourceRefs": [
         {
          "sourceId": "primary-gilgamesh",
@@ -224,11 +228,11 @@
      },
      {
       "label": "Utnapishtim",
-      "detail": "Flood story; tests failed"
+      "detail": "Flood story; he and his wife immortal; tests failed"
      },
      {
       "label": "Return",
-      "detail": "Walls, city, and memory"
+      "detail": "Walls: city, memory, fame — reading open"
      }
     ]
    },
@@ -295,7 +299,7 @@
     {
      "id": "AW1-C3",
      "front": "Who is Utnapishtim?",
-     "back": "The flood survivor granted eternal life, whom Gilgamesh seeks beyond the waters of death.",
+     "back": "The flood survivor who, with his wife, was granted eternal life; Gilgamesh seeks him beyond the waters of death.",
      "sourceRefs": [
       {
        "sourceId": "primary-gilgamesh",
@@ -317,7 +321,7 @@
     {
      "id": "AW1-C5",
      "front": "Why end with Uruk's walls?",
-     "back": "The frame redirects value from escaping death to the city and works that outlast a life.",
+     "back": "On one reading, the frame redirects value from escaping death to the city and works that outlast a life; fame and civic pride remain rival readings.",
      "sourceRefs": [
       {
        "sourceId": "primary-gilgamesh",
@@ -384,7 +388,7 @@
       "A dream interpreted by a companion"
      ],
      "correct": 1,
-     "explanation": "Utnapishtim narrates the flood to explain his exceptional fate.",
+     "explanation": "Utnapishtim narrates the flood to explain the exceptional fate he shares with his wife.",
      "sourceRefs": [
       {
        "sourceId": "primary-gilgamesh",
@@ -420,7 +424,7 @@
       "The city outlasts the individual hero"
      ],
      "correct": 3,
-     "explanation": "The frame values durable civic work over personal immortality.",
+     "explanation": "On the civic reading, the frame values durable civic work over personal immortality; whether the walls instead proclaim fame or civic pride remains open.",
      "sourceRefs": [
       {
        "sourceId": "primary-gilgamesh",
@@ -432,13 +436,13 @@
      "id": "AW1-Q6",
      "question": "A sound claim about this text must:",
      "options": [
-      "Assume Greek epic copied it",
-      "Treat broken tablets as fully preserved texts",
-      "Quote George as if he were the original",
+      "Prefer the oldest available translation, since earlier translators stood closer to the tablets",
+      "Treat the Standard Babylonian and Old Babylonian episodes as interchangeable parts of one text",
+      "Cite the tablet number alone, since modern translations render the same wording",
       "Name the version and translator used"
      ],
      "correct": 3,
-     "explanation": "Fragmentary transmission makes version and translator essential.",
+     "explanation": "Fragmentary transmission and distinct versions — Siduri's counsel is the standing example — make version and translator essential.",
      "sourceRefs": [
       {
        "sourceId": "primary-gilgamesh",
@@ -489,9 +493,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "The ending supports Siduri more than the quest: value returns to ordinary civic life, though fame still matters.",
-     "evidence": "The prologue and close direct attention to Uruk's walls; the plant is lost in Tablet XI and no eternal life is granted, while the city remains to be seen and praised. Siduri's Old Babylonian counsel points the same way, toward mortal goods.",
-     "counter": "Andrew George's shaped-poem reading must still answer this: Gilgamesh still seeks a name that survives, so acceptance is not simple contentment; the poem keeps heroic fame and mortal limits in tension."
+     "claim": "On the reading defended here, the ending supports Siduri more than the quest: value returns to ordinary civic life, though fame still matters and the walls keep a rival reading alive.",
+     "evidence": "The prologue and close direct attention to Uruk's walls; the plant is lost in Tablet XI and no eternal life is granted to Gilgamesh — the exception remains Utnapishtim and his wife — while the city remains to be seen and praised. Siduri's Old Babylonian counsel points the same way, toward mortal goods.",
+     "counter": "A fame-centred rival reading answers that Gilgamesh still seeks a name that survives, so acceptance is not simple contentment; the poem keeps heroic fame and mortal limits in tension, and the walls can be read as proclaiming that fame rather than renouncing it."
     },
     "sourceRefs": [
      {
